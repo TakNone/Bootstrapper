@@ -2,7 +2,7 @@
 
 **Description** : *A webpage preview of a link in a channel/supergroup message was generated*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateChannelWebPage#2f2ba99f channel_id:long webpage:WebPage pts:int pts_count:int = Update;
@@ -31,12 +31,12 @@ updateChannelWebPage#2f2ba99f channel_id:long webpage:WebPage pts:int pts_count:
 
 ```php
 $update = $client->updateChannelWebPage(
-	channel_id : 1472220661638607012,
+	channel_id : 8917743798752774155,
 	webpage : $client->webPageEmpty(
-		id : 8394982194510578043,
+		id : -1797439033183255987,
 		url : 'https://docs.liveproto.dev',
 	),
-	pts : 54,
-	pts_count : 29,
+	pts : 12,
+	pts_count : 86,
 );
 ```

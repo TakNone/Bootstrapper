@@ -2,7 +2,7 @@
 
 **Description** : *The command set of a certain bot in a certain chat has changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotCommands#4d712f2e peer:Peer bot_id:long commands:Vector<BotCommand> = Update;
@@ -31,14 +31,14 @@ updateBotCommands#4d712f2e peer:Peer bot_id:long commands:Vector<BotCommand> = U
 ```php
 $update = $client->updateBotCommands(
 	peer : $client->peerUser(
-		user_id : 6573311814005595236,
+		user_id : 6285753873298641308,
 	),
-	bot_id : -2780265015783673230,
+	bot_id : 496809838206334665,
 	commands : array(
 		$client->botCommand(
 			ephemeral : true,
-			command : 'NSxybmluOejYLqgd',
-			description : 'Wi89uRFjgdM2vlZh',
+			command : 'jdYAniTlLWIS9BUO',
+			description : 'aX96sm0OgQGqv5c1',
 		),
 	),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Fetch Telegram Stars transactions*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getStarsTransactions#69da4557 flags:# inbound:flags.0?true outbound:flags.1?true ascending:flags.2?true ton:flags.4?true subscription_id:flags.3?string peer:InputPeer offset:string limit:int = payments.StarsStatus;
@@ -50,9 +50,9 @@ $paymentsStarsStatus = $client->payments->getStarsTransactions(
 	outbound : true,
 	ascending : true,
 	ton : true,
-	subscription_id : 'brNH27vwBc6PGLk3',
+	subscription_id : 'kqHSfpb6xIme4yKT',
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	offset : 'QfgjuF4rB6OH2w7N',
-	limit : 43,
+	offset : 'UhpgPQqTfJ2s98Ij',
+	limit : 91,
 );
 ```

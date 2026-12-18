@@ -2,7 +2,7 @@
 
 **Description** : *Whether people will be able to see your phone number*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPrivacyKeyPhoneNumber#352dafa = InputPrivacyKey;

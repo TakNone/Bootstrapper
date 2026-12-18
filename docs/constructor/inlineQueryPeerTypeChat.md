@@ -2,7 +2,7 @@
 
 **Description** : *Peer type: chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineQueryPeerTypeChat#d766c50a = InlineQueryPeerType;

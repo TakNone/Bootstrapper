@@ -2,7 +2,7 @@
 
 **Description** : *Delete a channel/supergroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.deleteChannel#c0111fe3 channel:InputChannel = Updates;

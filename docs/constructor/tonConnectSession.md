@@ -1,6 +1,6 @@
 # tonConnectSession
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 tonConnectSession#126556c6 flags:# pending:flags.0?true closing:flags.1?true closed:flags.2?true id:long dapp_client_id:string client_id:flags.3?string nonce:bytes manifest:flags.4?TonConnectManifest manifest_error:flags.5?int date:int = TonConnectSession;
@@ -39,27 +39,27 @@ $tonConnectSession = $client->tonConnectSession(
 	pending : true,
 	closing : true,
 	closed : true,
-	id : 9211787706151325305,
-	dapp_client_id : 'lghEW8CVRNIxeu41',
-	client_id : 'qUuY8GSyEWc6kBrs',
+	id : 6214078996030598798,
+	dapp_client_id : 'cf7CYIb2pa0OMNoi',
+	client_id : 'M7nebP20TVNgHFc4',
 	nonce : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	manifest : $client->tonConnectManifest(
 		url : 'https://docs.liveproto.dev',
-		name : 'XA7qBGT5PFhxDuZd',
+		name : 'XAb7hy9KLTrUt85i',
 		icon : $client->webDocument(
 			url : 'https://docs.liveproto.dev',
-			access_hash : 1841257527343878081,
-			size : 35,
-			mime_type : 'Y2N1cEXl5RneKWTd',
+			access_hash : 4207021959583825637,
+			size : 8,
+			mime_type : 'Qceyfbk5KYxJSZdB',
 			attributes : array(
 				$client->documentAttributeImageSize(
-					w : 88,
-					h : 43,
+					w : 32,
+					h : 27,
 				),
 				$client->documentAttributeAnimated(),
 				$client->documentAttributeSticker(
 					mask : true,
-					alt : 'J9n8P5vOCacXUHuI',
+					alt : 'zTmcfXh8BvYZ3or7',
 					stickerset : $client->inputStickerSetEmpty(...),
 					mask_coords : $client->maskCoords(...),
 				),
@@ -67,34 +67,34 @@ $tonConnectSession = $client->tonConnectSession(
 					round_message : true,
 					supports_streaming : true,
 					nosound : true,
-					duration : 1128049.169921875,
-					w : 16,
-					h : 87,
-					preload_prefix_size : 94,
-					video_start_ts : 855373.9453125,
-					video_codec : '046LWIzkGSbnhJOl',
+					duration : 108340.3271484375,
+					w : 23,
+					h : 0,
+					preload_prefix_size : 70,
+					video_start_ts : -444998.140625,
+					video_codec : 'LUYsCeJdSkpOaxT0',
 				),
 				$client->documentAttributeAudio(
 					voice : true,
-					duration : 77,
-					title : 'HkYTWiJKAqo1bU5y',
-					performer : 'Ytdvew8EUF4h23yQ',
+					duration : 16,
+					title : 'rIWmsMucde8ikv7S',
+					performer : 'COVqTaGsnWuj1DAP',
 					waveform : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 				$client->documentAttributeFilename(
-					file_name : 'FWOcDr13t5lTJ7Nh',
+					file_name : '75goA3TGRDwVusUK',
 				),
 				$client->documentAttributeHasStickers(),
 				$client->documentAttributeCustomEmoji(
 					free : true,
 					text_color : true,
-					alt : 'Q0qflueUOn4mDAcK',
+					alt : 'LCrBMi6sqgFmDIUp',
 					stickerset : $client->inputStickerSetEmpty(...),
 				),
 			),
 		),
 	),
-	manifest_error : 27,
-	date : 93,
+	manifest_error : 77,
+	date : 97,
 );
 ```

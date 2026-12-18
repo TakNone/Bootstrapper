@@ -2,7 +2,7 @@
 
 **Description** : *Send paid reactions anonymously*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 paidReactionPrivacyAnonymous#1f0c1ad9 = PaidReactionPrivacy;

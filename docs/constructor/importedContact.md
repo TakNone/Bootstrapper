@@ -2,7 +2,7 @@
 
 **Description** : *Successfully imported contact*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 importedContact#c13e3c50 user_id:long client_id:long = ImportedContact;
@@ -29,7 +29,7 @@ importedContact#c13e3c50 user_id:long client_id:long = ImportedContact;
 
 ```php
 $importedContact = $client->importedContact(
-	user_id : 6154454541238251338,
-	client_id : 7116837850964394926,
+	user_id : -218325265322354482,
+	client_id : 5934373467938015055,
 );
 ```

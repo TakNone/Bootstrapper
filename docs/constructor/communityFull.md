@@ -1,9 +1,9 @@
 # communityFull
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
-communityFull#cbb7a507 flags:# id:long about:string chat_photo:Photo linked_peers:Vector<CommunityPeer> admins_count:flags.1?int kicked_count:flags.2?int peer_link_requests_pending:flags.0?int = ChatFull;
+communityFull#706702fb flags:# id:long about:string chat_photo:Photo linked_peers:Vector<CommunityPeer> notify_settings:flags.3?PeerNotifySettings admins_count:flags.1?int kicked_count:flags.2?int peer_link_requests_pending:flags.0?int = ChatFull;
 ```
 
 ---
@@ -17,6 +17,7 @@ communityFull#cbb7a507 flags:# id:long about:string chat_photo:Photo linked_peer
 | <mark>about</mark> | [`string`](type/string) | NOTHING |
 | <mark>chat_photo</mark> | [`Photo`](type/Photo) | NOTHING |
 | <mark>linked_peers</mark> | [`Vector<CommunityPeer>`](type/CommunityPeer) | NOTHING |
+| **notify_settings** | [`flags.3?PeerNotifySettings`](type/PeerNotifySettings) | NOTHING |
 | **admins_count** | [`flags.1?int`](type/int) | NOTHING |
 | **kicked_count** | [`flags.2?int`](type/int) | NOTHING |
 | **peer_link_requests_pending** | [`flags.0?int`](type/int) | NOTHING |
@@ -33,22 +34,35 @@ communityFull#cbb7a507 flags:# id:long about:string chat_photo:Photo linked_peer
 
 ```php
 $chatFull = $client->communityFull(
-	id : 6634772042465730297,
-	about : 'FVHerAlIz2p6OqSU',
+	id : 1619620624771681168,
+	about : 'DkxNU6tc3h0qSHJl',
 	chat_photo : $client->photoEmpty(
-		id : -2406320332739750185,
+		id : 7553723969230604922,
 	),
 	linked_peers : array(
 		$client->communityPeer(
 			can_view_history : true,
-			visible : false,
+			visible : true,
 			peer : $client->peerUser(
-				user_id : 6412048022670441041,
+				user_id : 2697260131235127951,
 			),
 		),
 	),
-	admins_count : 61,
-	kicked_count : 64,
-	peer_link_requests_pending : 87,
+	notify_settings : $client->peerNotifySettings(
+		show_previews : true,
+		silent : true,
+		mute_until : 82,
+		ios_sound : $client->notificationSoundDefault(),
+		android_sound : $client->notificationSoundDefault(),
+		other_sound : $client->notificationSoundDefault(),
+		stories_muted : true,
+		stories_hide_sender : false,
+		stories_ios_sound : $client->notificationSoundDefault(),
+		stories_android_sound : $client->notificationSoundDefault(),
+		stories_other_sound : $client->notificationSoundDefault(),
+	),
+	admins_count : 85,
+	kicked_count : 80,
+	peer_link_requests_pending : 74,
 );
 ```

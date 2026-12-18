@@ -2,7 +2,7 @@
 
 **Description** : *Whether the profile picture of the user is visible*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyKeyProfilePhoto#96151fed = PrivacyKey;

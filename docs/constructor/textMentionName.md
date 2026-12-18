@@ -1,6 +1,6 @@
 # textMentionName
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textMentionName#1a9fbfc text:RichText user_id:long = RichText;
@@ -28,6 +28,6 @@ textMentionName#1a9fbfc text:RichText user_id:long = RichText;
 ```php
 $richText = $client->textMentionName(
 	text : $client->textEmpty(),
-	user_id : 7620271300286430000,
+	user_id : 362226403851157190,
 );
 ```

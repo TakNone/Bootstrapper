@@ -2,7 +2,7 @@
 
 **Description** : *Emoji language*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emojiLanguage#b3fb5361 lang_code:string = EmojiLanguage;

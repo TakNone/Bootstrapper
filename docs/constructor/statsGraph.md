@@ -2,7 +2,7 @@
 
 **Description** : *Channel statistics graph*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 statsGraph#8ea464b6 flags:# json:DataJSON zoom_token:flags.0?string = StatsGraph;
@@ -31,8 +31,8 @@ statsGraph#8ea464b6 flags:# json:DataJSON zoom_token:flags.0?string = StatsGraph
 ```php
 $statsGraph = $client->statsGraph(
 	json : $client->dataJSON(
-		data : 'ECaPm9keMXgJRij4',
+		data : '34xuC8qsbEwBGyaj',
 	),
-	zoom_token : 'HkYvSON8VfJi4dLg',
+	zoom_token : 'zFaov8CO9IqYhPg5',
 );
 ```

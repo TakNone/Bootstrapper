@@ -1,6 +1,6 @@
 # communities.PeerLinkRequests
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 communities.peerLinkRequests#2244afad flags:# total_count:int requests:Vector<CommunityPeerRequest> next_offset:flags.0?string chats:Vector<Chat> users:Vector<User> = communities.PeerLinkRequests;

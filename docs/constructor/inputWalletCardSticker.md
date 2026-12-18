@@ -1,6 +1,6 @@
 # inputWalletCardSticker
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputWalletCardSticker#57df45a7 coordinates:MediaAreaCoordinates nft_address:string = InputWalletCardSticker;
@@ -28,13 +28,13 @@ inputWalletCardSticker#57df45a7 coordinates:MediaAreaCoordinates nft_address:str
 ```php
 $inputWalletCardSticker = $client->inputWalletCardSticker(
 	coordinates : $client->mediaAreaCoordinates(
-		x : -799090.041015625,
-		y : -1287488.4248046875,
-		w : 359835.384765625,
-		h : 33595.4140625,
-		rotation : 2018268.4462890625,
-		radius : 773024.8603515625,
+		x : 643399.0869140625,
+		y : -1598475.970703125,
+		w : 652112.7099609375,
+		h : 1039903.052734375,
+		rotation : -54220.8994140625,
+		radius : 166606.4609375,
 	),
-	nft_address : 'j2Xw1WzPF6slB4cu',
+	nft_address : 'vToE0GFXbtKuRm6h',
 );
 ```

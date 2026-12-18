@@ -2,7 +2,7 @@
 
 **Description** : *Incoming comments in a discussion thread were marked as read*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateReadChannelDiscussionInbox#d6b19546 flags:# channel_id:long top_msg_id:int read_max_id:int broadcast_id:flags.0?long broadcast_post:flags.0?int = Update;
@@ -33,10 +33,10 @@ updateReadChannelDiscussionInbox#d6b19546 flags:# channel_id:long top_msg_id:int
 
 ```php
 $update = $client->updateReadChannelDiscussionInbox(
-	channel_id : 5671511556351572073,
-	top_msg_id : 84,
-	read_max_id : 32,
-	broadcast_id : 3348584562329250856,
-	broadcast_post : 42,
+	channel_id : -7422416938008793830,
+	top_msg_id : 60,
+	read_max_id : 9,
+	broadcast_id : -4154061174005585221,
+	broadcast_post : 50,
 );
 ```

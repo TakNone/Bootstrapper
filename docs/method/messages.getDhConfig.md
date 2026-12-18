@@ -2,7 +2,7 @@
 
 **Description** : *Returns configuration parameters for Diffie\-Hellman key generation\. Can also return a random sequence of bytes of required length*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getDhConfig#26cf8950 version:int random_length:int = messages.DhConfig;
@@ -37,7 +37,7 @@ messages.getDhConfig#26cf8950 version:int random_length:int = messages.DhConfig;
 
 ```php
 $messagesDhConfig = $client->messages->getDhConfig(
-	version : 9,
-	random_length : 86,
+	version : 26,
+	random_length : 43,
 );
 ```

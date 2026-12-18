@@ -2,7 +2,7 @@
 
 **Description** : *Update the keywords, emojis or mask coordinates of a sticker*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stickers.changeSticker#f5537ebc flags:# sticker:InputDocument emoji:flags.0?string mask_coords:flags.1?MaskCoords keywords:flags.2?string = messages.StickerSet;
@@ -41,13 +41,13 @@ stickers.changeSticker#f5537ebc flags:# sticker:InputDocument emoji:flags.0?stri
 ```php
 $messagesStickerSet = $client->stickers->changeSticker(
 	sticker : $client->inputDocumentEmpty(),
-	emoji : 'av5QZbnWpz82hSgV',
+	emoji : 'xD23K9VsNOgBZ1Q8',
 	mask_coords : $client->maskCoords(
-		n : 67,
-		x : -1373030.806640625,
-		y : -656007.2373046875,
-		zoom : -1447809.9482421875,
+		n : 81,
+		x : -1969436.619140625,
+		y : 1050599.3115234375,
+		zoom : -97837.716796875,
 	),
-	keywords : 'l6AZiJIuwMPKWvBU',
+	keywords : 'UNQfH9tnSIe4B27D',
 );
 ```

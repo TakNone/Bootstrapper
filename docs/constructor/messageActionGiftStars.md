@@ -2,7 +2,7 @@
 
 **Description** : *You gifted or were gifted some Telegram Stars*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionGiftStars#45d5b021 flags:# currency:string amount:long stars:long crypto_currency:flags.0?string crypto_amount:flags.0?long transaction_id:flags.1?string = MessageAction;
@@ -34,11 +34,11 @@ messageActionGiftStars#45d5b021 flags:# currency:string amount:long stars:long c
 
 ```php
 $messageAction = $client->messageActionGiftStars(
-	currency : 'NmrJhKPqkIf36jas',
-	amount : 6601990704098816037,
-	stars : 4600795514361834253,
-	crypto_currency : 't8Hy9NYpCljrZhbz',
-	crypto_amount : 8608263870099116552,
-	transaction_id : 'SYkBeJrxUVEOD8Ns',
+	currency : '51WlXOL0A6Y9gjdB',
+	amount : 5353810095023902523,
+	stars : -9137666025147646257,
+	crypto_currency : 'QqHaijxc8XGENw7t',
+	crypto_amount : 1353169840429035812,
+	transaction_id : 'p4536W0PenM9NSoc',
 );
 ```

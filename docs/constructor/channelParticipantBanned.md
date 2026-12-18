@@ -2,7 +2,7 @@
 
 **Description** : *Banned/kicked user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelParticipantBanned#d5f0ad91 flags:# left:flags.0?true peer:Peer kicked_by:long date:int banned_rights:ChatBannedRights rank:flags.2?string = ChannelParticipant;
@@ -36,10 +36,10 @@ channelParticipantBanned#d5f0ad91 flags:# left:flags.0?true peer:Peer kicked_by:
 $channelParticipant = $client->channelParticipantBanned(
 	left : true,
 	peer : $client->peerUser(
-		user_id : -2669478823906581982,
+		user_id : 499597579359780645,
 	),
-	kicked_by : 3302214381973490261,
-	date : 78,
+	kicked_by : -4405126152474654637,
+	date : 1,
 	banned_rights : $client->chatBannedRights(
 		view_messages : true,
 		send_messages : true,
@@ -64,8 +64,8 @@ $channelParticipant = $client->channelParticipantBanned(
 		edit_rank : true,
 		send_reactions : true,
 		manage_linked_peers : true,
-		until_date : 64,
+		until_date : 73,
 	),
-	rank : 'DcXSpOwhsPyJMi1z',
+	rank : 'eUgZXwinyQtDh2aO',
 );
 ```

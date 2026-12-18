@@ -2,7 +2,7 @@
 
 **Description** : *Get the current reaction notification settings &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getReactionsNotifySettings#6dd654c = ReactionsNotifySettings;

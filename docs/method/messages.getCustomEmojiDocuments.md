@@ -2,7 +2,7 @@
 
 **Description** : *Fetch custom emoji stickers &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getCustomEmojiDocuments#d9ab0f54 document_id:Vector<long> = Vector<Document>;
@@ -28,6 +28,6 @@ messages.getCustomEmojiDocuments#d9ab0f54 document_id:Vector<long> = Vector<Docu
 
 ```php
 $document = $client->messages->getCustomEmojiDocuments(
-	document_id : array(1835853560712716421),
+	document_id : array(-8322885229156489259),
 );
 ```

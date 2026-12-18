@@ -2,7 +2,7 @@
 
 **Description** : *Get localization pack strings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 langpack.getLangPack#f2f2330a lang_pack:string lang_code:string = LangPackDifference;
@@ -39,7 +39,7 @@ langpack.getLangPack#f2f2330a lang_pack:string lang_code:string = LangPackDiffer
 
 ```php
 $langPackDifference = $client->langpack->getLangPack(
-	lang_pack : 'CBzLSTo8FJj5WgOf',
-	lang_code : '7gFzkTHNPvJqyZKX',
+	lang_pack : 'G2bYztvQcOxXpR8g',
+	lang_code : '9uO5laFbdKPcxGhU',
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Removes all contacts without an associated Telegram account*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.resetSaved#879537f1 = Bool;

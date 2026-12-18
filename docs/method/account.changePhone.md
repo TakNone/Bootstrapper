@@ -2,7 +2,7 @@
 
 **Description** : *Change the phone number of the current account*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.changePhone#70c32edb phone_number:string phone_code_hash:string phone_code:string = User;

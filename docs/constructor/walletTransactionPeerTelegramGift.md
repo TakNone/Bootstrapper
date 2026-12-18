@@ -1,6 +1,6 @@
 # walletTransactionPeerTelegramGift
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 walletTransactionPeerTelegramGift#f4729499 flags:# own_profile:flags.0?true = WalletTransactionPeer;

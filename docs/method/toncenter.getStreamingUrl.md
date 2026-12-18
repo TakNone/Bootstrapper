@@ -1,6 +1,6 @@
 # toncenter.getStreamingUrl
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 toncenter.getStreamingUrl#cdaf63c7 = toncenter.StreamingUrl;

@@ -2,7 +2,7 @@
 
 **Description** : *Exported invoice deep link*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.exportedInvoice#aed0cbd9 url:string = payments.ExportedInvoice;

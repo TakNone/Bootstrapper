@@ -2,7 +2,7 @@
 
 **Description** : *Force the user to send a reply*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 replyKeyboardForceReply#86b40b08 flags:# single_use:flags.1?true selective:flags.2?true placeholder:flags.3?string = ReplyMarkup;
@@ -33,6 +33,6 @@ replyKeyboardForceReply#86b40b08 flags:# single_use:flags.1?true selective:flags
 $replyMarkup = $client->replyKeyboardForceReply(
 	single_use : true,
 	selective : true,
-	placeholder : '4KCiRZYeIAMugom9',
+	placeholder : '4iQdVT0Gn9OYjvex',
 );
 ```

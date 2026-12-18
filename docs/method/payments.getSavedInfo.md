@@ -2,7 +2,7 @@
 
 **Description** : *Get saved payment information*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getSavedInfo#227d824b = payments.SavedInfo;

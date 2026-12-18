@@ -2,7 +2,7 @@
 
 **Description** : *Mp3 audio\. MIME type: audio/mpeg*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storage.fileMp3#528a0677 = storage.FileType;

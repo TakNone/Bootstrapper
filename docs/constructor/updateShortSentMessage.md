@@ -2,7 +2,7 @@
 
 **Description** : *Shortened constructor containing info on one outgoing message to a contact \(the destination chat has to be extracted from the method call that returned this object\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateShortSentMessage#9015e101 flags:# out:flags.1?true id:int pts:int pts_count:int date:int media:flags.9?MessageMedia entities:flags.7?Vector<MessageEntity> ttl_period:flags.25?int = Updates;
@@ -37,101 +37,101 @@ updateShortSentMessage#9015e101 flags:# out:flags.1?true id:int pts:int pts_coun
 ```php
 $updates = $client->updateShortSentMessage(
 	out : true,
-	id : 81,
-	pts : 58,
-	pts_count : 21,
-	date : 36,
+	id : 67,
+	pts : 71,
+	pts_count : 93,
+	date : 89,
 	media : $client->messageMediaEmpty(),
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 31,
+			length : 18,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 38,
+			length : 64,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 30,
+			length : 18,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 63,
+			length : 87,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 49,
+			length : 13,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 84,
+			length : 5,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 49,
+			length : 36,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 65,
+			length : 48,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 53,
+			length : 86,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 41,
-			language : 'yqVfaC97t6Ex3mbQ',
+			length : 81,
+			language : 'vTiaDghOt9X8cWlH',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 56,
+			length : 44,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 65,
-			user_id : 2989345454284344769,
+			length : 80,
+			user_id : 7320408320350120321,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 11,
+			length : 69,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 18,
+			length : 71,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 88,
+			length : 82,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 18,
+			length : 47,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 27,
+			length : 53,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 9,
+			length : 27,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 78,
+			length : 60,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 11,
-			document_id : 2150975488137765514,
+			length : 19,
+			document_id : -7316239172920891687,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 76,
+			length : 72,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -142,26 +142,26 @@ $updates = $client->updateShortSentMessage(
 			day_of_week : true,
 			offset : 0,
 			length : 93,
-			date : 9,
+			date : 87,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 35,
+			length : 48,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 30,
-			old_text : '2WHcmFxNoa4ud8nS',
+			length : 56,
+			old_text : 'MCPmFvOg9jzoipYH',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 3,
+			length : 45,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 44,
+			length : 39,
 		),
 	),
-	ttl_period : 72,
+	ttl_period : 55,
 );
 ```

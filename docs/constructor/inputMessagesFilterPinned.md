@@ -2,7 +2,7 @@
 
 **Description** : *Fetch only pinned messages*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessagesFilterPinned#1bb00451 = MessagesFilter;

@@ -2,10 +2,10 @@
 
 **Description** : *A set of sponsored messages associated to a channel*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
-messages.sponsoredMessages#ffda656d flags:# posts_between:flags.0?int start_delay:flags.1?int between_delay:flags.2?int messages:Vector<SponsoredMessage> chats:Vector<Chat> users:Vector<User> = messages.SponsoredMessages;
+messages.sponsoredMessages#9aa4ce9f flags:# posts_between:flags.0?int start_delay:flags.1?int between_delay:flags.2?int first_after_posts:flags.3?int messages:Vector<SponsoredMessage> chats:Vector<Chat> users:Vector<User> = messages.SponsoredMessages;
 ```
 
 ---
@@ -18,6 +18,7 @@ messages.sponsoredMessages#ffda656d flags:# posts_between:flags.0?int start_dela
 | **posts_between** | [`flags.0?int`](type/int) | If set, specifies the minimum number of messages between shown sponsored messages; otherwise, only one sponsored message must be shown after all ordinary messages |
 | **start_delay** | [`flags.1?int`](type/int) | For sponsored messages to show on channel videos », the number of seconds to wait before showing the first ad |
 | **between_delay** | [`flags.2?int`](type/int) | For sponsored messages to show on channel videos », the number of seconds to wait after the previous ad is hidden, before showing the next ad |
+| **first_after_posts** | [`flags.3?int`](type/int) | NOTHING |
 | <mark>messages</mark> | [`Vector<SponsoredMessage>`](type/SponsoredMessage) | Sponsored messages |
 | <mark>chats</mark> | [`Vector<Chat>`](type/Chat) | Chats mentioned in the sponsored messages |
 | <mark>users</mark> | [`Vector<User>`](type/User) | Users mentioned in the sponsored messages |
@@ -34,107 +35,108 @@ messages.sponsoredMessages#ffda656d flags:# posts_between:flags.0?int start_dela
 
 ```php
 $messagesSponsoredMessages = $client->messages->sponsoredMessages(
-	posts_between : 51,
-	start_delay : 45,
-	between_delay : 18,
+	posts_between : 37,
+	start_delay : 30,
+	between_delay : 4,
+	first_after_posts : 71,
 	messages : array(
 		$client->sponsoredMessage(
 			recommended : true,
 			can_report : true,
 			random_id : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			url : 'https://docs.liveproto.dev',
-			title : '3xayCY42zo1RwpD7',
-			message : 'Y1IaOzZUixbgqsSv',
+			title : '7Vwmh8tTQAOp4jEF',
+			message : 'RsTLqDgwBbNP28Zx',
 			entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
-					length : 15,
+					length : 88,
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 14,
+					length : 98,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 12,
+					length : 38,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 41,
+					length : 67,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 51,
+					length : 4,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 37,
+					length : 45,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 22,
+					length : 76,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 77,
+					length : 73,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 70,
+					length : 12,
 				),
 				$client->messageEntityPre(
 					offset : 0,
-					length : 15,
-					language : 'K1cMQ4oHZYSeJX73',
+					length : 73,
+					language : 'kFXDUE5rd91Opg8l',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
-					length : 34,
+					length : 68,
 					url : 'https://docs.liveproto.dev',
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
-					length : 22,
-					user_id : 8759145162559451535,
+					length : 75,
+					user_id : -4029134603552940141,
 				),
 				$client->inputMessageEntityMentionName(
 					offset : 0,
-					length : 86,
+					length : 22,
 					user_id : $client->get_input_user(user : '@TakNone'),
 				),
 				$client->messageEntityPhone(
 					offset : 0,
-					length : 98,
+					length : 6,
 				),
 				$client->messageEntityCashtag(
 					offset : 0,
-					length : 42,
+					length : 69,
 				),
 				$client->messageEntityUnderline(
 					offset : 0,
-					length : 30,
+					length : 19,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 64,
+					length : 8,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 8,
+					length : 55,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 92,
+					length : 47,
 				),
 				$client->messageEntityCustomEmoji(
 					offset : 0,
-					length : 67,
-					document_id : -2782073836332480013,
+					length : 56,
+					document_id : 875279076063830913,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 49,
+					length : 24,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -144,45 +146,45 @@ $messagesSponsoredMessages = $client->messages->sponsoredMessages(
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 5,
-					date : 56,
+					length : 91,
+					date : 19,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 52,
+					length : 47,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 80,
-					old_text : 'h9X02VetTEzkyvmn',
+					length : 78,
+					old_text : 'norUHsTbdAkGlx0C',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 44,
+					length : 4,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 59,
+					length : 89,
 				),
 			),
 			photo : $client->photoEmpty(
-				id : 7064754067476221314,
+				id : -6068191011872115819,
 			),
 			media : $client->messageMediaEmpty(),
 			color : $client->peerColor(
-				color : 1,
-				background_emoji_id : -691654607931871631,
+				color : 17,
+				background_emoji_id : -7106387520867513387,
 			),
-			button_text : 'yGSriTIv8YXNlhRp',
-			sponsor_info : 'GU5pw3EBOFrhex6o',
-			additional_info : '5A1GXhmenWyP7fLK',
-			min_display_duration : 99,
-			max_display_duration : 9,
+			button_text : 'b5gVewMm9IdjNyKk',
+			sponsor_info : 'c6iuoHDGe8KqIr2U',
+			additional_info : '7C9bkjDTAZYqpv0H',
+			min_display_duration : 31,
+			max_display_duration : 0,
 		),
 	),
 	chats : array(
 		$client->chatEmpty(
-			id : 7505947838427170588,
+			id : 6817522683086137015,
 		),
 		$client->chat(
 			creator : true,
@@ -191,12 +193,12 @@ $messagesSponsoredMessages = $client->messages->sponsoredMessages(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : 3892631185904152125,
-			title : '7GohkA9dpHNKew4b',
+			id : 1056435308133931030,
+			title : 'KQIkHuWsMo9bm54X',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 85,
-			date : 78,
-			version : 31,
+			participants_count : 88,
+			date : 86,
+			version : 75,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -243,12 +245,12 @@ $messagesSponsoredMessages = $client->messages->sponsoredMessages(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 60,
+				until_date : 74,
 			),
 		),
 		$client->chatForbidden(
-			id : 7135738982794292214,
-			title : 'DxPCe5faAosEBM1R',
+			id : -4934912162927702986,
+			title : 'PVyRdBzUGoOI01AE',
 		),
 		$client->channel(
 			creator : true,
@@ -281,17 +283,17 @@ $messagesSponsoredMessages = $client->messages->sponsoredMessages(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : -8659514539897795766,
-			access_hash : 9048214117953900406,
-			title : 'BdLMZw2oAglayjPx',
+			id : -8393098803571584318,
+			access_hash : -4666038513448071249,
+			title : 'muNkHEUq5Rai0bsG',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 3,
+			date : 78,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : '9XSbYqe5DnwaLTIV',
-					reason : 'Y8D3yn6r1kERWxcU',
-					text : 'Z9rW3IPHTtNb4nva',
+					platform : '4rsSZvIpb0c6y7QT',
+					reason : 'nLidsXIBcxYQEO0w',
+					text : 'En0aUIK6lqT2iAry',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -339,7 +341,7 @@ $messagesSponsoredMessages = $client->messages->sponsoredMessages(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 13,
+				until_date : 65,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -365,9 +367,9 @@ $messagesSponsoredMessages = $client->messages->sponsoredMessages(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 50,
+				until_date : 90,
 			),
-			participants_count : 46,
+			participants_count : 5,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -379,49 +381,49 @@ $messagesSponsoredMessages = $client->messages->sponsoredMessages(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 3,
+				max_id : 74,
 			),
 			color : $client->peerColor(
-				color : 6,
-				background_emoji_id : -2732356501506569601,
+				color : 15,
+				background_emoji_id : -7578744032051350569,
 			),
 			profile_color : $client->peerColor(
-				color : 99,
-				background_emoji_id : 3260152369417881737,
+				color : 7,
+				background_emoji_id : -1375738565088693454,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 58,
-			subscription_until_date : 91,
-			bot_verification_icon : -6584097176233422499,
-			send_paid_messages_stars : -2342933068465169760,
-			linked_monoforum_id : -192764798740232079,
-			linked_community_id : 1067590736805497901,
-			pinned_msg_id : 76,
+			level : 11,
+			subscription_until_date : 35,
+			bot_verification_icon : 6720250631268068476,
+			send_paid_messages_stars : 3635902786014156535,
+			linked_monoforum_id : -8289343578307770963,
+			linked_community_id : 4500071399117308368,
+			pinned_msg_id : 93,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : -4688071590892707548,
-			access_hash : -4293152726729040467,
-			title : 'ybv6c05Aq3Rm8hn9',
-			until_date : 29,
+			id : 8130875823256472018,
+			access_hash : -357084095456469815,
+			title : 'yB76kgldKsa0XLwC',
+			until_date : 86,
 		),
 		$client->communityForbidden(
-			id : 2257915574041530842,
-			access_hash : 9006146461866722422,
-			title : 'qlFDHMOVwiLsXE5J',
+			id : -6456237848256957224,
+			access_hash : -7497689715559246842,
+			title : 'DStzNLuvs24hmJYb',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : 3076295775470406573,
-			access_hash : -2589405700310837258,
-			title : 'xnBWFmKd9v3i4seR',
+			id : 1417880702485865928,
+			access_hash : -4088979164153518123,
+			title : 'r85axT9edf2E3MPu',
 			photo : $client->chatPhotoEmpty(),
-			date : 22,
+			date : 26,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -467,13 +469,13 @@ $messagesSponsoredMessages = $client->messages->sponsoredMessages(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 51,
+				until_date : 74,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -5393700035382755765,
+			id : 2804827880325789066,
 		),
 		$client->user(
 			self : true,
@@ -507,24 +509,24 @@ $messagesSponsoredMessages = $client->messages->sponsoredMessages(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -8588993315986832199,
-			access_hash : -1699896231612491924,
+			id : 8637346596745165114,
+			access_hash : -3718648870308006922,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 18,
+			bot_info_version : 74,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'Vj7ZLibCy5ImXODQ',
-					reason : 'ow1Al0LbGaTgXc9k',
-					text : 'KTUZwS9c8BhRimlW',
+					platform : 'JqOWNtuazf9B3DX4',
+					reason : 'e0Zl2noaJWfN63Fp',
+					text : '6keNzJZTSjoXCncs',
 				),
 			),
-			bot_inline_placeholder : 'C3tN8nuEo1sreQBh',
-			lang_code : 'qtYMHFVwDOk3Cugs',
+			bot_inline_placeholder : '7ScT2b4z5Zukdlq1',
+			lang_code : 'mxfEA86R3Gcp0VYD',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -537,20 +539,20 @@ $messagesSponsoredMessages = $client->messages->sponsoredMessages(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 37,
+				max_id : 88,
 			),
 			color : $client->peerColor(
-				color : 40,
-				background_emoji_id : 2640553544599175917,
+				color : 7,
+				background_emoji_id : 4334049405424503530,
 			),
 			profile_color : $client->peerColor(
-				color : 79,
-				background_emoji_id : -9215461673546566820,
+				color : 66,
+				background_emoji_id : 5879299951480713294,
 			),
-			bot_active_users : 38,
-			bot_verification_icon : -3270547251752228175,
-			send_paid_messages_stars : 1107460849871841111,
-			linked_community_id : -3548802515782329477,
+			bot_active_users : 96,
+			bot_verification_icon : -6654152776827553732,
+			send_paid_messages_stars : -7860818374361965087,
+			linked_community_id : -4935830594387144150,
 		),
 	),
 );

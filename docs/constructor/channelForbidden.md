@@ -2,7 +2,7 @@
 
 **Description** : *Indicates a channel/supergroup we can&#039;t access because we were banned, or for some other reason*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelForbidden#17d493d5 flags:# broadcast:flags.5?true megagroup:flags.8?true monoforum:flags.10?true id:long access_hash:long title:string until_date:flags.16?int = Chat;
@@ -38,9 +38,9 @@ $chat = $client->channelForbidden(
 	broadcast : true,
 	megagroup : true,
 	monoforum : true,
-	id : 1679312993941028512,
-	access_hash : -3860260681416693721,
-	title : 'CmgfcO1Nw45Binva',
-	until_date : 9,
+	id : -6169487070899150040,
+	access_hash : -4100076497227987498,
+	title : 'un5f0GDIMpU4abjQ',
+	until_date : 65,
 );
 ```

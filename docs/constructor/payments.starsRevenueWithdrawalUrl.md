@@ -2,7 +2,7 @@
 
 **Description** : *Contains the URL to use to withdraw Telegram Star revenue*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.starsRevenueWithdrawalUrl#1dab80b7 url:string = payments.StarsRevenueWithdrawalUrl;

@@ -2,7 +2,7 @@
 
 **Description** : *No further results were found*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.foundStickerSetsNotModified#d54b65d = messages.FoundStickerSets;

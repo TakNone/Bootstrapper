@@ -2,7 +2,7 @@
 
 **Description** : *Just the stickerset information, with no previews*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stickerSetNoCovered#77b15d1c set:StickerSet = StickerSetCovered;
@@ -36,46 +36,46 @@ $stickerSetCovered = $client->stickerSetNoCovered(
 		text_color : true,
 		channel_emoji_status : true,
 		creator : true,
-		installed_date : 57,
-		id : -4169094509227468858,
-		access_hash : 2719796278934515771,
-		title : 'pgKZHCyG2wN87hfX',
-		short_name : 'NRI4DA06zbqKS7up',
+		installed_date : 35,
+		id : 241103151593644913,
+		access_hash : -4527456053197162516,
+		title : 'Uu2jOhMDqHvgz7ac',
+		short_name : 'd5JgCuNGiKv6MS7O',
 		thumbs : array(
 			$client->photoSizeEmpty(
-				type : 'u1LV3YiESntMeAbH',
+				type : 'sPDqbWunrhvfc1OS',
 			),
 			$client->photoSize(
-				type : 'ShsLKXj0JYcVfu9w',
-				w : 93,
-				h : 98,
-				size : 43,
+				type : 'Y4v1c6WSeViBuAkm',
+				w : 48,
+				h : 12,
+				size : 41,
 			),
 			$client->photoCachedSize(
-				type : 'HghP3GfS9BmWye45',
-				w : 45,
-				h : 8,
+				type : 'MN5AOr6RpzHJqTa1',
+				w : 66,
+				h : 7,
 				bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 			$client->photoStrippedSize(
-				type : 'bI5cVaw4dqeDuPWJ',
+				type : 'I1XAzYND8VPG93kd',
 				bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 			$client->photoSizeProgressive(
-				type : 'eAq7TUolfLgQ1SKM',
-				w : 28,
-				h : 28,
-				sizes : array(86),
+				type : 'wzqmRdP3XpE6U5IK',
+				w : 93,
+				h : 78,
+				sizes : array(6),
 			),
 			$client->photoPathSize(
-				type : 'HRYI1WyNXVObqit5',
+				type : 'gPmFyL2sANGTkoQ1',
 				bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 		),
-		thumb_dc_id : 20,
-		thumb_version : 63,
-		thumb_document_id : -7399746696832404079,
-		count : 14,
+		thumb_dc_id : 95,
+		thumb_version : 80,
+		thumb_document_id : 2463381833233115074,
+		count : 23,
 		hash : 0,
 	),
 );

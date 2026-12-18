@@ -2,7 +2,7 @@
 
 **Description** : *Identifies a media chunk of an RTMP\-mode video chat, livestream or live story, see playing an RTMP livestream &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputGroupCallStream#598a92a flags:# call:InputGroupCall time_ms:long scale:int video_channel:flags.0?int video_quality:flags.0?int = InputFileLocation;
@@ -34,12 +34,12 @@ inputGroupCallStream#598a92a flags:# call:InputGroupCall time_ms:long scale:int 
 ```php
 $inputFileLocation = $client->inputGroupCallStream(
 	call : $client->inputGroupCall(
-		id : 4551051642405894599,
-		access_hash : 990934724543993404,
+		id : -7274747324976556655,
+		access_hash : -8749001119220138525,
 	),
-	time_ms : 8389702380078028798,
-	scale : 34,
-	video_channel : 6,
+	time_ms : 3184760449048182125,
+	scale : 82,
+	video_channel : 1,
 	video_quality : 100,
 );
 ```

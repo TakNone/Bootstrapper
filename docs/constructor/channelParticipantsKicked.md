@@ -2,7 +2,7 @@
 
 **Description** : *Fetch only kicked participants*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelParticipantsKicked#a3b54985 q:string = ChannelParticipantsFilter;
@@ -28,6 +28,6 @@ channelParticipantsKicked#a3b54985 q:string = ChannelParticipantsFilter;
 
 ```php
 $channelParticipantsFilter = $client->channelParticipantsKicked(
-	q : 'rjUOVM1ISZey0wlf',
+	q : 'oTJEaZMjzwf9dyis',
 );
 ```

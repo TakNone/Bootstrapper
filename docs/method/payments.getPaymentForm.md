@@ -2,7 +2,7 @@
 
 **Description** : *Get a payment form*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getPaymentForm#37148dbb flags:# invoice:InputInvoice theme_params:flags.0?DataJSON = payments.PaymentForm;
@@ -75,10 +75,10 @@ payments.getPaymentForm#37148dbb flags:# invoice:InputInvoice theme_params:flags
 $paymentsPaymentForm = $client->payments->getPaymentForm(
 	invoice : $client->inputInvoiceMessage(
 		peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-		msg_id : 77,
+		msg_id : 52,
 	),
 	theme_params : $client->dataJSON(
-		data : 'saVd3BwSnIO6Nt95',
+		data : 'lBcNVDKgmPC6qUQ5',
 	),
 );
 ```

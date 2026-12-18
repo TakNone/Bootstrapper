@@ -2,7 +2,7 @@
 
 **Description** : *Represents a collectible gift &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 mediaAreaStarGift#5787686d coordinates:MediaAreaCoordinates slug:string = MediaArea;
@@ -30,13 +30,13 @@ mediaAreaStarGift#5787686d coordinates:MediaAreaCoordinates slug:string = MediaA
 ```php
 $mediaArea = $client->mediaAreaStarGift(
 	coordinates : $client->mediaAreaCoordinates(
-		x : -1248367.587890625,
-		y : 102239.33984375,
-		w : 1540395.4990234375,
-		h : -115280.890625,
-		rotation : -422753.4296875,
-		radius : -49798.03125,
+		x : 1723259.765625,
+		y : -2084886.3154296875,
+		w : 775149.36328125,
+		h : -955400.291015625,
+		rotation : 1600744.4501953125,
+		radius : -1366584.29296875,
 	),
-	slug : '6rWfAM9XRsw50bzn',
+	slug : 'mDhrIxP6kB9qUeaS',
 );
 ```

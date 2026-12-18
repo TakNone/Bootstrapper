@@ -2,7 +2,7 @@
 
 **Description** : *Partial list of chats, more would have to be fetched with pagination*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.chatsSlice#9cd81144 count:int chats:Vector<Chat> = messages.Chats;
@@ -29,10 +29,10 @@ messages.chatsSlice#9cd81144 count:int chats:Vector<Chat> = messages.Chats;
 
 ```php
 $messagesChats = $client->messages->chatsSlice(
-	count : 57,
+	count : 54,
 	chats : array(
 		$client->chatEmpty(
-			id : -8321540621463654012,
+			id : 4353422670989303508,
 		),
 		$client->chat(
 			creator : true,
@@ -41,12 +41,12 @@ $messagesChats = $client->messages->chatsSlice(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : 4422558570030313060,
-			title : 'yk8ALVeTJqzChNp2',
+			id : 4991832806000498289,
+			title : 'VSp8GyrQJuA9F3BD',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 12,
-			date : 48,
-			version : 59,
+			participants_count : 43,
+			date : 38,
+			version : 82,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -93,12 +93,12 @@ $messagesChats = $client->messages->chatsSlice(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 16,
+				until_date : 19,
 			),
 		),
 		$client->chatForbidden(
-			id : -5577020506800549447,
-			title : 'NcIwO4rj2ElFntbz',
+			id : 7476011840826220827,
+			title : 'ig9Zbr5kjQhUP8aX',
 		),
 		$client->channel(
 			creator : true,
@@ -131,17 +131,17 @@ $messagesChats = $client->messages->chatsSlice(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : 186645626080710651,
-			access_hash : 5930936371175760427,
-			title : 'lNrycS6Lveg7J3Ap',
+			id : 2353721028529455534,
+			access_hash : -4408591362861326270,
+			title : 'OAiZUzEdoHF98utn',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 46,
+			date : 99,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'k5KOgqEuzYH0ylt3',
-					reason : 'sJ8RmXDoYEKWuMp9',
-					text : 'QieLjXYVHlCcOnBz',
+					platform : 'PftnaTHs6RB0cqxL',
+					reason : '5jOgTBamck13680U',
+					text : 'YExy6A8dRO3iPQ2S',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -189,7 +189,7 @@ $messagesChats = $client->messages->chatsSlice(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 50,
+				until_date : 44,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -215,9 +215,9 @@ $messagesChats = $client->messages->chatsSlice(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 74,
+				until_date : 86,
 			),
-			participants_count : 33,
+			participants_count : 66,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -229,49 +229,49 @@ $messagesChats = $client->messages->chatsSlice(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 56,
+				max_id : 93,
 			),
 			color : $client->peerColor(
-				color : 19,
-				background_emoji_id : 5100153772151723705,
+				color : 78,
+				background_emoji_id : -8564014841376708453,
 			),
 			profile_color : $client->peerColor(
-				color : 69,
-				background_emoji_id : -5798460872071896547,
+				color : 11,
+				background_emoji_id : 3714420069192471632,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 49,
-			subscription_until_date : 19,
-			bot_verification_icon : -5164615819684684462,
-			send_paid_messages_stars : -6186848991135811531,
-			linked_monoforum_id : 5189879146460788195,
-			linked_community_id : -8258744559692314867,
-			pinned_msg_id : 14,
+			level : 3,
+			subscription_until_date : 76,
+			bot_verification_icon : 1614103292365636588,
+			send_paid_messages_stars : 5362947376322490248,
+			linked_monoforum_id : 3841150612685441724,
+			linked_community_id : 265799799010308844,
+			pinned_msg_id : 86,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : -3806199035876020313,
-			access_hash : 4712146293964637574,
-			title : '41IPHu6AexRMcOGf',
-			until_date : 21,
+			id : 6978113069756283324,
+			access_hash : -4547114980915143942,
+			title : 'NzWJmD3T4c5vZU8G',
+			until_date : 4,
 		),
 		$client->communityForbidden(
-			id : -2204957551209738452,
-			access_hash : 8040699545341911890,
-			title : 'H8wW1eTIsO0iauM3',
+			id : -4081192054780456695,
+			access_hash : -4488545160416585129,
+			title : 'spbf5TI8cvyl0KiH',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : -5130730948899628333,
-			access_hash : -2920137737781042501,
-			title : 'VSwNyZoputEb8Oi5',
+			id : -4767742209038460930,
+			access_hash : -3965638661772578346,
+			title : 'nAoRQMaezI5FX82B',
 			photo : $client->chatPhotoEmpty(),
-			date : 76,
+			date : 38,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -317,7 +317,7 @@ $messagesChats = $client->messages->chatsSlice(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 6,
+				until_date : 31,
 			),
 		),
 	),

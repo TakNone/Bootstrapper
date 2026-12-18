@@ -2,7 +2,7 @@
 
 **Description** : *Get installed themes*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getThemes#7206e458 format:string hash:long = account.Themes;
@@ -29,7 +29,7 @@ account.getThemes#7206e458 format:string hash:long = account.Themes;
 
 ```php
 $accountThemes = $client->account->getThemes(
-	format : 'Yf6IwdG8D31igumP',
+	format : 'iQcgfK4eh70sXuMR',
 	hash : 0,
 );
 ```

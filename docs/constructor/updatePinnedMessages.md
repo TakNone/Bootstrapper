@@ -2,7 +2,7 @@
 
 **Description** : *Some messages were pinned in a chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updatePinnedMessages#ed85eab5 flags:# pinned:flags.0?true peer:Peer messages:Vector<int> pts:int pts_count:int = Update;
@@ -35,10 +35,10 @@ updatePinnedMessages#ed85eab5 flags:# pinned:flags.0?true peer:Peer messages:Vec
 $update = $client->updatePinnedMessages(
 	pinned : true,
 	peer : $client->peerUser(
-		user_id : -7333186493840391294,
+		user_id : 2705409443831056353,
 	),
-	messages : array(30),
-	pts : 98,
-	pts_count : 100,
+	messages : array(52),
+	pts : 4,
+	pts_count : 3,
 );
 ```

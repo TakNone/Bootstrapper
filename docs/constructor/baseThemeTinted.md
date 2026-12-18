@@ -2,7 +2,7 @@
 
 **Description** : *Tinted theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 baseThemeTinted#6d5f77ee = BaseTheme;

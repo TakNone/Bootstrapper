@@ -1,6 +1,6 @@
 # messageActionChangeCommunity
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionChangeCommunity#5d20bae8 flags:# community_id:flags.0?long = MessageAction;
@@ -27,6 +27,6 @@ messageActionChangeCommunity#5d20bae8 flags:# community_id:flags.0?long = Messag
 
 ```php
 $messageAction = $client->messageActionChangeCommunity(
-	community_id : -5072896462711600647,
+	community_id : 4966522685899925550,
 );
 ```

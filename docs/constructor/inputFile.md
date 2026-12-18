@@ -2,7 +2,7 @@
 
 **Description** : *Defines a file saved in parts using the method upload\.saveFilePart*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputFile#f52ff27f id:long parts:int name:string md5_checksum:string = InputFile;
@@ -31,9 +31,9 @@ inputFile#f52ff27f id:long parts:int name:string md5_checksum:string = InputFile
 
 ```php
 $inputFile = $client->inputFile(
-	id : -7170323377364323761,
-	parts : 18,
-	name : '1F5kBxNEGmCj07nc',
+	id : 3894361662932276247,
+	parts : 79,
+	name : 'ZhJk36dStCrWsvjX',
 	md5_checksum : 'b362bee8a21feedcbd20d5b0bef421e4',
 );
 ```

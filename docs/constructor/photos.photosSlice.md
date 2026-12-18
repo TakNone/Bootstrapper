@@ -2,7 +2,7 @@
 
 **Description** : *Incomplete list of photos with auxiliary data*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 photos.photosSlice#15051f54 count:int photos:Vector<Photo> users:Vector<User> = photos.Photos;
@@ -30,72 +30,72 @@ photos.photosSlice#15051f54 count:int photos:Vector<Photo> users:Vector<User> = 
 
 ```php
 $photosPhotos = $client->photos->photosSlice(
-	count : 89,
+	count : 93,
 	photos : array(
 		$client->photoEmpty(
-			id : -4539402246263826325,
+			id : 8509623003339922494,
 		),
 		$client->photo(
 			has_stickers : true,
-			id : 7482304405983932520,
-			access_hash : 7847678184846826704,
+			id : -1698045126823188645,
+			access_hash : -7249647383384178979,
 			file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-			date : 19,
+			date : 97,
 			sizes : array(
 				$client->photoSizeEmpty(
-					type : 'iwqUsHyPm5NnJ3Rr',
+					type : 'sfBXCGmeF7QY8VtM',
 				),
 				$client->photoSize(
-					type : 'KEUgyhu1Lsc7FDVQ',
-					w : 19,
-					h : 41,
-					size : 49,
+					type : '6eTu8izCf3xmoqHd',
+					w : 95,
+					h : 45,
+					size : 71,
 				),
 				$client->photoCachedSize(
-					type : '0mBbkeZ67J1Aoifr',
-					w : 21,
+					type : 'y532i8onek6sCdKS',
+					w : 46,
 					h : 62,
 					bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 				$client->photoStrippedSize(
-					type : 'UwB1f5OXZDq0yISm',
+					type : 'o6taRmnXq2VpbLlx',
 					bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 				$client->photoSizeProgressive(
-					type : 'PJBz104OoiRbDahS',
-					w : 14,
-					h : 17,
-					sizes : array(85),
+					type : 'REg3oUIv4Kh1xDBJ',
+					w : 53,
+					h : 52,
+					sizes : array(4),
 				),
 				$client->photoPathSize(
-					type : '6WKmTUZ2PcLhdkMA',
+					type : '2rdufQBvwT0l3kUy',
 					bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 			),
 			video_sizes : array(
 				$client->videoSize(
-					type : '01PNgBKuztmZdIV5',
-					w : 58,
-					h : 70,
-					size : 66,
-					video_start_ts : 1416125.615234375,
+					type : 'j3hmqUb9DYxCOilI',
+					w : 26,
+					h : 97,
+					size : 78,
+					video_start_ts : 1646909.458984375,
 				),
 				$client->videoSizeEmojiMarkup(
-					emoji_id : 2412752015278353117,
-					background_colors : array(79),
+					emoji_id : 6045951448684713445,
+					background_colors : array(1),
 				),
 				$client->videoSizeStickerMarkup(
 					stickerset : $client->inputStickerSetEmpty(),
-					sticker_id : 1887062711394574468,
-					background_colors : array(5),
+					sticker_id : -5932412427697357422,
+					background_colors : array(63),
 				),
 			),
-			dc_id : 35,
+			dc_id : 97,
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : 2106380867559646584,
+			id : 7384649403789151877,
 		),
 		$client->user(
 			self : true,
@@ -129,24 +129,24 @@ $photosPhotos = $client->photos->photosSlice(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -5065509856151220180,
-			access_hash : -4386531807032634382,
+			id : 7992111855466825486,
+			access_hash : -1245264378493135966,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 26,
+			bot_info_version : 86,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : '2E0SvfBQ5xWukK6c',
-					reason : 'BWZxkT8YtnHONiF9',
-					text : 'i8YLaRcboMZpwQBg',
+					platform : 's2t0LqYW364ailNP',
+					reason : 'cqk4yo5QWsVnitRJ',
+					text : 'lQDFmbYHjRAtTSKw',
 				),
 			),
-			bot_inline_placeholder : 'eZzyvpbK0M9ADhkf',
-			lang_code : '0JyPfd6LcoRSiM3w',
+			bot_inline_placeholder : '4Fdg7B8w3fOn2LVs',
+			lang_code : 'ZVAw7R5MzHWaB14O',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -159,20 +159,20 @@ $photosPhotos = $client->photos->photosSlice(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 95,
+				max_id : 40,
 			),
 			color : $client->peerColor(
-				color : 28,
-				background_emoji_id : -6035654154529485887,
+				color : 73,
+				background_emoji_id : -8614232216411415641,
 			),
 			profile_color : $client->peerColor(
-				color : 20,
-				background_emoji_id : -5469702235453139445,
+				color : 52,
+				background_emoji_id : 1521623644744324955,
 			),
-			bot_active_users : 7,
-			bot_verification_icon : 1896011362509797587,
-			send_paid_messages_stars : -4056570708854988044,
-			linked_community_id : -4822112433153949753,
+			bot_active_users : 18,
+			bot_verification_icon : -5581102159406665061,
+			send_paid_messages_stars : -3880953190310510556,
+			linked_community_id : 6156391539360516971,
 		),
 	),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Top guest bots &raquo;, i\.e\. bots most frequently invoked as guests in chats*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 topPeerCategoryBotsGuestChat#6c24f3dd = TopPeerCategory;

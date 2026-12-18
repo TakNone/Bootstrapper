@@ -2,7 +2,7 @@
 
 **Description** : *Obtain a list of Telegram Stars topup options &raquo; as starsTopupOption constructors*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getStarsTopupOptions#c00ec7d3 = Vector<StarsTopupOption>;

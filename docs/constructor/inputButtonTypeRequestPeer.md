@@ -1,6 +1,6 @@
 # inputButtonTypeRequestPeer
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputButtonTypeRequestPeer#3fe268fe flags:# name_requested:flags.0?true username_requested:flags.1?true photo_requested:flags.2?true button_id:int peer_type:RequestPeerType max_quantity:int = ButtonType;
@@ -35,11 +35,11 @@ $buttonType = $client->inputButtonTypeRequestPeer(
 	name_requested : true,
 	username_requested : true,
 	photo_requested : true,
-	button_id : 43,
+	button_id : 68,
 	peer_type : $client->requestPeerTypeUser(
-		bot : false,
+		bot : true,
 		premium : false,
 	),
-	max_quantity : 9,
+	max_quantity : 70,
 );
 ```

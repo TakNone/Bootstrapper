@@ -2,7 +2,7 @@
 
 **Description** : *A dialog was pinned/unpinned*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateDialogPinned#6e6fe51c flags:# pinned:flags.0?true folder_id:flags.1?int peer:DialogPeer = Update;
@@ -32,10 +32,10 @@ updateDialogPinned#6e6fe51c flags:# pinned:flags.0?true folder_id:flags.1?int pe
 ```php
 $update = $client->updateDialogPinned(
 	pinned : true,
-	folder_id : 6,
+	folder_id : 51,
 	peer : $client->dialogPeer(
 		peer : $client->peerUser(
-			user_id : -299748589758589074,
+			user_id : -861829615177458783,
 		),
 	),
 );

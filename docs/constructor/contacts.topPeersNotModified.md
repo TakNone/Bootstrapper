@@ -2,7 +2,7 @@
 
 **Description** : *Top peer info hasn&#039;t changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.topPeersNotModified#de266ef5 = contacts.TopPeers;

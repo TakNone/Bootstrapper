@@ -2,7 +2,7 @@
 
 **Description** : *Check if the specified global post search &raquo; requires payment*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.checkSearchPostsFlood#22567115 flags:# query:flags.0?string = SearchPostsFlood;
@@ -29,6 +29,6 @@ channels.checkSearchPostsFlood#22567115 flags:# query:flags.0?string = SearchPos
 
 ```php
 $searchPostsFlood = $client->channels->checkSearchPostsFlood(
-	query : 'r98dIXcYnAuKqstl',
+	query : '2ibcSTax8GLHsR1e',
 );
 ```

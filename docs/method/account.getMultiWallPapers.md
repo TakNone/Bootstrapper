@@ -2,7 +2,7 @@
 
 **Description** : *Get info about multiple wallpapers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getMultiWallPapers#65ad71dc wallpapers:Vector<InputWallPaper> = Vector<WallPaper>;
@@ -38,14 +38,14 @@ account.getMultiWallPapers#65ad71dc wallpapers:Vector<InputWallPaper> = Vector<W
 $wallPaper = $client->account->getMultiWallPapers(
 	wallpapers : array(
 		$client->inputWallPaper(
-			id : -8524941001028550256,
-			access_hash : 6434471795180011099,
+			id : 2069167244805638646,
+			access_hash : 415921401674324116,
 		),
 		$client->inputWallPaperSlug(
-			slug : 'VCY4RX3sOkpG5eD9',
+			slug : '5VLAOzl0suKkRjSD',
 		),
 		$client->inputWallPaperNoFile(
-			id : -4369189261341947683,
+			id : -154862756693229731,
 		),
 	),
 );

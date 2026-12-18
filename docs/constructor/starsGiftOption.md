@@ -2,7 +2,7 @@
 
 **Description** : *Telegram Stars gift option*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starsGiftOption#5e0589f1 flags:# extended:flags.1?true stars:long store_product:flags.0?string currency:string amount:long = StarsGiftOption;
@@ -34,9 +34,9 @@ starsGiftOption#5e0589f1 flags:# extended:flags.1?true stars:long store_product:
 ```php
 $starsGiftOption = $client->starsGiftOption(
 	extended : true,
-	stars : 8659174849900890444,
-	store_product : 'bV1gryStFRsU0pEL',
-	currency : 'VFnZY8CkNMzvuStP',
-	amount : 1361133194373092621,
+	stars : -4677657323075321765,
+	store_product : 'h5Ziso0qCTvrjmQV',
+	currency : 'finQT21HGudtEphW',
+	amount : 5341348257718169646,
 );
 ```

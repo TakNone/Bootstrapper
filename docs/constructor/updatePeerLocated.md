@@ -2,7 +2,7 @@
 
 **Description** : *List of peers near you was updated*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updatePeerLocated#b4afcfb0 peers:Vector<PeerLocated> = Update;
@@ -31,13 +31,13 @@ $update = $client->updatePeerLocated(
 	peers : array(
 		$client->peerLocated(
 			peer : $client->peerUser(
-				user_id : 2714746272472859647,
+				user_id : -9173786376573970111,
 			),
-			expires : 8,
-			distance : 68,
+			expires : 2,
+			distance : 38,
 		),
 		$client->peerSelfLocated(
-			expires : 0,
+			expires : 19,
 		),
 	),
 );

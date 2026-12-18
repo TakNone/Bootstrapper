@@ -2,7 +2,7 @@
 
 **Description** : *Dice game update*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateEmojiGameInfo#fb9c547a info:messages.EmojiGameInfo = Update;

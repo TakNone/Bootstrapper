@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about a prepaid Telegram Star giveaway &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 prepaidStarsGiveaway#9a9d77e0 id:long stars:long quantity:int boosts:int date:int = PrepaidGiveaway;
@@ -32,10 +32,10 @@ prepaidStarsGiveaway#9a9d77e0 id:long stars:long quantity:int boosts:int date:in
 
 ```php
 $prepaidGiveaway = $client->prepaidStarsGiveaway(
-	id : 2198400744131757471,
-	stars : -3199870280775563174,
-	quantity : 87,
-	boosts : 26,
-	date : 81,
+	id : 780810923571789353,
+	stars : 3020805080835172300,
+	quantity : 58,
+	boosts : 74,
+	date : 16,
 );
 ```

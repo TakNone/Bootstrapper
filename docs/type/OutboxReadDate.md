@@ -2,7 +2,7 @@
 
 **Description** : *Exact read date of a private message we sent to another user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 outboxReadDate#3bb842ac date:int = OutboxReadDate;

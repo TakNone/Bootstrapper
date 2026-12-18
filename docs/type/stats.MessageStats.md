@@ -2,7 +2,7 @@
 
 **Description** : *Message statistics*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stats.messageStats#7fe91c14 views_graph:StatsGraph reactions_by_emotion_graph:StatsGraph = stats.MessageStats;

@@ -2,7 +2,7 @@
 
 **Description** : *Notify the other user in a private chat that a screenshot of the chat was taken*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.sendScreenshotNotification#a1405817 peer:InputPeer reply_to:InputReplyTo random_id:long = Updates;
@@ -44,86 +44,86 @@ messages.sendScreenshotNotification#a1405817 peer:InputPeer reply_to:InputReplyT
 $updates = $client->messages->sendScreenshotNotification(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 	reply_to : $client->inputReplyToMessage(
-		reply_to_msg_id : 73,
-		top_msg_id : 2,
+		reply_to_msg_id : 10,
+		top_msg_id : 45,
 		reply_to_peer_id : $client->get_input_peer(peer : '@LiveProtoChat'),
-		quote_text : 's7Wl5GTSfjdNBnHv',
+		quote_text : 'TUcJfHe7FKBXRYVr',
 		quote_entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 12,
+				length : 96,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 24,
+				length : 63,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 29,
+				length : 41,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 85,
+				length : 8,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 13,
+				length : 20,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 39,
+				length : 75,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 42,
+				length : 52,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 58,
+				length : 76,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 96,
+				length : 24,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 4,
-				language : 'skrSOM32dfKLEByG',
+				length : 43,
+				language : 'nVUB7OGFD9PxYdfv',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 76,
+				length : 82,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 25,
-				user_id : 1561858586392341737,
+				length : 45,
+				user_id : -5712755814326968801,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 71,
+				length : 72,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 85,
+				length : 27,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 23,
+				length : 28,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 47,
+				length : 41,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 76,
+				length : 53,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 54,
+				length : 39,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
@@ -131,13 +131,13 @@ $updates = $client->messages->sendScreenshotNotification(
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 44,
-				document_id : -4707952882103392677,
+				length : 96,
+				document_id : 4443337867152999300,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 84,
+				length : 77,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -147,35 +147,35 @@ $updates = $client->messages->sendScreenshotNotification(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 86,
-				date : 2,
+				length : 69,
+				date : 57,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 21,
+				length : 84,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 49,
-				old_text : '1SGrWoLys8eYpINw',
+				length : 54,
+				old_text : '0Gl3TbrYq8UhB4y7',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 0,
+				length : 46,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 0,
+				length : 62,
 			),
 		),
-		quote_offset : 86,
+		quote_offset : 37,
 		monoforum_peer_id : $client->get_input_peer(peer : '@LiveProtoChat'),
-		todo_item_id : 68,
+		todo_item_id : 56,
 		poll_option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		quote_rich : array(
 			$client->textEmpty(),
 			$client->textPlain(
-				text : 'KsyuFt6mNCMr1Hlo',
+				text : 'K9omaqMjWJCNUDOV',
 			),
 			$client->textBold(
 				text : $client->textEmpty(),
@@ -195,7 +195,7 @@ $updates = $client->messages->sendScreenshotNotification(
 			$client->textUrl(
 				text : $client->textEmpty(),
 				url : 'https://docs.liveproto.dev',
-				webpage_id : -8788316377758071464,
+				webpage_id : -7565506926460166581,
 			),
 			$client->textEmail(
 				text : $client->textEmpty(),
@@ -205,7 +205,7 @@ $updates = $client->messages->sendScreenshotNotification(
 				texts : array(
 					$client->textEmpty(),
 					$client->textPlain(
-						text : 'pPJTKNznEA3GlMxR',
+						text : '9G5dujPzLHtgkblp',
 					),
 					$client->textBold(
 						text : $client->textEmpty(...),
@@ -225,7 +225,7 @@ $updates = $client->messages->sendScreenshotNotification(
 					$client->textUrl(
 						text : $client->textEmpty(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -4540110920474559237,
+						webpage_id : 4164199531348695257,
 					),
 					$client->textEmail(
 						text : $client->textEmpty(...),
@@ -281,20 +281,20 @@ $updates = $client->messages->sendScreenshotNotification(
 						phone : '+1234567890',
 					),
 					$client->textImage(
-						document_id : -1569295426983807156,
-						w : 91,
-						h : 16,
+						document_id : 5830591319284886265,
+						w : 21,
+						h : 50,
 					),
 					$client->textAnchor(
 						text : $client->textEmpty(...),
-						name : 'bsulOZgkpj4mqhJE',
+						name : 'UHE3OkqA69bQLhM8',
 					),
 					$client->textMath(
-						source : 'zOY5wflI8GJFjEqP',
+						source : '3V1OMSeWig6BsoXa',
 					),
 					$client->textCustomEmoji(
-						document_id : -4886655856987057370,
-						alt : 'ceSnv0jIu2pO4Kas',
+						document_id : -7278967272399441298,
+						alt : 'YH3lPqCLOmjv1RbD',
 					),
 					$client->textSpoiler(
 						text : $client->textEmpty(...),
@@ -325,7 +325,7 @@ $updates = $client->messages->sendScreenshotNotification(
 					),
 					$client->textMentionName(
 						text : $client->textEmpty(...),
-						user_id : 7564229380485701245,
+						user_id : 4871929068540475071,
 					),
 					$client->textDate(
 						relative : true,
@@ -335,7 +335,7 @@ $updates = $client->messages->sendScreenshotNotification(
 						long_date : true,
 						day_of_week : true,
 						text : $client->textEmpty(...),
-						date : 54,
+						date : 83,
 					),
 					$client->textDiff(
 						text : $client->textEmpty(...),
@@ -365,20 +365,20 @@ $updates = $client->messages->sendScreenshotNotification(
 				phone : '+1234567890',
 			),
 			$client->textImage(
-				document_id : 1607110477613639998,
-				w : 29,
-				h : 63,
+				document_id : -4351798128684459879,
+				w : 38,
+				h : 52,
 			),
 			$client->textAnchor(
 				text : $client->textEmpty(),
-				name : 'I36fLOSA75mVtckW',
+				name : 'REzM2eugoip9b601',
 			),
 			$client->textMath(
-				source : 'Kd2y6cMUafmTQBD5',
+				source : 'IRXbAGU4JMpuizBZ',
 			),
 			$client->textCustomEmoji(
-				document_id : -8656669294125536254,
-				alt : 'Hh6bes3ZSFBgtTpO',
+				document_id : -8337661546895604228,
+				alt : 'm5HY1cgDwOUXiL7s',
 			),
 			$client->textSpoiler(
 				text : $client->textEmpty(),
@@ -409,7 +409,7 @@ $updates = $client->messages->sendScreenshotNotification(
 			),
 			$client->textMentionName(
 				text : $client->textEmpty(),
-				user_id : 3418883422959290560,
+				user_id : 1346425205397705835,
 			),
 			$client->textDate(
 				relative : true,
@@ -419,7 +419,7 @@ $updates = $client->messages->sendScreenshotNotification(
 				long_date : true,
 				day_of_week : true,
 				text : $client->textEmpty(),
-				date : 88,
+				date : 83,
 			),
 			$client->textDiff(
 				text : $client->textEmpty(),
@@ -442,6 +442,6 @@ $updates = $client->messages->sendScreenshotNotification(
 			),
 		),
 	),
-	random_id : -301546890766778877,
+	random_id : -7774271547664261761,
 );
 ```

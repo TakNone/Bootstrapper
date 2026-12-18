@@ -1,6 +1,6 @@
 # wallet.fetchEncryptedSecretPhrasePart
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.fetchEncryptedSecretPhrasePart#f53925cf token:string public_key:bytes = wallet.EncryptedSecretPhrasePart;
@@ -27,7 +27,7 @@ wallet.fetchEncryptedSecretPhrasePart#f53925cf token:string public_key:bytes = w
 
 ```php
 $walletEncryptedSecretPhrasePart = $client->wallet->fetchEncryptedSecretPhrasePart(
-	token : 'UWb1QpKZTlP3eaO9',
+	token : '1vVrjqiQ0CBId6UP',
 	public_key : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );
 ```

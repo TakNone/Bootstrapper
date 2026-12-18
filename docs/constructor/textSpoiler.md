@@ -1,6 +1,6 @@
 # textSpoiler
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textSpoiler#4c2a5d62 text:RichText = RichText;

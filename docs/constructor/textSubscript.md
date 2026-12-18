@@ -2,7 +2,7 @@
 
 **Description** : *Subscript text*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textSubscript#ed6a8504 text:RichText = RichText;

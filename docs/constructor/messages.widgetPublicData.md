@@ -1,6 +1,6 @@
 # messages.widgetPublicData
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.widgetPublicData#4493bff hash:long data:string period:int = messages.WidgetPublicData;
@@ -29,7 +29,7 @@ messages.widgetPublicData#4493bff hash:long data:string period:int = messages.Wi
 ```php
 $messagesWidgetPublicData = $client->messages->widgetPublicData(
 	hash : 0,
-	data : '7PI8zLjhWUumcEOy',
-	period : 40,
+	data : 'XbyGjghS2Yx86rmw',
+	period : 75,
 );
 ```

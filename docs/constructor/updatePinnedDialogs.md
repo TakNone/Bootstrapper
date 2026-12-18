@@ -2,7 +2,7 @@
 
 **Description** : *Pinned dialogs were updated*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updatePinnedDialogs#fa0f3ca2 flags:# folder_id:flags.1?int order:flags.0?Vector<DialogPeer> = Update;
@@ -30,18 +30,18 @@ updatePinnedDialogs#fa0f3ca2 flags:# folder_id:flags.1?int order:flags.0?Vector<
 
 ```php
 $update = $client->updatePinnedDialogs(
-	folder_id : 70,
+	folder_id : 45,
 	order : array(
 		$client->dialogPeer(
 			peer : $client->peerUser(
-				user_id : -876340819071558037,
+				user_id : 121939655538313190,
 			),
 		),
 		$client->dialogPeerFolder(
-			folder_id : 81,
+			folder_id : 97,
 		),
 		$client->dialogPeerCommunity(
-			community_id : 4802475750971394300,
+			community_id : -7398830446768253278,
 		),
 	),
 );

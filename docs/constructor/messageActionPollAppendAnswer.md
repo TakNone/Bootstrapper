@@ -2,7 +2,7 @@
 
 **Description** : *A new answer option was added to an open\-answer poll &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionPollAppendAnswer#9da1cd6c answer:PollAnswer = MessageAction;
@@ -30,97 +30,97 @@ messageActionPollAppendAnswer#9da1cd6c answer:PollAnswer = MessageAction;
 $messageAction = $client->messageActionPollAppendAnswer(
 	answer : $client->pollAnswer(
 		text : $client->textWithEntities(
-			text : 'cu7grFY5tLSyJjB1',
+			text : 'fT7yKsdVin9mDRSX',
 			entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
-					length : 18,
+					length : 58,
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 62,
+					length : 47,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 80,
+					length : 6,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 57,
+					length : 71,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 54,
+					length : 93,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 83,
+					length : 24,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 73,
+					length : 44,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 44,
+					length : 45,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 100,
+					length : 39,
 				),
 				$client->messageEntityPre(
 					offset : 0,
-					length : 60,
-					language : 'mj3Wv4LAGT9EXeul',
+					length : 98,
+					language : 'CDFAam7EuGVbzsnK',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
-					length : 26,
+					length : 69,
 					url : 'https://docs.liveproto.dev',
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
 					length : 73,
-					user_id : 3613000961215390806,
+					user_id : 1131385917833525307,
 				),
 				$client->inputMessageEntityMentionName(
 					offset : 0,
-					length : 42,
+					length : 40,
 					user_id : $client->get_input_user(user : '@TakNone'),
 				),
 				$client->messageEntityPhone(
 					offset : 0,
-					length : 60,
+					length : 40,
 				),
 				$client->messageEntityCashtag(
 					offset : 0,
-					length : 0,
+					length : 20,
 				),
 				$client->messageEntityUnderline(
 					offset : 0,
-					length : 51,
+					length : 19,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 71,
+					length : 24,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 53,
+					length : 90,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 61,
+					length : 43,
 				),
 				$client->messageEntityCustomEmoji(
 					offset : 0,
-					length : 67,
-					document_id : -6658381679560299679,
+					length : 24,
+					document_id : -7497577097819172714,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 42,
+					length : 73,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -130,34 +130,34 @@ $messageAction = $client->messageActionPollAppendAnswer(
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 30,
-					date : 39,
+					length : 25,
+					date : 30,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 86,
+					length : 13,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 94,
-					old_text : 'OTIHRN26ZSEgtF4L',
+					length : 13,
+					old_text : 'lGBmsQ6XdcgupoEz',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 76,
+					length : 60,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 50,
+					length : 85,
 				),
 			),
 		),
 		option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		media : $client->messageMediaEmpty(),
 		added_by : $client->peerUser(
-			user_id : -8274508763179364846,
+			user_id : -8103735619495995094,
 		),
-		date : 11,
+		date : 27,
 	),
 );
 ```

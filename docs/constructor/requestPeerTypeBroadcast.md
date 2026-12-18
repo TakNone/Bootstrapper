@@ -2,7 +2,7 @@
 
 **Description** : *Choose a channel*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 requestPeerTypeBroadcast#339bef6c flags:# creator:flags.0?true has_username:flags.3?Bool user_admin_rights:flags.1?ChatAdminRights bot_admin_rights:flags.2?ChatAdminRights = RequestPeerType;

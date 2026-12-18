@@ -1,6 +1,6 @@
 # TonConnectRequest
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 tonConnectRequest#a15f8513 flags:# session_id:long msg_id:int body:bytes expires:int topic:flags.0?string trace_id:flags.1?string = TonConnectRequest;

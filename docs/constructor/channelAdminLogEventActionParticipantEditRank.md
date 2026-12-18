@@ -2,7 +2,7 @@
 
 **Description** : *A participant&#039;s tag &raquo; was changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionParticipantEditRank#5806b4ec user_id:long prev_rank:string new_rank:string = ChannelAdminLogEventAction;
@@ -30,8 +30,8 @@ channelAdminLogEventActionParticipantEditRank#5806b4ec user_id:long prev_rank:st
 
 ```php
 $channelAdminLogEventAction = $client->channelAdminLogEventActionParticipantEditRank(
-	user_id : 5401317546837795629,
-	prev_rank : 'x5ZI0FHJSnNGvDzb',
-	new_rank : 'fSzjwIgoalZd2sBx',
+	user_id : -2903385733631269720,
+	prev_rank : 'QPSf4CgqubYzrT28',
+	new_rank : 'MXwyiQnIKatG5jVp',
 );
 ```

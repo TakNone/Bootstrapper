@@ -2,7 +2,7 @@
 
 **Description** : *A paid subscriber has extended their Telegram Star subscription &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionParticipantSubExtend#64642db3 prev_participant:ChannelParticipant new_participant:ChannelParticipant = ChannelAdminLogEventAction;
@@ -30,16 +30,16 @@ channelAdminLogEventActionParticipantSubExtend#64642db3 prev_participant:Channel
 ```php
 $channelAdminLogEventAction = $client->channelAdminLogEventActionParticipantSubExtend(
 	prev_participant : $client->channelParticipant(
-		user_id : 2993113342596925736,
-		date : 35,
-		subscription_until_date : 4,
-		rank : 'PthfCZ9lFsjXBYUq',
+		user_id : 3018958609808555157,
+		date : 98,
+		subscription_until_date : 51,
+		rank : 'pf1wHtkjKyrB9Vdm',
 	),
 	new_participant : $client->channelParticipant(
-		user_id : 6800427552271243226,
-		date : 96,
-		subscription_until_date : 96,
-		rank : 'PNb8Vhf7ILUgTuDC',
+		user_id : 3581608532312634590,
+		date : 46,
+		subscription_until_date : 62,
+		rank : 'LNrVcYAXDW6GPFf2',
 	),
 );
 ```

@@ -1,6 +1,6 @@
 # wallet.holderDc
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.holderDc#f9d612ef dc:int public_key:bytes = wallet.HolderDc;
@@ -27,7 +27,7 @@ wallet.holderDc#f9d612ef dc:int public_key:bytes = wallet.HolderDc;
 
 ```php
 $walletHolderDc = $client->wallet->holderDc(
-	dc : 73,
+	dc : 70,
 	public_key : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );
 ```

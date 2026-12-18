@@ -2,7 +2,7 @@
 
 **Description** : *Dice\-based animated sticker*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaDice#8cbec07 flags:# value:int emoticon:string game_outcome:flags.0?messages.EmojiGameOutcome = MessageMedia;
@@ -31,12 +31,12 @@ messageMediaDice#8cbec07 flags:# value:int emoticon:string game_outcome:flags.0?
 
 ```php
 $messageMedia = $client->messageMediaDice(
-	value : 45,
-	emoticon : 'olAUExShDnaKOPz9',
+	value : 70,
+	emoticon : 'FtQ9ehMKvLdVYN20',
 	game_outcome : $client->messages->emojiGameOutcome(
 		seed : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-		stake_ton_amount : -7265684087148633930,
-		ton_amount : 7725874472739552305,
+		stake_ton_amount : -6396573763946348464,
+		ton_amount : -2575514451301580028,
 	),
 );
 ```

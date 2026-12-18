@@ -1,6 +1,6 @@
 # wallet.getTransactionsByIDs
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.getTransactionsByIDs#811ceab6 id:Vector<string> = wallet.Transactions;
@@ -26,6 +26,6 @@ wallet.getTransactionsByIDs#811ceab6 id:Vector<string> = wallet.Transactions;
 
 ```php
 $walletTransactions = $client->wallet->getTransactionsByIDs(
-	id : array('xM1vAjDOCbUztJs4'),
+	id : array('2ugG40rIU5Fe6dvj'),
 );
 ```

@@ -1,6 +1,6 @@
 # walletTransactionPeerUser
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 walletTransactionPeerUser#d4ea706d flags:# user_id:long address:string domain:flags.0?string = WalletTransactionPeer;
@@ -29,8 +29,8 @@ walletTransactionPeerUser#d4ea706d flags:# user_id:long address:string domain:fl
 
 ```php
 $walletTransactionPeer = $client->walletTransactionPeerUser(
-	user_id : 3184760421124250011,
-	address : 'v1MCi0k4pG5bXYlF',
-	domain : 'iNYuOzfLCjy4wWFc',
+	user_id : -1045033390431526875,
+	address : 'UzQmJ72A5chbrpYO',
+	domain : 'J3h9KCvdmnrgQBkA',
 );
 ```

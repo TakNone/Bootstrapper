@@ -1,6 +1,6 @@
 # communities.peerLinkRequests
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 communities.peerLinkRequests#2244afad flags:# total_count:int requests:Vector<CommunityPeerRequest> next_offset:flags.0?string chats:Vector<Chat> users:Vector<User> = communities.PeerLinkRequests;
@@ -31,21 +31,21 @@ communities.peerLinkRequests#2244afad flags:# total_count:int requests:Vector<Co
 
 ```php
 $communitiesPeerLinkRequests = $client->communities->peerLinkRequests(
-	total_count : 75,
+	total_count : 76,
 	requests : array(
 		$client->communityPeerRequest(
 			visible : true,
 			peer : $client->peerUser(
-				user_id : -5765357629040593637,
+				user_id : 1356520973770476990,
 			),
-			requested_by : 6451081416368547282,
-			date : 28,
+			requested_by : 1609088758524439780,
+			date : 82,
 		),
 	),
-	next_offset : '8dwJsYDkq0EQ7lIF',
+	next_offset : 'CFoH63OytVxAzuEs',
 	chats : array(
 		$client->chatEmpty(
-			id : -6760209909551353897,
+			id : 6502107491217655192,
 		),
 		$client->chat(
 			creator : true,
@@ -54,12 +54,12 @@ $communitiesPeerLinkRequests = $client->communities->peerLinkRequests(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : -1054081508481806609,
-			title : 'ETVJOMthaXLpPIwv',
+			id : -66143536811314580,
+			title : 'Ge48FVhdzafM3gRL',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 99,
-			date : 83,
-			version : 30,
+			participants_count : 5,
+			date : 18,
+			version : 80,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -106,12 +106,12 @@ $communitiesPeerLinkRequests = $client->communities->peerLinkRequests(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 76,
+				until_date : 28,
 			),
 		),
 		$client->chatForbidden(
-			id : -421640135374512425,
-			title : 'vwRTzhCpkIMYoSJO',
+			id : 1283792271175887093,
+			title : '7qisfutbmUQx58o2',
 		),
 		$client->channel(
 			creator : true,
@@ -144,17 +144,17 @@ $communitiesPeerLinkRequests = $client->communities->peerLinkRequests(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : -355736131339451564,
-			access_hash : 9005459776372350819,
-			title : 'qg7OHEIaYouliDhe',
+			id : -7505491533593050482,
+			access_hash : 1707525550363808507,
+			title : 'reW0imVJvxFDQIZH',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 11,
+			date : 66,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'spfZP54YeuhJbjHF',
-					reason : 'd6v5n0V34kjoDNbQ',
-					text : '9S4he7WTZqAFPdru',
+					platform : 'RYr7Ow0SQanGsjL2',
+					reason : '0qo3Jt2AKSEBcM9r',
+					text : 'TjiIevN40l5q6kGS',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -202,7 +202,7 @@ $communitiesPeerLinkRequests = $client->communities->peerLinkRequests(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 82,
+				until_date : 61,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -228,9 +228,9 @@ $communitiesPeerLinkRequests = $client->communities->peerLinkRequests(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 57,
+				until_date : 26,
 			),
-			participants_count : 5,
+			participants_count : 96,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -242,49 +242,49 @@ $communitiesPeerLinkRequests = $client->communities->peerLinkRequests(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 1,
+				max_id : 95,
 			),
 			color : $client->peerColor(
-				color : 5,
-				background_emoji_id : -4464171945338033135,
+				color : 2,
+				background_emoji_id : -3730922453850463418,
 			),
 			profile_color : $client->peerColor(
-				color : 87,
-				background_emoji_id : 7352988265211909593,
+				color : 80,
+				background_emoji_id : 5752117251752810593,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 28,
-			subscription_until_date : 61,
-			bot_verification_icon : 5971484158937434286,
-			send_paid_messages_stars : -7819107120419775064,
-			linked_monoforum_id : -745408532299772899,
-			linked_community_id : 7489978755469221909,
-			pinned_msg_id : 55,
+			level : 83,
+			subscription_until_date : 51,
+			bot_verification_icon : -3158282498791967329,
+			send_paid_messages_stars : -7464170825806373581,
+			linked_monoforum_id : 1071323282345672609,
+			linked_community_id : -7591129956854480555,
+			pinned_msg_id : 57,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : 4927630264223763269,
-			access_hash : -8490051185081795793,
-			title : 'NiXzqILgr7FBA8dT',
-			until_date : 48,
+			id : 923488027718095861,
+			access_hash : -7492931878181035551,
+			title : 'ImParnxu6qdFMCjs',
+			until_date : 4,
 		),
 		$client->communityForbidden(
-			id : -7432290269209297760,
-			access_hash : 417981149086381128,
-			title : 'nWsZuhGtBbRzl0jC',
+			id : 6021788259326057085,
+			access_hash : 5956922858001899022,
+			title : 'E46PUYhZRrvu5QSn',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : 289705810128963353,
-			access_hash : -6961959825700978137,
-			title : 'lCNM9WEy7jJtH52T',
+			id : 5882945430875873809,
+			access_hash : 7021019561876753381,
+			title : 'tK7YIiCVyrAD8aQP',
 			photo : $client->chatPhotoEmpty(),
-			date : 66,
+			date : 21,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -330,13 +330,13 @@ $communitiesPeerLinkRequests = $client->communities->peerLinkRequests(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 43,
+				until_date : 81,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : 9179528084457334078,
+			id : 8142953773051521920,
 		),
 		$client->user(
 			self : true,
@@ -370,24 +370,24 @@ $communitiesPeerLinkRequests = $client->communities->peerLinkRequests(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 4625854405058519889,
-			access_hash : -2977314841321357917,
+			id : -8585627471478937866,
+			access_hash : -4359496058404332143,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 19,
+			bot_info_version : 45,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'm3Vgj9xTRUiqOAMX',
-					reason : 'eYJWGgcbRZ7sPyKI',
-					text : 'mY0LHvoTRF16uG7s',
+					platform : 'LkOHl6hwyD4tji29',
+					reason : 'Qmq31fYx0yiZd7co',
+					text : '5ENiW46bFajOw8Mv',
 				),
 			),
-			bot_inline_placeholder : 'Q0GqbvjM9nsUiBHY',
-			lang_code : 'O61CRg4AkWoQjZ9c',
+			bot_inline_placeholder : 'WDIyaUHrkvegicQf',
+			lang_code : 'SpxodCMn4fbJKwgF',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -400,20 +400,20 @@ $communitiesPeerLinkRequests = $client->communities->peerLinkRequests(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 88,
+				max_id : 56,
 			),
 			color : $client->peerColor(
-				color : 65,
-				background_emoji_id : 6817818531230742946,
+				color : 84,
+				background_emoji_id : -9194073150807456060,
 			),
 			profile_color : $client->peerColor(
-				color : 69,
-				background_emoji_id : 6368005135262313564,
+				color : 35,
+				background_emoji_id : -5995070175633423494,
 			),
-			bot_active_users : 99,
-			bot_verification_icon : 5369762934516125257,
-			send_paid_messages_stars : -2450210933298005457,
-			linked_community_id : -1624454409725185125,
+			bot_active_users : 68,
+			bot_verification_icon : -7385289027392278016,
+			send_paid_messages_stars : -3603734943186681502,
+			linked_community_id : -1338785135586382640,
 		),
 	),
 );

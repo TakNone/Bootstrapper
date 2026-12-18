@@ -2,7 +2,7 @@
 
 **Description** : *Send a simple text message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botInlineMessageText#8c7f65e2 flags:# no_webpage:flags.0?true invert_media:flags.3?true message:string entities:flags.1?Vector<MessageEntity> reply_markup:flags.2?ReplyMarkup = BotInlineMessage;
@@ -35,97 +35,97 @@ botInlineMessageText#8c7f65e2 flags:# no_webpage:flags.0?true invert_media:flags
 $botInlineMessage = $client->botInlineMessageText(
 	no_webpage : true,
 	invert_media : true,
-	message : 'pOue2ldfniMJN3ra',
+	message : 'YsT67gOoIavhAbEC',
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 90,
+			length : 54,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 46,
+			length : 75,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 24,
+			length : 87,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 98,
+			length : 89,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 8,
+			length : 15,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 38,
+			length : 2,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 65,
+			length : 22,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 36,
+			length : 31,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 12,
+			length : 94,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 76,
-			language : 'uEqn8Km6AT1fhvS5',
+			length : 97,
+			language : 'MG1DPQB4Xi2gcuvY',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 71,
+			length : 72,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 29,
-			user_id : 1498096839243806251,
+			length : 79,
+			user_id : 726112361979385271,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 55,
+			length : 3,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 58,
+			length : 73,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 38,
+			length : 10,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 60,
+			length : 37,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 83,
+			length : 64,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 35,
+			length : 46,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 10,
+			length : 15,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 32,
-			document_id : 440326734574801455,
+			length : 77,
+			document_id : -65386583906147865,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 99,
+			length : 41,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -135,25 +135,25 @@ $botInlineMessage = $client->botInlineMessageText(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 4,
-			date : 97,
+			length : 15,
+			date : 64,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 80,
+			length : 7,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 45,
-			old_text : '1RrPBEnwWvF4DVi3',
+			length : 69,
+			old_text : 'ZdjLsO9klzFnH1a8',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 99,
+			length : 71,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 77,
+			length : 63,
 		),
 	),
 	reply_markup : $client->replyKeyboardHide(

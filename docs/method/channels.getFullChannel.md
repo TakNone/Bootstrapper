@@ -2,7 +2,7 @@
 
 **Description** : *Get full info about a supergroup, gigagroup or channel*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.getFullChannel#8736a09 channel:InputChannel = messages.ChatFull;

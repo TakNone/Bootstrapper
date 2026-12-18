@@ -2,7 +2,7 @@
 
 **Description** : *List of passkeys &raquo; associated to the current account*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.passkeys#f8e0aa1c passkeys:Vector<Passkey> = account.Passkeys;
@@ -30,11 +30,11 @@ account.passkeys#f8e0aa1c passkeys:Vector<Passkey> = account.Passkeys;
 $accountPasskeys = $client->account->passkeys(
 	passkeys : array(
 		$client->passkey(
-			id : 'iMIqHWnzmyedVUkb',
-			name : 'oTGxkMIhB4KmjVUL',
-			date : 58,
-			software_emoji_id : 8979996605554845694,
-			last_usage_date : 9,
+			id : 'm3QLq7j2lhRoXVrJ',
+			name : 'FxQ4arncuipls2JK',
+			date : 41,
+			software_emoji_id : 3083717793357183299,
+			last_usage_date : 32,
 		),
 	),
 );

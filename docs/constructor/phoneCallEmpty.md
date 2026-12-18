@@ -2,7 +2,7 @@
 
 **Description** : *Empty constructor*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phoneCallEmpty#5366c915 id:long = PhoneCall;
@@ -28,6 +28,6 @@ phoneCallEmpty#5366c915 id:long = PhoneCall;
 
 ```php
 $phoneCall = $client->phoneCallEmpty(
-	id : -38874060475071542,
+	id : -246694271452299609,
 );
 ```

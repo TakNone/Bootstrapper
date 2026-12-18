@@ -2,7 +2,7 @@
 
 **Description** : *Get logged\-in sessions*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getAuthorizations#e320c158 = account.Authorizations;

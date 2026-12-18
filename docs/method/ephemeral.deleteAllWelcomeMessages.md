@@ -1,6 +1,6 @@
 # ephemeral.deleteAllWelcomeMessages
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 ephemeral.deleteAllWelcomeMessages#734f9721 peer:InputPeer = Bool;

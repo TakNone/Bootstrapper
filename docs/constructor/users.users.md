@@ -2,7 +2,7 @@
 
 **Description** : *Describes a list of users \(or bots\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 users.users#62d706b8 users:Vector<User> = users.Users;
@@ -30,7 +30,7 @@ users.users#62d706b8 users:Vector<User> = users.Users;
 $usersUsers = $client->users->users(
 	users : array(
 		$client->userEmpty(
-			id : -3551562771481432284,
+			id : 3733072120227383440,
 		),
 		$client->user(
 			self : true,
@@ -64,24 +64,24 @@ $usersUsers = $client->users->users(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -7110761514054822187,
-			access_hash : -7530871230636052857,
+			id : 7275888243579821503,
+			access_hash : 957250515846382058,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 23,
+			bot_info_version : 2,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : '6L9ExCemh84GrQsi',
-					reason : 'gYV2AdNfZeJwuK0H',
-					text : 'j5YBEnFIR03A9qOc',
+					platform : 'Cx9dQO8smr0b6Weq',
+					reason : 'CcT1QomqxXYnveKi',
+					text : 'POVKqhoGDWACklau',
 				),
 			),
-			bot_inline_placeholder : 'g8SxNArkJUaz70C1',
-			lang_code : 'PEMamern7h9gzcwi',
+			bot_inline_placeholder : '6kZYCPOfyiz1q5rB',
+			lang_code : 'kgua7fzL20YJh13W',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -94,20 +94,20 @@ $usersUsers = $client->users->users(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 51,
+				max_id : 58,
 			),
 			color : $client->peerColor(
-				color : 74,
-				background_emoji_id : -8041179553804975084,
+				color : 31,
+				background_emoji_id : 7788524787910878163,
 			),
 			profile_color : $client->peerColor(
-				color : 100,
-				background_emoji_id : 7611696338442212716,
+				color : 9,
+				background_emoji_id : 5635811777841705611,
 			),
-			bot_active_users : 91,
-			bot_verification_icon : -7325535994627888635,
-			send_paid_messages_stars : -5132275148637719436,
-			linked_community_id : -2838047565264251288,
+			bot_active_users : 56,
+			bot_verification_icon : -1529795447303860967,
+			send_paid_messages_stars : -4952744900857308697,
+			linked_community_id : -3128331526266065548,
 		),
 	),
 );

@@ -1,6 +1,6 @@
 # account.getWebBrowserSettings
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getWebBrowserSettings#56655768 hash:long = account.WebBrowserSettings;

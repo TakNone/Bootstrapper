@@ -2,7 +2,7 @@
 
 **Description** : *Info about a chat, shared by a user with the currently logged in bot using messages\.sendBotRequestedPeer*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 requestedPeerChat#7307544f flags:# chat_id:long title:flags.0?string photo:flags.2?Photo = RequestedPeer;
@@ -31,10 +31,10 @@ requestedPeerChat#7307544f flags:# chat_id:long title:flags.0?string photo:flags
 
 ```php
 $requestedPeer = $client->requestedPeerChat(
-	chat_id : -7474942312663783390,
-	title : 'wplLVgfEDBUyY2HR',
+	chat_id : -852419520398061647,
+	title : 'fbTne4amYzyujpxW',
 	photo : $client->photoEmpty(
-		id : 5210502032160368418,
+		id : -7928383597858502671,
 	),
 );
 ```

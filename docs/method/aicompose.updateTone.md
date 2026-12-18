@@ -2,7 +2,7 @@
 
 **Description** : *Edit a custom AI composer tone &raquo; previously created by the current user\. Only the fields whose flag is set will be modified*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 aicompose.updateTone#903bcf59 flags:# tone:InputAiComposeTone display_author:flags.0?Bool emoji_id:flags.1?long title:flags.2?string prompt:flags.3?string = AiComposeTone;
@@ -42,11 +42,11 @@ aicompose.updateTone#903bcf59 flags:# tone:InputAiComposeTone display_author:fla
 ```php
 $aiComposeTone = $client->aicompose->updateTone(
 	tone : $client->inputAiComposeToneDefault(
-		tone : '12CcndPLab9yHqMN',
+		tone : 'qsyg1FOilY8GCLm6',
 	),
-	display_author : false,
-	emoji_id : -4259031122209039760,
-	title : 'BFuK30rVo1Gmx7wL',
-	prompt : 'AV8kSY9t5oZbhfdw',
+	display_author : true,
+	emoji_id : -2618702878018615998,
+	title : 'Z9OVUqSgxFXIBseJ',
+	prompt : 'aYu3hg8fUT9RjByN',
 );
 ```

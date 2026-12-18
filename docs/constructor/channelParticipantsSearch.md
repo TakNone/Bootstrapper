@@ -2,7 +2,7 @@
 
 **Description** : *Query participants by name*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelParticipantsSearch#656ac4b q:string = ChannelParticipantsFilter;
@@ -28,6 +28,6 @@ channelParticipantsSearch#656ac4b q:string = ChannelParticipantsFilter;
 
 ```php
 $channelParticipantsFilter = $client->channelParticipantsSearch(
-	q : 'mL3to4lvHwXRADeW',
+	q : 'irdpXWK7kRUyt4za',
 );
 ```

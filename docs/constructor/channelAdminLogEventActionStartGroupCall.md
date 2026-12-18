@@ -2,7 +2,7 @@
 
 **Description** : *A group call was started*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionStartGroupCall#23209745 call:InputGroupCall = ChannelAdminLogEventAction;
@@ -29,8 +29,8 @@ channelAdminLogEventActionStartGroupCall#23209745 call:InputGroupCall = ChannelA
 ```php
 $channelAdminLogEventAction = $client->channelAdminLogEventActionStartGroupCall(
 	call : $client->inputGroupCall(
-		id : 7294832406564865336,
-		access_hash : 5488533830020950977,
+		id : -1012795480751580796,
+		access_hash : 117431871820599822,
 	),
 );
 ```

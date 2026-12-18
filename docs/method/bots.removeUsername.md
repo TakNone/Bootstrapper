@@ -1,6 +1,6 @@
 # bots.removeUsername
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.removeUsername#c704147d bot:InputUser username:string = Bool;

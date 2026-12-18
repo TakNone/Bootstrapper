@@ -2,7 +2,7 @@
 
 **Description** : *Clears list of recently used emoji statuses*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.clearRecentEmojiStatuses#18201aae = Bool;

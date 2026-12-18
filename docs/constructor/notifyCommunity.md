@@ -1,6 +1,6 @@
 # notifyCommunity
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 notifyCommunity#be376999 community_id:long = NotifyPeer;
@@ -26,6 +26,6 @@ notifyCommunity#be376999 community_id:long = NotifyPeer;
 
 ```php
 $notifyPeer = $client->notifyCommunity(
-	community_id : -4779110317093990685,
+	community_id : 2456505109621914604,
 );
 ```

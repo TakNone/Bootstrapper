@@ -2,7 +2,7 @@
 
 **Description** : *Media result*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botInlineMediaResult#17db940b flags:# id:string type:string photo:flags.0?Photo document:flags.1?Document title:flags.2?string description:flags.3?string send_message:BotInlineMessage = BotInlineResult;
@@ -35,109 +35,109 @@ botInlineMediaResult#17db940b flags:# id:string type:string photo:flags.0?Photo 
 
 ```php
 $botInlineResult = $client->botInlineMediaResult(
-	id : 'LBP3riWVj7lYHJSh',
-	type : 'gMSLfYJml03TPiBv',
+	id : 'fILrVcJAgwKxyv6s',
+	type : 'WIbASjapKXBUw0c6',
 	photo : $client->photoEmpty(
-		id : -2120980177815097270,
+		id : 7345174116518018103,
 	),
 	document : $client->documentEmpty(
-		id : -8140205502208576110,
+		id : -3697642505817923028,
 	),
-	title : 'iVwXR9vzACO5IPyf',
-	description : 'KTdNfqoBxMAZLsOe',
+	title : 'jOrecPqN0bsC9ZVQ',
+	description : 'ctCW8SXNigDZ7f1K',
 	send_message : $client->botInlineMessageMediaAuto(
 		invert_media : true,
-		message : '73Qk0ltI5WFrjHoX',
+		message : 'XD8iYtgQq12Ceb0W',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 93,
+				length : 38,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 72,
+				length : 60,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 79,
+				length : 25,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 20,
+				length : 83,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 18,
+				length : 66,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 24,
+				length : 50,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 62,
+				length : 8,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 39,
+				length : 75,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 17,
+				length : 93,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 51,
-				language : '6Hkvqa5QEgetuzFh',
+				length : 68,
+				language : '7Fyr6P1g3C9LKQXq',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 61,
+				length : 86,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 37,
-				user_id : 2484000805679002985,
+				length : 74,
+				user_id : 2723290377704999383,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 32,
+				length : 29,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 9,
+				length : 61,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 73,
+				length : 27,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 32,
+				length : 95,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 79,
+				length : 21,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 42,
+				length : 62,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 26,
+				length : 33,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 58,
-				document_id : -1206713984776787091,
+				length : 73,
+				document_id : 1744416669882692528,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 19,
+				length : 35,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -147,25 +147,25 @@ $botInlineResult = $client->botInlineMediaResult(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 11,
-				date : 24,
+				length : 64,
+				date : 77,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 55,
+				length : 92,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 22,
-				old_text : 'fwiuy5DFU7Rz2AdN',
+				length : 3,
+				old_text : 'aQjn3Wb5I7kxUVZ9',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 44,
+				length : 55,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 55,
+				length : 27,
 			),
 		),
 		reply_markup : $client->replyKeyboardHide(

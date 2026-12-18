@@ -1,6 +1,6 @@
 # inputDialogPeerCommunity
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputDialogPeerCommunity#69ef72c4 community:InputChannel = InputDialogPeer;

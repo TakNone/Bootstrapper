@@ -2,7 +2,7 @@
 
 **Description** : *Complete login with a passkey over an unauthenticated connection, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.finishPasskeyLogin#9857ad07 flags:# credential:InputPasskeyCredential from_dc_id:flags.0?int from_auth_key_id:flags.0?long = auth.Authorization;
@@ -42,16 +42,16 @@ auth.finishPasskeyLogin#9857ad07 flags:# credential:InputPasskeyCredential from_
 ```php
 $authAuthorization = $client->auth->finishPasskeyLogin(
 	credential : $client->inputPasskeyCredentialPublicKey(
-		id : 'KX7bwjyGqtofUACi',
-		raw_id : 'vFRmxWhQOL5BIg9l',
+		id : '3mYL8RNyZV4uaIbF',
+		raw_id : 'NYA05vQ3UjOrn8I7',
 		response : $client->inputPasskeyResponseRegister(
 			client_data : $client->dataJSON(
-				data : 'SEB9IaRDZY5bUH2W',
+				data : '8zvRl4O9bIDFyfLG',
 			),
 			attestation_data : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 	),
-	from_dc_id : 70,
-	from_auth_key_id : -3038294458518208838,
+	from_dc_id : 59,
+	from_auth_key_id : -541595540268124812,
 );
 ```

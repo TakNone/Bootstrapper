@@ -2,7 +2,7 @@
 
 **Description** : *Telegram game*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaGame#fdb19008 game:Game = MessageMedia;
@@ -29,16 +29,16 @@ messageMediaGame#fdb19008 game:Game = MessageMedia;
 ```php
 $messageMedia = $client->messageMediaGame(
 	game : $client->game(
-		id : -7927102216113326392,
-		access_hash : -1159924376578935552,
-		short_name : 'amAQGPZqXtrKozEu',
-		title : 'mF70eby9IwAQUtpE',
-		description : 'B3J0bOujQWEsnCD9',
+		id : 5542877057664295737,
+		access_hash : 7435309103903303089,
+		short_name : '8EZ5uRantksAUQLD',
+		title : 'VxPmvdMsfz0lCJoK',
+		description : 'OkmKXa5e8sjNY9q0',
 		photo : $client->photoEmpty(
-			id : 1560703822095604930,
+			id : -6881843510789072402,
 		),
 		document : $client->documentEmpty(
-			id : -7701673184994985569,
+			id : -653368660504597426,
 		),
 	),
 );

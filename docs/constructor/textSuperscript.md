@@ -2,7 +2,7 @@
 
 **Description** : *Superscript text*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textSuperscript#c7fb5e01 text:RichText = RichText;

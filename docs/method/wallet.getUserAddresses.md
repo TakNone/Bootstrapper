@@ -1,6 +1,6 @@
 # wallet.getUserAddresses
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.getUserAddresses#5275dfdd flags:# force:flags.0?true id:Vector<InputUser> addresses:Vector<string> = wallet.UserAddresses;
@@ -31,6 +31,6 @@ wallet.getUserAddresses#5275dfdd flags:# force:flags.0?true id:Vector<InputUser>
 $walletUserAddresses = $client->wallet->getUserAddresses(
 	force : true,
 	id : array($client->get_input_user(user : '@TakNone')),
-	addresses : array('afLHklcqFRrzTsi2'),
+	addresses : array('avgRfd0X5zpeEmtI'),
 );
 ```

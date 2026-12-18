@@ -1,6 +1,6 @@
 # payments.getOnrampLimits
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getOnrampLimits#80e851fd flags:# provider:string crypto_currency:string base_currency:string payment_method:flags.0?string = OnrampLimits;
@@ -30,9 +30,9 @@ payments.getOnrampLimits#80e851fd flags:# provider:string crypto_currency:string
 
 ```php
 $onrampLimits = $client->payments->getOnrampLimits(
-	provider : 'pNPmbjJ4OMzcIfir',
-	crypto_currency : '6m8zldHPuLSKAOfJ',
-	base_currency : 'l1Xb5HhvQk8ZFRji',
-	payment_method : 'jePRksKy4QpJqXWO',
+	provider : 'ShrzTXcWoZGKDHJR',
+	crypto_currency : 'RI10DCuqU6XgtJYL',
+	base_currency : '4RV93sTf5zv1ZeKW',
+	payment_method : 'YjqBA4usO8mNJafr',
 );
 ```

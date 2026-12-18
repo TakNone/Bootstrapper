@@ -2,7 +2,7 @@
 
 **Description** : *Rich text linked to a phone number*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textPhone#1ccb966a text:RichText phone:string = RichText;

@@ -2,7 +2,7 @@
 
 **Description** : *Describes a Telegram Star transaction with the App Store, used when purchasing Telegram Stars through the App Store*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starsTransactionPeerAppStore#b457b375 = StarsTransactionPeer;

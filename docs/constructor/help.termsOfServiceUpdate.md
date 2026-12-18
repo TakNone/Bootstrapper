@@ -2,7 +2,7 @@
 
 **Description** : *Info about an update of telegram&#039;s terms of service\. If the terms of service are declined, then the account\.deleteAccount method should be called with the reason &quot;Decline ToS update&quot;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.termsOfServiceUpdate#28ecf961 expires:int terms_of_service:help.TermsOfService = help.TermsOfServiceUpdate;
@@ -29,103 +29,103 @@ help.termsOfServiceUpdate#28ecf961 expires:int terms_of_service:help.TermsOfServ
 
 ```php
 $helpTermsOfServiceUpdate = $client->help->termsOfServiceUpdate(
-	expires : 29,
+	expires : 44,
 	terms_of_service : $client->help->termsOfService(
 		popup : true,
 		id : $client->dataJSON(
-			data : 'HSUfuP5FDdeiMq9b',
+			data : 'ipmDN30G956vEHjl',
 		),
-		text : 'SXrLZWjlKD9IsPnh',
+		text : 'b1AprLRVJcUOCnhH',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 94,
+				length : 48,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 99,
+				length : 58,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 0,
+				length : 29,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 24,
+				length : 45,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 18,
+				length : 49,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 100,
+				length : 76,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 99,
+				length : 5,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 31,
+				length : 94,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 18,
+				length : 14,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 57,
-				language : '0Cs1NESqwadzIiMG',
+				length : 10,
+				language : 'LRyXZkGizjMNx3CD',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 80,
+				length : 82,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 56,
-				user_id : 5481033928733613638,
+				length : 26,
+				user_id : -8036987235549352570,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 29,
+				length : 10,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 8,
+				length : 18,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 68,
+				length : 5,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 24,
+				length : 66,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 63,
+				length : 25,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 33,
+				length : 49,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 1,
+				length : 28,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 85,
-				document_id : 2057937439088159658,
+				length : 96,
+				document_id : -5733670727612312172,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 14,
+				length : 37,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -135,28 +135,28 @@ $helpTermsOfServiceUpdate = $client->help->termsOfServiceUpdate(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 81,
-				date : 52,
+				length : 27,
+				date : 13,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 83,
+				length : 17,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 49,
-				old_text : 'XwdZHRFI1fiTolCs',
+				length : 96,
+				old_text : 'F4I0xkKS8JoOfsmD',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 83,
+				length : 13,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 10,
+				length : 93,
 			),
 		),
-		min_age_confirm : 9,
+		min_age_confirm : 81,
 	),
 );
 ```

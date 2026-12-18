@@ -2,7 +2,7 @@
 
 **Description** : *Payment identifier*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 paymentCharge#ea02c27e id:string provider_charge_id:string = PaymentCharge;
@@ -29,7 +29,7 @@ paymentCharge#ea02c27e id:string provider_charge_id:string = PaymentCharge;
 
 ```php
 $paymentCharge = $client->paymentCharge(
-	id : '8fEPJWTSeYKbqUnN',
-	provider_charge_id : 'lSi1mh6xU2EfNHyD',
+	id : '9gGiOaLHsDVte4Rf',
+	provider_charge_id : 'kXR4i9l5mxPWVyzM',
 );
 ```

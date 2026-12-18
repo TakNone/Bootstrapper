@@ -2,7 +2,7 @@
 
 **Description** : *Object describing actions connected to a service message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionEmpty#b6aef7b0 = MessageAction;
@@ -74,9 +74,11 @@ messageActionPollDeleteAnswer#399674dc answer:PollAnswer = MessageAction;
 messageActionManagedBotCreated#16605e3e bot_id:long = MessageAction;
 messageActionChangeCommunity#5d20bae8 flags:# community_id:flags.0?long = MessageAction;
 messageActionChatJoinedViaCommunity#4a8bfe80 community_id:long = MessageAction;
-messageActionGramTransfer#9329ea33 flags:# comment_encrypted:flags.1?true amount:long peer_address:string transaction_id:string comment:flags.0?string = MessageAction;
+messageActionGramTransfer#34f87469 flags:# comment_encrypted:flags.1?true amount:long peer_address:string transaction_id:string comment:flags.0?string onramp_provider_name:flags.2?string = MessageAction;
 messageActionWalletTonConnectRequest#69b8c4bf flags:# accepted:flags.2?true declined:flags.3?true session_id:long expires:int topic:flags.0?string trace_id:flags.1?string dapp_name:flags.4?string = MessageAction;
 messageActionNoPaidMessagesTokenUsed#c1d2f1c6 = MessageAction;
+messageActionStarGiftOnchainOffer#444a6568 flags:# accepted:flags.0?true declined:flags.1?true cancelled:flags.2?true expired:flags.3?true settled:flags.6?true buyer:flags.7?true cancelling:flags.8?true offer_id:long gift:StarGift amount:long fee_bps:int expires_at:int offer_address:string buyer_refund:flags.4?long fine:flags.5?long = MessageAction;
+messageActionBotInvite#e509b17b inviter_id:long = MessageAction;
 ```
 
 ---
@@ -157,3 +159,5 @@ messageActionNoPaidMessagesTokenUsed#c1d2f1c6 = MessageAction;
 | [**messageActionGramTransfer**](constructor/messageActionGramTransfer) | NOTHING |
 | [**messageActionWalletTonConnectRequest**](constructor/messageActionWalletTonConnectRequest) | NOTHING |
 | [**messageActionNoPaidMessagesTokenUsed**](constructor/messageActionNoPaidMessagesTokenUsed) | NOTHING |
+| [**messageActionStarGiftOnchainOffer**](constructor/messageActionStarGiftOnchainOffer) | NOTHING |
+| [**messageActionBotInvite**](constructor/messageActionBotInvite) | NOTHING |

@@ -2,7 +2,7 @@
 
 **Description** : *Progressively encoded photosize*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 photoSizeProgressive#fa3efb95 type:string w:int h:int sizes:Vector<int> = PhotoSize;
@@ -31,9 +31,9 @@ photoSizeProgressive#fa3efb95 type:string w:int h:int sizes:Vector<int> = PhotoS
 
 ```php
 $photoSize = $client->photoSizeProgressive(
-	type : 'MefGAV1jNtmZXEbk',
-	w : 10,
-	h : 3,
-	sizes : array(35),
+	type : 'CW30hq6vdQim7xU5',
+	w : 75,
+	h : 98,
+	sizes : array(63),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Secure value*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureValue#187fa0ca flags:# type:SecureValueType data:flags.0?SecureData front_side:flags.1?SecureFile reverse_side:flags.2?SecureFile selfie:flags.3?SecureFile translation:flags.6?Vector<SecureFile> files:flags.4?Vector<SecureFile> plain_data:flags.5?SecurePlainData hash:bytes = SecureValue;
@@ -49,11 +49,11 @@ $secureValue = $client->secureValue(
 	translation : array(
 		$client->secureFileEmpty(),
 		$client->secureFile(
-			id : 3923611733027629885,
-			access_hash : -4006954786735995546,
-			size : -2480299023457572934,
-			dc_id : 22,
-			date : 42,
+			id : -8827346002141105660,
+			access_hash : -8839002720015365079,
+			size : 2774081037531271075,
+			dc_id : 67,
+			date : 35,
 			file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
@@ -61,11 +61,11 @@ $secureValue = $client->secureValue(
 	files : array(
 		$client->secureFileEmpty(),
 		$client->secureFile(
-			id : 5669535467499170230,
-			access_hash : 1320412755839720592,
-			size : 1332200845914684952,
-			dc_id : 53,
-			date : 55,
+			id : -2106442658526098638,
+			access_hash : -6355373469632504978,
+			size : 6537116005475717324,
+			dc_id : 68,
+			date : 27,
 			file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),

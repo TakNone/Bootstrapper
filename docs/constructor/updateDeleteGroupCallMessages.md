@@ -2,7 +2,7 @@
 
 **Description** : *Indicates that messages were deleted from the in\-call message overlay &raquo; of a video chat/livestream or live story, including in RTMP mode*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateDeleteGroupCallMessages#3e85e92c call:InputGroupCall messages:Vector<int> = Update;
@@ -30,9 +30,9 @@ updateDeleteGroupCallMessages#3e85e92c call:InputGroupCall messages:Vector<int> 
 ```php
 $update = $client->updateDeleteGroupCallMessages(
 	call : $client->inputGroupCall(
-		id : 4679660915672615841,
-		access_hash : -1563596366610859532,
+		id : 179663770428129735,
+		access_hash : 6477647489559467592,
 	),
-	messages : array(94),
+	messages : array(49),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *The description was changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionChangeAbout#55188a2e prev_value:string new_value:string = ChannelAdminLogEventAction;
@@ -29,7 +29,7 @@ channelAdminLogEventActionChangeAbout#55188a2e prev_value:string new_value:strin
 
 ```php
 $channelAdminLogEventAction = $client->channelAdminLogEventActionChangeAbout(
-	prev_value : 'c4ZY5Tl2fuW9AUDq',
-	new_value : '2cFsxUQ5z0YWXRpq',
+	prev_value : 'ShloQ7HIstOF04PD',
+	new_value : '3pgjBFbfsrJS4wq5',
 );
 ```

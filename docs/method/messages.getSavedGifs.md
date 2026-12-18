@@ -2,7 +2,7 @@
 
 **Description** : *Get saved GIFs*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getSavedGifs#5cf09635 hash:long = messages.SavedGifs;

@@ -2,7 +2,7 @@
 
 **Description** : *Get group call participants*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.getGroupParticipants#c558d8ab call:InputGroupCall ids:Vector<InputPeer> sources:Vector<int> offset:string limit:int = phone.GroupParticipants;
@@ -41,12 +41,12 @@ phone.getGroupParticipants#c558d8ab call:InputGroupCall ids:Vector<InputPeer> so
 ```php
 $phoneGroupParticipants = $client->phone->getGroupParticipants(
 	call : $client->inputGroupCall(
-		id : 2362017228036966620,
-		access_hash : 1588117157846653613,
+		id : -4144350924401244831,
+		access_hash : -315004304323648770,
 	),
 	ids : array($client->get_input_peer(peer : '@LiveProtoChat')),
-	sources : array(4),
-	offset : '2uO7xUtYEKIGLPHS',
-	limit : 91,
+	sources : array(12),
+	offset : '32Owr5GjXKgk9xnm',
+	limit : 19,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Describes a temporary profile link*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 exportedContactToken#41bf109b url:string expires:int = ExportedContactToken;
@@ -30,6 +30,6 @@ exportedContactToken#41bf109b url:string expires:int = ExportedContactToken;
 ```php
 $exportedContactToken = $client->exportedContactToken(
 	url : 'https://docs.liveproto.dev',
-	expires : 79,
+	expires : 87,
 );
 ```

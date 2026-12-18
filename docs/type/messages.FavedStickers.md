@@ -2,7 +2,7 @@
 
 **Description** : *Favorited stickers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.favedStickersNotModified#9e8fa6d3 = messages.FavedStickers;

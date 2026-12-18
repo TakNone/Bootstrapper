@@ -1,6 +1,6 @@
 # buttonTypeRequestPoll
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 buttonTypeRequestPoll#aacfff84 flags:# quiz:flags.0?Bool = ButtonType;

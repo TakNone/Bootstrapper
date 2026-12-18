@@ -2,7 +2,7 @@
 
 **Description** : *Reply to a message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputReplyToMessage#75c1ad70 flags:# reply_to_msg_id:int top_msg_id:flags.0?int reply_to_peer_id:flags.1?InputPeer quote_text:flags.2?string quote_entities:flags.3?Vector<MessageEntity> quote_offset:flags.4?int monoforum_peer_id:flags.5?InputPeer todo_item_id:flags.6?int poll_option:flags.7?bytes quote_rich:flags.8?Vector<RichText> = InputReplyTo;
@@ -38,100 +38,100 @@ inputReplyToMessage#75c1ad70 flags:# reply_to_msg_id:int top_msg_id:flags.0?int 
 
 ```php
 $inputReplyTo = $client->inputReplyToMessage(
-	reply_to_msg_id : 8,
-	top_msg_id : 90,
+	reply_to_msg_id : 12,
+	top_msg_id : 36,
 	reply_to_peer_id : $client->get_input_peer(peer : '@LiveProtoChat'),
-	quote_text : 'VLmYrnx97e0H6da2',
+	quote_text : 'akMdn58pCWgY94e2',
 	quote_entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 15,
+			length : 32,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 24,
+			length : 47,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 30,
+			length : 62,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 34,
+			length : 4,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 79,
+			length : 88,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 63,
+			length : 96,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 90,
+			length : 32,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 72,
+			length : 76,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 1,
+			length : 87,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 4,
-			language : 'yiIpJVeT62Q0Oqv9',
+			length : 78,
+			language : 'ZjfSLQIEN6WKVzCU',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 35,
+			length : 38,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 7,
-			user_id : -2757908381853822391,
+			length : 43,
+			user_id : -5044915095757910848,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 22,
+			length : 33,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 61,
+			length : 23,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 55,
+			length : 31,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 88,
+			length : 91,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 98,
+			length : 97,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 1,
+			length : 27,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 45,
+			length : 39,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 14,
-			document_id : -2072353588463636148,
+			length : 86,
+			document_id : 201362936262794366,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 45,
+			length : 48,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -141,35 +141,35 @@ $inputReplyTo = $client->inputReplyToMessage(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 9,
-			date : 6,
+			length : 85,
+			date : 54,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 75,
+			length : 85,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 12,
-			old_text : 'CxaKzyBdNvHL6M5D',
+			length : 31,
+			old_text : 'rPAlzVEKjJgohFYQ',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 52,
+			length : 73,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 58,
+			length : 11,
 		),
 	),
-	quote_offset : 15,
+	quote_offset : 86,
 	monoforum_peer_id : $client->get_input_peer(peer : '@LiveProtoChat'),
-	todo_item_id : 10,
+	todo_item_id : 12,
 	poll_option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	quote_rich : array(
 		$client->textEmpty(),
 		$client->textPlain(
-			text : '2m4HRCuqblNwpTVn',
+			text : 'pCQ6YPozTve4xXsA',
 		),
 		$client->textBold(
 			text : $client->textEmpty(),
@@ -189,7 +189,7 @@ $inputReplyTo = $client->inputReplyToMessage(
 		$client->textUrl(
 			text : $client->textEmpty(),
 			url : 'https://docs.liveproto.dev',
-			webpage_id : -1992497814922397251,
+			webpage_id : -3601426475790389027,
 		),
 		$client->textEmail(
 			text : $client->textEmpty(),
@@ -199,7 +199,7 @@ $inputReplyTo = $client->inputReplyToMessage(
 			texts : array(
 				$client->textEmpty(),
 				$client->textPlain(
-					text : 'XJTzjFO8Hdp1hm0B',
+					text : 'l57yGjUAZ2Ffh4Bo',
 				),
 				$client->textBold(
 					text : $client->textEmpty(),
@@ -219,7 +219,7 @@ $inputReplyTo = $client->inputReplyToMessage(
 				$client->textUrl(
 					text : $client->textEmpty(),
 					url : 'https://docs.liveproto.dev',
-					webpage_id : 5597793223332278486,
+					webpage_id : 3108823902382479231,
 				),
 				$client->textEmail(
 					text : $client->textEmpty(),
@@ -229,7 +229,7 @@ $inputReplyTo = $client->inputReplyToMessage(
 					texts : array(
 						$client->textEmpty(),
 						$client->textPlain(
-							text : 'Q3DZy6AsFG4z8amT',
+							text : 'C85jFbUScvpfEJO6',
 						),
 						$client->textBold(
 							text : $client->textEmpty(...),
@@ -249,7 +249,7 @@ $inputReplyTo = $client->inputReplyToMessage(
 						$client->textUrl(
 							text : $client->textEmpty(...),
 							url : 'https://docs.liveproto.dev',
-							webpage_id : -7762294179914128092,
+							webpage_id : -2732834352953259510,
 						),
 						$client->textEmail(
 							text : $client->textEmpty(...),
@@ -305,20 +305,20 @@ $inputReplyTo = $client->inputReplyToMessage(
 							phone : '+1234567890',
 						),
 						$client->textImage(
-							document_id : 6543746632542239648,
-							w : 26,
-							h : 39,
+							document_id : -6506916163777361888,
+							w : 66,
+							h : 17,
 						),
 						$client->textAnchor(
 							text : $client->textEmpty(...),
-							name : 'a6wH53MWBbYmDkxe',
+							name : 'lwAROMYEy87kfe0v',
 						),
 						$client->textMath(
-							source : 'cYQVy4NTaHs9LmCp',
+							source : 'ECIPdKqfuQW2MS8H',
 						),
 						$client->textCustomEmoji(
-							document_id : 4234518942257373238,
-							alt : '3ZaC8cyshYUW2G6E',
+							document_id : 7452988331984107244,
+							alt : 'H7pf5WOIBvUemQNl',
 						),
 						$client->textSpoiler(
 							text : $client->textEmpty(...),
@@ -349,7 +349,7 @@ $inputReplyTo = $client->inputReplyToMessage(
 						),
 						$client->textMentionName(
 							text : $client->textEmpty(...),
-							user_id : 8232259309432287289,
+							user_id : 8827929641837380636,
 						),
 						$client->textDate(
 							relative : true,
@@ -359,7 +359,7 @@ $inputReplyTo = $client->inputReplyToMessage(
 							long_date : true,
 							day_of_week : true,
 							text : $client->textEmpty(...),
-							date : 33,
+							date : 72,
 						),
 						$client->textDiff(
 							text : $client->textEmpty(...),
@@ -389,20 +389,20 @@ $inputReplyTo = $client->inputReplyToMessage(
 					phone : '+1234567890',
 				),
 				$client->textImage(
-					document_id : -8624483526347581186,
-					w : 58,
-					h : 49,
+					document_id : -3053580415202630096,
+					w : 59,
+					h : 96,
 				),
 				$client->textAnchor(
 					text : $client->textEmpty(),
-					name : 'AcRkfojS6s5i2NQw',
+					name : 'tWEzeF0DKMISVq96',
 				),
 				$client->textMath(
-					source : 'oRnt9pxTNvE30LqV',
+					source : '9G1naW2B4w6VNvUy',
 				),
 				$client->textCustomEmoji(
-					document_id : 1375580685577731148,
-					alt : 'gpMqQAVPwX5bycZi',
+					document_id : -6077483425459329551,
+					alt : '3UpWH1zMc5eBwJnO',
 				),
 				$client->textSpoiler(
 					text : $client->textEmpty(),
@@ -433,7 +433,7 @@ $inputReplyTo = $client->inputReplyToMessage(
 				),
 				$client->textMentionName(
 					text : $client->textEmpty(),
-					user_id : 6179930552517678909,
+					user_id : 5507934341314691703,
 				),
 				$client->textDate(
 					relative : true,
@@ -443,7 +443,7 @@ $inputReplyTo = $client->inputReplyToMessage(
 					long_date : true,
 					day_of_week : true,
 					text : $client->textEmpty(),
-					date : 64,
+					date : 57,
 				),
 				$client->textDiff(
 					text : $client->textEmpty(),
@@ -480,20 +480,20 @@ $inputReplyTo = $client->inputReplyToMessage(
 			phone : '+1234567890',
 		),
 		$client->textImage(
-			document_id : -4622790682535141340,
-			w : 70,
-			h : 58,
+			document_id : 4854913736890776052,
+			w : 93,
+			h : 23,
 		),
 		$client->textAnchor(
 			text : $client->textEmpty(),
-			name : 'zCTvcXO59xGoeg6R',
+			name : '3tG9UuRKAMSk6ZNY',
 		),
 		$client->textMath(
-			source : 'WjolSVvX3H89T0rm',
+			source : 'mhYaeg8Nywis5U7p',
 		),
 		$client->textCustomEmoji(
-			document_id : -1537347930834906380,
-			alt : 'eyg0H4sIctmTx9vJ',
+			document_id : 1745360655768266438,
+			alt : 'bev3m5SDt92HdRcE',
 		),
 		$client->textSpoiler(
 			text : $client->textEmpty(),
@@ -524,7 +524,7 @@ $inputReplyTo = $client->inputReplyToMessage(
 		),
 		$client->textMentionName(
 			text : $client->textEmpty(),
-			user_id : 7500555727348651647,
+			user_id : 7390699059333695455,
 		),
 		$client->textDate(
 			relative : true,
@@ -534,7 +534,7 @@ $inputReplyTo = $client->inputReplyToMessage(
 			long_date : true,
 			day_of_week : true,
 			text : $client->textEmpty(),
-			date : 98,
+			date : 2,
 		),
 		$client->textDiff(
 			text : $client->textEmpty(),

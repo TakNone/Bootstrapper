@@ -2,7 +2,7 @@
 
 **Description** : *Represents a color palette &raquo; associated to a collectible gift &raquo;, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 peerColorCollectible#b9c0639a flags:# collectible_id:long gift_emoji_id:long background_emoji_id:long accent_color:int colors:Vector<int> dark_accent_color:flags.0?int dark_colors:flags.1?Vector<int> = PeerColor;
@@ -35,12 +35,12 @@ peerColorCollectible#b9c0639a flags:# collectible_id:long gift_emoji_id:long bac
 
 ```php
 $peerColor = $client->peerColorCollectible(
-	collectible_id : 8981554766326764195,
-	gift_emoji_id : 5037792145128680975,
-	background_emoji_id : 6176459085062546519,
-	accent_color : 56,
-	colors : array(57),
-	dark_accent_color : 94,
-	dark_colors : array(66),
+	collectible_id : -3747487473010280229,
+	gift_emoji_id : -4937398071935211682,
+	background_emoji_id : -1586173948250100951,
+	accent_color : 59,
+	colors : array(21),
+	dark_accent_color : 20,
+	dark_colors : array(59),
 );
 ```

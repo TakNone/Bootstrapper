@@ -2,7 +2,7 @@
 
 **Description** : *The document*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputWebDocument#9bed434d url:string size:int mime_type:string attributes:Vector<DocumentAttribute> = InputWebDocument;
@@ -32,51 +32,51 @@ inputWebDocument#9bed434d url:string size:int mime_type:string attributes:Vector
 ```php
 $inputWebDocument = $client->inputWebDocument(
 	url : 'https://docs.liveproto.dev',
-	size : 80,
-	mime_type : 'wZzaycTextSn2RPv',
+	size : 21,
+	mime_type : 'PeqRSWjJFQBZ81in',
 	attributes : array(
 		$client->documentAttributeImageSize(
-			w : 17,
-			h : 20,
+			w : 22,
+			h : 11,
 		),
 		$client->documentAttributeAnimated(),
 		$client->documentAttributeSticker(
 			mask : true,
-			alt : '6gbDKtdfOM2wESI1',
+			alt : 'LSoPEY74GduAr6i3',
 			stickerset : $client->inputStickerSetEmpty(),
 			mask_coords : $client->maskCoords(
-				n : 100,
-				x : -1742178.2705078125,
-				y : 40766.5390625,
-				zoom : 1132064.5400390625,
+				n : 28,
+				x : 462705.82421875,
+				y : 1106695.5546875,
+				zoom : 9076.48046875,
 			),
 		),
 		$client->documentAttributeVideo(
 			round_message : true,
 			supports_streaming : true,
 			nosound : true,
-			duration : 818186.8984375,
-			w : 50,
-			h : 1,
-			preload_prefix_size : 1,
-			video_start_ts : 1422734.6796875,
-			video_codec : 'CwUam7IzfpiFd20S',
+			duration : 1537101.46484375,
+			w : 72,
+			h : 99,
+			preload_prefix_size : 36,
+			video_start_ts : -1823774.353515625,
+			video_codec : 'AKYMrnQLjIhwR4Bq',
 		),
 		$client->documentAttributeAudio(
 			voice : true,
-			duration : 19,
-			title : 'du9Aoq7QM8iwFU5W',
-			performer : 'HDEyWkRrTuGXU9vd',
+			duration : 20,
+			title : 'CJUd4prGMk8H9Y6W',
+			performer : '8jzyg6qNAO9xIUeX',
 			waveform : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		$client->documentAttributeFilename(
-			file_name : 'PDpscUe4do6tEWgb',
+			file_name : 'EYjXIBnk6StUocap',
 		),
 		$client->documentAttributeHasStickers(),
 		$client->documentAttributeCustomEmoji(
 			free : true,
 			text_color : true,
-			alt : 'fYSaTZKqDxGVL25l',
+			alt : 'ZsfyPwzQJ6S0ReK3',
 			stickerset : $client->inputStickerSetEmpty(),
 		),
 	),

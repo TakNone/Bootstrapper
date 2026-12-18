@@ -2,7 +2,7 @@
 
 **Description** : *Photo*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 photo#fb197a65 flags:# has_stickers:flags.0?true id:long access_hash:long file_reference:bytes date:int sizes:Vector<PhotoSize> video_sizes:flags.1?Vector<VideoSize> dc_id:int = Photo;
@@ -37,59 +37,59 @@ photo#fb197a65 flags:# has_stickers:flags.0?true id:long access_hash:long file_r
 ```php
 $photo = $client->photo(
 	has_stickers : true,
-	id : -6336667121360055588,
-	access_hash : -6634918686765421468,
+	id : -4030644420591743445,
+	access_hash : -6272308604523990536,
 	file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	date : 91,
+	date : 48,
 	sizes : array(
 		$client->photoSizeEmpty(
-			type : 'mFzt74IN2Vvc8bYX',
+			type : 'm6UdxGgYrSlH0z7D',
 		),
 		$client->photoSize(
-			type : 'bUJkGLIn6as1oTe3',
-			w : 18,
-			h : 60,
-			size : 77,
+			type : 'OMjyWFZ8mgBLdIVQ',
+			w : 76,
+			h : 38,
+			size : 64,
 		),
 		$client->photoCachedSize(
-			type : 'eTcw84nzu5Xy9vjQ',
-			w : 22,
-			h : 76,
+			type : 'b0RHJP9hVlxwDeE1',
+			w : 52,
+			h : 55,
 			bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		$client->photoStrippedSize(
-			type : 'k6Dbor18Gcs4X5NF',
+			type : 'z7rKjqSQ0hv3CyiU',
 			bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		$client->photoSizeProgressive(
-			type : 'QM8dD3OkXnPpVzxb',
-			w : 60,
-			h : 63,
-			sizes : array(13),
+			type : 'fTsP8irZX01lCUJv',
+			w : 36,
+			h : 39,
+			sizes : array(81),
 		),
 		$client->photoPathSize(
-			type : 'wi7UYsKyqTe1CvLh',
+			type : 'w2mRBbNe9qOagsTl',
 			bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 	),
 	video_sizes : array(
 		$client->videoSize(
-			type : 'xoAcpLXjw4zSTVFd',
-			w : 80,
-			h : 17,
-			size : 55,
-			video_start_ts : 1166788.35546875,
+			type : 'HmgjkXVQFI398uNr',
+			w : 57,
+			h : 75,
+			size : 76,
+			video_start_ts : 1277313.55859375,
 		),
 		$client->videoSizeEmojiMarkup(
-			emoji_id : -1309599174300312404,
-			background_colors : array(32),
+			emoji_id : 7651762280401199097,
+			background_colors : array(90),
 		),
 		$client->videoSizeStickerMarkup(
 			stickerset : $client->inputStickerSetEmpty(),
-			sticker_id : 1440010476691621668,
-			background_colors : array(50),
+			sticker_id : -2297829538942415071,
+			background_colors : array(36),
 		),
 	),
-	dc_id : 17,
+	dc_id : 95,
 );
 ```

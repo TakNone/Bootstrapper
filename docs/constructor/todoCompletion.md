@@ -2,7 +2,7 @@
 
 **Description** : *A completed todo list &raquo; item*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 todoCompletion#221bb5e4 id:int completed_by:Peer date:int = TodoCompletion;
@@ -30,10 +30,10 @@ todoCompletion#221bb5e4 id:int completed_by:Peer date:int = TodoCompletion;
 
 ```php
 $todoCompletion = $client->todoCompletion(
-	id : 26,
+	id : 55,
 	completed_by : $client->peerUser(
-		user_id : 7124903066960618695,
+		user_id : -8748256403657534952,
 	),
-	date : 80,
+	date : 23,
 );
 ```

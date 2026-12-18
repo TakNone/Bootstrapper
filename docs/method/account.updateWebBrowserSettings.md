@@ -1,6 +1,6 @@
 # account.updateWebBrowserSettings
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.updateWebBrowserSettings#9adf82fe flags:# open_external_browser:flags.0?true display_close_button:flags.1?true = account.WebBrowserSettings;

@@ -2,7 +2,7 @@
 
 **Description** : *Temporary registration*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureValueTypeTemporaryRegistration#ea02ec33 = SecureValueType;

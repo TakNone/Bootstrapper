@@ -2,7 +2,7 @@
 
 **Description** : *Rental agreement*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureValueTypeRentalAgreement#8b883488 = SecureValueType;

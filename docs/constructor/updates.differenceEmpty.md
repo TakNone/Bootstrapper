@@ -2,7 +2,7 @@
 
 **Description** : *No events*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updates.differenceEmpty#5d75a138 date:int seq:int = updates.Difference;
@@ -29,7 +29,7 @@ updates.differenceEmpty#5d75a138 date:int seq:int = updates.Difference;
 
 ```php
 $updatesDifference = $client->updates->differenceEmpty(
-	date : 76,
-	seq : 93,
+	date : 98,
+	seq : 84,
 );
 ```

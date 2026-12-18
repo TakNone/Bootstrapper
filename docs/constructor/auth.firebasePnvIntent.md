@@ -1,6 +1,6 @@
 # auth.firebasePnvIntent
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.firebasePnvIntent#df5ac00c nonce:string digital_credential_payload:string = auth.FirebasePnvIntent;
@@ -27,7 +27,7 @@ auth.firebasePnvIntent#df5ac00c nonce:string digital_credential_payload:string =
 
 ```php
 $authFirebasePnvIntent = $client->auth->firebasePnvIntent(
-	nonce : 'lH5xDfb7iy3UScFQ',
-	digital_credential_payload : '7gGQ1ychWxBITqbR',
+	nonce : 'T9Wh6NAcZ2jEalwe',
+	digital_credential_payload : 'rBKkSMxy9vd0OEWm',
 );
 ```

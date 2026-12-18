@@ -2,7 +2,7 @@
 
 **Description** : *All stickers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.allStickersNotModified#e86602c3 = messages.AllStickers;

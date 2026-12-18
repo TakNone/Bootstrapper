@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about the current boost status of a peer*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 premium.boostsStatus#4959427a flags:# my_boost:flags.2?true level:int current_level_boosts:int boosts:int gift_boosts:flags.4?int next_level_boosts:flags.0?int premium_audience:flags.1?StatsPercentValue boost_url:string prepaid_giveaways:flags.3?Vector<PrepaidGiveaway> my_boost_slots:flags.2?Vector<int> = premium.BoostsStatus;
@@ -39,31 +39,31 @@ premium.boostsStatus#4959427a flags:# my_boost:flags.2?true level:int current_le
 ```php
 $premiumBoostsStatus = $client->premium->boostsStatus(
 	my_boost : true,
-	level : 55,
-	current_level_boosts : 15,
-	boosts : 8,
-	gift_boosts : 65,
-	next_level_boosts : 2,
+	level : 10,
+	current_level_boosts : 44,
+	boosts : 39,
+	gift_boosts : 43,
+	next_level_boosts : 84,
 	premium_audience : $client->statsPercentValue(
-		part : 399474.3935546875,
-		total : 1293328.39453125,
+		part : 702287.8212890625,
+		total : 1814808.7890625,
 	),
 	boost_url : 'https://docs.liveproto.dev',
 	prepaid_giveaways : array(
 		$client->prepaidGiveaway(
-			id : -9101895344489533768,
-			months : 7,
-			quantity : 71,
-			date : 3,
+			id : -8665860381138795359,
+			months : 44,
+			quantity : 18,
+			date : 92,
 		),
 		$client->prepaidStarsGiveaway(
-			id : 1371876584742903868,
-			stars : 8415459431441737876,
-			quantity : 87,
-			boosts : 54,
-			date : 86,
+			id : 3673407907258526499,
+			stars : 5270534272600489038,
+			quantity : 14,
+			boosts : 25,
+			date : 80,
 		),
 	),
-	my_boost_slots : array(71),
+	my_boost_slots : array(67),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Document*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 document#8fd4c4d8 flags:# id:long access_hash:long file_reference:bytes date:int mime_type:string size:long thumbs:flags.0?Vector<PhotoSize> video_thumbs:flags.1?Vector<VideoSize> dc_id:int attributes:Vector<DocumentAttribute> = Document;
@@ -38,105 +38,105 @@ document#8fd4c4d8 flags:# id:long access_hash:long file_reference:bytes date:int
 
 ```php
 $document = $client->document(
-	id : 1058717359930375588,
-	access_hash : 4071933442022208791,
+	id : -1975276392823350856,
+	access_hash : 5796259910211583175,
 	file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	date : 55,
-	mime_type : 'YEuLIBrqTSzi87bp',
-	size : -1988022318441866104,
+	date : 88,
+	mime_type : 'crsEUnJl5DM6b2Wa',
+	size : -4578662703236617781,
 	thumbs : array(
 		$client->photoSizeEmpty(
-			type : 'IanqNZuvR2Q91xP8',
+			type : 'mAPpCSkHyUaoOb54',
 		),
 		$client->photoSize(
-			type : 'IcWXRfa8CLsKvY3Z',
-			w : 33,
-			h : 16,
-			size : 65,
+			type : '0Bpx9sym7NYUwhWC',
+			w : 69,
+			h : 7,
+			size : 36,
 		),
 		$client->photoCachedSize(
-			type : 'yR4jYrPGi7L0AzpT',
-			w : 10,
-			h : 1,
+			type : 'fTcWwjNJOGH27Fuv',
+			w : 9,
+			h : 54,
 			bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		$client->photoStrippedSize(
-			type : 'LEbRZgvFInC8w6WX',
+			type : '8IE5qshXZfHkQD0B',
 			bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		$client->photoSizeProgressive(
-			type : 'X3eVG0zDO4wuUdn1',
-			w : 96,
-			h : 25,
-			sizes : array(97),
+			type : 'iSwR98EarV6nCzuZ',
+			w : 92,
+			h : 84,
+			sizes : array(2),
 		),
 		$client->photoPathSize(
-			type : '0YNygfWRIJCd96GK',
+			type : 'ns3Xc0t14vO6zpMi',
 			bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 	),
 	video_thumbs : array(
 		$client->videoSize(
-			type : '0eoC2ztgYkpB4sIL',
-			w : 64,
-			h : 10,
-			size : 98,
-			video_start_ts : -1037217.1923828125,
+			type : 'PZFtJCsQjEiRyaIr',
+			w : 95,
+			h : 86,
+			size : 18,
+			video_start_ts : -629089.5986328125,
 		),
 		$client->videoSizeEmojiMarkup(
-			emoji_id : -8272463663386721227,
-			background_colors : array(86),
+			emoji_id : 6621468763330105839,
+			background_colors : array(68),
 		),
 		$client->videoSizeStickerMarkup(
 			stickerset : $client->inputStickerSetEmpty(),
-			sticker_id : -5783189102615540574,
-			background_colors : array(85),
+			sticker_id : 124368224869508856,
+			background_colors : array(63),
 		),
 	),
-	dc_id : 59,
+	dc_id : 8,
 	attributes : array(
 		$client->documentAttributeImageSize(
-			w : 32,
-			h : 83,
+			w : 44,
+			h : 93,
 		),
 		$client->documentAttributeAnimated(),
 		$client->documentAttributeSticker(
 			mask : true,
-			alt : 'kf8VgNIjUOLlyToH',
+			alt : 'adxF4oqc1GkCwmtP',
 			stickerset : $client->inputStickerSetEmpty(),
 			mask_coords : $client->maskCoords(
-				n : 2,
-				x : 244703.767578125,
-				y : -182080.75,
-				zoom : -1747003.23046875,
+				n : 30,
+				x : 1886756.384765625,
+				y : 1512524.9130859375,
+				zoom : -139932.845703125,
 			),
 		),
 		$client->documentAttributeVideo(
 			round_message : true,
 			supports_streaming : true,
 			nosound : true,
-			duration : 331740.271484375,
-			w : 7,
-			h : 8,
-			preload_prefix_size : 85,
-			video_start_ts : 1021787.0146484375,
-			video_codec : 'Uhr9WZQgXIn5b78f',
+			duration : 1634881.041015625,
+			w : 42,
+			h : 75,
+			preload_prefix_size : 53,
+			video_start_ts : -1980992.6005859375,
+			video_codec : 'tz9WX85E1lT0rV7Y',
 		),
 		$client->documentAttributeAudio(
 			voice : true,
-			duration : 18,
-			title : 'gG4LxUZfnFrAkYEC',
-			performer : 'Fg0xX7pTDIVCJUl6',
+			duration : 33,
+			title : 'wTzynEVxseurgcdH',
+			performer : 'p9gFbu6R7HzUPn4W',
 			waveform : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		$client->documentAttributeFilename(
-			file_name : 'KO8jy6EWwi02sCqU',
+			file_name : 'pXLiygFrZ1kz8GdU',
 		),
 		$client->documentAttributeHasStickers(),
 		$client->documentAttributeCustomEmoji(
 			free : true,
 			text_color : true,
-			alt : 'JP8jtOiNqXb0wWnd',
+			alt : 'zX2E8kOx4t5T6Nbo',
 			stickerset : $client->inputStickerSetEmpty(),
 		),
 	),

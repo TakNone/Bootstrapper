@@ -2,7 +2,7 @@
 
 **Description** : *List of boosts that were applied to a peer by multiple users*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 premium.boostsList#86f8613c flags:# count:int boosts:Vector<Boost> next_offset:flags.0?string users:Vector<User> = premium.BoostsList;
@@ -32,26 +32,26 @@ premium.boostsList#86f8613c flags:# count:int boosts:Vector<Boost> next_offset:f
 
 ```php
 $premiumBoostsList = $client->premium->boostsList(
-	count : 43,
+	count : 17,
 	boosts : array(
 		$client->boost(
 			gift : true,
 			giveaway : true,
 			unclaimed : true,
-			id : 'KviVXnjd56c0GPWh',
-			user_id : 65793715225964110,
-			giveaway_msg_id : 20,
-			date : 100,
-			expires : 18,
-			used_gift_slug : 'jJgzSVR5pr43T82q',
-			multiplier : 43,
-			stars : 3286593091822224940,
+			id : 'xjEkBY9M1TaFhVZA',
+			user_id : 7508386116952855577,
+			giveaway_msg_id : 61,
+			date : 78,
+			expires : 19,
+			used_gift_slug : 'hQMGwTsfilnu2JC4',
+			multiplier : 10,
+			stars : -6531784126509050304,
 		),
 	),
-	next_offset : 'vs91nmPYfbdkBr7g',
+	next_offset : '2zPXNMaCnqIDTogZ',
 	users : array(
 		$client->userEmpty(
-			id : 5713272601227722966,
+			id : -7097190200390392693,
 		),
 		$client->user(
 			self : true,
@@ -85,24 +85,24 @@ $premiumBoostsList = $client->premium->boostsList(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -6088477369871181834,
-			access_hash : -495373942659787317,
+			id : -1916866192853812757,
+			access_hash : 1851726326592175530,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 21,
+			bot_info_version : 72,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : '5EDymuegohQvBfjn',
-					reason : 'YBH6xVCJeuc5gQwX',
-					text : '7hZHbXESJtLjd10Q',
+					platform : '9P3sxdtqbnFmrSwT',
+					reason : '1VsQWY6Xlxf0HOAG',
+					text : 'JWQsmj4BCenVA5rx',
 				),
 			),
-			bot_inline_placeholder : 'IT7YspPvkg6ZNt3C',
-			lang_code : '38XkjPsZeFuEf1DY',
+			bot_inline_placeholder : 'iTx0mGPNHeXv8fjV',
+			lang_code : 'dKC3rw4MY5Tf1NnQ',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -115,20 +115,20 @@ $premiumBoostsList = $client->premium->boostsList(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 36,
+				max_id : 14,
 			),
 			color : $client->peerColor(
-				color : 53,
-				background_emoji_id : -864965201433466227,
+				color : 28,
+				background_emoji_id : 3576190568961904011,
 			),
 			profile_color : $client->peerColor(
-				color : 2,
-				background_emoji_id : 7170321834296665922,
+				color : 82,
+				background_emoji_id : -6173706522651790565,
 			),
-			bot_active_users : 28,
-			bot_verification_icon : -5036766090155453630,
-			send_paid_messages_stars : -2853366910855401710,
-			linked_community_id : 3834540088083663877,
+			bot_active_users : 27,
+			bot_verification_icon : 1543663496005532063,
+			send_paid_messages_stars : 1836832208521607722,
+			linked_community_id : -5648861457625009024,
 		),
 	),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Install/uninstall wallpaper*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.saveWallPaper#6c5a5b37 wallpaper:InputWallPaper unsave:Bool settings:WallPaperSettings = Bool;
@@ -39,20 +39,20 @@ account.saveWallPaper#6c5a5b37 wallpaper:InputWallPaper unsave:Bool settings:Wal
 ```php
 $bool = $client->account->saveWallPaper(
 	wallpaper : $client->inputWallPaper(
-		id : -1389144860141035757,
-		access_hash : 4114440439995625778,
+		id : -4906973262690694663,
+		access_hash : -1984125340031967002,
 	),
-	unsave : false,
+	unsave : true,
 	settings : $client->wallPaperSettings(
 		blur : true,
 		motion : true,
-		background_color : 99,
-		second_background_color : 69,
-		third_background_color : 4,
-		fourth_background_color : 9,
-		intensity : 25,
-		rotation : 23,
-		emoticon : 'dg4blE3jTLUzF1W2',
+		background_color : 27,
+		second_background_color : 49,
+		third_background_color : 3,
+		fourth_background_color : 88,
+		intensity : 81,
+		rotation : 64,
+		emoticon : 'sxV8iY3QuEgB6ely',
 	),
 );
 ```

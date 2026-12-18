@@ -2,10 +2,10 @@
 
 **Description** : *Represents a star gift, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
-starGift#313a9547 flags:# limited:flags.0?true sold_out:flags.1?true birthday:flags.2?true require_premium:flags.7?true limited_per_user:flags.8?true peer_color_available:flags.10?true auction:flags.11?true id:long sticker:Document stars:long availability_remains:flags.0?int availability_total:flags.0?int availability_resale:flags.4?long convert_stars:long first_sale_date:flags.1?int last_sale_date:flags.1?int upgrade_stars:flags.3?long resell_min_stars:flags.4?long title:flags.5?string released_by:flags.6?Peer per_user_total:flags.8?int per_user_remains:flags.8?int locked_until_date:flags.9?int auction_slug:flags.11?string gifts_per_round:flags.11?int auction_start_date:flags.11?int upgrade_variants:flags.12?int background:flags.13?StarGiftBackground = StarGift;
+starGift#313a9547 flags:# limited:flags.0?true sold_out:flags.1?true birthday:flags.2?true require_premium:flags.7?true limited_per_user:flags.8?true peer_color_available:flags.10?true auction:flags.11?true new:flags.14?true id:long sticker:Document stars:long availability_remains:flags.0?int availability_total:flags.0?int availability_resale:flags.4?long convert_stars:long first_sale_date:flags.1?int last_sale_date:flags.1?int upgrade_stars:flags.3?long resell_min_stars:flags.4?long title:flags.5?string released_by:flags.6?Peer per_user_total:flags.8?int per_user_remains:flags.8?int locked_until_date:flags.9?int auction_slug:flags.11?string gifts_per_round:flags.11?int auction_start_date:flags.11?int upgrade_variants:flags.12?int background:flags.13?StarGiftBackground = StarGift;
 ```
 
 ---
@@ -22,6 +22,7 @@ starGift#313a9547 flags:# limited:flags.0?true sold_out:flags.1?true birthday:fl
 | **limited_per_user** | [`flags.8?true`](type/true) | If set, the maximum number of gifts of this type that can be owned by a single user is limited and specified in per_user_total, and the remaining slots for the current user in per_user_remains |
 | **peer_color_available** | [`flags.10?true`](type/true) | If set, collectible gifts of this type may be used to generate a message color palette and pattern » |
 | **auction** | [`flags.11?true`](type/true) | If set, this is a collectible gift that can only be bought through a collectible gift auction » |
+| **new** | [`flags.14?true`](type/true) | NOTHING |
 | <mark>id</mark> | [`long`](type/long) | Identifier of the gift |
 | <mark>sticker</mark> | [`Document`](type/Document) | Sticker that represents the gift |
 | <mark>stars</mark> | [`long`](type/long) | Price of the gift in Telegram Stars |
@@ -63,34 +64,35 @@ $starGift = $client->starGift(
 	limited_per_user : true,
 	peer_color_available : true,
 	auction : true,
-	id : -1860384057860521415,
+	new : true,
+	id : 7806584762833804924,
 	sticker : $client->documentEmpty(
-		id : -1181173933397639587,
+		id : 880999028699329900,
 	),
-	stars : 686566341490655560,
-	availability_remains : 29,
-	availability_total : 94,
-	availability_resale : 5424586167064974071,
-	convert_stars : -429217663305979019,
-	first_sale_date : 14,
-	last_sale_date : 94,
-	upgrade_stars : 7727671112820154119,
-	resell_min_stars : -5852321326589330225,
-	title : 'LStIcQ2qzA653XBV',
+	stars : -891735296954179253,
+	availability_remains : 45,
+	availability_total : 84,
+	availability_resale : 8246278943276429130,
+	convert_stars : 1197256981385033056,
+	first_sale_date : 81,
+	last_sale_date : 75,
+	upgrade_stars : -261133110287010311,
+	resell_min_stars : 4121531435876173893,
+	title : 'fESIjtKAeG9dT5UP',
 	released_by : $client->peerUser(
-		user_id : -331218862751984468,
+		user_id : 9076006661966189433,
 	),
-	per_user_total : 22,
-	per_user_remains : 90,
-	locked_until_date : 58,
-	auction_slug : 'josTycxrtm2BSLdR',
-	gifts_per_round : 16,
-	auction_start_date : 48,
-	upgrade_variants : 94,
+	per_user_total : 62,
+	per_user_remains : 56,
+	locked_until_date : 27,
+	auction_slug : 'oCNG2FbM38Df1syR',
+	gifts_per_round : 5,
+	auction_start_date : 69,
+	upgrade_variants : 1,
 	background : $client->starGiftBackground(
-		center_color : 87,
+		center_color : 4,
 		edge_color : 74,
-		text_color : 88,
+		text_color : 66,
 	),
 );
 ```

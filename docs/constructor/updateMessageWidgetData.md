@@ -1,6 +1,6 @@
 # updateMessageWidgetData
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateMessageWidgetData#bbb078dd flags:# peer:Peer msg_id:int public_data:flags.0?string public_data_hash:flags.0?long chat_data:flags.1?string pts:int pts_count:int = Update;
@@ -34,13 +34,13 @@ updateMessageWidgetData#bbb078dd flags:# peer:Peer msg_id:int public_data:flags.
 ```php
 $update = $client->updateMessageWidgetData(
 	peer : $client->peerUser(
-		user_id : 3085019209676186953,
+		user_id : -5128997169171359193,
 	),
-	msg_id : 31,
-	public_data : 'My1cXZP7B9bIzUpj',
-	public_data_hash : -2737481148635848352,
-	chat_data : 'RFdyDmoYLnjUQI4c',
-	pts : 4,
-	pts_count : 62,
+	msg_id : 76,
+	public_data : '0RqAjhodzXl3mrJw',
+	public_data_hash : 282493558474920028,
+	chat_data : 'A2yLSFKPsr8ZwR70',
+	pts : 70,
+	pts_count : 90,
 );
 ```

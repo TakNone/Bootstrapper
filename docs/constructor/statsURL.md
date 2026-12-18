@@ -2,7 +2,7 @@
 
 **Description** : *URL with chat statistics*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 statsURL#47a971e0 url:string = StatsURL;

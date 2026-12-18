@@ -2,7 +2,7 @@
 
 **Description** : *Defines a sticker*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 documentAttributeSticker#6319d612 flags:# mask:flags.1?true alt:string stickerset:InputStickerSet mask_coords:flags.0?MaskCoords = DocumentAttribute;
@@ -33,13 +33,13 @@ documentAttributeSticker#6319d612 flags:# mask:flags.1?true alt:string stickerse
 ```php
 $documentAttribute = $client->documentAttributeSticker(
 	mask : true,
-	alt : 'LGgyqOQNbS9vTXJu',
+	alt : '7JHrwledXAYDtxQS',
 	stickerset : $client->inputStickerSetEmpty(),
 	mask_coords : $client->maskCoords(
-		n : 71,
-		x : -1574974.845703125,
-		y : 1586017.5625,
-		zoom : -2051420.1826171875,
+		n : 73,
+		x : 94333.2470703125,
+		y : -1532245.2197265625,
+		zoom : 890722.79296875,
 	),
 );
 ```

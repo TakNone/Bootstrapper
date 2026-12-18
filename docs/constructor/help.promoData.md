@@ -2,7 +2,7 @@
 
 **Description** : *A set of useful suggestions and a PSA/MTProxy sponsored peer, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.promoData#8a4d87a flags:# proxy:flags.0?true expires:int peer:flags.3?Peer psa_type:flags.1?string psa_message:flags.2?string pending_suggestions:Vector<string> dismissed_suggestions:Vector<string> custom_pending_suggestion:flags.4?PendingSuggestion chats:Vector<Chat> users:Vector<User> = help.PromoData;
@@ -39,59 +39,182 @@ help.promoData#8a4d87a flags:# proxy:flags.0?true expires:int peer:flags.3?Peer 
 ```php
 $helpPromoData = $client->help->promoData(
 	proxy : true,
-	expires : 16,
+	expires : 36,
 	peer : $client->peerUser(
-		user_id : 2886683657304880754,
+		user_id : -8808638991510971121,
 	),
-	psa_type : 'DJXwM3gQNqP72Kz5',
-	psa_message : 'grdOuN9BbQ5zeySs',
-	pending_suggestions : array('8Spbe1HdtmL6PAaw'),
-	dismissed_suggestions : array('B8kehwj4LCOTSEGv'),
+	psa_type : '9ZbH31DuVMsfza2T',
+	psa_message : '240udbj6zZGokQgS',
+	pending_suggestions : array('ep12qlOiLJImATkV'),
+	dismissed_suggestions : array('qAUuk9ojhfYQxBdm'),
 	custom_pending_suggestion : $client->pendingSuggestion(
-		suggestion : '1fJwMHSFE0yQ9uYB',
+		suggestion : 'hmfxE3veruagTC6D',
 		title : $client->textWithEntities(
-			text : 'pCjFUxnrIHdXvu9G',
+			text : '5p3bih6OG8MenJt9',
 			entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
-					length : 15,
+					length : 14,
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 78,
+					length : 77,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 38,
+					length : 46,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 25,
+					length : 80,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 4,
+					length : 91,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 39,
+					length : 17,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 63,
+					length : 38,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 73,
+					length : 88,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 86,
+					length : 9,
 				),
 				$client->messageEntityPre(
 					offset : 0,
-					length : 34,
-					language : '6r8CmkzQLhJd9qe5',
+					length : 99,
+					language : 'DPg6KEqQnSylFijs',
+				),
+				$client->messageEntityTextUrl(
+					offset : 0,
+					length : 72,
+					url : 'https://docs.liveproto.dev',
+				),
+				$client->messageEntityMentionName(
+					offset : 0,
+					length : 69,
+					user_id : 714145106264050323,
+				),
+				$client->inputMessageEntityMentionName(
+					offset : 0,
+					length : 27,
+					user_id : $client->get_input_user(user : '@TakNone'),
+				),
+				$client->messageEntityPhone(
+					offset : 0,
+					length : 29,
+				),
+				$client->messageEntityCashtag(
+					offset : 0,
+					length : 86,
+				),
+				$client->messageEntityUnderline(
+					offset : 0,
+					length : 2,
+				),
+				$client->messageEntityStrike(
+					offset : 0,
+					length : 93,
+				),
+				$client->messageEntityBankCard(
+					offset : 0,
+					length : 99,
+				),
+				$client->messageEntitySpoiler(
+					offset : 0,
+					length : 9,
+				),
+				$client->messageEntityCustomEmoji(
+					offset : 0,
+					length : 9,
+					document_id : -9066050275647088363,
+				),
+				$client->messageEntityBlockquote(
+					collapsed : true,
+					offset : 0,
+					length : 5,
+				),
+				$client->messageEntityFormattedDate(
+					relative : true,
+					short_time : true,
+					long_time : true,
+					short_date : true,
+					long_date : true,
+					day_of_week : true,
+					offset : 0,
+					length : 31,
+					date : 78,
+				),
+				$client->messageEntityDiffInsert(
+					offset : 0,
+					length : 1,
+				),
+				$client->messageEntityDiffReplace(
+					offset : 0,
+					length : 19,
+					old_text : 'Ggzuh5ZO0DqLR2yI',
+				),
+				$client->messageEntityDiffDelete(
+					offset : 0,
+					length : 69,
+				),
+				$client->messageEntityTonAddress(
+					offset : 0,
+					length : 10,
+				),
+			),
+		),
+		description : $client->textWithEntities(
+			text : 'vxsCnOVq9J8WcmPw',
+			entities : array(
+				$client->messageEntityUnknown(
+					offset : 0,
+					length : 64,
+				),
+				$client->messageEntityMention(
+					offset : 0,
+					length : 69,
+				),
+				$client->messageEntityHashtag(
+					offset : 0,
+					length : 89,
+				),
+				$client->messageEntityBotCommand(
+					offset : 0,
+					length : 42,
+				),
+				$client->messageEntityUrl(
+					offset : 0,
+					length : 88,
+				),
+				$client->messageEntityEmail(
+					offset : 0,
+					length : 68,
+				),
+				$client->messageEntityBold(
+					offset : 0,
+					length : 15,
+				),
+				$client->messageEntityItalic(
+					offset : 0,
+					length : 1,
+				),
+				$client->messageEntityCode(
+					offset : 0,
+					length : 29,
+				),
+				$client->messageEntityPre(
+					offset : 0,
+					length : 50,
+					language : 'IeWdNpFT167ZOfkz',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
@@ -100,170 +223,47 @@ $helpPromoData = $client->help->promoData(
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
-					length : 90,
-					user_id : -7495526135499261946,
+					length : 49,
+					user_id : -8404094376727785449,
 				),
 				$client->inputMessageEntityMentionName(
+					offset : 0,
+					length : 2,
+					user_id : $client->get_input_user(user : '@TakNone'),
+				),
+				$client->messageEntityPhone(
+					offset : 0,
+					length : 6,
+				),
+				$client->messageEntityCashtag(
+					offset : 0,
+					length : 7,
+				),
+				$client->messageEntityUnderline(
 					offset : 0,
 					length : 85,
-					user_id : $client->get_input_user(user : '@TakNone'),
-				),
-				$client->messageEntityPhone(
-					offset : 0,
-					length : 47,
-				),
-				$client->messageEntityCashtag(
-					offset : 0,
-					length : 6,
-				),
-				$client->messageEntityUnderline(
-					offset : 0,
-					length : 19,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 84,
+					length : 7,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 47,
+					length : 86,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 6,
+					length : 35,
 				),
 				$client->messageEntityCustomEmoji(
-					offset : 0,
-					length : 3,
-					document_id : -8942973246543308717,
-				),
-				$client->messageEntityBlockquote(
-					collapsed : true,
-					offset : 0,
-					length : 73,
-				),
-				$client->messageEntityFormattedDate(
-					relative : true,
-					short_time : true,
-					long_time : true,
-					short_date : true,
-					long_date : true,
-					day_of_week : true,
-					offset : 0,
-					length : 82,
-					date : 48,
-				),
-				$client->messageEntityDiffInsert(
-					offset : 0,
-					length : 95,
-				),
-				$client->messageEntityDiffReplace(
-					offset : 0,
-					length : 39,
-					old_text : 'dMIAbekjZqK1twn9',
-				),
-				$client->messageEntityDiffDelete(
-					offset : 0,
-					length : 82,
-				),
-				$client->messageEntityTonAddress(
-					offset : 0,
-					length : 26,
-				),
-			),
-		),
-		description : $client->textWithEntities(
-			text : 'GjszUwQO85par3nT',
-			entities : array(
-				$client->messageEntityUnknown(
-					offset : 0,
-					length : 72,
-				),
-				$client->messageEntityMention(
-					offset : 0,
-					length : 75,
-				),
-				$client->messageEntityHashtag(
-					offset : 0,
-					length : 18,
-				),
-				$client->messageEntityBotCommand(
-					offset : 0,
-					length : 24,
-				),
-				$client->messageEntityUrl(
-					offset : 0,
-					length : 76,
-				),
-				$client->messageEntityEmail(
-					offset : 0,
-					length : 13,
-				),
-				$client->messageEntityBold(
-					offset : 0,
-					length : 84,
-				),
-				$client->messageEntityItalic(
-					offset : 0,
-					length : 89,
-				),
-				$client->messageEntityCode(
-					offset : 0,
-					length : 95,
-				),
-				$client->messageEntityPre(
-					offset : 0,
-					length : 22,
-					language : 'wYEO7BsI5itgdS6l',
-				),
-				$client->messageEntityTextUrl(
-					offset : 0,
-					length : 59,
-					url : 'https://docs.liveproto.dev',
-				),
-				$client->messageEntityMentionName(
-					offset : 0,
-					length : 57,
-					user_id : 1308508926044770735,
-				),
-				$client->inputMessageEntityMentionName(
 					offset : 0,
 					length : 25,
-					user_id : $client->get_input_user(user : '@TakNone'),
-				),
-				$client->messageEntityPhone(
-					offset : 0,
-					length : 41,
-				),
-				$client->messageEntityCashtag(
-					offset : 0,
-					length : 30,
-				),
-				$client->messageEntityUnderline(
-					offset : 0,
-					length : 47,
-				),
-				$client->messageEntityStrike(
-					offset : 0,
-					length : 37,
-				),
-				$client->messageEntityBankCard(
-					offset : 0,
-					length : 42,
-				),
-				$client->messageEntitySpoiler(
-					offset : 0,
-					length : 12,
-				),
-				$client->messageEntityCustomEmoji(
-					offset : 0,
-					length : 30,
-					document_id : 3284648519836699901,
+					document_id : 4994337730740745651,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 3,
+					length : 100,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -273,25 +273,25 @@ $helpPromoData = $client->help->promoData(
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 82,
-					date : 8,
+					length : 16,
+					date : 82,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 48,
+					length : 7,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 51,
-					old_text : 'JifFNYwma9H0ky5T',
+					length : 15,
+					old_text : 'qL9y871JYfdBlPAm',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 82,
+					length : 31,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 62,
+					length : 2,
 				),
 			),
 		),
@@ -299,7 +299,7 @@ $helpPromoData = $client->help->promoData(
 	),
 	chats : array(
 		$client->chatEmpty(
-			id : -8773139420107375137,
+			id : -4419578604503533326,
 		),
 		$client->chat(
 			creator : true,
@@ -308,12 +308,12 @@ $helpPromoData = $client->help->promoData(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : -3035499988376428183,
-			title : 'EtupW71KAVNgynMs',
+			id : -2082771588629769465,
+			title : 'Pby9vYASVR3EzfO5',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 45,
-			date : 57,
-			version : 45,
+			participants_count : 34,
+			date : 47,
+			version : 58,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -360,12 +360,12 @@ $helpPromoData = $client->help->promoData(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 20,
+				until_date : 61,
 			),
 		),
 		$client->chatForbidden(
-			id : 2426628231436525887,
-			title : 'Q1DXf25y9lU4usHG',
+			id : 2025792275919236621,
+			title : 'PKJQ2pBkXuHbAdtI',
 		),
 		$client->channel(
 			creator : true,
@@ -398,17 +398,17 @@ $helpPromoData = $client->help->promoData(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : -1914938724808751534,
-			access_hash : -5139467040614932431,
-			title : '608G5wh7zHdAbVXS',
+			id : -7638487796496263636,
+			access_hash : 4368504400337039116,
+			title : 'O2L8wMJhrzdElk0K',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 18,
+			date : 79,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'QFuLn82oJW4A70PN',
-					reason : 'TdM4cgD3AZ02zFCh',
-					text : 'KsbryC7UZeOBIDQV',
+					platform : 'KMSOtnj8XuBi6L7Y',
+					reason : '8qitNUGwJAZQF2pC',
+					text : 'FQRseOVXiblhkJ92',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -456,7 +456,7 @@ $helpPromoData = $client->help->promoData(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 5,
+				until_date : 82,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -482,9 +482,9 @@ $helpPromoData = $client->help->promoData(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 36,
+				until_date : 33,
 			),
-			participants_count : 23,
+			participants_count : 0,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -496,49 +496,49 @@ $helpPromoData = $client->help->promoData(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 50,
+				max_id : 23,
 			),
 			color : $client->peerColor(
-				color : 7,
-				background_emoji_id : 2107127644122122397,
+				color : 11,
+				background_emoji_id : 7789975086400091797,
 			),
 			profile_color : $client->peerColor(
-				color : 45,
-				background_emoji_id : -1115519139249894317,
+				color : 18,
+				background_emoji_id : -5243126773369595255,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 21,
-			subscription_until_date : 8,
-			bot_verification_icon : -8867188230231209414,
-			send_paid_messages_stars : -169130769448773947,
-			linked_monoforum_id : 4476378729915769302,
-			linked_community_id : -9086477569915959770,
-			pinned_msg_id : 73,
+			level : 76,
+			subscription_until_date : 83,
+			bot_verification_icon : 796539844635760730,
+			send_paid_messages_stars : -3309139746139827054,
+			linked_monoforum_id : 901423936332742620,
+			linked_community_id : -7989055588277526900,
+			pinned_msg_id : 72,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : -9129440517811136905,
-			access_hash : 8803551489632350360,
-			title : '4tm63SzOy8eLrodD',
-			until_date : 2,
+			id : 6256544450782359621,
+			access_hash : -4351147487942438304,
+			title : 'BVZiO7lLeWvtMoyd',
+			until_date : 17,
 		),
 		$client->communityForbidden(
-			id : -6214053475239451229,
-			access_hash : 2569992626300216165,
-			title : '2R9ZlSPbjNHCks3e',
+			id : 2179639473853461626,
+			access_hash : 8842281397633223892,
+			title : '2eJESLdfjPr7QIzO',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : 2400989355826895935,
-			access_hash : -2704923966528051298,
-			title : 'o1fXS2qg0y36eFRK',
+			id : 2098024972489358463,
+			access_hash : 3353254144407725005,
+			title : 'Y6cCorM8OKJSfjIQ',
 			photo : $client->chatPhotoEmpty(),
-			date : 100,
+			date : 4,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -584,13 +584,13 @@ $helpPromoData = $client->help->promoData(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 99,
+				until_date : 75,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : 8646699920589852331,
+			id : 8717411197326779266,
 		),
 		$client->user(
 			self : true,
@@ -624,24 +624,24 @@ $helpPromoData = $client->help->promoData(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -7366002511858604372,
-			access_hash : 7558308724773760563,
+			id : -2898491102532042897,
+			access_hash : -314797952555319786,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 3,
+			bot_info_version : 82,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'PMT1WeOxiVb43ugw',
-					reason : 'dmfZIMCEyQGu8A0b',
-					text : 's95Bz1CxR4J2p6L7',
+					platform : 'tSys2BFgui8Y6fJb',
+					reason : 'GdHcRqAg4XPvFU5E',
+					text : 'K2mzbCfpT40lSsqF',
 				),
 			),
-			bot_inline_placeholder : 'Kw8Byn4q6uJ30cYd',
-			lang_code : 'WtwoGasfuUvCM0ej',
+			bot_inline_placeholder : 'wJvGjo3241tTVu0d',
+			lang_code : 'FXAr7dho8bMuC19y',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -654,20 +654,20 @@ $helpPromoData = $client->help->promoData(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 81,
+				max_id : 24,
 			),
 			color : $client->peerColor(
 				color : 5,
-				background_emoji_id : 3664938441780787894,
+				background_emoji_id : -6914786985104331125,
 			),
 			profile_color : $client->peerColor(
-				color : 98,
-				background_emoji_id : 5831963120907074325,
+				color : 24,
+				background_emoji_id : 6238202047928647933,
 			),
-			bot_active_users : 41,
-			bot_verification_icon : 1537680176121524429,
-			send_paid_messages_stars : 5024532807090252846,
-			linked_community_id : 5359310594373170926,
+			bot_active_users : 95,
+			bot_verification_icon : 1139721187959214311,
+			send_paid_messages_stars : 2767645634007568492,
+			linked_community_id : 7573752883286879784,
 		),
 	),
 );

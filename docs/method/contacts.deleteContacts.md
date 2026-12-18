@@ -2,7 +2,7 @@
 
 **Description** : *Deletes several contacts from the list*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.deleteContacts#96a0e00 id:Vector<InputUser> = Updates;

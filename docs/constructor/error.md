@@ -2,7 +2,7 @@
 
 **Description** : *Error*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 error#c4b9f9bb code:int text:string = Error;
@@ -29,7 +29,7 @@ error#c4b9f9bb code:int text:string = Error;
 
 ```php
 $error = $client->error(
-	code : 69,
-	text : 'slnpM2I9VqSXZb0J',
+	code : 51,
+	text : 'iCpHwd5hGxkRY04M',
 );
 ```

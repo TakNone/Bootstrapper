@@ -2,7 +2,7 @@
 
 **Description** : *Describes an available RTMP stream channel and its current playback timestamp, see playing an RTMP livestream &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 groupCallStreamChannel#80eb48af channel:int scale:int last_timestamp_ms:long = GroupCallStreamChannel;
@@ -30,8 +30,8 @@ groupCallStreamChannel#80eb48af channel:int scale:int last_timestamp_ms:long = G
 
 ```php
 $groupCallStreamChannel = $client->groupCallStreamChannel(
-	channel : 52,
-	scale : 81,
-	last_timestamp_ms : -4886669920515533496,
+	channel : 93,
+	scale : 70,
+	last_timestamp_ms : 7300970218197796179,
 );
 ```

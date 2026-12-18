@@ -2,7 +2,7 @@
 
 **Description** : *Represents a folder*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputChatlistDialogFilter#f3e0da33 filter_id:int = InputChatlist;

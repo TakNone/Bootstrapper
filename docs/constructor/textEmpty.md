@@ -2,7 +2,7 @@
 
 **Description** : *Empty rich text element*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textEmpty#dc3d824f = RichText;

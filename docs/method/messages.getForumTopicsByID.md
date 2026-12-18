@@ -2,7 +2,7 @@
 
 **Description** : *Get forum topics by their ID*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getForumTopicsByID#af0a4a08 peer:InputPeer topics:Vector<int> = messages.ForumTopics;
@@ -39,6 +39,6 @@ messages.getForumTopicsByID#af0a4a08 peer:InputPeer topics:Vector<int> = message
 ```php
 $messagesForumTopics = $client->messages->getForumTopicsByID(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	topics : array(98),
+	topics : array(16),
 );
 ```

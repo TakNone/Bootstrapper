@@ -2,7 +2,7 @@
 
 **Description** : *Represents a fact\-check &raquo; created by an independent fact\-checker*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 factCheck#b89bfccf flags:# need_check:flags.0?true country:flags.1?string text:flags.1?TextWithEntities hash:long = FactCheck;
@@ -33,99 +33,99 @@ factCheck#b89bfccf flags:# need_check:flags.0?true country:flags.1?string text:f
 ```php
 $factCheck = $client->factCheck(
 	need_check : true,
-	country : '7i4RbuknhPJUKSt5',
+	country : 'wgjObE24FHJeDPBh',
 	text : $client->textWithEntities(
-		text : '7ujkKhLmoN2cqCrF',
+		text : 'tpxg0YldkHUMZ6oC',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 27,
+				length : 80,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 32,
+				length : 19,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 98,
+				length : 63,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 94,
+				length : 41,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 13,
+				length : 15,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 56,
+				length : 83,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 23,
+				length : 43,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 19,
+				length : 16,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 99,
+				length : 79,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 11,
-				language : '7VZG4dgcAmHRDKYv',
+				length : 53,
+				language : 'lujsL3S6iezdQ9ct',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 39,
+				length : 6,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 54,
-				user_id : 4882618485595768060,
+				length : 26,
+				user_id : 2793996586012189582,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 1,
+				length : 58,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 95,
+				length : 47,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 39,
+				length : 3,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 51,
+				length : 33,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 16,
+				length : 73,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 7,
+				length : 49,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 11,
+				length : 18,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 92,
-				document_id : -8092381547325708248,
+				length : 32,
+				document_id : -335202987044360741,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 52,
+				length : 62,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -135,25 +135,25 @@ $factCheck = $client->factCheck(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 90,
-				date : 99,
+				length : 96,
+				date : 37,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 73,
+				length : 84,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 43,
-				old_text : 'NxOGz5SQEdMJAyb9',
+				length : 22,
+				old_text : 'qkoiYDeMUFpj1ANb',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 9,
+				length : 80,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 5,
+				length : 66,
 			),
 		),
 	),

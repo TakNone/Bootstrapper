@@ -2,7 +2,7 @@
 
 **Description** : *Table row*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageTableRow#e0c0c5e5 cells:Vector<PageTableCell> = PageTableRow;
@@ -36,8 +36,8 @@ $pageTableRow = $client->pageTableRow(
 			valign_middle : true,
 			valign_bottom : true,
 			text : $client->textEmpty(),
-			colspan : 95,
-			rowspan : 81,
+			colspan : 89,
+			rowspan : 66,
 		),
 	),
 );

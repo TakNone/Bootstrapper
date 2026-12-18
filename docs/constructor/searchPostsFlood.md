@@ -2,7 +2,7 @@
 
 **Description** : *Indicates if the specified global post search &raquo; requires payment*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 searchPostsFlood#3e0b5b6a flags:# query_is_free:flags.0?true total_daily:int remains:int wait_till:flags.1?int stars_amount:long = SearchPostsFlood;
@@ -34,9 +34,9 @@ searchPostsFlood#3e0b5b6a flags:# query_is_free:flags.0?true total_daily:int rem
 ```php
 $searchPostsFlood = $client->searchPostsFlood(
 	query_is_free : true,
-	total_daily : 76,
-	remains : 4,
-	wait_till : 30,
-	stars_amount : 8621926637325195841,
+	total_daily : 62,
+	remains : 22,
+	wait_till : 33,
+	stars_amount : 4580296832958725807,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Obtain a list of emoji statuses &raquo; for owned or hosted collectible gifts &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getCollectibleEmojiStatuses#2e7b4543 hash:long = account.EmojiStatuses;

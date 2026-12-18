@@ -1,6 +1,6 @@
 # shareThemeEmojiBackdrop
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 shareThemeEmojiBackdrop#64b334e1 flags:# backdrop_id:flags.0?int emojis:flags.1?Vector<Reaction> = ShareTheme;
@@ -28,14 +28,14 @@ shareThemeEmojiBackdrop#64b334e1 flags:# backdrop_id:flags.0?int emojis:flags.1?
 
 ```php
 $shareTheme = $client->shareThemeEmojiBackdrop(
-	backdrop_id : 30,
+	backdrop_id : 94,
 	emojis : array(
 		$client->reactionEmpty(),
 		$client->reactionEmoji(
-			emoticon : 'KmOhRPoTx9p27n5G',
+			emoticon : 'wr5xFbjJARECf98e',
 		),
 		$client->reactionCustomEmoji(
-			document_id : 9003770422719391420,
+			document_id : 7073396032706595433,
 		),
 		$client->reactionPaid(),
 	),

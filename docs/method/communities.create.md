@@ -1,6 +1,6 @@
 # communities.create
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 communities.create#a63859ec flags:# hidden:flags.1?true title:string about:flags.0?string peer:InputPeer = Updates;
@@ -31,8 +31,8 @@ communities.create#a63859ec flags:# hidden:flags.1?true title:string about:flags
 ```php
 $updates = $client->communities->create(
 	hidden : true,
-	title : 'SJoeV84PLTIldzmY',
-	about : 'E42MyLclJIisFKWO',
+	title : 'M95AkSjxFWDteYHB',
+	about : 'IiB8Jhy9gFQ1pln5',
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 );
 ```

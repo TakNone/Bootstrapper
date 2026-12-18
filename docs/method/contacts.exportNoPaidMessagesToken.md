@@ -1,6 +1,6 @@
 # contacts.exportNoPaidMessagesToken
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.exportNoPaidMessagesToken#83c586ae flags:# revoke:flags.0?true temporary:flags.1?true = ExportedNoPaidMessagesToken;

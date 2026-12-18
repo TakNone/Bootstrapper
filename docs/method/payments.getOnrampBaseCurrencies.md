@@ -1,6 +1,6 @@
 # payments.getOnrampBaseCurrencies
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getOnrampBaseCurrencies#1c8bedf3 provider:string crypto_currency:string = Vector<string>;
@@ -27,7 +27,7 @@ payments.getOnrampBaseCurrencies#1c8bedf3 provider:string crypto_currency:string
 
 ```php
 $string = $client->payments->getOnrampBaseCurrencies(
-	provider : '2MeQGPnjDWTV5IZ9',
-	crypto_currency : 'gOtdcBufkWnbVLz7',
+	provider : 'TN3zxuYUrZp4R7hH',
+	crypto_currency : '3zEwDqAixSeHLrF2',
 );
 ```

@@ -1,6 +1,6 @@
 # communities.toggleParticipantBanned
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 communities.toggleParticipantBanned#9967ad0f flags:# unban:flags.0?true community:InputChannel participant:InputPeer = Bool;

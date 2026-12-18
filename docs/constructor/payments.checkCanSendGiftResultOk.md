@@ -2,7 +2,7 @@
 
 **Description** : *The specified gift can be sent*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.checkCanSendGiftResultOk#374fa7ad = payments.CheckCanSendGiftResult;

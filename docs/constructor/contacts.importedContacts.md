@@ -2,7 +2,7 @@
 
 **Description** : *Info on successfully imported contacts*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.importedContacts#77d01c3b imported:Vector<ImportedContact> popular_invites:Vector<PopularContact> retry_contacts:Vector<long> users:Vector<User> = contacts.ImportedContacts;
@@ -33,20 +33,20 @@ contacts.importedContacts#77d01c3b imported:Vector<ImportedContact> popular_invi
 $contactsImportedContacts = $client->contacts->importedContacts(
 	imported : array(
 		$client->importedContact(
-			user_id : 1646830889922157988,
-			client_id : -5343141104339557083,
+			user_id : 6771992595340652871,
+			client_id : -2803188389504039722,
 		),
 	),
 	popular_invites : array(
 		$client->popularContact(
-			client_id : 5555844751404866571,
-			importers : 34,
+			client_id : -1351493166899302637,
+			importers : 47,
 		),
 	),
-	retry_contacts : array(4266505282380748126),
+	retry_contacts : array(8416526071553450690),
 	users : array(
 		$client->userEmpty(
-			id : -7538252836322789773,
+			id : 226299479971549856,
 		),
 		$client->user(
 			self : true,
@@ -80,24 +80,24 @@ $contactsImportedContacts = $client->contacts->importedContacts(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 5214863167321438325,
-			access_hash : 8003170905170295777,
+			id : 4541429515871006185,
+			access_hash : -872957948232999769,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 67,
+			bot_info_version : 24,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'Y3ItlqRLrdGhvcWw',
-					reason : 'YNKnZ7BftHsCQGax',
-					text : 'c4ub72yqpWgoM9Ls',
+					platform : '6pk3SsWHZLyq7RhF',
+					reason : 'UTImaDAcOHlBhjYo',
+					text : 'vSKJFW09snglDwZu',
 				),
 			),
-			bot_inline_placeholder : '9eQzNAscb87CDOtL',
-			lang_code : '7OIF1BrC60ZcsPEH',
+			bot_inline_placeholder : '8sRmv7bDoV23BENH',
+			lang_code : 'if7zQA3EueYKDqaj',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -110,20 +110,20 @@ $contactsImportedContacts = $client->contacts->importedContacts(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 55,
+				max_id : 2,
 			),
 			color : $client->peerColor(
-				color : 95,
-				background_emoji_id : 3760352618260793754,
+				color : 22,
+				background_emoji_id : 6320868312194386972,
 			),
 			profile_color : $client->peerColor(
-				color : 87,
-				background_emoji_id : -3634575856337644302,
+				color : 32,
+				background_emoji_id : -1317545816448561895,
 			),
-			bot_active_users : 9,
-			bot_verification_icon : 6715078725622067862,
-			send_paid_messages_stars : 2309518325699249367,
-			linked_community_id : -1868833705298965117,
+			bot_active_users : 54,
+			bot_verification_icon : -2230585453388407834,
+			send_paid_messages_stars : -5238318572690647976,
+			linked_community_id : 4476159272262760216,
 		),
 	),
 );

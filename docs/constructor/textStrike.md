@@ -2,7 +2,7 @@
 
 **Description** : *Strikethrough text*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textStrike#9bf8bb95 text:RichText = RichText;

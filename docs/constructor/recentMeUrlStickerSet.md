@@ -2,7 +2,7 @@
 
 **Description** : *Recent t\.me stickerset installation URL*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 recentMeUrlStickerSet#bc0a57dc url:string set:StickerSetCovered = RecentMeUrl;
@@ -39,50 +39,50 @@ $recentMeUrl = $client->recentMeUrlStickerSet(
 			text_color : true,
 			channel_emoji_status : true,
 			creator : true,
-			installed_date : 19,
-			id : 3961497861778608229,
-			access_hash : -8676292307757285492,
-			title : 'CVAfnBrJMZ46yNdI',
-			short_name : 'gkp6isT3qU4eZ7Xh',
+			installed_date : 43,
+			id : -1935359046669255972,
+			access_hash : -1438217170974002101,
+			title : 'oJOMXFCtnx7fKNAl',
+			short_name : 'WJevP3qHrh8SCQUy',
 			thumbs : array(
 				$client->photoSizeEmpty(
-					type : 'DWkHXxYdsmGbhrCR',
+					type : '4zyLxX527QnMjOKY',
 				),
 				$client->photoSize(
-					type : 'QkW7Y8Nnrh1iRM9j',
-					w : 7,
-					h : 88,
-					size : 97,
+					type : 'uNYwr6Qy0JEvTRXo',
+					w : 55,
+					h : 91,
+					size : 95,
 				),
 				$client->photoCachedSize(
-					type : 'FCAW96dwYaKSrftL',
-					w : 23,
-					h : 85,
+					type : '6s2Mg5Ip3QKkTPXY',
+					w : 54,
+					h : 62,
 					bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 				$client->photoStrippedSize(
-					type : 'g4fMn10QVt6hF9UG',
+					type : 'U2Xaizmc4MowlTQ0',
 					bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 				$client->photoSizeProgressive(
-					type : '7kDESPuJo9stcUh1',
-					w : 97,
-					h : 51,
-					sizes : array(84),
+					type : 'JkPy3wMKiCF9A5H4',
+					w : 1,
+					h : 90,
+					sizes : array(81),
 				),
 				$client->photoPathSize(
-					type : 'RcI4aiZm2e1f76BJ',
+					type : 'wJ6ZVSrH3GuAkTK2',
 					bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 			),
-			thumb_dc_id : 62,
-			thumb_version : 65,
-			thumb_document_id : -7137191925465935235,
-			count : 14,
+			thumb_dc_id : 14,
+			thumb_version : 68,
+			thumb_document_id : 3123711309607733540,
+			count : 66,
 			hash : 0,
 		),
 		cover : $client->documentEmpty(
-			id : 7492803123225978354,
+			id : 1772706226163577786,
 		),
 	),
 );

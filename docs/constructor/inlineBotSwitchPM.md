@@ -2,7 +2,7 @@
 
 **Description** : *The bot requested the user to message them in private*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineBotSwitchPM#3c20629f text:string start_param:string = InlineBotSwitchPM;
@@ -29,7 +29,7 @@ inlineBotSwitchPM#3c20629f text:string start_param:string = InlineBotSwitchPM;
 
 ```php
 $inlineBotSwitchPM = $client->inlineBotSwitchPM(
-	text : 'm3gM5WdtB4CjHsch',
-	start_param : 'wnb4rySFXLZ9m5Vz',
+	text : 'GzwnVkvXaMrF9YiN',
+	start_param : 'LulVdXZwxAgjP6an',
 );
 ```

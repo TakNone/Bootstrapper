@@ -3972,3 +3972,177 @@
 ##### messages WidgetPublicData
 
 :link: [*NOTHING*](type/messages.WidgetPublicData)
+
+---
+
+##### WalletOnchainGiftAction
+
+:link: [*NOTHING*](type/WalletOnchainGiftAction)
+
+---
+
+##### payments StarGiftOnchainSalePayload
+
+:link: [*NOTHING*](type/payments.StarGiftOnchainSalePayload)
+
+---
+
+##### payments StarGiftOnchainOfferTxInitState
+
+:link: [*NOTHING*](type/payments.StarGiftOnchainOfferTxInitState)
+
+---
+
+##### payments StarGiftOnchainOfferTxMessage
+
+:link: [*NOTHING*](type/payments.StarGiftOnchainOfferTxMessage)
+
+---
+
+##### payments StarGiftOnchainOfferTx
+
+:link: [*NOTHING*](type/payments.StarGiftOnchainOfferTx)
+
+---
+
+##### InputAiComposeStyle
+
+:link: [*NOTHING*](type/InputAiComposeStyle)
+
+---
+
+##### TranscriptionModel
+
+:link: [*NOTHING*](type/TranscriptionModel)
+
+---
+
+##### BotProfileWidget
+
+:link: [*NOTHING*](type/BotProfileWidget)
+
+---
+
+##### FeedPosition
+
+:link: [*NOTHING*](type/FeedPosition)
+
+---
+
+##### feed FeedMessages
+
+:link: [*NOTHING*](type/feed.FeedMessages)
+
+---
+
+##### FeedItem
+
+:link: [*NOTHING*](type/FeedItem)
+
+---
+
+##### feed ForYouFeed
+
+:link: [*NOTHING*](type/feed.ForYouFeed)
+
+---
+
+##### feed InterestCategory
+
+:link: [*NOTHING*](type/feed.InterestCategory)
+
+---
+
+##### feed InterestCategories
+
+:link: [*NOTHING*](type/feed.InterestCategories)
+
+---
+
+##### InputFeedEvent
+
+:link: [*NOTHING*](type/InputFeedEvent)
+
+---
+
+##### VoipModel
+
+:link: [*NOTHING*](type/VoipModel)
+
+---
+
+##### wallet StakingInfo
+
+:link: [*NOTHING*](type/wallet.StakingInfo)
+
+---
+
+##### wallet StakingPrepared
+
+:link: [*NOTHING*](type/wallet.StakingPrepared)
+
+---
+
+##### WalletStakingAction
+
+:link: [*NOTHING*](type/WalletStakingAction)
+
+---
+
+##### InputSimInfo
+
+:link: [*NOTHING*](type/InputSimInfo)
+
+---
+
+##### InputSimBindDiagnosticSubscription
+
+:link: [*NOTHING*](type/InputSimBindDiagnosticSubscription)
+
+---
+
+##### InputSimBindDiagnosticEvent
+
+:link: [*NOTHING*](type/InputSimBindDiagnosticEvent)
+
+---
+
+##### account SimBindState
+
+:link: [*NOTHING*](type/account.SimBindState)
+
+---
+
+##### account SimBindChallenge
+
+:link: [*NOTHING*](type/account.SimBindChallenge)
+
+---
+
+##### FeedSourcesSettings
+
+:link: [*NOTHING*](type/FeedSourcesSettings)
+
+---
+
+##### FeedSettings
+
+:link: [*NOTHING*](type/FeedSettings)
+
+---
+
+##### InputFeedPost
+
+:link: [*NOTHING*](type/InputFeedPost)
+
+---
+
+##### feed HiddenChannel
+
+:link: [*NOTHING*](type/feed.HiddenChannel)
+
+---
+
+##### feed HiddenChannels
+
+:link: [*NOTHING*](type/feed.HiddenChannels)

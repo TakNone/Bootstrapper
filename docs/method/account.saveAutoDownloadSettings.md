@@ -2,7 +2,7 @@
 
 **Description** : *Change media autodownload settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.saveAutoDownloadSettings#76f36233 flags:# low:flags.0?true high:flags.1?true settings:AutoDownloadSettings = Bool;
@@ -39,12 +39,12 @@ $bool = $client->account->saveAutoDownloadSettings(
 		audio_preload_next : true,
 		phonecalls_less_data : true,
 		stories_preload : true,
-		photo_size_max : 83,
-		video_size_max : -3093472724355137156,
-		file_size_max : -5294137680105284176,
-		video_upload_maxbitrate : 58,
-		small_queue_active_operations_max : 73,
-		large_queue_active_operations_max : 9,
+		photo_size_max : 35,
+		video_size_max : 8985562569620025662,
+		file_size_max : -6919691642266383123,
+		video_upload_maxbitrate : 78,
+		small_queue_active_operations_max : 20,
+		large_queue_active_operations_max : 24,
 	),
 );
 ```

@@ -1,6 +1,6 @@
 # walletTransactionPeerUnsupported
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 walletTransactionPeerUnsupported#728bed5a = WalletTransactionPeer;

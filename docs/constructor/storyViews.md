@@ -2,7 +2,7 @@
 
 **Description** : *Aggregated view and reaction information of a story*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storyViews#8d595cd6 flags:# has_viewers:flags.1?true views_count:int forwards_count:flags.2?int reactions:flags.3?Vector<ReactionCount> reactions_count:flags.4?int recent_viewers:flags.0?Vector<long> = StoryViews;
@@ -35,16 +35,16 @@ storyViews#8d595cd6 flags:# has_viewers:flags.1?true views_count:int forwards_co
 ```php
 $storyViews = $client->storyViews(
 	has_viewers : true,
-	views_count : 38,
-	forwards_count : 82,
+	views_count : 87,
+	forwards_count : 71,
 	reactions : array(
 		$client->reactionCount(
-			chosen_order : 91,
+			chosen_order : 75,
 			reaction : $client->reactionEmpty(),
-			count : 30,
+			count : 72,
 		),
 	),
-	reactions_count : 74,
-	recent_viewers : array(-1049389489208756713),
+	reactions_count : 68,
+	recent_viewers : array(7412440678993766073),
 );
 ```

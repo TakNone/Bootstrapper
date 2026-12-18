@@ -2,7 +2,7 @@
 
 **Description** : *Send a result obtained using messages\.getInlineBotResults*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.sendInlineBotResult#c0cf7646 flags:# silent:flags.5?true background:flags.6?true clear_draft:flags.7?true hide_via:flags.11?true peer:InputPeer reply_to:flags.0?InputReplyTo random_id:long query_id:long id:string schedule_date:flags.10?int send_as:flags.13?InputPeer quick_reply_shortcut:flags.17?InputQuickReplyShortcut allow_paid_stars:flags.21?long = Updates;
@@ -94,100 +94,100 @@ $updates = $client->messages->sendInlineBotResult(
 	hide_via : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 	reply_to : $client->inputReplyToMessage(
-		reply_to_msg_id : 51,
-		top_msg_id : 26,
+		reply_to_msg_id : 55,
+		top_msg_id : 7,
 		reply_to_peer_id : $client->get_input_peer(peer : '@LiveProtoChat'),
-		quote_text : 'yi5KJlZHWBd7jouD',
+		quote_text : 'LbefZVy7iKwUCBMP',
 		quote_entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 71,
+				length : 32,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 77,
+				length : 1,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 51,
+				length : 3,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 76,
+				length : 46,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 17,
+				length : 73,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 98,
+				length : 11,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 77,
+				length : 23,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 21,
+				length : 43,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 75,
+				length : 70,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 7,
-				language : 'TJIOR0tyjK4rXClb',
+				length : 8,
+				language : 'EBhsD1SXb4yaCM5e',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 94,
+				length : 85,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 83,
-				user_id : 4080315560108895965,
+				length : 32,
+				user_id : 5061386501005747100,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 84,
+				length : 50,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 37,
+				length : 68,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 87,
+				length : 12,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 52,
+				length : 82,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 11,
+				length : 27,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 15,
+				length : 40,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 86,
+				length : 50,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 56,
-				document_id : 8431428682797530757,
+				length : 68,
+				document_id : 1715329061610480215,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 29,
+				length : 82,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -197,35 +197,35 @@ $updates = $client->messages->sendInlineBotResult(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 39,
-				date : 24,
+				length : 35,
+				date : 5,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 64,
+				length : 5,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 56,
-				old_text : 'FC31D0ZYzi8GcPwK',
+				length : 41,
+				old_text : 'Ke30GLvn5Ir9ugUj',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 79,
+				length : 69,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 34,
+				length : 98,
 			),
 		),
-		quote_offset : 80,
+		quote_offset : 9,
 		monoforum_peer_id : $client->get_input_peer(peer : '@LiveProtoChat'),
-		todo_item_id : 99,
+		todo_item_id : 62,
 		poll_option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		quote_rich : array(
 			$client->textEmpty(),
 			$client->textPlain(
-				text : 'FMUAzCbEdeWLvx3D',
+				text : 'TS5DckQjWuxfHgpd',
 			),
 			$client->textBold(
 				text : $client->textEmpty(),
@@ -245,7 +245,7 @@ $updates = $client->messages->sendInlineBotResult(
 			$client->textUrl(
 				text : $client->textEmpty(),
 				url : 'https://docs.liveproto.dev',
-				webpage_id : 34172387479090904,
+				webpage_id : 7559761971834517248,
 			),
 			$client->textEmail(
 				text : $client->textEmpty(),
@@ -255,7 +255,7 @@ $updates = $client->messages->sendInlineBotResult(
 				texts : array(
 					$client->textEmpty(),
 					$client->textPlain(
-						text : 'cYTGR7Wzmq803KJH',
+						text : 'rSskhjHvLYxRu38d',
 					),
 					$client->textBold(
 						text : $client->textEmpty(...),
@@ -275,7 +275,7 @@ $updates = $client->messages->sendInlineBotResult(
 					$client->textUrl(
 						text : $client->textEmpty(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 7299760681050825244,
+						webpage_id : 5965216139068210348,
 					),
 					$client->textEmail(
 						text : $client->textEmpty(...),
@@ -331,20 +331,20 @@ $updates = $client->messages->sendInlineBotResult(
 						phone : '+1234567890',
 					),
 					$client->textImage(
-						document_id : 4832311626351793438,
-						w : 38,
-						h : 45,
+						document_id : 971917479932734564,
+						w : 6,
+						h : 100,
 					),
 					$client->textAnchor(
 						text : $client->textEmpty(...),
-						name : 'qtFY9h5IwE4v7GMB',
+						name : 'pPcj1Q95oHY0Dytz',
 					),
 					$client->textMath(
-						source : 'gVskeHmMqGpKIbXY',
+						source : 'SgOVv6FMAXrD4BNk',
 					),
 					$client->textCustomEmoji(
-						document_id : -3696999481114906295,
-						alt : 'UbWryXmOu2kAFn49',
+						document_id : 2552129370929987193,
+						alt : 'OylBqc3g6sY5WLVk',
 					),
 					$client->textSpoiler(
 						text : $client->textEmpty(...),
@@ -375,7 +375,7 @@ $updates = $client->messages->sendInlineBotResult(
 					),
 					$client->textMentionName(
 						text : $client->textEmpty(...),
-						user_id : 9176123110887557741,
+						user_id : -2442812511863736526,
 					),
 					$client->textDate(
 						relative : true,
@@ -385,7 +385,7 @@ $updates = $client->messages->sendInlineBotResult(
 						long_date : true,
 						day_of_week : true,
 						text : $client->textEmpty(...),
-						date : 32,
+						date : 49,
 					),
 					$client->textDiff(
 						text : $client->textEmpty(...),
@@ -415,20 +415,20 @@ $updates = $client->messages->sendInlineBotResult(
 				phone : '+1234567890',
 			),
 			$client->textImage(
-				document_id : -3451940572385064864,
-				w : 78,
-				h : 81,
+				document_id : 4344386040715608576,
+				w : 40,
+				h : 44,
 			),
 			$client->textAnchor(
 				text : $client->textEmpty(),
-				name : 'cMBsG0Dn4JAwHCNd',
+				name : 'XMT0ecjYtPJNqIrH',
 			),
 			$client->textMath(
-				source : 'w3yKRC4i5qSA1QTI',
+				source : 'FOZYRHua6eo7DnfQ',
 			),
 			$client->textCustomEmoji(
-				document_id : -7149667413970991702,
-				alt : 'Wm0IOwqGzU2bAeNT',
+				document_id : -3313704895624433898,
+				alt : 'iqxM9TroZmPNKsCH',
 			),
 			$client->textSpoiler(
 				text : $client->textEmpty(),
@@ -459,7 +459,7 @@ $updates = $client->messages->sendInlineBotResult(
 			),
 			$client->textMentionName(
 				text : $client->textEmpty(),
-				user_id : 562240704473008122,
+				user_id : -4465408140245260019,
 			),
 			$client->textDate(
 				relative : true,
@@ -469,7 +469,7 @@ $updates = $client->messages->sendInlineBotResult(
 				long_date : true,
 				day_of_week : true,
 				text : $client->textEmpty(),
-				date : 72,
+				date : 70,
 			),
 			$client->textDiff(
 				text : $client->textEmpty(),
@@ -492,14 +492,14 @@ $updates = $client->messages->sendInlineBotResult(
 			),
 		),
 	),
-	random_id : 5066354920226017387,
-	query_id : 190250556355141822,
-	id : 'wpfVJrGvyYHEBm7K',
-	schedule_date : 52,
+	random_id : -8137368581636629630,
+	query_id : 4810864022938242485,
+	id : 'XOqMwboCTSsRPKNy',
+	schedule_date : 94,
 	send_as : $client->get_input_peer(peer : '@LiveProtoChat'),
 	quick_reply_shortcut : $client->inputQuickReplyShortcut(
-		shortcut : '0GxS5K3JloEmvqCp',
+		shortcut : 'aVSbLEgw0RZh7JKm',
 	),
-	allow_paid_stars : -3840540840940707815,
+	allow_paid_stars : -8422871569909019399,
 );
 ```

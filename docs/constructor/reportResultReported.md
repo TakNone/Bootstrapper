@@ -2,7 +2,7 @@
 
 **Description** : *The report was sent successfully, no further actions are required*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 reportResultReported#8db33c4b = ReportResult;

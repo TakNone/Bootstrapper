@@ -2,7 +2,7 @@
 
 **Description** : *Info about multiple chat folder deep links &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatlists.exportedInvites#10ab6dc7 invites:Vector<ExportedChatlistInvite> chats:Vector<Chat> users:Vector<User> = chatlists.ExportedInvites;
@@ -32,24 +32,24 @@ chatlists.exportedInvites#10ab6dc7 invites:Vector<ExportedChatlistInvite> chats:
 $chatlistsExportedInvites = $client->chatlists->exportedInvites(
 	invites : array(
 		$client->exportedChatlistInvite(
-			title : 'NuZPpv8dSG5BUFi6',
+			title : 'CPoN2bpntcqz7Dem',
 			url : 'https://docs.liveproto.dev',
 			peers : array(
 				$client->peerUser(
-					user_id : -1828772225640217260,
+					user_id : -981342484459094938,
 				),
 				$client->peerChat(
-					chat_id : 1447187559195605101,
+					chat_id : 6031446627376963986,
 				),
 				$client->peerChannel(
-					channel_id : 4802847861241831358,
+					channel_id : -3628408995879880149,
 				),
 			),
 		),
 	),
 	chats : array(
 		$client->chatEmpty(
-			id : 5047682005088972092,
+			id : 7661729553327332941,
 		),
 		$client->chat(
 			creator : true,
@@ -58,12 +58,12 @@ $chatlistsExportedInvites = $client->chatlists->exportedInvites(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : 7246060386466748791,
-			title : 'XjmIv2xYnEFGRi3y',
+			id : 5115186072165494541,
+			title : 'NVBMyLW7CdoGw5I9',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 66,
-			date : 29,
-			version : 19,
+			participants_count : 17,
+			date : 44,
+			version : 82,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -110,12 +110,12 @@ $chatlistsExportedInvites = $client->chatlists->exportedInvites(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 75,
+				until_date : 87,
 			),
 		),
 		$client->chatForbidden(
-			id : 1401488349244676929,
-			title : 'dxj1LSNF49WVQTiU',
+			id : 1371724260330828171,
+			title : 'qOLRrbtGpExz6FiJ',
 		),
 		$client->channel(
 			creator : true,
@@ -148,17 +148,17 @@ $chatlistsExportedInvites = $client->chatlists->exportedInvites(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : -3450101860621256127,
-			access_hash : 6205185809839953470,
-			title : '1Vw8un5ojOktPp2E',
+			id : 12493966445817415,
+			access_hash : 5483851369385504787,
+			title : 'W40R2NYlSKr7fJyA',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 36,
+			date : 47,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'vbk4hygpiO3xLmCu',
-					reason : 'JdivzcuPbEGSMHDU',
-					text : 'BGftRpv4c8zmgJ9e',
+					platform : 'bTXwkp01EzsBnlAK',
+					reason : 'gJY6W2ZdOUozajAP',
+					text : 'm6hWJkNany2jUR8X',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -206,7 +206,7 @@ $chatlistsExportedInvites = $client->chatlists->exportedInvites(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 75,
+				until_date : 56,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -232,9 +232,9 @@ $chatlistsExportedInvites = $client->chatlists->exportedInvites(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 4,
+				until_date : 3,
 			),
-			participants_count : 44,
+			participants_count : 79,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -246,49 +246,49 @@ $chatlistsExportedInvites = $client->chatlists->exportedInvites(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 32,
+				max_id : 31,
 			),
 			color : $client->peerColor(
-				color : 71,
-				background_emoji_id : -493415178651786358,
+				color : 75,
+				background_emoji_id : -1580817430886849392,
 			),
 			profile_color : $client->peerColor(
-				color : 27,
-				background_emoji_id : -2771294125161723018,
+				color : 59,
+				background_emoji_id : 1366300128114897970,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 78,
-			subscription_until_date : 51,
-			bot_verification_icon : 7155932145782592275,
-			send_paid_messages_stars : 7668805982086059481,
-			linked_monoforum_id : -154304178769645707,
-			linked_community_id : 3084118743017576863,
-			pinned_msg_id : 28,
+			level : 97,
+			subscription_until_date : 99,
+			bot_verification_icon : -5760879808543069082,
+			send_paid_messages_stars : -9111938051552280995,
+			linked_monoforum_id : -289100456826007012,
+			linked_community_id : -6394309117109722629,
+			pinned_msg_id : 62,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : 7215462090602482427,
-			access_hash : 8045597011525398752,
-			title : 'ogwVm6EAWru5BaGe',
-			until_date : 30,
+			id : 190923762308618824,
+			access_hash : -3695960782837475652,
+			title : 'w7qjZbP2Ko0guxic',
+			until_date : 39,
 		),
 		$client->communityForbidden(
-			id : 4275147235256735196,
-			access_hash : -1794670947303758063,
-			title : '4fYPD1TJpaX0V3Eg',
+			id : -7587472056450391651,
+			access_hash : 3666624300470350714,
+			title : 'VE3ycOzoCGmWtA9j',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : 1902420602686186944,
-			access_hash : 7097924108281795957,
-			title : 'oR4Cm02kn5aTLi8N',
+			id : -1016130746116728025,
+			access_hash : -9004146255209067899,
+			title : 'z9DHWdp8Z73LsviE',
 			photo : $client->chatPhotoEmpty(),
-			date : 100,
+			date : 90,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -334,13 +334,13 @@ $chatlistsExportedInvites = $client->chatlists->exportedInvites(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 78,
+				until_date : 84,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -7869646055552920954,
+			id : 6771229251885263649,
 		),
 		$client->user(
 			self : true,
@@ -374,24 +374,24 @@ $chatlistsExportedInvites = $client->chatlists->exportedInvites(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 5277723775546098681,
-			access_hash : 4988530320689476479,
+			id : -7290075382591746113,
+			access_hash : 1920916153904486103,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 52,
+			bot_info_version : 91,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : '5xtrmULMP24AkGCQ',
-					reason : 'RpM5bL1znc4UCDTI',
-					text : 'TWr9Rvdn4sxAtCDK',
+					platform : 'DKexiJTGMpZYj1Xs',
+					reason : 'ieT1BxhU2ZWscOD9',
+					text : 'prco82LXhxumj7Di',
 				),
 			),
-			bot_inline_placeholder : 'MZo7YzbWSvnUqmiQ',
-			lang_code : 'OA7FhbiE4RnuVHmq',
+			bot_inline_placeholder : '3CSfDe7NEVthBjAy',
+			lang_code : 'OMxpbdhGHwW51jQz',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -407,17 +407,17 @@ $chatlistsExportedInvites = $client->chatlists->exportedInvites(
 				max_id : 41,
 			),
 			color : $client->peerColor(
-				color : 77,
-				background_emoji_id : -4610084380330455511,
+				color : 57,
+				background_emoji_id : 5203601261782397649,
 			),
 			profile_color : $client->peerColor(
-				color : 72,
-				background_emoji_id : 6827500149388324675,
+				color : 11,
+				background_emoji_id : 8714943927950267082,
 			),
-			bot_active_users : 8,
-			bot_verification_icon : 887546285950212743,
-			send_paid_messages_stars : -5691184002323219854,
-			linked_community_id : -2560819087783821678,
+			bot_active_users : 29,
+			bot_verification_icon : -8338625584334101195,
+			send_paid_messages_stars : -8089847194268749866,
+			linked_community_id : 187752676554784321,
 		),
 	),
 );

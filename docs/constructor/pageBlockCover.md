@@ -2,7 +2,7 @@
 
 **Description** : *A page cover*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageBlockCover#39f23300 cover:PageBlock = PageBlock;

@@ -2,7 +2,7 @@
 
 **Description** : *Allow the specified bot to send us messages*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.allowSendMessage#f132e3ef bot:InputUser = Updates;

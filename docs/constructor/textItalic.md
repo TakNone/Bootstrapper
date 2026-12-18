@@ -2,7 +2,7 @@
 
 **Description** : *Italic text*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textItalic#d912a59c text:RichText = RichText;

@@ -2,7 +2,7 @@
 
 **Description** : *Top peer*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 topPeer#edcdc05b peer:Peer rating:double = TopPeer;

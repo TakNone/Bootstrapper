@@ -2,7 +2,7 @@
 
 **Description** : *Used only when reordering folders to indicate the default \(all chats\) folder*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 dialogFilterDefault#363293ae = DialogFilter;

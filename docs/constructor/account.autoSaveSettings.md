@@ -2,7 +2,7 @@
 
 **Description** : *Contains media autosave settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.autoSaveSettings#4c3e069d users_settings:AutoSaveSettings chats_settings:AutoSaveSettings broadcasts_settings:AutoSaveSettings exceptions:Vector<AutoSaveException> chats:Vector<Chat> users:Vector<User> = account.AutoSaveSettings;
@@ -36,33 +36,33 @@ $accountAutoSaveSettings = $client->account->autoSaveSettings(
 	users_settings : $client->autoSaveSettings(
 		photos : true,
 		videos : true,
-		video_max_size : -4371701260035382630,
+		video_max_size : 3434970654601470794,
 	),
 	chats_settings : $client->autoSaveSettings(
 		photos : true,
 		videos : true,
-		video_max_size : -3491828323086584299,
+		video_max_size : 9132187121254012929,
 	),
 	broadcasts_settings : $client->autoSaveSettings(
 		photos : true,
 		videos : true,
-		video_max_size : -2701546586584231985,
+		video_max_size : -3381708774798147662,
 	),
 	exceptions : array(
 		$client->autoSaveException(
 			peer : $client->peerUser(
-				user_id : -1800096753989551008,
+				user_id : 3986245586856767672,
 			),
 			settings : $client->autoSaveSettings(
 				photos : true,
 				videos : true,
-				video_max_size : 7104869238915780634,
+				video_max_size : -6569663363406095578,
 			),
 		),
 	),
 	chats : array(
 		$client->chatEmpty(
-			id : -4663173508257686577,
+			id : -7914517421420714385,
 		),
 		$client->chat(
 			creator : true,
@@ -71,12 +71,12 @@ $accountAutoSaveSettings = $client->account->autoSaveSettings(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : -5250489060708404617,
-			title : 'B6lK54qrmSEb2xN7',
+			id : -5901355426705918339,
+			title : 'CDhlKA2onmV0tr1J',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 33,
-			date : 37,
-			version : 27,
+			participants_count : 30,
+			date : 31,
+			version : 76,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -123,12 +123,12 @@ $accountAutoSaveSettings = $client->account->autoSaveSettings(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 27,
+				until_date : 23,
 			),
 		),
 		$client->chatForbidden(
-			id : -7880221047009318792,
-			title : 'aZbDsWK7v036ncq8',
+			id : 2518503684319666171,
+			title : 'c4rlyGxqVYwTBMhO',
 		),
 		$client->channel(
 			creator : true,
@@ -161,17 +161,17 @@ $accountAutoSaveSettings = $client->account->autoSaveSettings(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : -5473447583488814585,
-			access_hash : -6132012206509724573,
-			title : 'SAkfCTndOhlzPNUc',
+			id : -8953375290582886056,
+			access_hash : -8901442455498067776,
+			title : 'PFsfdVX5bx3aAWec',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 84,
+			date : 65,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'qX1R7UhNfZI3V60c',
-					reason : 'byCKIxJcOvuFTqgN',
-					text : 'br3SZmvTt9UEki1P',
+					platform : 'sVW8nCuYHQP3KJh6',
+					reason : 'w0etnjOd7GamrNVK',
+					text : '6nSraIc4uLYqAU1R',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -219,7 +219,7 @@ $accountAutoSaveSettings = $client->account->autoSaveSettings(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 17,
+				until_date : 64,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -245,9 +245,9 @@ $accountAutoSaveSettings = $client->account->autoSaveSettings(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 77,
+				until_date : 81,
 			),
-			participants_count : 49,
+			participants_count : 73,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -259,49 +259,49 @@ $accountAutoSaveSettings = $client->account->autoSaveSettings(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 96,
+				max_id : 4,
 			),
 			color : $client->peerColor(
-				color : 61,
-				background_emoji_id : 3385279701527774242,
+				color : 37,
+				background_emoji_id : -4343961968435744371,
 			),
 			profile_color : $client->peerColor(
-				color : 94,
-				background_emoji_id : -115641258225726606,
+				color : 33,
+				background_emoji_id : 4926534364711785001,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 38,
-			subscription_until_date : 90,
-			bot_verification_icon : 1525122613847463380,
-			send_paid_messages_stars : -1979392161727732531,
-			linked_monoforum_id : 5221820448111827495,
-			linked_community_id : 2819922957011540692,
-			pinned_msg_id : 3,
+			level : 91,
+			subscription_until_date : 13,
+			bot_verification_icon : 8692072714111957864,
+			send_paid_messages_stars : 8588982487087072208,
+			linked_monoforum_id : -3027652977872770135,
+			linked_community_id : 8837430620821801900,
+			pinned_msg_id : 75,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : 7436523865231420711,
-			access_hash : 9131880361102903813,
-			title : 'im5tLvbf3FBRo4n9',
-			until_date : 70,
+			id : 3625322861763978754,
+			access_hash : -6457242742841681176,
+			title : 'inY9hvGSP7JQOtlf',
+			until_date : 37,
 		),
 		$client->communityForbidden(
-			id : -3793347907096452270,
-			access_hash : 4700647734874570238,
-			title : '5qiaNFStzBElkoOg',
+			id : -3139533751174951843,
+			access_hash : 9165493676400429957,
+			title : 'gauxT0pDKZ5fOleb',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : -174826487493175905,
-			access_hash : 5021038044457729452,
-			title : '2jC4g9pKmIGbhnxq',
+			id : -8481084464851943323,
+			access_hash : 7589874832290986865,
+			title : 'IH51gq3rlMBxGWsu',
 			photo : $client->chatPhotoEmpty(),
-			date : 22,
+			date : 3,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -347,13 +347,13 @@ $accountAutoSaveSettings = $client->account->autoSaveSettings(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 36,
+				until_date : 8,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : 6022913274718962680,
+			id : -7181374281799853259,
 		),
 		$client->user(
 			self : true,
@@ -387,24 +387,24 @@ $accountAutoSaveSettings = $client->account->autoSaveSettings(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 3732208205397985937,
-			access_hash : 8443460515378124365,
+			id : 10006096608204915,
+			access_hash : -5315629420716862960,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 98,
+			bot_info_version : 85,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'ajEHkBtpF4sIbcUD',
-					reason : 'kRC2furjh1Vw3vlm',
-					text : 'q8pYKHJ9XfGMajxA',
+					platform : 'g0ujJLas8w2np17Z',
+					reason : 'BjJXmoI5UuHbNrtk',
+					text : '4IYqb2fM5cDCpUQK',
 				),
 			),
-			bot_inline_placeholder : 'MTjeyhFRoaAVQWYc',
-			lang_code : 'JoIp6Wv0byaBjsKA',
+			bot_inline_placeholder : 'fB3WUJjey5oind2C',
+			lang_code : 'fcaZxwWAjyrdkV4M',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -417,20 +417,20 @@ $accountAutoSaveSettings = $client->account->autoSaveSettings(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 81,
+				max_id : 72,
 			),
 			color : $client->peerColor(
-				color : 43,
-				background_emoji_id : 4177852458142130273,
+				color : 89,
+				background_emoji_id : 6358275344497572393,
 			),
 			profile_color : $client->peerColor(
-				color : 15,
-				background_emoji_id : -6827133667810750149,
+				color : 92,
+				background_emoji_id : -8036879775611677481,
 			),
-			bot_active_users : 6,
-			bot_verification_icon : 2440084242182909981,
-			send_paid_messages_stars : -7171545229448985445,
-			linked_community_id : 4602669901966701121,
+			bot_active_users : 40,
+			bot_verification_icon : -6031092687616761139,
+			send_paid_messages_stars : 4744210460345110050,
+			linked_community_id : 2622255558600212970,
 		),
 	),
 );

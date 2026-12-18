@@ -2,7 +2,7 @@
 
 **Description** : *Fetch saved messages &raquo; forwarded from a specific peer, or fetch messages from a monoforum topic &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getSavedHistory#998ab009 flags:# parent_peer:flags.0?InputPeer peer:InputPeer offset_id:int offset_date:int add_offset:int limit:int max_id:int min_id:int hash:long = messages.Messages;
@@ -51,10 +51,10 @@ $messagesMessages = $client->messages->getSavedHistory(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 	offset_id : 0,
 	offset_date : 0,
-	add_offset : 85,
-	limit : 96,
-	max_id : 77,
-	min_id : 21,
+	add_offset : 23,
+	limit : 80,
+	max_id : 99,
+	min_id : 51,
 	hash : 0,
 );
 ```

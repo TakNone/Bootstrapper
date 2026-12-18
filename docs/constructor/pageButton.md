@@ -1,6 +1,6 @@
 # pageButton
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageButton#692a5488 flags:# text:RichText type:InlineButtonType style:flags.0?RichButtonStyle = PageButton;

@@ -1,6 +1,6 @@
 # ShareThemeBackdropOption
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 shareThemeBackdropOption#45c1d652 backdrop_id:int name:string center_color:int edge_color:int pattern_color:int text_color:int = ShareThemeBackdropOption;

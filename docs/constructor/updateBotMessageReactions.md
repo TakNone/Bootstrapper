@@ -2,7 +2,7 @@
 
 **Description** : *Bots only: the number of reactions on a message with anonymous reactions has changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotMessageReactions#9cb7759 peer:Peer msg_id:int date:int reactions:Vector<ReactionCount> qts:int = Update;
@@ -33,17 +33,17 @@ updateBotMessageReactions#9cb7759 peer:Peer msg_id:int date:int reactions:Vector
 ```php
 $update = $client->updateBotMessageReactions(
 	peer : $client->peerUser(
-		user_id : -8508775479358283762,
+		user_id : -509071593844999275,
 	),
-	msg_id : 88,
-	date : 27,
+	msg_id : 61,
+	date : 60,
 	reactions : array(
 		$client->reactionCount(
-			chosen_order : 87,
+			chosen_order : 73,
 			reaction : $client->reactionEmpty(),
-			count : 33,
+			count : 32,
 		),
 	),
-	qts : 7,
+	qts : 18,
 );
 ```

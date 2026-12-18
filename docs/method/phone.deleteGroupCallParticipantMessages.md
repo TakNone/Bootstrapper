@@ -2,7 +2,7 @@
 
 **Description** : *As an admin, delete all messages from a specific participant in the in\-call message overlay &raquo; of a video chat/livestream or live story, including in RTMP mode*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.deleteGroupCallParticipantMessages#1dbfeca0 flags:# report_spam:flags.0?true call:InputGroupCall participant:InputPeer = Updates;
@@ -41,8 +41,8 @@ phone.deleteGroupCallParticipantMessages#1dbfeca0 flags:# report_spam:flags.0?tr
 $updates = $client->phone->deleteGroupCallParticipantMessages(
 	report_spam : true,
 	call : $client->inputGroupCall(
-		id : 5993163011752672025,
-		access_hash : -2656142522451827810,
+		id : 454181086696372404,
+		access_hash : 3709978726548032400,
 	),
 	participant : $client->get_input_peer(peer : '@LiveProtoChat'),
 );

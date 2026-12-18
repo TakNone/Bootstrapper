@@ -2,7 +2,7 @@
 
 **Description** : *Peer geolocated nearby*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 peerLocated#ca461b5d peer:Peer expires:int distance:int = PeerLocated;
@@ -31,9 +31,9 @@ peerLocated#ca461b5d peer:Peer expires:int distance:int = PeerLocated;
 ```php
 $peerLocated = $client->peerLocated(
 	peer : $client->peerUser(
-		user_id : 6529650526438676341,
+		user_id : -2890392758344149835,
 	),
-	expires : 80,
-	distance : 59,
+	expires : 2,
+	distance : 43,
 );
 ```

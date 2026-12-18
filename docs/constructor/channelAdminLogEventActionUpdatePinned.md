@@ -2,7 +2,7 @@
 
 **Description** : *A message was pinned*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionUpdatePinned#e9e82c18 message:Message = ChannelAdminLogEventAction;
@@ -29,9 +29,9 @@ channelAdminLogEventActionUpdatePinned#e9e82c18 message:Message = ChannelAdminLo
 ```php
 $channelAdminLogEventAction = $client->channelAdminLogEventActionUpdatePinned(
 	message : $client->messageEmpty(
-		id : 42,
+		id : 96,
 		peer_id : $client->peerUser(
-			user_id : 768572661225817070,
+			user_id : 3037049141476026961,
 		),
 	),
 );

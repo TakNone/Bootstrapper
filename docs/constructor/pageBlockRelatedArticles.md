@@ -2,7 +2,7 @@
 
 **Description** : *Related articles*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageBlockRelatedArticles#16115a96 title:RichText articles:Vector<PageRelatedArticle> = PageBlock;
@@ -33,12 +33,12 @@ $pageBlock = $client->pageBlockRelatedArticles(
 	articles : array(
 		$client->pageRelatedArticle(
 			url : 'https://docs.liveproto.dev',
-			webpage_id : 1004921186934947975,
-			title : 'YG87L2RIoTWQ0muk',
-			description : 'lFoEb7r1Ahyu4gY8',
-			photo_id : 1729212025046987858,
-			author : 'V8Q5RB1X6lFJCuao',
-			published_date : 48,
+			webpage_id : 2974596595274392689,
+			title : 'bL6MB7QhoRtvdW8Z',
+			description : 'ugoqm2O6SjZFpc0x',
+			photo_id : 4789175739005387738,
+			author : 'OrxcYTA1CKbQdfyJ',
+			published_date : 85,
 		),
 	),
 );

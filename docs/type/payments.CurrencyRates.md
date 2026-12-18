@@ -1,6 +1,6 @@
 # payments.CurrencyRates
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.currencyRates#bbcce4c2 rates:Vector<CurrencyRate> = payments.CurrencyRates;

@@ -2,7 +2,7 @@
 
 **Description** : *Get a list of available gifts, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getStarGifts#c4563590 hash:int = payments.StarGifts;

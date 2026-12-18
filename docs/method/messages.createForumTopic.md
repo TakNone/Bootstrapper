@@ -2,7 +2,7 @@
 
 **Description** : *Create a forum topic*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.createForumTopic#2f98c3d5 flags:# title_missing:flags.4?true peer:InputPeer title:string icon_color:flags.0?int icon_emoji_id:flags.3?long random_id:long send_as:flags.2?InputPeer = Updates;
@@ -49,10 +49,10 @@ messages.createForumTopic#2f98c3d5 flags:# title_missing:flags.4?true peer:Input
 $updates = $client->messages->createForumTopic(
 	title_missing : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	title : 'VepwGEzPKdvj5QOm',
-	icon_color : 40,
-	icon_emoji_id : 387241911717306995,
-	random_id : 1619038320179074324,
+	title : '5wxIqO6FSGkjUVze',
+	icon_color : 74,
+	icon_emoji_id : -8014107537827410775,
+	random_id : -5322742333000199247,
 	send_as : $client->get_input_peer(peer : '@LiveProtoChat'),
 );
 ```

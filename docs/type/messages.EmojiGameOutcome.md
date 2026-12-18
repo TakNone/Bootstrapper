@@ -2,7 +2,7 @@
 
 **Description** : *Dice game outcome*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.emojiGameOutcome#da2ad647 seed:bytes stake_ton_amount:long ton_amount:long = messages.EmojiGameOutcome;

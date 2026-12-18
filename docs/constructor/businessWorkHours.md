@@ -2,7 +2,7 @@
 
 **Description** : *Specifies a set of Telegram Business opening hours*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 businessWorkHours#8c92b098 flags:# open_now:flags.0?true timezone_id:string weekly_open:Vector<BusinessWeeklyOpen> = BusinessWorkHours;
@@ -32,11 +32,11 @@ businessWorkHours#8c92b098 flags:# open_now:flags.0?true timezone_id:string week
 ```php
 $businessWorkHours = $client->businessWorkHours(
 	open_now : true,
-	timezone_id : 'UpjlMzVIheGxHqD3',
+	timezone_id : 'GZ3yNFvQVu2DbcOa',
 	weekly_open : array(
 		$client->businessWeeklyOpen(
-			start_minute : 12,
-			end_minute : 42,
+			start_minute : 11,
+			end_minute : 80,
 		),
 	),
 );

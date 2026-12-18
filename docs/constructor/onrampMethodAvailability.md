@@ -1,6 +1,6 @@
 # onrampMethodAvailability
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 onrampMethodAvailability#9ec8c6a8 flags:# available:flags.0?true payment_method:string = OnrampMethodAvailability;
@@ -29,6 +29,6 @@ onrampMethodAvailability#9ec8c6a8 flags:# available:flags.0?true payment_method:
 ```php
 $onrampMethodAvailability = $client->onrampMethodAvailability(
 	available : true,
-	payment_method : '4VzwgrKE9FuDnlaW',
+	payment_method : 'xZ6YeNb0yvusCqzd',
 );
 ```

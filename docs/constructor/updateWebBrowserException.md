@@ -1,6 +1,6 @@
 # updateWebBrowserException
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateWebBrowserException#140502d1 flags:# delete:flags.1?true open_external_browser:flags.0?Bool exception:WebDomainException = Update;
@@ -30,12 +30,12 @@ updateWebBrowserException#140502d1 flags:# delete:flags.1?true open_external_bro
 ```php
 $update = $client->updateWebBrowserException(
 	delete : true,
-	open_external_browser : true,
+	open_external_browser : false,
 	exception : $client->webDomainException(
-		domain : 'WMNKyOlbLDERT50V',
+		domain : 'LqtxRanX5CWzTGYd',
 		url : 'https://docs.liveproto.dev',
-		title : 'jE1fTYt6bWBZ7s8i',
-		favicon : -2298409394200048514,
+		title : 'OkT3Xg0s8jJfEpyC',
+		favicon : -223370774057205886,
 	),
 );
 ```

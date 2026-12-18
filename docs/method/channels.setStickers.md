@@ -2,7 +2,7 @@
 
 **Description** : *Associate a stickerset to the supergroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.setStickers#ea8ca4f9 channel:InputChannel stickerset:InputStickerSet = Bool;

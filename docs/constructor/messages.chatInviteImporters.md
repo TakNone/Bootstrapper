@@ -2,7 +2,7 @@
 
 **Description** : *Info about the users that joined the chat using a specific chat invite*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.chatInviteImporters#81b6b00a count:int importers:Vector<ChatInviteImporter> users:Vector<User> = messages.ChatInviteImporters;
@@ -30,20 +30,20 @@ messages.chatInviteImporters#81b6b00a count:int importers:Vector<ChatInviteImpor
 
 ```php
 $messagesChatInviteImporters = $client->messages->chatInviteImporters(
-	count : 32,
+	count : 21,
 	importers : array(
 		$client->chatInviteImporter(
 			requested : true,
 			via_chatlist : true,
-			user_id : 4687116272437086100,
-			date : 26,
-			about : 'fhnYzGWKNHAegUx8',
-			approved_by : 37768007381258707,
+			user_id : 2602733466731187027,
+			date : 27,
+			about : 'JN9bgyurITsVEvod',
+			approved_by : 5595651172611343735,
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -8972280712727400790,
+			id : -3348989757711356046,
 		),
 		$client->user(
 			self : true,
@@ -77,24 +77,24 @@ $messagesChatInviteImporters = $client->messages->chatInviteImporters(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 4516575620136102420,
-			access_hash : 5607813535458795636,
+			id : -8226426772266418961,
+			access_hash : -2699655946919079214,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 8,
+			bot_info_version : 83,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'QeawxI7nUA5FYkWl',
-					reason : '8FBCzJI2P9bEDgeW',
-					text : 'ar3kZDjNA2dUuQct',
+					platform : '2NPWqSMBQZcuDoHK',
+					reason : 'FkZWi86JH2S951zQ',
+					text : 'iRvBWMqFz6dUGfEu',
 				),
 			),
-			bot_inline_placeholder : 'mbTl3cdVwO8JQArH',
-			lang_code : 'NbGmXAM18LD40ZPj',
+			bot_inline_placeholder : '7WO8DLjN9UkKTo5A',
+			lang_code : 'yIWHZ6iGbK5rqVJz',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -107,20 +107,20 @@ $messagesChatInviteImporters = $client->messages->chatInviteImporters(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 57,
+				max_id : 37,
 			),
 			color : $client->peerColor(
-				color : 44,
-				background_emoji_id : -8034864447381637980,
+				color : 43,
+				background_emoji_id : -3921849003165715553,
 			),
 			profile_color : $client->peerColor(
-				color : 100,
-				background_emoji_id : -1182442233113577237,
+				color : 56,
+				background_emoji_id : -527243097986252657,
 			),
-			bot_active_users : 44,
-			bot_verification_icon : -2549260603380381063,
-			send_paid_messages_stars : -2600584483071667030,
-			linked_community_id : -6470821751731574152,
+			bot_active_users : 89,
+			bot_verification_icon : -5368410679696604097,
+			send_paid_messages_stars : 8972731805914859857,
+			linked_community_id : -3542085702528007846,
 		),
 	),
 );

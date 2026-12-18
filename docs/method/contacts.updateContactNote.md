@@ -2,7 +2,7 @@
 
 **Description** : *Update the private note associated to a contact; see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.updateContactNote#139f63fb id:InputUser note:TextWithEntities = Bool;
@@ -40,31 +40,31 @@ contacts.updateContactNote#139f63fb id:InputUser note:TextWithEntities = Bool;
 $bool = $client->contacts->updateContactNote(
 	id : $client->get_input_user(user : '@TakNone'),
 	note : $client->textWithEntities(
-		text : 'uK4czjJdeLkgUPMF',
+		text : 'H8ybPF76ZxrdYpvz',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 28,
+				length : 9,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 9,
+				length : 28,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 28,
+				length : 40,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 62,
+				length : 18,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 13,
+				length : 47,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 93,
+				length : 41,
 			),
 			$client->messageEntityBold(
 				offset : 0,
@@ -72,65 +72,65 @@ $bool = $client->contacts->updateContactNote(
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 99,
+				length : 39,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 82,
+				length : 81,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 81,
-				language : 'f5nteX7HspZGa2Yx',
+				length : 42,
+				language : 'z4q2QxKlJFbWCvsS',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 100,
+				length : 88,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 54,
-				user_id : 7179322736238217174,
+				length : 64,
+				user_id : 8400410246398097111,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 61,
+				length : 52,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 79,
+				length : 53,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 67,
+				length : 72,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 24,
+				length : 92,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 86,
+				length : 42,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 72,
+				length : 59,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 34,
+				length : 32,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 62,
-				document_id : 9058156413181964242,
+				length : 73,
+				document_id : 979841672272076529,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 61,
+				length : 54,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -140,8 +140,8 @@ $bool = $client->contacts->updateContactNote(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 14,
-				date : 100,
+				length : 23,
+				date : 19,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
@@ -149,16 +149,16 @@ $bool = $client->contacts->updateContactNote(
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 65,
-				old_text : 'epxsStWIgwQ7XHad',
+				length : 50,
+				old_text : 'cy3PEOYpvZUt6uQT',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 78,
+				length : 21,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 8,
+				length : 97,
 			),
 		),
 	),

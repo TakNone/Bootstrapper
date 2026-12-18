@@ -2,7 +2,7 @@
 
 **Description** : *Reorder the star gift collections &raquo; on an owned peer&#039;s profile*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.reorderStarGiftCollections#c32af4cc peer:InputPeer order:Vector<int> = Bool;
@@ -38,6 +38,6 @@ payments.reorderStarGiftCollections#c32af4cc peer:InputPeer order:Vector<int> = 
 ```php
 $bool = $client->payments->reorderStarGiftCollections(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	order : array(88),
+	order : array(49),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Contact status update*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateUserStatus#e5bdf8de user_id:long status:UserStatus = Update;
@@ -29,7 +29,7 @@ updateUserStatus#e5bdf8de user_id:long status:UserStatus = Update;
 
 ```php
 $update = $client->updateUserStatus(
-	user_id : 4066709531037582297,
+	user_id : 2730991071852366160,
 	status : $client->userStatusEmpty(),
 );
 ```

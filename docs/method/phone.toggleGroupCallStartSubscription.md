@@ -2,7 +2,7 @@
 
 **Description** : *Subscribe or unsubscribe to a scheduled group call*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.toggleGroupCallStartSubscription#219c34e6 call:InputGroupCall subscribed:Bool = Updates;
@@ -40,9 +40,9 @@ phone.toggleGroupCallStartSubscription#219c34e6 call:InputGroupCall subscribed:B
 ```php
 $updates = $client->phone->toggleGroupCallStartSubscription(
 	call : $client->inputGroupCall(
-		id : -5170559911954145183,
-		access_hash : 9174187012391062788,
+		id : 7030877766727773349,
+		access_hash : -961375018532396515,
 	),
-	subscribed : false,
+	subscribed : true,
 );
 ```

@@ -1,6 +1,6 @@
 # botInlineMessageWidget
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botInlineMessageWidget#baa17834 flags:# invert_media:flags.5?true width:int height:int payload:bytes public_data:flags.0?string public_data_hash:flags.0?long chat_data:flags.1?string reply_markup:flags.2?ReplyMarkup widget_id:flags.3?long message:string entities:flags.4?Vector<MessageEntity> = BotInlineMessage;
@@ -38,45 +38,45 @@ botInlineMessageWidget#baa17834 flags:# invert_media:flags.5?true width:int heig
 ```php
 $botInlineMessage = $client->botInlineMessageWidget(
 	invert_media : true,
-	width : 5,
-	height : 72,
+	width : 96,
+	height : 80,
 	payload : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	public_data : 'rKUmAnxMs5eNkEPZ',
-	public_data_hash : -1066622933834073847,
-	chat_data : 'E3C9OjlQ4Bnh5sMa',
+	public_data : 'pHf08ztoueJm4bjy',
+	public_data_hash : -3628645156580375911,
+	chat_data : 'eQ2DHRnVGqX6u8Lm',
 	reply_markup : $client->replyKeyboardHide(
 		selective : true,
 	),
-	widget_id : -120618775495582971,
-	message : 'bjKlDP1qio27Oz9c',
+	widget_id : -1808820544506342209,
+	message : '7BNPH4kGwb8MjnXC',
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 12,
+			length : 27,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 47,
+			length : 55,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 53,
+			length : 62,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 42,
+			length : 65,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 72,
+			length : 91,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 90,
+			length : 29,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 34,
+			length : 80,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
@@ -84,61 +84,61 @@ $botInlineMessage = $client->botInlineMessageWidget(
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 48,
+			length : 24,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 22,
-			language : 'YWL1PwOf6cQndGrv',
+			length : 78,
+			language : 'FRrda3AfoL0ysS21',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 14,
+			length : 27,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 1,
-			user_id : -339173617293786916,
+			length : 16,
+			user_id : 2718195125054033392,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 70,
+			length : 92,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 62,
+			length : 82,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 72,
+			length : 61,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 72,
+			length : 49,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 60,
+			length : 18,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 59,
+			length : 100,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 18,
+			length : 52,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 98,
-			document_id : 2033537931321897029,
+			length : 22,
+			document_id : 370708027762180480,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 79,
+			length : 26,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -148,25 +148,25 @@ $botInlineMessage = $client->botInlineMessageWidget(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 77,
-			date : 96,
+			length : 64,
+			date : 70,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 76,
+			length : 18,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 35,
-			old_text : 'eKGuPZQ0EiWkzpxc',
+			length : 38,
+			old_text : 'PHTGlRzDIMq21Vds',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 26,
+			length : 77,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 77,
+			length : 54,
 		),
 	),
 );

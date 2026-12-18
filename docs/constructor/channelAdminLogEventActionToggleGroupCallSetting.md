@@ -2,7 +2,7 @@
 
 **Description** : *Group call settings were changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionToggleGroupCallSetting#56d6a247 join_muted:Bool = ChannelAdminLogEventAction;

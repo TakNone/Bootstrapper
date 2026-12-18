@@ -2,7 +2,7 @@
 
 **Description** : *New message reactions &raquo; are available*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateMessageReactions#1e297bfa flags:# peer:Peer msg_id:int top_msg_id:flags.0?int saved_peer_id:flags.1?Peer reactions:MessageReactions = Update;
@@ -34,12 +34,12 @@ updateMessageReactions#1e297bfa flags:# peer:Peer msg_id:int top_msg_id:flags.0?
 ```php
 $update = $client->updateMessageReactions(
 	peer : $client->peerUser(
-		user_id : 3294183934629971067,
+		user_id : -1520069358112670977,
 	),
-	msg_id : 13,
-	top_msg_id : 2,
+	msg_id : 48,
+	top_msg_id : 18,
 	saved_peer_id : $client->peerUser(
-		user_id : -139328275641211578,
+		user_id : -432281060246337265,
 	),
 	reactions : $client->messageReactions(
 		min : true,
@@ -47,9 +47,9 @@ $update = $client->updateMessageReactions(
 		reactions_as_tags : true,
 		results : array(
 			$client->reactionCount(
-				chosen_order : 63,
+				chosen_order : 94,
 				reaction : $client->reactionEmpty(),
-				count : 93,
+				count : 15,
 			),
 		),
 		recent_reactions : array(
@@ -58,9 +58,9 @@ $update = $client->updateMessageReactions(
 				unread : true,
 				my : true,
 				peer_id : $client->peerUser(
-					user_id : -3119296324958330775,
+					user_id : -6196079646621769068,
 				),
-				date : 32,
+				date : 27,
 				reaction : $client->reactionEmpty(),
 			),
 		),
@@ -70,9 +70,9 @@ $update = $client->updateMessageReactions(
 				my : true,
 				anonymous : true,
 				peer_id : $client->peerUser(
-					user_id : 6282817051806174761,
+					user_id : 1201503160379768570,
 				),
-				count : 7,
+				count : 65,
 			),
 		),
 	),

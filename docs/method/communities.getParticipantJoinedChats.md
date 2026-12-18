@@ -1,6 +1,6 @@
 # communities.getParticipantJoinedChats
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 communities.getParticipantJoinedChats#f87eabab community:InputChannel participant:InputPeer = communities.ParticipantJoinedChats;

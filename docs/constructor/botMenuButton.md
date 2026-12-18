@@ -2,7 +2,7 @@
 
 **Description** : *Bot menu button that opens a web app when clicked*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botMenuButton#c7b57ce6 text:string url:string = BotMenuButton;
@@ -29,7 +29,7 @@ botMenuButton#c7b57ce6 text:string url:string = BotMenuButton;
 
 ```php
 $botMenuButton = $client->botMenuButton(
-	text : 'BUtiW3nFxdMvZSOl',
+	text : 'y0fRa3UbtAHEJqMV',
 	url : 'https://docs.liveproto.dev',
 );
 ```

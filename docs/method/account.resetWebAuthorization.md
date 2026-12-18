@@ -2,7 +2,7 @@
 
 **Description** : *Log out an active web telegram login session*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.resetWebAuthorization#2d01b9ef hash:long = Bool;

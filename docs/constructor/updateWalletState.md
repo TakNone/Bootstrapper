@@ -1,6 +1,6 @@
 # updateWalletState
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateWalletState#6ac3f2aa state:WalletState = Update;

@@ -2,7 +2,7 @@
 
 **Description** : *Defines a GeoPoint by its coordinates*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputGeoPoint#48222faf flags:# lat:double long:double accuracy_radius:flags.0?int = InputGeoPoint;
@@ -31,8 +31,8 @@ inputGeoPoint#48222faf flags:# lat:double long:double accuracy_radius:flags.0?in
 
 ```php
 $inputGeoPoint = $client->inputGeoPoint(
-	lat : -1449037.734375,
-	long : 1574484.2666015625,
-	accuracy_radius : 61,
+	lat : -142741.5,
+	long : -47287.1259765625,
+	accuracy_radius : 1,
 );
 ```

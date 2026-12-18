@@ -2,7 +2,7 @@
 
 **Description** : *GeoPoint*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 geoPoint#b2a2f663 flags:# long:double lat:double access_hash:long accuracy_radius:flags.0?int = GeoPoint;
@@ -32,9 +32,9 @@ geoPoint#b2a2f663 flags:# long:double lat:double access_hash:long accuracy_radiu
 
 ```php
 $geoPoint = $client->geoPoint(
-	long : -1891791.6064453125,
-	lat : 604335.6103515625,
-	access_hash : 6548821137428424811,
-	accuracy_radius : 47,
+	long : 1557768.3115234375,
+	lat : 129054.9794921875,
+	access_hash : -6526500338705945591,
+	accuracy_radius : 84,
 );
 ```

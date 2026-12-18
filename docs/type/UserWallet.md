@@ -1,6 +1,6 @@
 # UserWallet
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 userWallet#454d2737 flags:# address:string balance:long public_key:flags.0?bytes state_init:flags.0?bytes = UserWallet;

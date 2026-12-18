@@ -2,7 +2,7 @@
 
 **Description** : *Defines the current user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputUserSelf#f7c1b13f = InputUser;

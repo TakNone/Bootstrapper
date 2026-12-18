@@ -2,7 +2,7 @@
 
 **Description** : *Inline image*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textImage#81ccf4f document_id:long w:int h:int = RichText;
@@ -30,8 +30,8 @@ textImage#81ccf4f document_id:long w:int h:int = RichText;
 
 ```php
 $richText = $client->textImage(
-	document_id : -6380322004140062859,
-	w : 26,
-	h : 54,
+	document_id : 743288973349555785,
+	w : 3,
+	h : 36,
 );
 ```

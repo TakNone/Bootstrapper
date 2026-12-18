@@ -2,7 +2,7 @@
 
 **Description** : *Star revenue statistics, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.starsRevenueStats#6c207376 flags:# top_hours_graph:flags.0?StatsGraph revenue_graph:StatsGraph status:StarsRevenueStatus usd_rate:double = payments.StarsRevenueStats;
@@ -33,27 +33,27 @@ payments.starsRevenueStats#6c207376 flags:# top_hours_graph:flags.0?StatsGraph r
 ```php
 $paymentsStarsRevenueStats = $client->payments->starsRevenueStats(
 	top_hours_graph : $client->statsGraphAsync(
-		token : 'kn1Beh7yfraWsv6g',
+		token : 'JQrUeS7IclWX9nLp',
 	),
 	revenue_graph : $client->statsGraphAsync(
-		token : 'MAhbpIr1qlO65ERt',
+		token : 'Um6szlh5Awq7Vkin',
 	),
 	status : $client->starsRevenueStatus(
 		withdrawal_enabled : true,
 		current_balance : $client->starsAmount(
-			amount : -3235155308565375436,
-			nanos : 74,
+			amount : 1734222068440704588,
+			nanos : 21,
 		),
 		available_balance : $client->starsAmount(
-			amount : -5009190592952338517,
-			nanos : 18,
+			amount : 245539321968371180,
+			nanos : 11,
 		),
 		overall_revenue : $client->starsAmount(
-			amount : 6575149436842776327,
-			nanos : 17,
+			amount : -6392632092216139779,
+			nanos : 72,
 		),
-		next_withdrawal_at : 52,
+		next_withdrawal_at : 84,
 	),
-	usd_rate : 1962487.0048828125,
+	usd_rate : 1390706.5546875,
 );
 ```

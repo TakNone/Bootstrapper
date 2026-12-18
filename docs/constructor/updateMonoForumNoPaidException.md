@@ -2,7 +2,7 @@
 
 **Description** : *An admin has \(un\)exempted this monoforum topic &raquo; from payment to send messages using account\.toggleNoPaidMessagesException*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateMonoForumNoPaidException#9f812b08 flags:# exception:flags.0?true channel_id:long saved_peer_id:Peer = Update;
@@ -32,9 +32,9 @@ updateMonoForumNoPaidException#9f812b08 flags:# exception:flags.0?true channel_i
 ```php
 $update = $client->updateMonoForumNoPaidException(
 	exception : true,
-	channel_id : 2712059691006833053,
+	channel_id : -3444486792896151321,
 	saved_peer_id : $client->peerUser(
-		user_id : 2926604635329182775,
+		user_id : 6265823562819106746,
 	),
 );
 ```

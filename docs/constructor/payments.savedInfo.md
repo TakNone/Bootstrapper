@@ -2,7 +2,7 @@
 
 **Description** : *Saved server\-side order information*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.savedInfo#fb8fe43c flags:# has_saved_credentials:flags.1?true saved_info:flags.0?PaymentRequestedInfo = payments.SavedInfo;
@@ -32,16 +32,16 @@ payments.savedInfo#fb8fe43c flags:# has_saved_credentials:flags.1?true saved_inf
 $paymentsSavedInfo = $client->payments->savedInfo(
 	has_saved_credentials : true,
 	saved_info : $client->paymentRequestedInfo(
-		name : 'jJ6hmSZoLTKsYQwx',
+		name : '47TEVJqdXWFL2ymz',
 		phone : '+1234567890',
 		email : 'reply@liveproto.dev',
 		shipping_address : $client->postAddress(
-			street_line1 : '8Wvrqbe6B5RQIMgf',
-			street_line2 : '3nYXAE6iITcBHajG',
-			city : 'zW3aIRX7Ec05O2eU',
-			state : 'vwbcXVnLHJjoF1a9',
-			country_iso2 : 'MzvZTl546RA0rN72',
-			post_code : 'awAznmqry0e3sTH2',
+			street_line1 : 'GDQbcUonFR3OJIvB',
+			street_line2 : 'gplqo8OuSAM9f0RH',
+			city : 'M6jyhOCUF5lgmXDP',
+			state : 'xbgF5dMtOa6IeYi0',
+			country_iso2 : 'TNM6XnuOfKgymCe2',
+			post_code : 'U3ryNoDKT4ESXpPu',
 		),
 	),
 );

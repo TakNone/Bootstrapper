@@ -2,7 +2,7 @@
 
 **Description** : *Creates a story album*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.createAlbum#a36396e5 peer:InputPeer title:string stories:Vector<int> = StoryAlbum;
@@ -39,7 +39,7 @@ stories.createAlbum#a36396e5 peer:InputPeer title:string stories:Vector<int> = S
 ```php
 $storyAlbum = $client->stories->createAlbum(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	title : '5Tl9M0thm3KxC7ye',
-	stories : array(48),
+	title : 'mgqvbrIZLMTUwdjO',
+	stories : array(94),
 );
 ```

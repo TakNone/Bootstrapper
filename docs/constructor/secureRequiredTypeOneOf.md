@@ -2,7 +2,7 @@
 
 **Description** : *One of*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureRequiredTypeOneOf#27477b4 types:Vector<SecureRequiredType> = SecureRequiredType;

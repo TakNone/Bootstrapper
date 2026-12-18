@@ -1,6 +1,6 @@
 # TonConnectNextEventId
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 tonConnectNextEventId#582464e3 event_id:long = TonConnectNextEventId;

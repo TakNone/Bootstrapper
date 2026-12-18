@@ -2,7 +2,7 @@
 
 **Description** : *Search for stickers using AI\-powered keyword search*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.searchStickers#29b1c66a flags:# emojis:flags.0?true q:string emoticon:string lang_code:Vector<string> offset:int limit:int hash:long = messages.FoundStickers;
@@ -36,11 +36,11 @@ messages.searchStickers#29b1c66a flags:# emojis:flags.0?true q:string emoticon:s
 ```php
 $messagesFoundStickers = $client->messages->searchStickers(
 	emojis : true,
-	q : 'nO6ljNUmWKJa89y5',
-	emoticon : 'KqOFZ8BoHPmUkVTD',
-	lang_code : array('5h6frBdnLRlxEkS8'),
+	q : 'PNXrsYcLyRoVJ47g',
+	emoticon : 'pkscfDjuRX1Hb3P6',
+	lang_code : array('5u6t0BVRx1fKhLC8'),
 	offset : 0,
-	limit : 72,
+	limit : 37,
 	hash : 0,
 );
 ```

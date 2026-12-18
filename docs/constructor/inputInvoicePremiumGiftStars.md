@@ -2,7 +2,7 @@
 
 **Description** : *Used to gift a Telegram Premium subscription to another user, paying with Telegram Stars*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputInvoicePremiumGiftStars#dabab2ef flags:# user_id:InputUser months:int message:flags.0?TextWithEntities = InputInvoice;
@@ -32,99 +32,99 @@ inputInvoicePremiumGiftStars#dabab2ef flags:# user_id:InputUser months:int messa
 ```php
 $inputInvoice = $client->inputInvoicePremiumGiftStars(
 	user_id : $client->get_input_user(user : '@TakNone'),
-	months : 89,
+	months : 38,
 	message : $client->textWithEntities(
-		text : 'fdwmxMZ0J1eQRluN',
+		text : 'FMYSjBAD8uViIlQX',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 48,
+				length : 68,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 54,
+				length : 14,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 92,
+				length : 2,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 62,
+				length : 8,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 8,
+				length : 20,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 4,
+				length : 56,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 37,
+				length : 98,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 33,
+				length : 47,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 14,
+				length : 69,
 			),
 			$client->messageEntityPre(
 				offset : 0,
 				length : 34,
-				language : 'UQ4Roe5kijhJpaAr',
+				language : 'jJLnKsBQ5Hx8XDrm',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 9,
+				length : 11,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 52,
-				user_id : 5950065921307101946,
+				length : 27,
+				user_id : 6909748321753428982,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 6,
+				length : 56,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 38,
+				length : 20,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 87,
+				length : 60,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 81,
+				length : 24,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 64,
+				length : 15,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 61,
+				length : 95,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 91,
+				length : 42,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 47,
-				document_id : -2722283009394942184,
+				length : 67,
+				document_id : -3426736533959718885,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 45,
+				length : 77,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -134,25 +134,25 @@ $inputInvoice = $client->inputInvoicePremiumGiftStars(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 45,
-				date : 4,
+				length : 63,
+				date : 68,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 73,
+				length : 3,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 32,
-				old_text : 'gniWz2r1MxFDavft',
+				length : 74,
+				old_text : 'ncDmLb6u2o3kKRpw',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 8,
+				length : 41,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 76,
+				length : 97,
 			),
 		),
 	),

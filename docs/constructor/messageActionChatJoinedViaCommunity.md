@@ -1,6 +1,6 @@
 # messageActionChatJoinedViaCommunity
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionChatJoinedViaCommunity#4a8bfe80 community_id:long = MessageAction;
@@ -26,6 +26,6 @@ messageActionChatJoinedViaCommunity#4a8bfe80 community_id:long = MessageAction;
 
 ```php
 $messageAction = $client->messageActionChatJoinedViaCommunity(
-	community_id : 6404166085392850031,
+	community_id : 5842607183530537585,
 );
 ```

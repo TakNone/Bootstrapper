@@ -2,7 +2,7 @@
 
 **Description** : *Contains information about a direct link Mini App*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botApp#95fcd1d6 flags:# id:long access_hash:long short_name:string title:string description:string photo:Photo document:flags.0?Document hash:long = BotApp;
@@ -36,16 +36,16 @@ botApp#95fcd1d6 flags:# id:long access_hash:long short_name:string title:string 
 
 ```php
 $botApp = $client->botApp(
-	id : 962866941235904697,
-	access_hash : -3431627462450027928,
-	short_name : 'ArJMj3wOIBqfHy7U',
-	title : 'UpGJrMSANEoxYk7c',
-	description : 'Y8Ltr1Z9DUHCSFWG',
+	id : -5489513889257879838,
+	access_hash : 7892906699444545459,
+	short_name : 'gtP0h1yWoGfxB7JR',
+	title : 'VMF1wJd4ln7CIKS3',
+	description : 'Ixc5ke4ytVl7wsQ2',
 	photo : $client->photoEmpty(
-		id : 6720021129364670678,
+		id : 8175428272450584336,
 	),
 	document : $client->documentEmpty(
-		id : -1283447377164641177,
+		id : 3241083649542639006,
 	),
 	hash : 0,
 );

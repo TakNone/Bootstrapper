@@ -2,7 +2,7 @@
 
 **Description** : *Indicates the chat was migrated to the specified supergroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionChatMigrateTo#e1037f92 channel_id:long = MessageAction;
@@ -28,6 +28,6 @@ messageActionChatMigrateTo#e1037f92 channel_id:long = MessageAction;
 
 ```php
 $messageAction = $client->messageActionChatMigrateTo(
-	channel_id : 4121691246062954381,
+	channel_id : 7681206511819036745,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *A callback button was pressed, and the button data was sent to the bot that created the button*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotCallbackQuery#b9cfc48d flags:# query_id:long user_id:long peer:Peer msg_id:int chat_instance:long data:flags.0?bytes game_short_name:flags.1?string = Update;
@@ -35,14 +35,14 @@ updateBotCallbackQuery#b9cfc48d flags:# query_id:long user_id:long peer:Peer msg
 
 ```php
 $update = $client->updateBotCallbackQuery(
-	query_id : -1358400329134337219,
-	user_id : -4431817894458903383,
+	query_id : 3312379899803495831,
+	user_id : 3404465219321552001,
 	peer : $client->peerUser(
-		user_id : -9066839908878836701,
+		user_id : 879161024229469493,
 	),
-	msg_id : 5,
-	chat_instance : -9121537173583107292,
+	msg_id : 91,
+	chat_instance : 6206957788713411525,
 	data : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	game_short_name : 'kMdoW0u9zNJRI2rx',
+	game_short_name : 'ysDzgH3f2pcVOkTL',
 );
 ```

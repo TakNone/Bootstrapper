@@ -2,7 +2,7 @@
 
 **Description** : *The code was sent via SMS as a secret phrase starting with the word specified in beginning*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.sentCodeTypeSmsPhrase#b37794af flags:# beginning:flags.0?string = auth.SentCodeType;
@@ -29,6 +29,6 @@ auth.sentCodeTypeSmsPhrase#b37794af flags:# beginning:flags.0?string = auth.Sent
 
 ```php
 $authSentCodeType = $client->auth->sentCodeTypeSmsPhrase(
-	beginning : 'txcS7AnfLisdeh94',
+	beginning : 'DVfSpvGkhJoUBNmL',
 );
 ```

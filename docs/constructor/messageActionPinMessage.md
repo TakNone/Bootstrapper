@@ -2,7 +2,7 @@
 
 **Description** : *A message was pinned*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionPinMessage#94bd38ed = MessageAction;

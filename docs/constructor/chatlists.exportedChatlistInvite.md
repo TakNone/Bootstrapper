@@ -2,7 +2,7 @@
 
 **Description** : *Info about an exported chat folder deep link &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatlists.exportedChatlistInvite#10e6e3a6 filter:DialogFilter invite:ExportedChatlistInvite = chatlists.ExportedChatlistInvite;
@@ -39,99 +39,99 @@ $chatlistsExportedChatlistInvite = $client->chatlists->exportedChatlistInvite(
 		exclude_read : true,
 		exclude_archived : true,
 		title_noanimate : true,
-		id : 24,
+		id : 17,
 		title : $client->textWithEntities(
-			text : 'PDeM45p6jgUoYG8L',
+			text : '6FiKCrGWlfj72YqN',
 			entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
-					length : 61,
+					length : 23,
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 51,
+					length : 20,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 52,
+					length : 14,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 23,
+					length : 17,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 26,
+					length : 81,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 50,
+					length : 7,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 79,
+					length : 45,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 11,
+					length : 95,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 57,
+					length : 11,
 				),
 				$client->messageEntityPre(
 					offset : 0,
-					length : 4,
-					language : 'QxWOt9FDCbK8v0kG',
+					length : 45,
+					language : 'auEYrcWBG7MwznSo',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
-					length : 51,
+					length : 74,
 					url : 'https://docs.liveproto.dev',
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
-					length : 48,
-					user_id : -6062450689783939024,
+					length : 32,
+					user_id : 6339493706849440511,
 				),
 				$client->inputMessageEntityMentionName(
 					offset : 0,
-					length : 93,
+					length : 100,
 					user_id : $client->get_input_user(user : '@TakNone'),
 				),
 				$client->messageEntityPhone(
 					offset : 0,
-					length : 96,
+					length : 81,
 				),
 				$client->messageEntityCashtag(
 					offset : 0,
-					length : 3,
+					length : 71,
 				),
 				$client->messageEntityUnderline(
 					offset : 0,
-					length : 30,
+					length : 40,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 30,
+					length : 90,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 72,
+					length : 19,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 76,
+					length : 33,
 				),
 				$client->messageEntityCustomEmoji(
 					offset : 0,
-					length : 35,
-					document_id : -6410323803818786515,
+					length : 99,
+					document_id : -1190797329492965377,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 95,
+					length : 4,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -141,46 +141,46 @@ $chatlistsExportedChatlistInvite = $client->chatlists->exportedChatlistInvite(
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 89,
-					date : 71,
+					length : 54,
+					date : 73,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 71,
+					length : 29,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 34,
-					old_text : 'TwBl4uhgWFiQMzeE',
+					length : 81,
+					old_text : 'omNnWcx4Rjt93eLO',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 44,
+					length : 37,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 3,
+					length : 2,
 				),
 			),
 		),
-		emoticon : 'IkVJlGmbQd4qo7F2',
-		color : 23,
+		emoticon : 'TPcsiv4CtzGxlDmW',
+		color : 81,
 		pinned_peers : array($client->get_input_peer(peer : '@LiveProtoChat')),
 		include_peers : array($client->get_input_peer(peer : '@LiveProtoChat')),
 		exclude_peers : array($client->get_input_peer(peer : '@LiveProtoChat')),
 	),
 	invite : $client->exportedChatlistInvite(
-		title : 'pCAmtjMhoZTNJqLl',
+		title : '5TGElFZNaqJbwUQd',
 		url : 'https://docs.liveproto.dev',
 		peers : array(
 			$client->peerUser(
-				user_id : 7241773405115704038,
+				user_id : -6936150615510503060,
 			),
 			$client->peerChat(
-				chat_id : -1992459162798618900,
+				chat_id : 4987247102626816307,
 			),
 			$client->peerChannel(
-				channel_id : -479221270544550301,
+				channel_id : 2995150203999769766,
 			),
 		),
 	),

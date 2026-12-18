@@ -2,10 +2,10 @@
 
 **Description** : *Join a channel/supergroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
-channels.joinChannel#7f6a1e22 channel:InputChannel = messages.ChatInviteJoinResult;
+channels.joinChannel#416cb50c flags:# for_news:flags.0?true channel:InputChannel = messages.ChatInviteJoinResult;
 ```
 
 ---
@@ -14,6 +14,8 @@ channels.joinChannel#7f6a1e22 channel:InputChannel = messages.ChatInviteJoinResu
 
 | Name | Type | Description |
 | :---: | :---: | :--- |
+| <del style = 'opacity : 0.4'>flags</del> | [`#`](type/#) | NOTHING |
+| **for_news** | [`flags.0?true`](type/true) | NOTHING |
 | <mark>channel</mark> | [`InputChannel`](type/InputChannel) | Channel/supergroup to join |
 
 ---
@@ -51,6 +53,7 @@ channels.joinChannel#7f6a1e22 channel:InputChannel = messages.ChatInviteJoinResu
 
 ```php
 $messagesChatInviteJoinResult = $client->channels->joinChannel(
+	for_news : true,
 	channel : $client->get_input_channel(channel : '@LiveProto'),
 );
 ```

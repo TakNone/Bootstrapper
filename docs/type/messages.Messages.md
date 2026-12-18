@@ -2,7 +2,7 @@
 
 **Description** : *Object contains information on list of messages with auxiliary data*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.messages#1d73e7ea messages:Vector<Message> topics:Vector<ForumTopic> chats:Vector<Chat> users:Vector<User> = messages.Messages;

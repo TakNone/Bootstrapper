@@ -2,7 +2,7 @@
 
 **Description** : *Message entity representing underlined text*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageEntityUnderline#9c4e7e8b offset:int length:int = MessageEntity;
@@ -30,6 +30,6 @@ messageEntityUnderline#9c4e7e8b offset:int length:int = MessageEntity;
 ```php
 $messageEntity = $client->messageEntityUnderline(
 	offset : 0,
-	length : 31,
+	length : 90,
 );
 ```

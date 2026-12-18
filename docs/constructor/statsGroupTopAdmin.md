@@ -2,7 +2,7 @@
 
 **Description** : *Information about an active admin in a supergroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 statsGroupTopAdmin#d7584c87 user_id:long deleted:int kicked:int banned:int = StatsGroupTopAdmin;
@@ -31,9 +31,9 @@ statsGroupTopAdmin#d7584c87 user_id:long deleted:int kicked:int banned:int = Sta
 
 ```php
 $statsGroupTopAdmin = $client->statsGroupTopAdmin(
-	user_id : -6639736226635867640,
-	deleted : 71,
-	kicked : 50,
-	banned : 20,
+	user_id : -5904214455440989001,
+	deleted : 1,
+	kicked : 79,
+	banned : 23,
 );
 ```

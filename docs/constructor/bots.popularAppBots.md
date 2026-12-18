@@ -2,7 +2,7 @@
 
 **Description** : *Popular Main Mini Apps, to be used in the apps tab of global search &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.popularAppBots#1991b13b flags:# next_offset:flags.0?string users:Vector<User> = bots.PopularAppBots;
@@ -30,10 +30,10 @@ bots.popularAppBots#1991b13b flags:# next_offset:flags.0?string users:Vector<Use
 
 ```php
 $botsPopularAppBots = $client->bots->popularAppBots(
-	next_offset : 'kVnHRlIBwtc54pgJ',
+	next_offset : 'ncDMWveqt2Ad47pL',
 	users : array(
 		$client->userEmpty(
-			id : -6662874033746959353,
+			id : -7350156110036858013,
 		),
 		$client->user(
 			self : true,
@@ -67,24 +67,24 @@ $botsPopularAppBots = $client->bots->popularAppBots(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 4602772056671969986,
-			access_hash : 3953958025351360787,
+			id : -2257764254729067940,
+			access_hash : 2573162796545482175,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 86,
+			bot_info_version : 83,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'EPsc2d1L7HIyqDKv',
-					reason : 'MCOflzk41YtuPF5J',
-					text : 'WwiZMXdg1kbHmLxt',
+					platform : '1l5EWqzmk2VCbZdA',
+					reason : 'KPH1WhEb73ZdUjRI',
+					text : 'RuOLNYSDAUCXWmV4',
 				),
 			),
-			bot_inline_placeholder : '4eQVRKw5mtsplSga',
-			lang_code : 'z9MnlLOiEBqrRwcT',
+			bot_inline_placeholder : 'qHgRjGi4Khyoz9mS',
+			lang_code : 'tbgkov6MYGqmzKAZ',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -97,20 +97,20 @@ $botsPopularAppBots = $client->bots->popularAppBots(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 40,
+				max_id : 62,
 			),
 			color : $client->peerColor(
-				color : 61,
-				background_emoji_id : -85014800626225186,
+				color : 98,
+				background_emoji_id : 5142246319930534143,
 			),
 			profile_color : $client->peerColor(
-				color : 93,
-				background_emoji_id : 3526515781798952677,
+				color : 41,
+				background_emoji_id : -4482832062659256342,
 			),
-			bot_active_users : 93,
-			bot_verification_icon : -2787892881835151293,
-			send_paid_messages_stars : -3655733584116373360,
-			linked_community_id : -98190628485322978,
+			bot_active_users : 68,
+			bot_verification_icon : 5402915930999696585,
+			send_paid_messages_stars : 3777594582490578665,
+			linked_community_id : 2475180010956389227,
 		),
 	),
 );

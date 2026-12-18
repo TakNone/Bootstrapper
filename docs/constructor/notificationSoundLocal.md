@@ -2,7 +2,7 @@
 
 **Description** : *Indicates a specific local notification sound should be used*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 notificationSoundLocal#830b9ae4 title:string data:string = NotificationSound;
@@ -29,7 +29,7 @@ notificationSoundLocal#830b9ae4 title:string data:string = NotificationSound;
 
 ```php
 $notificationSound = $client->notificationSoundLocal(
-	title : 'cVwJDOa8jynRQGBf',
-	data : 'Rf4elDwdWnS0aPZH',
+	title : '19imSpPyfswhdcza',
+	data : 'jTGqKLPgrYp0a36N',
 );
 ```

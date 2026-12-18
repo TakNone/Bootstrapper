@@ -2,7 +2,7 @@
 
 **Description** : *Get inactive channels and supergroups*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.getInactiveChannels#11e831ee = messages.InactiveChats;

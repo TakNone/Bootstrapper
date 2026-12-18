@@ -2,7 +2,7 @@
 
 **Description** : *A game to send*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputGameID#32c3e77 id:long access_hash:long = InputGame;

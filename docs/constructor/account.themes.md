@@ -2,7 +2,7 @@
 
 **Description** : *Installed themes*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.themes#9a3d8c6d hash:long themes:Vector<Theme> = account.Themes;
@@ -35,35 +35,35 @@ $accountThemes = $client->account->themes(
 			creator : true,
 			default : true,
 			for_chat : true,
-			id : 3771122296261934565,
-			access_hash : -2086750972279576934,
-			slug : 'jcE1B834OQnMr7FU',
-			title : 'Q9Suo3h6TesNC28R',
+			id : -9101651045542957283,
+			access_hash : -1161719252254196139,
+			slug : 'o8EmjWBJqupQPrFx',
+			title : 'e54mcDQz9TkA0WXv',
 			document : $client->documentEmpty(
-				id : -124310180058208902,
+				id : 4983409687599680885,
 			),
 			settings : array(
 				$client->themeSettings(
 					message_colors_animated : true,
 					base_theme : $client->baseThemeClassic(),
-					accent_color : 100,
-					outbox_accent_color : 1,
-					message_colors : array(85),
+					accent_color : 22,
+					outbox_accent_color : 40,
+					message_colors : array(51),
 					wallpaper : $client->wallPaper(
-						id : 6695820015637905010,
+						id : -843335191112050074,
 						creator : true,
 						default : true,
 						pattern : true,
 						dark : true,
-						access_hash : 8917561858439982596,
-						slug : 'SFo5WIrOKiYh7VUx',
+						access_hash : -682864331061389021,
+						slug : 'n3MbHvyShdj4O7mp',
 						document : $client->documentEmpty(...),
 						settings : $client->wallPaperSettings(...),
 					),
 				),
 			),
-			emoticon : 'zR0Cm4ePsAnh53uJ',
-			installs_count : 63,
+			emoticon : 'QezLikBOWux0wCJt',
+			installs_count : 18,
 		),
 	),
 );

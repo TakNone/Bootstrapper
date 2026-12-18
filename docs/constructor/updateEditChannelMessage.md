@@ -2,7 +2,7 @@
 
 **Description** : *A message was edited in a channel/supergroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateEditChannelMessage#1b3f4df7 message:Message pts:int pts_count:int = Update;
@@ -31,12 +31,12 @@ updateEditChannelMessage#1b3f4df7 message:Message pts:int pts_count:int = Update
 ```php
 $update = $client->updateEditChannelMessage(
 	message : $client->messageEmpty(
-		id : 27,
+		id : 29,
 		peer_id : $client->peerUser(
-			user_id : -2840428995986729642,
+			user_id : 2587724523154580498,
 		),
 	),
-	pts : 46,
-	pts_count : 67,
+	pts : 21,
+	pts_count : 56,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Message statistics*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stats.messageStats#7fe91c14 views_graph:StatsGraph reactions_by_emotion_graph:StatsGraph = stats.MessageStats;
@@ -30,10 +30,10 @@ stats.messageStats#7fe91c14 views_graph:StatsGraph reactions_by_emotion_graph:St
 ```php
 $statsMessageStats = $client->stats->messageStats(
 	views_graph : $client->statsGraphAsync(
-		token : 'VBPQi3j5r4bReo1L',
+		token : '539gTlpFEBGwIOvh',
 	),
 	reactions_by_emotion_graph : $client->statsGraphAsync(
-		token : 'X3N5jSt6eCwZpzLV',
+		token : 'ISiePgjREkWfTZUN',
 	),
 );
 ```

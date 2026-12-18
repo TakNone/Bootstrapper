@@ -2,7 +2,7 @@
 
 **Description** : *Obtain all chat themes &raquo; associated to owned or hosted collectible gifts &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getUniqueGiftChatThemes#e42ce9c9 offset:string limit:int hash:long = account.ChatThemes;
@@ -30,8 +30,8 @@ account.getUniqueGiftChatThemes#e42ce9c9 offset:string limit:int hash:long = acc
 
 ```php
 $accountChatThemes = $client->account->getUniqueGiftChatThemes(
-	offset : '2du1OiWhp38zHMwt',
-	limit : 40,
+	offset : '6fjD9QXyKpSiPEsu',
+	limit : 23,
 	hash : 0,
 );
 ```

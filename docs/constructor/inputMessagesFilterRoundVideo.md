@@ -2,7 +2,7 @@
 
 **Description** : *Return only round videos*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessagesFilterRoundVideo#b549da53 = MessagesFilter;

@@ -1,6 +1,6 @@
 # joinChatBotResultApproved
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 joinChatBotResultApproved#ae152a69 = JoinChatBotResult;

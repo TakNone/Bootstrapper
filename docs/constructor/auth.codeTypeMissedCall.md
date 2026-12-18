@@ -2,7 +2,7 @@
 
 **Description** : *The next time, the authentication code will be delivered via an immediately canceled incoming call, handled manually by the user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.codeTypeMissedCall#d61ad6ee = auth.CodeType;

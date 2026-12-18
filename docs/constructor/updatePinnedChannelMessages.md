@@ -2,7 +2,7 @@
 
 **Description** : *Messages were pinned/unpinned in a channel/supergroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updatePinnedChannelMessages#5bb98608 flags:# pinned:flags.0?true channel_id:long messages:Vector<int> pts:int pts_count:int = Update;
@@ -34,9 +34,9 @@ updatePinnedChannelMessages#5bb98608 flags:# pinned:flags.0?true channel_id:long
 ```php
 $update = $client->updatePinnedChannelMessages(
 	pinned : true,
-	channel_id : 2312606791977529400,
-	messages : array(46),
-	pts : 60,
-	pts_count : 1,
+	channel_id : 705356820007304929,
+	messages : array(30),
+	pts : 20,
+	pts_count : 82,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Can be used to send a venue geolocation*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaVenue#c13d1c11 geo_point:InputGeoPoint title:string address:string provider:string venue_id:string venue_type:string = InputMedia;
@@ -34,10 +34,10 @@ inputMediaVenue#c13d1c11 geo_point:InputGeoPoint title:string address:string pro
 ```php
 $inputMedia = $client->inputMediaVenue(
 	geo_point : $client->inputGeoPointEmpty(),
-	title : 'fuhJbZCIzmgv4M8D',
-	address : 'TvRq3hPyGBFEYmpf',
-	provider : 'eZfWL9B5TDSuas18',
-	venue_id : 'Gn6yj3zPwhklYdEu',
-	venue_type : 'NVzLs0XcIQAPqOkJ',
+	title : '9ycBZvNiA1FqxLbC',
+	address : 'cGBRmHfZdDuF3UWr',
+	provider : 'vGRlwyj70CreIfZB',
+	venue_id : 'K9OVa4rnX1Ycf2gt',
+	venue_type : 'NmkTPZUM1ics4Sox',
 );
 ```

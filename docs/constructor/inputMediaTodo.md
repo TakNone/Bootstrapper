@@ -2,7 +2,7 @@
 
 **Description** : *Creates a todo list &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaTodo#9fc55fde todo:TodoList = InputMedia;
@@ -32,97 +32,97 @@ $inputMedia = $client->inputMediaTodo(
 		others_can_append : true,
 		others_can_complete : true,
 		title : $client->textWithEntities(
-			text : '1czrR3TGHysx4BPb',
+			text : 'HY5RtF2JMnjLXDwd',
 			entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
-					length : 49,
+					length : 30,
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 91,
+					length : 0,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 48,
+					length : 0,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 46,
+					length : 90,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 61,
+					length : 41,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 60,
+					length : 49,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 2,
+					length : 24,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 84,
+					length : 79,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 21,
+					length : 51,
 				),
 				$client->messageEntityPre(
 					offset : 0,
-					length : 34,
-					language : '0K8uMF4pGVgTSt3w',
+					length : 8,
+					language : 'wm19YjrPOtE4Cak2',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
-					length : 66,
+					length : 21,
 					url : 'https://docs.liveproto.dev',
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
-					length : 57,
-					user_id : 7769522986679592658,
+					length : 62,
+					user_id : 2855584671415181740,
 				),
 				$client->inputMessageEntityMentionName(
 					offset : 0,
-					length : 81,
+					length : 0,
 					user_id : $client->get_input_user(user : '@TakNone'),
 				),
 				$client->messageEntityPhone(
 					offset : 0,
-					length : 0,
+					length : 56,
 				),
 				$client->messageEntityCashtag(
 					offset : 0,
-					length : 57,
+					length : 36,
 				),
 				$client->messageEntityUnderline(
 					offset : 0,
-					length : 85,
+					length : 60,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 96,
+					length : 72,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 84,
+					length : 43,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 9,
+					length : 44,
 				),
 				$client->messageEntityCustomEmoji(
 					offset : 0,
-					length : 81,
-					document_id : -1877893780789289104,
+					length : 30,
+					document_id : -6050690720586946772,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 62,
+					length : 23,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -132,33 +132,33 @@ $inputMedia = $client->inputMediaTodo(
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 54,
-					date : 24,
+					length : 27,
+					date : 5,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 75,
+					length : 45,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 9,
-					old_text : '84jfOYkIGvuHLmnr',
+					length : 69,
+					old_text : 'URS6NE4HwuFOfhn0',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 9,
+					length : 36,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 63,
+					length : 12,
 				),
 			),
 		),
 		list : array(
 			$client->todoItem(
-				id : 66,
+				id : 3,
 				title : $client->textWithEntities(
-					text : '3GSXukVs7dPNUZzF',
+					text : 'vj467ILwatQCP5qF',
 					entities : array(
 						$client->messageEntityUnknown(...),
 						$client->messageEntityMention(...),

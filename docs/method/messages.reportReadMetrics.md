@@ -2,7 +2,7 @@
 
 **Description** : *Report viewport read metrics for visible messages, indicating how long each message stayed in the chat viewport, see here &raquo; for more info on the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.reportReadMetrics#4067c5e6 peer:InputPeer metrics:Vector<InputMessageReadMetric> = Bool;
@@ -32,12 +32,17 @@ $bool = $client->messages->reportReadMetrics(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 	metrics : array(
 		$client->inputMessageReadMetric(
-			msg_id : 28,
-			view_id : 5661173095690671640,
-			time_in_view_ms : 9,
-			active_time_in_view_ms : 41,
-			height_to_viewport_ratio_permille : 94,
-			seen_range_ratio_permille : 9,
+			msg_id : 3,
+			view_id : -2764353316417979308,
+			time_in_view_ms : 38,
+			active_time_in_view_ms : 26,
+			height_to_viewport_ratio_permille : 22,
+			seen_range_ratio_permille : 82,
+			recommendation_id : 253458233820429583,
+			recommendation_rank : 29,
+			recommendation_role : 'ks5hbNqIM2RBJCnd',
+			surface : 'A8FzgB2KU0kshl6Y',
+			event_time : 96,
 		),
 	),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Represents a bot mini app that can be launched from the attachment menu &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 attachMenuBotsBot#93bf667f bot:AttachMenuBot users:Vector<User> = AttachMenuBotsBot;
@@ -36,8 +36,8 @@ $attachMenuBotsBot = $client->attachMenuBotsBot(
 		show_in_attach_menu : true,
 		show_in_side_menu : true,
 		side_menu_disclaimer_needed : true,
-		bot_id : 6475768111968081265,
-		short_name : 'FvZwIunbCWS5E2Dq',
+		bot_id : -8003571332794118496,
+		short_name : 'zdHYeFVILKXm2ufq',
 		peer_types : array(
 			$client->attachMenuPeerTypeSameBotPM(),
 			$client->attachMenuPeerTypeBotPM(),
@@ -47,14 +47,14 @@ $attachMenuBotsBot = $client->attachMenuBotsBot(
 		),
 		icons : array(
 			$client->attachMenuBotIcon(
-				name : 'Ef6uVjiF2TKHJDO1',
+				name : '0TRU4WBAq7OoLisj',
 				icon : $client->documentEmpty(
-					id : -6329542105620874947,
+					id : 5997002181756095159,
 				),
 				colors : array(
 					$client->attachMenuBotIconColor(
-						name : 'eOm9BacL24oXC3AN',
-						color : 0,
+						name : 'F24EXRzTUsJhvKuf',
+						color : 61,
 					),
 				),
 			),
@@ -62,7 +62,7 @@ $attachMenuBotsBot = $client->attachMenuBotsBot(
 	),
 	users : array(
 		$client->userEmpty(
-			id : -1942471473863566262,
+			id : 6508472311503914123,
 		),
 		$client->user(
 			self : true,
@@ -96,24 +96,24 @@ $attachMenuBotsBot = $client->attachMenuBotsBot(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 8004428349253327304,
-			access_hash : 1474058578338543682,
+			id : 5181774956985469877,
+			access_hash : 3665943652264057328,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 87,
+			bot_info_version : 68,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'ehCdPyzgwV3AR9jq',
-					reason : 'QT7E4PgGnODNZUHk',
-					text : 'ayMEWxnKzvC8p1ZD',
+					platform : 'UoOz0pAeiq5r8axP',
+					reason : 'yHR9GzXMervxCEnB',
+					text : '7iXnCt89BSs1YlVD',
 				),
 			),
-			bot_inline_placeholder : 'dZpxb7B5HWePu01r',
-			lang_code : 'RmK3hfX9jS6lMpiF',
+			bot_inline_placeholder : 'DsBezhf9ZbErmp4n',
+			lang_code : 'd6QMXsNTFwAcWCJ0',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -126,20 +126,20 @@ $attachMenuBotsBot = $client->attachMenuBotsBot(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 89,
+				max_id : 9,
 			),
 			color : $client->peerColor(
-				color : 6,
-				background_emoji_id : -1425455185717385675,
+				color : 98,
+				background_emoji_id : 7326731857117428900,
 			),
 			profile_color : $client->peerColor(
-				color : 63,
-				background_emoji_id : 6703615352090015524,
+				color : 89,
+				background_emoji_id : 7240155539830192267,
 			),
-			bot_active_users : 8,
-			bot_verification_icon : -4789805048193349734,
-			send_paid_messages_stars : 492887438072583434,
-			linked_community_id : -5280135682557436084,
+			bot_active_users : 69,
+			bot_verification_icon : -4114633275041695854,
+			send_paid_messages_stars : -6949684834820166457,
+			linked_community_id : -1172604054998388479,
 		),
 	),
 );

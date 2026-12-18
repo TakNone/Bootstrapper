@@ -1,6 +1,6 @@
 # payments.currencyRates
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.currencyRates#bbcce4c2 rates:Vector<CurrencyRate> = payments.CurrencyRates;
@@ -28,8 +28,8 @@ payments.currencyRates#bbcce4c2 rates:Vector<CurrencyRate> = payments.CurrencyRa
 $paymentsCurrencyRates = $client->payments->currencyRates(
 	rates : array(
 		$client->currencyRate(
-			currency : 'xi79CW64nrSgm8Au',
-			rate : -414573.103515625,
+			currency : 'Y9VGyrPh2j4atqm8',
+			rate : 1901095.1787109375,
 		),
 	),
 );

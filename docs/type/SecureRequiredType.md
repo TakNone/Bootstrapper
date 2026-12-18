@@ -2,7 +2,7 @@
 
 **Description** : *Required secure file type*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureRequiredType#829d99da flags:# native_names:flags.0?true selfie_required:flags.1?true translation_required:flags.2?true type:SecureValueType = SecureRequiredType;

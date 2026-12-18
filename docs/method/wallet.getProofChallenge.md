@@ -1,6 +1,6 @@
 # wallet.getProofChallenge
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.getProofChallenge#2025e697 = wallet.ProofChallenge;

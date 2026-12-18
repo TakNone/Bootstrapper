@@ -1,6 +1,6 @@
 # messages.setBotWidgetQueryAnswer
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.setBotWidgetQueryAnswer#f8cdec6a flags:# query_id:long result:flags.0?string = Bool;
@@ -28,7 +28,7 @@ messages.setBotWidgetQueryAnswer#f8cdec6a flags:# query_id:long result:flags.0?s
 
 ```php
 $bool = $client->messages->setBotWidgetQueryAnswer(
-	query_id : -8405334021427433104,
-	result : 'NH6vVrDFKa3X20hO',
+	query_id : -4995366373839282512,
+	result : 'A5tk4THamNPEJfKd',
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Full list of usable animated message effects &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.availableEffectsNotModified#d1ed9a5b = messages.AvailableEffects;

@@ -2,7 +2,7 @@
 
 **Description** : *A list of emoji statuses*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.emojiStatuses#90c467d1 hash:long statuses:Vector<EmojiStatus> = account.EmojiStatuses;
@@ -33,24 +33,24 @@ $accountEmojiStatuses = $client->account->emojiStatuses(
 	statuses : array(
 		$client->emojiStatusEmpty(),
 		$client->emojiStatus(
-			document_id : 1733770232147496278,
-			until : 99,
+			document_id : -5536795696330200037,
+			until : 56,
 		),
 		$client->emojiStatusCollectible(
-			collectible_id : 6671359987982636552,
-			document_id : 2415485009175965584,
-			title : 'tn7EFR5Ny9qQK4ci',
-			slug : 'AGCqJZQS5p3BDvWg',
-			pattern_document_id : 7207402995699183775,
-			center_color : 64,
-			edge_color : 92,
-			pattern_color : 96,
-			text_color : 11,
-			until : 22,
+			collectible_id : 5201719857994481869,
+			document_id : -6899281998270743636,
+			title : 'jxcL1dXM20RYPsm8',
+			slug : 'iLg0vsCPdtqSjuFw',
+			pattern_document_id : -853691332410339466,
+			center_color : 5,
+			edge_color : 20,
+			pattern_color : 19,
+			text_color : 8,
+			until : 65,
 		),
 		$client->inputEmojiStatusCollectible(
-			collectible_id : -4090793782241937253,
-			until : 64,
+			collectible_id : -1329199354080305662,
+			until : 5,
 		),
 	),
 );

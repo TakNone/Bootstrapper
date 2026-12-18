@@ -1,6 +1,6 @@
 # walletState
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 walletState#95c5346b flags:# backup_enabled:flags.0?true can_export_phrase:flags.1?true can_enable_backup:flags.2?true address:string public_key:bytes balance:long = WalletState;
@@ -35,8 +35,8 @@ $walletState = $client->walletState(
 	backup_enabled : true,
 	can_export_phrase : true,
 	can_enable_backup : true,
-	address : 'EaQPVYSu0xh9fZG1',
+	address : 'ESdMuYtaf7yWkKcP',
 	public_key : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	balance : -1327594843475528341,
+	balance : -5346676085921769168,
 );
 ```

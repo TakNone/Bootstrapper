@@ -2,7 +2,7 @@
 
 **Description** : *Indicate to the server \(from the user side\) that the user is still using a web app*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.prolongWebView#b0d81a83 flags:# silent:flags.5?true peer:InputPeer bot:InputUser query_id:long reply_to:flags.0?InputReplyTo send_as:flags.13?InputPeer = Bool;
@@ -45,84 +45,84 @@ $bool = $client->messages->prolongWebView(
 	silent : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 	bot : $client->get_input_user(user : '@TakNone'),
-	query_id : -8702150267839569535,
+	query_id : -2460506516517777661,
 	reply_to : $client->inputReplyToMessage(
-		reply_to_msg_id : 53,
-		top_msg_id : 38,
+		reply_to_msg_id : 88,
+		top_msg_id : 96,
 		reply_to_peer_id : $client->get_input_peer(peer : '@LiveProtoChat'),
-		quote_text : 'EYACv6Tqf5amNg74',
+		quote_text : 'yDwRTudgLCH5tnQK',
 		quote_entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 97,
+				length : 62,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 62,
+				length : 55,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 50,
+				length : 71,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 18,
+				length : 3,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 58,
+				length : 7,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 3,
+				length : 53,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 82,
+				length : 90,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 64,
+				length : 68,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 69,
+				length : 29,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 85,
-				language : 'DFm3xcntI9kh4f2C',
+				length : 15,
+				language : 'QrDwyd0e2XnONlcW',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 31,
+				length : 62,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 96,
-				user_id : -2194951290828214767,
+				length : 46,
+				user_id : 4566480376083157203,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 72,
+				length : 38,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 92,
+				length : 23,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 17,
+				length : 59,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 12,
+				length : 5,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 23,
+				length : 60,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
@@ -130,17 +130,17 @@ $bool = $client->messages->prolongWebView(
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 44,
+				length : 87,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 10,
-				document_id : -5598382866820765552,
+				length : 84,
+				document_id : -7287226665538497614,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 14,
+				length : 41,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -150,35 +150,35 @@ $bool = $client->messages->prolongWebView(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 47,
-				date : 88,
+				length : 71,
+				date : 87,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 20,
+				length : 89,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 84,
-				old_text : 'xhW7A892ZUbFqnvO',
+				length : 19,
+				old_text : 'b6UixCQpjacKGL09',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 95,
+				length : 5,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 12,
+				length : 97,
 			),
 		),
-		quote_offset : 81,
+		quote_offset : 78,
 		monoforum_peer_id : $client->get_input_peer(peer : '@LiveProtoChat'),
-		todo_item_id : 71,
+		todo_item_id : 20,
 		poll_option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		quote_rich : array(
 			$client->textEmpty(),
 			$client->textPlain(
-				text : 'G7Q481luRkWeU3YF',
+				text : 'xDsv4ePWCrocMjTy',
 			),
 			$client->textBold(
 				text : $client->textEmpty(),
@@ -198,7 +198,7 @@ $bool = $client->messages->prolongWebView(
 			$client->textUrl(
 				text : $client->textEmpty(),
 				url : 'https://docs.liveproto.dev',
-				webpage_id : -8339831779361113824,
+				webpage_id : 7291336887110102407,
 			),
 			$client->textEmail(
 				text : $client->textEmpty(),
@@ -208,7 +208,7 @@ $bool = $client->messages->prolongWebView(
 				texts : array(
 					$client->textEmpty(),
 					$client->textPlain(
-						text : 'XAKxcUIbMr32PFkq',
+						text : '7YLoJhgHqnsfi8FK',
 					),
 					$client->textBold(
 						text : $client->textEmpty(...),
@@ -228,7 +228,7 @@ $bool = $client->messages->prolongWebView(
 					$client->textUrl(
 						text : $client->textEmpty(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -3150024098518366389,
+						webpage_id : -2083011452002715883,
 					),
 					$client->textEmail(
 						text : $client->textEmpty(...),
@@ -284,20 +284,20 @@ $bool = $client->messages->prolongWebView(
 						phone : '+1234567890',
 					),
 					$client->textImage(
-						document_id : -701271627960402962,
-						w : 81,
-						h : 5,
+						document_id : -3895245719632621260,
+						w : 68,
+						h : 52,
 					),
 					$client->textAnchor(
 						text : $client->textEmpty(...),
-						name : '8eyJjzFm6WGQIq4c',
+						name : 'WstBUAq8OVzf7XJc',
 					),
 					$client->textMath(
-						source : '0IaxWFCvJX53REtG',
+						source : 'T3kmyZN0RqYSdEOI',
 					),
 					$client->textCustomEmoji(
-						document_id : -1847229913534877116,
-						alt : 'pW0uz6kQNYFKnOJX',
+						document_id : -3364706199247530567,
+						alt : 'oVDz8NA2QfxaehCl',
 					),
 					$client->textSpoiler(
 						text : $client->textEmpty(...),
@@ -328,7 +328,7 @@ $bool = $client->messages->prolongWebView(
 					),
 					$client->textMentionName(
 						text : $client->textEmpty(...),
-						user_id : -2076327001852659071,
+						user_id : 7073867770887809091,
 					),
 					$client->textDate(
 						relative : true,
@@ -338,7 +338,7 @@ $bool = $client->messages->prolongWebView(
 						long_date : true,
 						day_of_week : true,
 						text : $client->textEmpty(...),
-						date : 87,
+						date : 67,
 					),
 					$client->textDiff(
 						text : $client->textEmpty(...),
@@ -368,20 +368,20 @@ $bool = $client->messages->prolongWebView(
 				phone : '+1234567890',
 			),
 			$client->textImage(
-				document_id : -5468411526665690330,
-				w : 59,
-				h : 41,
+				document_id : -2083967156811283473,
+				w : 44,
+				h : 27,
 			),
 			$client->textAnchor(
 				text : $client->textEmpty(),
-				name : 'kSMPijuKmcwD8W5U',
+				name : 'RFSQsTcpke6qgtDO',
 			),
 			$client->textMath(
-				source : 'eb1EHzoKNaMpPAj9',
+				source : 'hWBwQETCN8cO2pgs',
 			),
 			$client->textCustomEmoji(
-				document_id : 4278328807176682353,
-				alt : 'Ak4lbMBZ3oELNq8e',
+				document_id : 5826912197846022873,
+				alt : 'I2Tl6nkU7GsVHFy1',
 			),
 			$client->textSpoiler(
 				text : $client->textEmpty(),
@@ -412,7 +412,7 @@ $bool = $client->messages->prolongWebView(
 			),
 			$client->textMentionName(
 				text : $client->textEmpty(),
-				user_id : 1207029065576224649,
+				user_id : 7689291135749308133,
 			),
 			$client->textDate(
 				relative : true,
@@ -422,7 +422,7 @@ $bool = $client->messages->prolongWebView(
 				long_date : true,
 				day_of_week : true,
 				text : $client->textEmpty(),
-				date : 39,
+				date : 69,
 			),
 			$client->textDiff(
 				text : $client->textEmpty(),

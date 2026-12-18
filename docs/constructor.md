@@ -1167,6 +1167,18 @@
 
 ---
 
+##### messageActionStarGiftOnchainOffer
+
+:link: [*NOTHING*](constructor/messageActionStarGiftOnchainOffer)
+
+---
+
+##### messageActionBotInvite
+
+:link: [*NOTHING*](constructor/messageActionBotInvite)
+
+---
+
 ##### dialog
 
 :link: [*Chat*](constructor/dialog)
@@ -2689,6 +2701,42 @@ This setting only affects the current account, and is synced to other logged in 
 ##### updateTranscribedAudioFile
 
 :link: [*NOTHING*](constructor/updateTranscribedAudioFile)
+
+---
+
+##### updateBotProfileWidgetQuery
+
+:link: [*NOTHING*](constructor/updateBotProfileWidgetQuery)
+
+---
+
+##### updateBotProfileWidgetData
+
+:link: [*NOTHING*](constructor/updateBotProfileWidgetData)
+
+---
+
+##### updateBotProfileWidget
+
+:link: [*NOTHING*](constructor/updateBotProfileWidget)
+
+---
+
+##### updateReadFeed
+
+:link: [*NOTHING*](constructor/updateReadFeed)
+
+---
+
+##### updateSimBindState
+
+:link: [*NOTHING*](constructor/updateSimBindState)
+
+---
+
+##### updateForYouSettings
+
+:link: [*NOTHING*](constructor/updateForYouSettings)
 
 ---
 
@@ -10192,6 +10240,18 @@ If neither the pm or group flags are set, the specified chat export was generate
 
 ---
 
+##### walletTransactionPeerOnchainGift
+
+:link: [*NOTHING*](constructor/walletTransactionPeerOnchainGift)
+
+---
+
+##### walletTransactionPeerStaking
+
+:link: [*NOTHING*](constructor/walletTransactionPeerStaking)
+
+---
+
 ##### walletTransaction
 
 :link: [*NOTHING*](constructor/walletTransaction)
@@ -10435,3 +10495,267 @@ If neither the pm or group flags are set, the specified chat export was generate
 ##### messages widgetPublicData
 
 :link: [*NOTHING*](constructor/messages.widgetPublicData)
+
+---
+
+##### walletOnchainGiftActionBuy
+
+:link: [*NOTHING*](constructor/walletOnchainGiftActionBuy)
+
+---
+
+##### walletOnchainGiftActionDelist
+
+:link: [*NOTHING*](constructor/walletOnchainGiftActionDelist)
+
+---
+
+##### walletOnchainGiftActionChangePrice
+
+:link: [*NOTHING*](constructor/walletOnchainGiftActionChangePrice)
+
+---
+
+##### walletOnchainGiftActionOfferCreate
+
+:link: [*NOTHING*](constructor/walletOnchainGiftActionOfferCreate)
+
+---
+
+##### walletOnchainGiftActionOfferAccept
+
+:link: [*NOTHING*](constructor/walletOnchainGiftActionOfferAccept)
+
+---
+
+##### walletOnchainGiftActionOfferCancel
+
+:link: [*NOTHING*](constructor/walletOnchainGiftActionOfferCancel)
+
+---
+
+##### walletOnchainGiftActionOfferDecline
+
+:link: [*NOTHING*](constructor/walletOnchainGiftActionOfferDecline)
+
+---
+
+##### walletOnchainGiftActionOfferExpire
+
+:link: [*NOTHING*](constructor/walletOnchainGiftActionOfferExpire)
+
+---
+
+##### payments starGiftOnchainSalePayload
+
+:link: [*NOTHING*](constructor/payments.starGiftOnchainSalePayload)
+
+---
+
+##### payments starGiftOnchainFixedSalePayload
+
+:link: [*NOTHING*](constructor/payments.starGiftOnchainFixedSalePayload)
+
+---
+
+##### payments starGiftOnchainOfferTxInitState
+
+:link: [*NOTHING*](constructor/payments.starGiftOnchainOfferTxInitState)
+
+---
+
+##### payments starGiftOnchainOfferTxMessage
+
+:link: [*NOTHING*](constructor/payments.starGiftOnchainOfferTxMessage)
+
+---
+
+##### payments starGiftOnchainOfferTx
+
+:link: [*NOTHING*](constructor/payments.starGiftOnchainOfferTx)
+
+---
+
+##### inputAiComposeStyle
+
+:link: [*NOTHING*](constructor/inputAiComposeStyle)
+
+---
+
+##### transcriptionModel
+
+:link: [*NOTHING*](constructor/transcriptionModel)
+
+---
+
+##### botProfileWidget
+
+:link: [*NOTHING*](constructor/botProfileWidget)
+
+---
+
+##### feedPosition
+
+:link: [*NOTHING*](constructor/feedPosition)
+
+---
+
+##### feed feedMessagesNotModified
+
+:link: [*NOTHING*](constructor/feed.feedMessagesNotModified)
+
+---
+
+##### feed feedMessages
+
+:link: [*NOTHING*](constructor/feed.feedMessages)
+
+---
+
+##### feedItemMessage
+
+:link: [*NOTHING*](constructor/feedItemMessage)
+
+---
+
+##### feedItemMessageGroup
+
+:link: [*NOTHING*](constructor/feedItemMessageGroup)
+
+---
+
+##### feedItemInterestCategories
+
+:link: [*NOTHING*](constructor/feedItemInterestCategories)
+
+---
+
+##### feed forYouFeed
+
+:link: [*NOTHING*](constructor/feed.forYouFeed)
+
+---
+
+##### feed interestCategory
+
+:link: [*NOTHING*](constructor/feed.interestCategory)
+
+---
+
+##### feed interestCategoriesNotModified
+
+:link: [*NOTHING*](constructor/feed.interestCategoriesNotModified)
+
+---
+
+##### feed interestCategories
+
+:link: [*NOTHING*](constructor/feed.interestCategories)
+
+---
+
+##### inputFeedEvent
+
+:link: [*NOTHING*](constructor/inputFeedEvent)
+
+---
+
+##### voipModel
+
+:link: [*NOTHING*](constructor/voipModel)
+
+---
+
+##### walletStakingInfo
+
+:link: [*NOTHING*](constructor/walletStakingInfo)
+
+---
+
+##### walletStakingPrepared
+
+:link: [*NOTHING*](constructor/walletStakingPrepared)
+
+---
+
+##### walletStakingActionDeposit
+
+:link: [*NOTHING*](constructor/walletStakingActionDeposit)
+
+---
+
+##### walletStakingActionWithdraw
+
+:link: [*NOTHING*](constructor/walletStakingActionWithdraw)
+
+---
+
+##### walletStakingActionWithdrawPending
+
+:link: [*NOTHING*](constructor/walletStakingActionWithdrawPending)
+
+---
+
+##### inputSimInfo
+
+:link: [*NOTHING*](constructor/inputSimInfo)
+
+---
+
+##### inputSimBindDiagnosticSubscription
+
+:link: [*NOTHING*](constructor/inputSimBindDiagnosticSubscription)
+
+---
+
+##### inputSimBindDiagnosticEvent
+
+:link: [*NOTHING*](constructor/inputSimBindDiagnosticEvent)
+
+---
+
+##### account simBindState
+
+:link: [*NOTHING*](constructor/account.simBindState)
+
+---
+
+##### account simBindChallenge
+
+:link: [*NOTHING*](constructor/account.simBindChallenge)
+
+---
+
+##### feedSourcesSettings
+
+:link: [*NOTHING*](constructor/feedSourcesSettings)
+
+---
+
+##### feedSettings
+
+:link: [*NOTHING*](constructor/feedSettings)
+
+---
+
+##### inputFeedPost
+
+:link: [*NOTHING*](constructor/inputFeedPost)
+
+---
+
+##### inputFeedPostText
+
+:link: [*NOTHING*](constructor/inputFeedPostText)
+
+---
+
+##### feed hiddenChannel
+
+:link: [*NOTHING*](constructor/feed.hiddenChannel)
+
+---
+
+##### feed hiddenChannels
+
+:link: [*NOTHING*](constructor/feed.hiddenChannels)

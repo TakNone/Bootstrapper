@@ -2,7 +2,7 @@
 
 **Description** : *Represents a todo list &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaToDo#8a53b014 flags:# todo:TodoList completions:flags.0?Vector<TodoCompletion> = MessageMedia;
@@ -34,97 +34,97 @@ $messageMedia = $client->messageMediaToDo(
 		others_can_append : true,
 		others_can_complete : true,
 		title : $client->textWithEntities(
-			text : 'uoQ7ETiNRtBVf2bH',
+			text : '5rROkulDE9hz1JH7',
 			entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
-					length : 93,
+					length : 30,
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 99,
+					length : 89,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 12,
+					length : 30,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 95,
+					length : 54,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 45,
+					length : 93,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 4,
+					length : 30,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 41,
+					length : 90,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 30,
+					length : 100,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 83,
+					length : 64,
 				),
 				$client->messageEntityPre(
 					offset : 0,
-					length : 44,
-					language : 'zoWZvTORsYkxtcB2',
+					length : 89,
+					language : 's6N53U7ybamWZrXT',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
-					length : 56,
+					length : 39,
 					url : 'https://docs.liveproto.dev',
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
-					length : 18,
-					user_id : -3157919237384734286,
+					length : 49,
+					user_id : 3491009674767929579,
 				),
 				$client->inputMessageEntityMentionName(
 					offset : 0,
-					length : 26,
+					length : 30,
 					user_id : $client->get_input_user(user : '@TakNone'),
 				),
 				$client->messageEntityPhone(
 					offset : 0,
-					length : 47,
+					length : 27,
 				),
 				$client->messageEntityCashtag(
 					offset : 0,
-					length : 8,
+					length : 15,
 				),
 				$client->messageEntityUnderline(
 					offset : 0,
-					length : 3,
+					length : 51,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 17,
+					length : 84,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 1,
+					length : 29,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 90,
+					length : 61,
 				),
 				$client->messageEntityCustomEmoji(
 					offset : 0,
-					length : 15,
-					document_id : -7453111374058562993,
+					length : 68,
+					document_id : -6264690174002953393,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 35,
+					length : 77,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -134,33 +134,33 @@ $messageMedia = $client->messageMediaToDo(
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 20,
-					date : 22,
+					length : 24,
+					date : 39,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 35,
+					length : 46,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 25,
-					old_text : '5cUGwDOVdZNEmt3v',
+					length : 83,
+					old_text : 't4SWgUrBvfO08zpb',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 13,
+					length : 17,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 25,
+					length : 40,
 				),
 			),
 		),
 		list : array(
 			$client->todoItem(
-				id : 24,
+				id : 82,
 				title : $client->textWithEntities(
-					text : 'p8m9JawE56ZWXRMf',
+					text : 'UgWiXAMx8f7RtcwD',
 					entities : array(
 						$client->messageEntityUnknown(...),
 						$client->messageEntityMention(...),
@@ -195,11 +195,11 @@ $messageMedia = $client->messageMediaToDo(
 	),
 	completions : array(
 		$client->todoCompletion(
-			id : 94,
+			id : 78,
 			completed_by : $client->peerUser(
-				user_id : -7142024195520680287,
+				user_id : -5076674829333857396,
 			),
-			date : 91,
+			date : 75,
 		),
 	),
 );

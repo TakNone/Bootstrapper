@@ -2,7 +2,7 @@
 
 **Description** : *Access restriction settings for a managed bot &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.accessSettings#dd1fbf93 flags:# restricted:flags.0?true add_users:flags.1?Vector<User> = bots.AccessSettings;
@@ -33,7 +33,7 @@ $botsAccessSettings = $client->bots->accessSettings(
 	restricted : true,
 	add_users : array(
 		$client->userEmpty(
-			id : 1777563640123338659,
+			id : 5986587636016866712,
 		),
 		$client->user(
 			self : true,
@@ -67,24 +67,24 @@ $botsAccessSettings = $client->bots->accessSettings(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 1506565114234514104,
-			access_hash : 2790656901767785950,
+			id : -2037645285459703460,
+			access_hash : 5098405403191811965,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 33,
+			bot_info_version : 26,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'QtNBqiXaOhr1mgw8',
-					reason : 'dIn753bZrcYqAzWu',
-					text : 'Q4RvEYmZ7XlVdib3',
+					platform : 'gWABXbziSD3hfkpN',
+					reason : 'SAsaW8l4QYOofL6z',
+					text : 'J1jG5U0MVz83qPtZ',
 				),
 			),
-			bot_inline_placeholder : 'JZ6NsTuKREYzki5y',
-			lang_code : 'Jwx96tTg1HubUB53',
+			bot_inline_placeholder : 'rVMAvod7xhquCQKp',
+			lang_code : 'NWwv5XfV6sQp4iu9',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -97,20 +97,20 @@ $botsAccessSettings = $client->bots->accessSettings(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 20,
+				max_id : 70,
 			),
 			color : $client->peerColor(
-				color : 96,
-				background_emoji_id : -8559371364434512160,
+				color : 47,
+				background_emoji_id : 1594756763352658267,
 			),
 			profile_color : $client->peerColor(
-				color : 61,
-				background_emoji_id : -7324242441509329652,
+				color : 58,
+				background_emoji_id : -2333266625584794369,
 			),
-			bot_active_users : 59,
-			bot_verification_icon : -3660340806863383117,
-			send_paid_messages_stars : 801111359982202622,
-			linked_community_id : -2710674591826432647,
+			bot_active_users : 32,
+			bot_verification_icon : -3542030532948617347,
+			send_paid_messages_stars : 882181510123883736,
+			linked_community_id : -3999512467903250404,
 		),
 	),
 );

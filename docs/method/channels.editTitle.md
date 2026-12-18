@@ -2,7 +2,7 @@
 
 **Description** : *Edit the name of a channel/supergroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.editTitle#566decd0 channel:InputChannel title:string = Updates;
@@ -44,6 +44,6 @@ channels.editTitle#566decd0 channel:InputChannel title:string = Updates;
 ```php
 $updates = $client->channels->editTitle(
 	channel : $client->get_input_channel(channel : '@LiveProto'),
-	title : 'n3TZAiD5rw0hFsdL',
+	title : 'ZG51PT9RyIHsSQp7',
 );
 ```

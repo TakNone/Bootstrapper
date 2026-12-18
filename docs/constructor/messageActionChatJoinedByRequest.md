@@ -2,7 +2,7 @@
 
 **Description** : *A user was accepted into the group by an admin*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionChatJoinedByRequest#ebbca3cb = MessageAction;

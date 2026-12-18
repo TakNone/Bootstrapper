@@ -2,7 +2,7 @@
 
 **Description** : *JPEG image\. MIME type: image/jpeg*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storage.fileJpeg#7efe0e = storage.FileType;

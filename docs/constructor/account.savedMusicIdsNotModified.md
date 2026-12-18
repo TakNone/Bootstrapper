@@ -2,7 +2,7 @@
 
 **Description** : *The list of IDs of songs \(document\.ids\) currently pinned on our profile hasn&#039;t changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.savedMusicIdsNotModified#4fc81d6e = account.SavedMusicIds;

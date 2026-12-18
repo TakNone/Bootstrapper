@@ -2,7 +2,7 @@
 
 **Description** : *Bank statement*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureValueTypeBankStatement#89137c0d = SecureValueType;

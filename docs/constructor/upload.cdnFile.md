@@ -2,7 +2,7 @@
 
 **Description** : *Represent a chunk of a CDN file*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 upload.cdnFile#a99fca4f bytes:bytes = upload.CdnFile;

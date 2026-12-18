@@ -2,7 +2,7 @@
 
 **Description** : *Edit forum topic*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.editForumTopic#cecc1134 flags:# peer:InputPeer topic_id:int title:flags.0?string icon_emoji_id:flags.1?long closed:flags.2?Bool hidden:flags.3?Bool = Updates;
@@ -45,9 +45,9 @@ messages.editForumTopic#cecc1134 flags:# peer:InputPeer topic_id:int title:flags
 ```php
 $updates = $client->messages->editForumTopic(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	topic_id : 81,
-	title : 'nXlYM95utT41NhQS',
-	icon_emoji_id : -7891554379159157261,
+	topic_id : 83,
+	title : '16XC8lcIauhAT7GF',
+	icon_emoji_id : -6219423648910963699,
 	closed : true,
 	hidden : true,
 );

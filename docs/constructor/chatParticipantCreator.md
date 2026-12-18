@@ -2,7 +2,7 @@
 
 **Description** : *Represents the creator of the basic group &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatParticipantCreator#e1f867b8 flags:# user_id:long rank:flags.0?string = ChatParticipant;
@@ -30,7 +30,7 @@ chatParticipantCreator#e1f867b8 flags:# user_id:long rank:flags.0?string = ChatP
 
 ```php
 $chatParticipant = $client->chatParticipantCreator(
-	user_id : -4174771341813481721,
-	rank : '5j2ASFlHr1fBZNRb',
+	user_id : 6471687442575105618,
+	rank : 'S7vbnL8usIceET3B',
 );
 ```

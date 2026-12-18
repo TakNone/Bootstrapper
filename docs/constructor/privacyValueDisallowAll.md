@@ -2,7 +2,7 @@
 
 **Description** : *Disallow all users*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyValueDisallowAll#8b73e763 = PrivacyRule;

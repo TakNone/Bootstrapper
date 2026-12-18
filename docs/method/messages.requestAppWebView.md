@@ -2,7 +2,7 @@
 
 **Description** : *Open a bot mini app from a direct Mini App deep link, sending over user information after user confirmation*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.requestAppWebView#53618bce flags:# write_allowed:flags.0?true compact:flags.7?true fullscreen:flags.8?true peer:InputPeer app:InputBotApp start_param:flags.1?string theme_params:flags.2?DataJSON platform:string = WebViewResult;
@@ -53,13 +53,13 @@ $webViewResult = $client->messages->requestAppWebView(
 	fullscreen : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 	app : $client->inputBotAppID(
-		id : -8785309268560818120,
-		access_hash : 4119008100549684327,
+		id : 6378325620124568602,
+		access_hash : -6639740798451119292,
 	),
-	start_param : 's4tJwnWp37DeQGiM',
+	start_param : '9hEQm8yk0uXqdxgY',
 	theme_params : $client->dataJSON(
-		data : 'tvx4mP2kuUATfWrQ',
+		data : 'yQgqDp1Pmk0xA4Vf',
 	),
-	platform : 'aVWEAl05krhg9DUm',
+	platform : 'uDXZCRLrYVcBdM4I',
 );
 ```

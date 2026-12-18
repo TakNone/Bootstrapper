@@ -2,7 +2,7 @@
 
 **Description** : *User is choosing a sticker*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 sendMessageChooseStickerAction#b05ac6b1 = SendMessageAction;

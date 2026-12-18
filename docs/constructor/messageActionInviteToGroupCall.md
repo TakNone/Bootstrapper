@@ -2,7 +2,7 @@
 
 **Description** : *A set of users was invited to a video chat/livestream &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionInviteToGroupCall#502f92f7 call:InputGroupCall users:Vector<long> = MessageAction;
@@ -30,9 +30,9 @@ messageActionInviteToGroupCall#502f92f7 call:InputGroupCall users:Vector<long> =
 ```php
 $messageAction = $client->messageActionInviteToGroupCall(
 	call : $client->inputGroupCall(
-		id : 479279159654883865,
-		access_hash : -2642145500282844058,
+		id : 203059773679524007,
+		access_hash : 503068370998259605,
 	),
-	users : array(-7948039182795340086),
+	users : array(8244590685715822880),
 );
 ```

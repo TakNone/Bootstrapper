@@ -2,7 +2,7 @@
 
 **Description** : *Forwarded story*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaStory#89fdd778 peer:InputPeer id:int = InputMedia;
@@ -30,6 +30,6 @@ inputMediaStory#89fdd778 peer:InputPeer id:int = InputMedia;
 ```php
 $inputMedia = $client->inputMediaStory(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	id : 39,
+	id : 97,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Whether we can see the last online timestamp of this user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyKeyStatusTimestamp#bc2eab30 = PrivacyKey;

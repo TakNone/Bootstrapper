@@ -1,6 +1,6 @@
 # messages.chatInviteJoinResultWebView
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.chatInviteJoinResultWebView#61ca29d3 bot_id:long query_id:long users:Vector<User> = messages.ChatInviteJoinResult;
@@ -28,11 +28,11 @@ messages.chatInviteJoinResultWebView#61ca29d3 bot_id:long query_id:long users:Ve
 
 ```php
 $messagesChatInviteJoinResult = $client->messages->chatInviteJoinResultWebView(
-	bot_id : 72552276056453808,
-	query_id : 7171950426550251180,
+	bot_id : 2057945828660390018,
+	query_id : -5545128223443822857,
 	users : array(
 		$client->userEmpty(
-			id : -1942054226876449748,
+			id : 4254050557499001902,
 		),
 		$client->user(
 			self : true,
@@ -66,24 +66,24 @@ $messagesChatInviteJoinResult = $client->messages->chatInviteJoinResultWebView(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -1124826574997551289,
-			access_hash : 352908995320460924,
+			id : -3596805901805820745,
+			access_hash : 8782466822479624481,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 65,
+			bot_info_version : 100,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'nct7RLswHaYiJvND',
-					reason : 'CXzfthku5DVpwUOi',
-					text : 'GPrJUenkXop45fyg',
+					platform : 'YDnGske0vJNHwU5C',
+					reason : 'dWmYC6NZ9Xsaqvck',
+					text : 'UcL3DIYw4QNvXAp5',
 				),
 			),
-			bot_inline_placeholder : 'JBL6vx17qEwsfZYd',
-			lang_code : 'w1pmRPd6XLtIJWzQ',
+			bot_inline_placeholder : 'lJ5zETsvgSYbxoWf',
+			lang_code : 'yLIG1nest60V5W7O',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -96,20 +96,20 @@ $messagesChatInviteJoinResult = $client->messages->chatInviteJoinResultWebView(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 77,
+				max_id : 97,
 			),
 			color : $client->peerColor(
 				color : 94,
-				background_emoji_id : 2730355156445415133,
+				background_emoji_id : -8542592250761858137,
 			),
 			profile_color : $client->peerColor(
-				color : 64,
-				background_emoji_id : -5538308185612641702,
+				color : 41,
+				background_emoji_id : 1775756164840892512,
 			),
-			bot_active_users : 83,
-			bot_verification_icon : -5072765608299026031,
-			send_paid_messages_stars : -8276639062183324951,
-			linked_community_id : -5880218510260820339,
+			bot_active_users : 27,
+			bot_verification_icon : -7774540739006067348,
+			send_paid_messages_stars : 7368009886055595504,
+			linked_community_id : 3041571177921947634,
 		),
 	),
 );

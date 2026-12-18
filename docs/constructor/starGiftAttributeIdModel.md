@@ -2,7 +2,7 @@
 
 **Description** : *The ID of a model of a collectible gift &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftAttributeIdModel#48aaae3c document_id:long = StarGiftAttributeId;
@@ -28,6 +28,6 @@ starGiftAttributeIdModel#48aaae3c document_id:long = StarGiftAttributeId;
 
 ```php
 $starGiftAttributeId = $client->starGiftAttributeIdModel(
-	document_id : 6011355002739502102,
+	document_id : 232864123574189064,
 );
 ```

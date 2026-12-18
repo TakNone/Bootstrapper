@@ -2,7 +2,7 @@
 
 **Description** : *Represents a message effect &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 availableEffect#93c3e27e flags:# premium_required:flags.2?true id:long emoticon:string static_icon_id:flags.0?long effect_sticker_id:long effect_animation_id:flags.1?long = AvailableEffect;
@@ -35,10 +35,10 @@ availableEffect#93c3e27e flags:# premium_required:flags.2?true id:long emoticon:
 ```php
 $availableEffect = $client->availableEffect(
 	premium_required : true,
-	id : -7398141376783625513,
-	emoticon : 'ZSCDW2jAJrxnRbVk',
-	static_icon_id : -9219213110971023206,
-	effect_sticker_id : -8417497559243915998,
-	effect_animation_id : -3472138126843734680,
+	id : 3201435435754155709,
+	emoticon : 'Su4xq3ER0WTG6plO',
+	static_icon_id : 4007139044746327859,
+	effect_sticker_id : 242509855130379841,
+	effect_animation_id : -6762367955935003063,
 );
 ```

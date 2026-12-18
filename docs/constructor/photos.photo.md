@@ -2,7 +2,7 @@
 
 **Description** : *Photo with auxiliary data*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 photos.photo#20212ca8 photo:Photo users:Vector<User> = photos.Photo;
@@ -30,11 +30,11 @@ photos.photo#20212ca8 photo:Photo users:Vector<User> = photos.Photo;
 ```php
 $photosPhoto = $client->photos->photo(
 	photo : $client->photoEmpty(
-		id : -8009007704883418458,
+		id : 175743987798656157,
 	),
 	users : array(
 		$client->userEmpty(
-			id : 2616462298377275249,
+			id : 2549501097805000015,
 		),
 		$client->user(
 			self : true,
@@ -68,24 +68,24 @@ $photosPhoto = $client->photos->photo(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 7996742813780757365,
-			access_hash : 2215869272209250775,
+			id : 6843771255889162189,
+			access_hash : -3565967515747146077,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 11,
+			bot_info_version : 22,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'LgFvnlS3XipH1qyu',
-					reason : 'NQD5CZ62dloGuthw',
-					text : '6btVRIKrzSTk2svL',
+					platform : 'ZFRvwDsxT9geOYLS',
+					reason : 'cEvaQdVo3uFGMsBY',
+					text : '2U37ozOdvSXAqTc0',
 				),
 			),
-			bot_inline_placeholder : '5l7QjO1v98MuJndX',
-			lang_code : 'G2zdb7FjfaATECrs',
+			bot_inline_placeholder : '3u0JFNhSdVs1Me48',
+			lang_code : 'GgELAvsf8p4FoJre',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -98,20 +98,20 @@ $photosPhoto = $client->photos->photo(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 94,
+				max_id : 12,
 			),
 			color : $client->peerColor(
-				color : 66,
-				background_emoji_id : -9011053984502473308,
+				color : 29,
+				background_emoji_id : -1770865695271706590,
 			),
 			profile_color : $client->peerColor(
-				color : 83,
-				background_emoji_id : 1097987875282247894,
+				color : 98,
+				background_emoji_id : 6997974315920186820,
 			),
-			bot_active_users : 86,
-			bot_verification_icon : -469484635320458291,
-			send_paid_messages_stars : 5676038367842096331,
-			linked_community_id : -4926796824927030469,
+			bot_active_users : 5,
+			bot_verification_icon : -5641856464256025867,
+			send_paid_messages_stars : 2798552686941519874,
+			linked_community_id : 2211601217472863670,
 		),
 	),
 );

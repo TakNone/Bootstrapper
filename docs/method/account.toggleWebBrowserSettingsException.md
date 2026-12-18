@@ -1,6 +1,6 @@
 # account.toggleWebBrowserSettingsException
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.toggleWebBrowserSettingsException#60ed4229 flags:# delete:flags.1?true open_external_browser:flags.0?Bool url:string = Updates;

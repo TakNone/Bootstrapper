@@ -2,7 +2,7 @@
 
 **Description** : *A sponsored peer*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 sponsoredPeer#c69708d3 flags:# random_id:bytes peer:Peer sponsor_info:flags.0?string additional_info:flags.1?string = SponsoredPeer;
@@ -34,9 +34,9 @@ sponsoredPeer#c69708d3 flags:# random_id:bytes peer:Peer sponsor_info:flags.0?st
 $sponsoredPeer = $client->sponsoredPeer(
 	random_id : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	peer : $client->peerUser(
-		user_id : -1166473688939918395,
+		user_id : 1655781094214523731,
 	),
-	sponsor_info : 'dHKPwjG9SNIu42Rl',
-	additional_info : '1B6tZlkpAhFsWHza',
+	sponsor_info : 'FYjv8C7ke4O65sXM',
+	additional_info : 'VErpegaK59Gfmt32',
 );
 ```

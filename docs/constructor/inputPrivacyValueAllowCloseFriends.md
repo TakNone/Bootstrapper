@@ -2,7 +2,7 @@
 
 **Description** : *Allow only close friends &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPrivacyValueAllowCloseFriends#2f453e49 = InputPrivacyRule;

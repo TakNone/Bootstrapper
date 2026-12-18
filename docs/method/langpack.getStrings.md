@@ -2,7 +2,7 @@
 
 **Description** : *Get strings from a language pack*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 langpack.getStrings#efea3803 lang_pack:string lang_code:string keys:Vector<string> = Vector<LangPackString>;
@@ -39,8 +39,8 @@ langpack.getStrings#efea3803 lang_pack:string lang_code:string keys:Vector<strin
 
 ```php
 $langPackString = $client->langpack->getStrings(
-	lang_pack : 'NyA96Jvm1LCaw35T',
-	lang_code : 'I57gxaBG1SoQfCJh',
-	keys : array('F8torYhn6CUTQJsd'),
+	lang_pack : 'bPT8dNaxmw0KEqtL',
+	lang_code : 'kFDn7HWBqvyoUcTM',
+	keys : array('qcFlUT8ZPgB35KHM'),
 );
 ```

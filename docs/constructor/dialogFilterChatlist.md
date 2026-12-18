@@ -2,7 +2,7 @@
 
 **Description** : *A folder imported using a chat folder deep link &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 dialogFilterChatlist#96537bd7 flags:# has_my_invites:flags.26?true title_noanimate:flags.28?true id:int title:TextWithEntities emoticon:flags.25?string color:flags.27?int pinned_peers:Vector<InputPeer> include_peers:Vector<InputPeer> = DialogFilter;
@@ -38,99 +38,99 @@ dialogFilterChatlist#96537bd7 flags:# has_my_invites:flags.26?true title_noanima
 $dialogFilter = $client->dialogFilterChatlist(
 	has_my_invites : true,
 	title_noanimate : true,
-	id : 87,
+	id : 53,
 	title : $client->textWithEntities(
-		text : 'U8cGDhrInF1XpiVQ',
+		text : 'oWSuD6Y1itdjNThK',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 90,
+				length : 83,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 39,
+				length : 95,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 43,
+				length : 9,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 99,
+				length : 44,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 78,
+				length : 26,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 99,
+				length : 36,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 57,
+				length : 69,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 86,
+				length : 20,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 97,
+				length : 43,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 96,
-				language : 'nhdNZYjxIazCW3sb',
+				length : 72,
+				language : '41acjgHhbiBGdsDQ',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 93,
+				length : 65,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 73,
-				user_id : -2693769315814371431,
+				length : 74,
+				user_id : 7931799639939784616,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 83,
+				length : 11,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 42,
+				length : 22,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 28,
+				length : 33,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 7,
+				length : 24,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 3,
+				length : 13,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 87,
+				length : 1,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 18,
+				length : 50,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 37,
-				document_id : -2638678738937852952,
+				length : 39,
+				document_id : 6543998754387302879,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 58,
+				length : 3,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -140,30 +140,30 @@ $dialogFilter = $client->dialogFilterChatlist(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 60,
-				date : 74,
+				length : 92,
+				date : 29,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 39,
+				length : 40,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 53,
-				old_text : 'sWCgLmQcTNDMwn53',
+				length : 43,
+				old_text : 'QDHsfk470Njo8tBY',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 4,
+				length : 12,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 63,
+				length : 53,
 			),
 		),
 	),
-	emoticon : 'a1psTgbUkFEWN4CR',
-	color : 33,
+	emoticon : 'VeDiIhCWBko1n0FL',
+	color : 0,
 	pinned_peers : array($client->get_input_peer(peer : '@LiveProtoChat')),
 	include_peers : array($client->get_input_peer(peer : '@LiveProtoChat')),
 );

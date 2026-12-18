@@ -2,7 +2,7 @@
 
 **Description** : *Clear all drafts*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.clearAllDrafts#7e58ee9c = Bool;

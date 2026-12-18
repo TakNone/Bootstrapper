@@ -2,7 +2,7 @@
 
 **Description** : *No new reactions are available*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.availableReactionsNotModified#9f071957 = messages.AvailableReactions;

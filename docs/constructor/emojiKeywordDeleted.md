@@ -2,7 +2,7 @@
 
 **Description** : *Deleted emoji keyword*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emojiKeywordDeleted#236df622 keyword:string emoticons:Vector<string> = EmojiKeyword;
@@ -29,7 +29,7 @@ emojiKeywordDeleted#236df622 keyword:string emoticons:Vector<string> = EmojiKeyw
 
 ```php
 $emojiKeyword = $client->emojiKeywordDeleted(
-	keyword : '3yeoMtvF4RAWSg2Y',
-	emoticons : array('eXBubtafEM0HhvdV'),
+	keyword : 'oVBEJgwRHy0er4D8',
+	emoticons : array('drKPT24micA5lvpQ'),
 );
 ```

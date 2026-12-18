@@ -2,7 +2,7 @@
 
 **Description** : *Info about or the order of quick reply shortcuts &raquo; was changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateQuickReplies#f9470ab2 quick_replies:Vector<QuickReply> = Update;
@@ -30,10 +30,10 @@ updateQuickReplies#f9470ab2 quick_replies:Vector<QuickReply> = Update;
 $update = $client->updateQuickReplies(
 	quick_replies : array(
 		$client->quickReply(
-			shortcut_id : 17,
-			shortcut : 'sovfday7Fc4MuPJS',
-			top_message : 66,
-			count : 71,
+			shortcut_id : 77,
+			shortcut : 'HTyZ9p3WrDb1mUts',
+			top_message : 64,
+			count : 55,
 		),
 	),
 );

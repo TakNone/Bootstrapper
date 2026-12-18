@@ -2,7 +2,7 @@
 
 **Description** : *Describes a gift that the current user won in an auction*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftAuctionAcquiredGift#42b00348 flags:# name_hidden:flags.0?true peer:Peer date:int bid_amount:long round:int pos:int message:flags.1?TextWithEntities gift_num:flags.2?int = StarGiftAuctionAcquiredGift;
@@ -38,104 +38,104 @@ starGiftAuctionAcquiredGift#42b00348 flags:# name_hidden:flags.0?true peer:Peer 
 $starGiftAuctionAcquiredGift = $client->starGiftAuctionAcquiredGift(
 	name_hidden : true,
 	peer : $client->peerUser(
-		user_id : -6147954942046124155,
+		user_id : 6521830544761862354,
 	),
-	date : 26,
-	bid_amount : 3229807022133892821,
-	round : 11,
-	pos : 13,
+	date : 89,
+	bid_amount : 339356790358170531,
+	round : 69,
+	pos : 38,
 	message : $client->textWithEntities(
-		text : 'XyPBqUaKtGITcvbz',
+		text : 'NXq9sDrA8yTLMO4V',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 78,
+				length : 16,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 62,
+				length : 53,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 38,
+				length : 79,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 75,
+				length : 81,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 20,
+				length : 56,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 73,
+				length : 15,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 9,
+				length : 20,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 48,
+				length : 79,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 23,
+				length : 32,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 32,
-				language : 'LVGJ47NspO81REbm',
+				length : 40,
+				language : 'm6OgANL3ZjV5Ky0i',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 38,
+				length : 95,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 87,
-				user_id : 3516571754679344071,
+				length : 16,
+				user_id : 7151544563004324225,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 18,
+				length : 75,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 26,
+				length : 67,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 98,
+				length : 21,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 48,
+				length : 83,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 70,
+				length : 40,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 98,
+				length : 82,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 5,
+				length : 78,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 90,
-				document_id : 6511006578761015137,
+				length : 80,
+				document_id : 4963925603439698483,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 3,
+				length : 18,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -145,28 +145,28 @@ $starGiftAuctionAcquiredGift = $client->starGiftAuctionAcquiredGift(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 40,
-				date : 7,
+				length : 35,
+				date : 61,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 12,
+				length : 97,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 8,
-				old_text : 'OI9QBnKZpN6XkCYW',
+				length : 69,
+				old_text : 'q1feKgQBr6AOCEPn',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 68,
+				length : 20,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 6,
+				length : 14,
 			),
 		),
 	),
-	gift_num : 50,
+	gift_num : 68,
 );
 ```

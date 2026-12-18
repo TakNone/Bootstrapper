@@ -2,7 +2,7 @@
 
 **Description** : *The participants of a basic group &raquo; changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateChatParticipants#7761198 participants:ChatParticipants = Update;
@@ -29,12 +29,12 @@ updateChatParticipants#7761198 participants:ChatParticipants = Update;
 ```php
 $update = $client->updateChatParticipants(
 	participants : $client->chatParticipantsForbidden(
-		chat_id : 7754480733475099377,
+		chat_id : 7059478355914749203,
 		self_participant : $client->chatParticipant(
-			user_id : -286154607643698633,
-			inviter_id : -3952491051378623512,
-			date : 57,
-			rank : 'TKW9vV63CHaUmYXn',
+			user_id : 4786968557555872476,
+			inviter_id : -8137334117741558483,
+			date : 41,
+			rank : 'OxYcnkGSBpf7FgTJ',
 		),
 	),
 );

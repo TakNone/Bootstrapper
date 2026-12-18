@@ -2,7 +2,7 @@
 
 **Description** : *Use this to accept a Seamless Telegram Login authorization request, for more info click here &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.acceptUrlAuth#18dd4e92 flags:# write_allowed:flags.0?true share_phone_number:flags.3?true peer:flags.1?InputPeer msg_id:flags.1?int button_id:flags.1?int url:flags.2?string match_code:flags.4?string tonconnect_session:flags.5?InputTonConnectOauthSession = UrlAuthResult;
@@ -39,16 +39,16 @@ $urlAuthResult = $client->messages->acceptUrlAuth(
 	write_allowed : true,
 	share_phone_number : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	msg_id : 21,
-	button_id : 40,
+	msg_id : 87,
+	button_id : 81,
 	url : 'https://docs.liveproto.dev',
-	match_code : 'aoSMrtyGZIN642BO',
+	match_code : 'M0w4HXyGSk2c6jVP',
 	tonconnect_session : $client->inputTonConnectOauthSession(
-		session_id : -3522478974136521258,
+		session_id : 65321344316244012,
 		challenge_answer : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		body : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		proof : $client->walletOwnershipProof(
-			timestamp : 69,
+			timestamp : 61,
 			signature : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 	),

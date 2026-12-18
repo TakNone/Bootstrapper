@@ -2,7 +2,7 @@
 
 **Description** : *Defines a user for further interaction*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputUser#f21158c6 user_id:long access_hash:long = InputUser;
@@ -29,7 +29,7 @@ inputUser#f21158c6 user_id:long access_hash:long = InputUser;
 
 ```php
 $inputUser = $client->inputUser(
-	user_id : 7730814445818351912,
-	access_hash : -6565310523774167799,
+	user_id : -1551152341470295565,
+	access_hash : -8987503472302701970,
 );
 ```

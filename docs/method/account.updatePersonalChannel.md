@@ -2,7 +2,7 @@
 
 **Description** : *Associate \(or remove\) a personal channel &raquo;, that will be listed on our personal profile page &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.updatePersonalChannel#d94305e0 channel:InputChannel = Bool;

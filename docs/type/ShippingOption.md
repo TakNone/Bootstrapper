@@ -2,7 +2,7 @@
 
 **Description** : *Shipping options*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 shippingOption#b6213cdf id:string title:string prices:Vector<LabeledPrice> = ShippingOption;

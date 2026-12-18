@@ -2,7 +2,7 @@
 
 **Description** : *Summary of a peer&#039;s active stories &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 recentStory#711d692d flags:# live:flags.0?true max_id:flags.1?int = RecentStory;

@@ -2,7 +2,7 @@
 
 **Description** : *The banned rights of a user were changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionParticipantToggleBan#e6d83d7e prev_participant:ChannelParticipant new_participant:ChannelParticipant = ChannelAdminLogEventAction;
@@ -30,16 +30,16 @@ channelAdminLogEventActionParticipantToggleBan#e6d83d7e prev_participant:Channel
 ```php
 $channelAdminLogEventAction = $client->channelAdminLogEventActionParticipantToggleBan(
 	prev_participant : $client->channelParticipant(
-		user_id : -8892015367891155261,
-		date : 2,
-		subscription_until_date : 4,
-		rank : 'bLog9mtYjlFvaxCO',
+		user_id : -8244908187692603692,
+		date : 69,
+		subscription_until_date : 46,
+		rank : 'qAfYDb5K0dvFjBNz',
 	),
 	new_participant : $client->channelParticipant(
-		user_id : 1569564721138418159,
-		date : 14,
-		subscription_until_date : 95,
-		rank : 'MgwSxmoI1su0hyEj',
+		user_id : -3136745692443099972,
+		date : 21,
+		subscription_until_date : 83,
+		rank : 'XMHyOtgfNzTJorj2',
 	),
 );
 ```

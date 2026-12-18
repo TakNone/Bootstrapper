@@ -2,7 +2,7 @@
 
 **Description** : *Message by ID*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessageID#a676a322 id:int = InputMessage;
@@ -28,6 +28,6 @@ inputMessageID#a676a322 id:int = InputMessage;
 
 ```php
 $inputMessage = $client->inputMessageID(
-	id : 92,
+	id : 79,
 );
 ```

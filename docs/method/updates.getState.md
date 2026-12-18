@@ -2,7 +2,7 @@
 
 **Description** : *Returns a current state of updates*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updates.getState#edd4882a = updates.State;

@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about a bot business connection*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botBusinessConnection#8f34b2f5 flags:# disabled:flags.1?true connection_id:string user_id:long dc_id:int date:int rights:flags.2?BusinessBotRights = BotBusinessConnection;
@@ -35,10 +35,10 @@ botBusinessConnection#8f34b2f5 flags:# disabled:flags.1?true connection_id:strin
 ```php
 $botBusinessConnection = $client->botBusinessConnection(
 	disabled : true,
-	connection_id : 'Sz7pyg28wsjPlBuh',
-	user_id : 5442825954662828896,
-	dc_id : 76,
-	date : 2,
+	connection_id : 'rwWedTfYNAv1oHaR',
+	user_id : -1936420521784193643,
+	dc_id : 80,
+	date : 75,
 	rights : $client->businessBotRights(
 		reply : true,
 		read_messages : true,

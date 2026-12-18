@@ -1,6 +1,6 @@
 # updateNewEphemeralMessage
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateNewEphemeralMessage#20bcbba1 message:EphemeralMessage = Update;
@@ -31,107 +31,107 @@ $update = $client->updateNewEphemeralMessage(
 		welcome_template : true,
 		invert_media : true,
 		noforwards : true,
-		id : 62,
+		id : 65,
 		from_id : $client->peerUser(
-			user_id : 200299435268426347,
+			user_id : -3375946375108355742,
 		),
 		peer_id : $client->peerUser(
-			user_id : 3006514392654568441,
+			user_id : -1665083205895912350,
 		),
-		receiver_id : 8288148707222350502,
-		top_msg_id : 36,
-		date : 94,
-		message : 'CTdzrIUel61aoL0b',
+		receiver_id : -2144398025784401709,
+		top_msg_id : 31,
+		date : 31,
+		message : 'DA12jQLwBmSUp8Ff',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 91,
+				length : 8,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 35,
+				length : 27,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 32,
+				length : 77,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 24,
+				length : 36,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 87,
+				length : 22,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 61,
+				length : 35,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 38,
+				length : 78,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 98,
+				length : 13,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 80,
+				length : 82,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 29,
-				language : 'TQwCgVrsGj6FPB1M',
+				length : 31,
+				language : 'eA0j8PnFSGr2ECUH',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 80,
+				length : 98,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 79,
-				user_id : -7707368475620757382,
+				length : 7,
+				user_id : 765511245093965376,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 2,
+				length : 44,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 78,
+				length : 64,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 48,
+				length : 4,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 2,
+				length : 94,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 34,
+				length : 84,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 63,
+				length : 91,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 10,
+				length : 60,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 78,
-				document_id : -9202501906727808412,
+				length : 1,
+				document_id : 5344958614537772369,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 85,
+				length : 40,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -141,25 +141,25 @@ $update = $client->updateNewEphemeralMessage(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 72,
-				date : 32,
+				length : 55,
+				date : 67,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 66,
+				length : 35,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 17,
-				old_text : 'yJQMPkYiBgEAmeGh',
+				length : 10,
+				old_text : 'mYrI4bXqz1BO5l7M',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 92,
+				length : 7,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 15,
+				length : 7,
 			),
 		),
 		media : $client->messageMediaEmpty(),
@@ -171,118 +171,118 @@ $update = $client->updateNewEphemeralMessage(
 			forum_topic : true,
 			quote : true,
 			reply_to_ephemeral : true,
-			reply_to_msg_id : 40,
+			reply_to_msg_id : 42,
 			reply_to_peer_id : $client->peerUser(
-				user_id : -8337771937818981975,
+				user_id : 7770628330057488837,
 			),
 			reply_from : $client->messageFwdHeader(
 				imported : true,
 				saved_out : true,
 				from_id : $client->peerUser(...),
-				from_name : 'dDQMfHybSq7cAW9r',
-				date : 17,
-				channel_post : 18,
-				post_author : 'ASWrPmDnTENG7q1d',
+				from_name : '0YDlKyIt4wb2iePF',
+				date : 69,
+				channel_post : 80,
+				post_author : '9qCuGkUxN0nYZ4SI',
 				saved_from_peer : $client->peerUser(...),
-				saved_from_msg_id : 53,
+				saved_from_msg_id : 30,
 				saved_from_id : $client->peerUser(...),
-				saved_from_name : '15rvmDgbMGC3NY62',
-				saved_date : 58,
-				psa_type : 'zDnh0RHil4YjKro8',
+				saved_from_name : 'xW4jl8TvNbySwpH9',
+				saved_date : 46,
+				psa_type : '2StzwrhxN1MXTFnl',
 			),
 			reply_media : $client->messageMediaEmpty(),
-			reply_to_top_id : 64,
-			quote_text : 'BH9ZjOgu1lAomdKF',
+			reply_to_top_id : 17,
+			quote_text : 'bzL5R3yZqSYMCfc7',
 			quote_entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
-					length : 9,
+					length : 13,
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 10,
+					length : 95,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 25,
+					length : 39,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 8,
+					length : 55,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 67,
+					length : 1,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 91,
+					length : 25,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 63,
+					length : 15,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 56,
+					length : 60,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 88,
+					length : 18,
 				),
 				$client->messageEntityPre(
 					offset : 0,
-					length : 70,
-					language : '3FLtCfGqSJhgnErx',
+					length : 35,
+					language : 'DGCZ6yXW3vzwILou',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
-					length : 76,
+					length : 38,
 					url : 'https://docs.liveproto.dev',
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
-					length : 75,
-					user_id : -2441368912219941799,
+					length : 28,
+					user_id : -5407923491462979255,
 				),
 				$client->inputMessageEntityMentionName(
 					offset : 0,
-					length : 93,
+					length : 69,
 					user_id : $client->get_input_user(user : '@TakNone'),
 				),
 				$client->messageEntityPhone(
 					offset : 0,
-					length : 1,
+					length : 37,
 				),
 				$client->messageEntityCashtag(
 					offset : 0,
-					length : 52,
+					length : 48,
 				),
 				$client->messageEntityUnderline(
 					offset : 0,
-					length : 56,
+					length : 67,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 35,
+					length : 95,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 69,
+					length : 17,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 97,
+					length : 85,
 				),
 				$client->messageEntityCustomEmoji(
 					offset : 0,
-					length : 42,
-					document_id : -3575674322544453056,
+					length : 57,
+					document_id : 116754018524132619,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 52,
+					length : 75,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -292,34 +292,34 @@ $update = $client->updateNewEphemeralMessage(
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 12,
-					date : 83,
+					length : 49,
+					date : 56,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 12,
+					length : 63,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 92,
-					old_text : 'fmpkDnsg8vCiPGOJ',
+					length : 93,
+					old_text : 'VpaJj59TUMZ6yK3W',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 96,
+					length : 21,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 4,
+					length : 58,
 				),
 			),
-			quote_offset : 51,
-			todo_item_id : 25,
+			quote_offset : 67,
+			todo_item_id : 26,
 			poll_option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			quote_rich : array(
 				$client->textEmpty(),
 				$client->textPlain(
-					text : 'SNBbnwHvE0tpI7sz',
+					text : 'EUx8CnagAYHVf3WM',
 				),
 				$client->textBold(
 					text : $client->textEmpty(...),
@@ -339,7 +339,7 @@ $update = $client->updateNewEphemeralMessage(
 				$client->textUrl(
 					text : $client->textEmpty(...),
 					url : 'https://docs.liveproto.dev',
-					webpage_id : 5255288141102326513,
+					webpage_id : -4308661406492555799,
 				),
 				$client->textEmail(
 					text : $client->textEmpty(...),
@@ -395,20 +395,20 @@ $update = $client->updateNewEphemeralMessage(
 					phone : '+1234567890',
 				),
 				$client->textImage(
-					document_id : -5641892201521511592,
-					w : 67,
-					h : 92,
+					document_id : -1419305841930201930,
+					w : 93,
+					h : 52,
 				),
 				$client->textAnchor(
 					text : $client->textEmpty(...),
-					name : 'BL2YtD9wWFHlr58z',
+					name : 'yAVNzJbGp2PwTils',
 				),
 				$client->textMath(
-					source : 'aSz0JtN3Pq6rZhML',
+					source : 'Km7rzPTdfEk56OZh',
 				),
 				$client->textCustomEmoji(
-					document_id : 3754816000516645497,
-					alt : 'Z2hIrMzSUNc4HKPJ',
+					document_id : 8879389933145183747,
+					alt : '5OFrGbcfJB0iZIqt',
 				),
 				$client->textSpoiler(
 					text : $client->textEmpty(...),
@@ -439,7 +439,7 @@ $update = $client->updateNewEphemeralMessage(
 				),
 				$client->textMentionName(
 					text : $client->textEmpty(...),
-					user_id : 3104984072881100872,
+					user_id : -4199940063993271580,
 				),
 				$client->textDate(
 					relative : true,
@@ -449,7 +449,7 @@ $update = $client->updateNewEphemeralMessage(
 					long_date : true,
 					day_of_week : true,
 					text : $client->textEmpty(...),
-					date : 33,
+					date : 69,
 				),
 				$client->textDiff(
 					text : $client->textEmpty(...),
@@ -478,7 +478,7 @@ $update = $client->updateNewEphemeralMessage(
 				),
 				$client->pageBlockAuthorDate(
 					author : $client->textEmpty(...),
-					published_date : 72,
+					published_date : 75,
 				),
 				$client->pageBlockHeader(
 					text : $client->textEmpty(...),
@@ -491,14 +491,14 @@ $update = $client->updateNewEphemeralMessage(
 				),
 				$client->pageBlockPreformatted(
 					text : $client->textEmpty(...),
-					language : 'WvZz6O21wpiME5SN',
+					language : 'eJBXmw5QYNknxORI',
 				),
 				$client->pageBlockFooter(
 					text : $client->textEmpty(...),
 				),
 				$client->pageBlockDivider(),
 				$client->pageBlockAnchor(
-					name : 'gJX8bYtUz40fZrhN',
+					name : 'zFJ5ITAl2c47awCm',
 				),
 				$client->pageBlockList(
 					items : array(
@@ -517,16 +517,16 @@ $update = $client->updateNewEphemeralMessage(
 				),
 				$client->pageBlockPhoto(
 					spoiler : true,
-					photo_id : -5443573210848906603,
+					photo_id : -1716554765118633115,
 					caption : $client->pageCaption(...),
 					url : 'https://docs.liveproto.dev',
-					webpage_id : 1291387241763428556,
+					webpage_id : 5701330714899792464,
 				),
 				$client->pageBlockVideo(
 					autoplay : true,
 					loop : true,
 					spoiler : true,
-					video_id : 2807156749780967833,
+					video_id : 1272081451203469149,
 					caption : $client->pageCaption(...),
 				),
 				$client->pageBlockCover(
@@ -536,18 +536,18 @@ $update = $client->updateNewEphemeralMessage(
 					full_width : true,
 					allow_scrolling : true,
 					url : 'https://docs.liveproto.dev',
-					html : '1fVoN72EZ4OkCtqP',
-					poster_photo_id : -4385372044579373554,
-					w : 69,
-					h : 31,
+					html : 'XvubDR7Qc680g9Kq',
+					poster_photo_id : 6405270060113311976,
+					w : 78,
+					h : 66,
 					caption : $client->pageCaption(...),
 				),
 				$client->pageBlockEmbedPost(
 					url : 'https://docs.liveproto.dev',
-					webpage_id : -7987086781791523170,
-					author_photo_id : 7930241347143700977,
-					author : 'FLs6JPHif20u5tV4',
-					date : 44,
+					webpage_id : -819339813545955850,
+					author_photo_id : 7928390433267589859,
+					author : 'erfjlXBHYpRmEZWV',
+					date : 25,
 					blocks : array(
 						$client->pageBlockUnsupported(...),
 						$client->pageBlockTitle(...),
@@ -689,7 +689,7 @@ $update = $client->updateNewEphemeralMessage(
 					channel : $client->chatEmpty(...),
 				),
 				$client->pageBlockAudio(
-					audio_id : 5876758147308819215,
+					audio_id : 7845483307091569330,
 					caption : $client->pageCaption(...),
 				),
 				$client->pageBlockKicker(
@@ -710,8 +710,8 @@ $update = $client->updateNewEphemeralMessage(
 						$client->pageListOrderedItemText(...),
 						$client->pageListOrderedItemBlocks(...),
 					),
-					start : 24,
-					type : '7BRk4VyCJWqSIe2p',
+					start : 18,
+					type : 'aUEnV0qbLs1We76I',
 				),
 				$client->pageBlockDetails(
 					open : true,
@@ -768,9 +768,9 @@ $update = $client->updateNewEphemeralMessage(
 				),
 				$client->pageBlockMap(
 					geo : $client->geoPointEmpty(...),
-					zoom : 4,
-					w : 34,
-					h : 99,
+					zoom : 64,
+					w : 70,
+					h : 11,
 					caption : $client->pageCaption(...),
 				),
 				$client->pageBlockHeading1(
@@ -792,19 +792,20 @@ $update = $client->updateNewEphemeralMessage(
 					text : $client->textEmpty(...),
 				),
 				$client->pageBlockMath(
-					source : 'EtCOVuA8Bedg3wbH',
+					source : '0XQN67GhPzeg4Ta1',
 				),
 				$client->pageBlockThinking(
 					text : $client->textEmpty(...),
 				),
 				$client->inputPageBlockMap(
 					geo : $client->inputGeoPointEmpty(...),
-					zoom : 38,
-					w : 37,
-					h : 79,
+					zoom : 31,
+					w : 52,
+					h : 72,
 					caption : $client->pageCaption(...),
 				),
 				$client->pageBlockBlockquoteBlocks(
+					collapsed : true,
 					blocks : array(
 						$client->pageBlockUnsupported(...),
 						$client->pageBlockTitle(...),
@@ -859,20 +860,20 @@ $update = $client->updateNewEphemeralMessage(
 					),
 				),
 				$client->pageBlockDocument(
-					document_id : 9014818821111220476,
+					document_id : -7761509046076436768,
 					caption : $client->pageCaption(...),
 				),
 			),
 			photos : array(
 				$client->photoEmpty(
-					id : 8605879865052012372,
+					id : -4238450264911663124,
 				),
 				$client->photo(
 					has_stickers : true,
-					id : -1595389687473598782,
-					access_hash : -3720896317040880945,
+					id : -3603646919638230250,
+					access_hash : -7956705571363067881,
 					file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-					date : 32,
+					date : 5,
 					sizes : array(
 						$client->photoSizeEmpty(...),
 						$client->photoSize(...),
@@ -886,20 +887,20 @@ $update = $client->updateNewEphemeralMessage(
 						$client->videoSizeEmojiMarkup(...),
 						$client->videoSizeStickerMarkup(...),
 					),
-					dc_id : 32,
+					dc_id : 75,
 				),
 			),
 			documents : array(
 				$client->documentEmpty(
-					id : 2055831111081201970,
+					id : 3887730802176422312,
 				),
 				$client->document(
-					id : -8667506120295818593,
-					access_hash : -2655711486330561248,
+					id : 6519263796880942546,
+					access_hash : -8318181970866065968,
 					file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-					date : 1,
-					mime_type : 'EhAq3ofjgtiLOWdb',
-					size : 3923697703836029220,
+					date : 74,
+					mime_type : '96goeUXEWDYnHtKO',
+					size : 5311657208621182198,
 					thumbs : array(
 						$client->photoSizeEmpty(...),
 						$client->photoSize(...),
@@ -913,7 +914,7 @@ $update = $client->updateNewEphemeralMessage(
 						$client->videoSizeEmojiMarkup(...),
 						$client->videoSizeStickerMarkup(...),
 					),
-					dc_id : 54,
+					dc_id : 34,
 					attributes : array(
 						$client->documentAttributeImageSize(...),
 						$client->documentAttributeAnimated(...),
@@ -927,8 +928,8 @@ $update = $client->updateNewEphemeralMessage(
 				),
 			),
 		),
-		chat_instance : 1272647336078842683,
-		anchor_msg_id : 4,
+		chat_instance : 8885808274642741455,
+		anchor_msg_id : 70,
 	),
 );
 ```

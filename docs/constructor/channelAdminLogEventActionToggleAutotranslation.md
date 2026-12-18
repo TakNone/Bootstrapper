@@ -2,7 +2,7 @@
 
 **Description** : *Channel autotranslation was toggled &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionToggleAutotranslation#c517f77e new_value:Bool = ChannelAdminLogEventAction;
@@ -28,6 +28,6 @@ channelAdminLogEventActionToggleAutotranslation#c517f77e new_value:Bool = Channe
 
 ```php
 $channelAdminLogEventAction = $client->channelAdminLogEventActionToggleAutotranslation(
-	new_value : true,
+	new_value : false,
 );
 ```

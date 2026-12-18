@@ -2,7 +2,7 @@
 
 **Description** : *The list of active \(or active and hidden\) stories has not changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.allStoriesNotModified#1158fe3e flags:# state:string stealth_mode:StoriesStealthMode = stories.AllStories;
@@ -30,10 +30,10 @@ stories.allStoriesNotModified#1158fe3e flags:# state:string stealth_mode:Stories
 
 ```php
 $storiesAllStories = $client->stories->allStoriesNotModified(
-	state : 'QGIByHCxLtZ0l5SN',
+	state : 'qoHjtMpVI6PFODcX',
 	stealth_mode : $client->storiesStealthMode(
-		active_until_date : 18,
-		cooldown_until_date : 39,
+		active_until_date : 51,
+		cooldown_until_date : 5,
 	),
 );
 ```

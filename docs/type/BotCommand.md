@@ -2,7 +2,7 @@
 
 **Description** : *Describes a bot command that can be used in a chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botCommand#9852d6d2 flags:# ephemeral:flags.0?true command:string description:string = BotCommand;

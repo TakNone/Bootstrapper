@@ -2,7 +2,7 @@
 
 **Description** : *Contains the full list of members of basic groups &raquo;; is NOT usable for supergroups/channels*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatParticipants#3cbc93f8 chat_id:long participants:Vector<ChatParticipant> version:int = ChatParticipants;
@@ -30,25 +30,25 @@ chatParticipants#3cbc93f8 chat_id:long participants:Vector<ChatParticipant> vers
 
 ```php
 $chatParticipants = $client->chatParticipants(
-	chat_id : 2999499629354321588,
+	chat_id : -4156337619086151274,
 	participants : array(
 		$client->chatParticipant(
-			user_id : 1552659727889721089,
-			inviter_id : -3148951965841205194,
-			date : 83,
-			rank : 'pishdP5MfVb0L9xS',
+			user_id : 7054493675934360740,
+			inviter_id : -2361579057796761862,
+			date : 89,
+			rank : 'CHA2eK9PQoT7BDFE',
 		),
 		$client->chatParticipantCreator(
-			user_id : 6218365386590479168,
-			rank : '9G6vEco0VRKtuwkl',
+			user_id : -6352790012957863306,
+			rank : 'xSvtn9d5oUIZY4Jc',
 		),
 		$client->chatParticipantAdmin(
-			user_id : 3208122579503807458,
-			inviter_id : 912170306503512548,
-			date : 52,
-			rank : 'FXifU9PxaTwYvRuo',
+			user_id : -6199539571926873802,
+			inviter_id : 29913856189199060,
+			date : 91,
+			rank : 'FYpmkJ08sVU1P5tx',
 		),
 	),
-	version : 42,
+	version : 45,
 );
 ```

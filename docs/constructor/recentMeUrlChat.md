@@ -2,7 +2,7 @@
 
 **Description** : *Recent t\.me link to a chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 recentMeUrlChat#b2da71d2 url:string chat_id:long = RecentMeUrl;
@@ -30,6 +30,6 @@ recentMeUrlChat#b2da71d2 url:string chat_id:long = RecentMeUrl;
 ```php
 $recentMeUrl = $client->recentMeUrlChat(
 	url : 'https://docs.liveproto.dev',
-	chat_id : 4378213460125169674,
+	chat_id : -6716293363972288743,
 );
 ```

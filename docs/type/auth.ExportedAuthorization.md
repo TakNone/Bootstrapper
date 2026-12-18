@@ -2,7 +2,7 @@
 
 **Description** : *Exported authorization*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.exportedAuthorization#b434e2b8 id:long bytes:bytes = auth.ExportedAuthorization;

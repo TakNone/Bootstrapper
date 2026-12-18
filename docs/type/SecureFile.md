@@ -2,7 +2,7 @@
 
 **Description** : *Secure passport file, for more info see the passport docs &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureFileEmpty#64199744 = SecureFile;

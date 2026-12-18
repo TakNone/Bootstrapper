@@ -2,7 +2,7 @@
 
 **Description** : *Represents a location tag attached to a story, with additional venue information*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 mediaAreaVenue#be82db9c coordinates:MediaAreaCoordinates geo:GeoPoint title:string address:string provider:string venue_id:string venue_type:string = MediaArea;
@@ -35,18 +35,18 @@ mediaAreaVenue#be82db9c coordinates:MediaAreaCoordinates geo:GeoPoint title:stri
 ```php
 $mediaArea = $client->mediaAreaVenue(
 	coordinates : $client->mediaAreaCoordinates(
-		x : -1887912.59765625,
-		y : 508441.923828125,
-		w : 1415026.5126953125,
-		h : -2036287.6689453125,
-		rotation : 144236.2646484375,
-		radius : -2093351.98828125,
+		x : -662336.5673828125,
+		y : 1476622.2265625,
+		w : -1437595.80859375,
+		h : -1584348.69921875,
+		rotation : 867154.28515625,
+		radius : 1714034.2783203125,
 	),
 	geo : $client->geoPointEmpty(),
-	title : 'iOLT3YKsdveDgAra',
-	address : 'x1tV4AIFu6SdiaKY',
-	provider : '9vhQkFjq7OAWNcDI',
-	venue_id : 'uwqv7xj1iAHCsGKX',
-	venue_type : 'GX3R2miDIn987yu5',
+	title : 'gaj6YnvdG3EfzKNq',
+	address : 'ltHFd2D4gC0AxikW',
+	provider : '8XSs63OxoGAMQqVc',
+	venue_id : 'fTsU75zecvghMqEN',
+	venue_type : 'RsxBDpmEG0QtelVF',
 );
 ```

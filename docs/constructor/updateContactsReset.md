@@ -2,7 +2,7 @@
 
 **Description** : *All contacts were deleted*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateContactsReset#7084a7be = Update;

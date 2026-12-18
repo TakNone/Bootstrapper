@@ -2,7 +2,7 @@
 
 **Description** : *Details about the authorization request, for more info click here &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 urlAuthResultRequest#bdca6167 flags:# request_write_access:flags.0?true request_phone_number:flags.1?true match_codes_first:flags.5?true is_app:flags.6?true request_wallet:flags.8?true bot:User domain:string browser:flags.2?string platform:flags.2?string ip:flags.2?string region:flags.2?string match_codes:flags.3?Vector<string> user_id_hint:flags.4?long verified_app_name:flags.7?string tc_session_id:flags.9?long tc_client_id:flags.10?string = UrlAuthResult;
@@ -50,17 +50,17 @@ $urlAuthResult = $client->urlAuthResultRequest(
 	is_app : true,
 	request_wallet : true,
 	bot : $client->userEmpty(
-		id : 1375615970938051732,
+		id : -5039836683039828173,
 	),
-	domain : 'pJjq0NeETGoC1ADB',
-	browser : 'W4ZEp075KftLhDSM',
-	platform : 'qxLZSf37dvwQnhib',
+	domain : 'QCi4IalsmFDERcN3',
+	browser : 'oisHtzvP6kBZJg4W',
+	platform : 'HxNThWCoE30u6XU5',
 	ip : '127.0.0.1',
-	region : '5sc7MVRUxdQZ4Yef',
-	match_codes : array('PeM0tJRa2xzul13j'),
-	user_id_hint : 1829855398905633593,
-	verified_app_name : 'wbdcTYRpOLiyoNCu',
-	tc_session_id : -7938715697144975124,
-	tc_client_id : '5bCKx7NtjGoFE2sX',
+	region : '3bEukGf0lWRzOnCa',
+	match_codes : array('PI5DGlo4BzOxbSMZ'),
+	user_id_hint : -7942783741713339123,
+	verified_app_name : 'jLxvoFryBAJc6iaT',
+	tc_session_id : -5909146714625198988,
+	tc_client_id : 'GSXRLvM2Ft17ZV4N',
 );
 ```

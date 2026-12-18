@@ -2,7 +2,7 @@
 
 **Description** : *Remove any currently configured theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputChatThemeEmpty#83268483 = InputChatTheme;

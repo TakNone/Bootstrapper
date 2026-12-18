@@ -1,6 +1,6 @@
 # wallet.getState
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.getState#ab83b33a = WalletState;

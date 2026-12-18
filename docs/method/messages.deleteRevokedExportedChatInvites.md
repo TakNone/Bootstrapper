@@ -2,7 +2,7 @@
 
 **Description** : *Delete all revoked chat invites*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.deleteRevokedExportedChatInvites#56987bd5 peer:InputPeer admin_id:InputUser = Bool;

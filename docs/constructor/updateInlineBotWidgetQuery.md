@@ -1,6 +1,6 @@
 # updateInlineBotWidgetQuery
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateInlineBotWidgetQuery#a5f07e08 flags:# query_id:long query_type:WidgetQueryType user_id:long inline_message_id:InputBotInlineMessageID chat_instance:long chat_type:string data:bytes widget_id:flags.0?long wallet_card:flags.1?wallet.Card = Update;
@@ -35,38 +35,38 @@ updateInlineBotWidgetQuery#a5f07e08 flags:# query_id:long query_type:WidgetQuery
 
 ```php
 $update = $client->updateInlineBotWidgetQuery(
-	query_id : 772339248405344736,
+	query_id : -4675447038715064001,
 	query_type : $client->widgetQueryTypeData(
 		with_wallet : true,
 	),
-	user_id : 5170519321052085538,
+	user_id : 2529999539718732084,
 	inline_message_id : $client->inputBotInlineMessageID(
-		dc_id : 3,
-		id : -1292089884729201232,
-		access_hash : -2980439230983981986,
+		dc_id : 24,
+		id : -7066817485694026720,
+		access_hash : 3416336951749025863,
 	),
-	chat_instance : -5885283695253183685,
-	chat_type : 'IWBpXUZnMEoK8mYC',
+	chat_instance : -1316102077890225768,
+	chat_type : 'UsMwB7eTOyIrDk2c',
 	data : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	widget_id : 5479227129782505840,
+	widget_id : 9218242549295321578,
 	wallet_card : $client->wallet->card(
 		stickers : array(
 			$client->wallet->cardSticker(
 				coordinates : $client->mediaAreaCoordinates(
-					x : 113349.26171875,
-					y : -1876953.1708984375,
-					w : 1462249.3125,
-					h : 305628.8388671875,
-					rotation : 395636.7783203125,
-					radius : 1485807.6103515625,
+					x : 991524.44140625,
+					y : -652344.8037109375,
+					w : -1511337.1015625,
+					h : 1767407.5087890625,
+					rotation : -80219.787109375,
+					radius : 1191422.9677734375,
 				),
 				nft : $client->wallet->nftItem(
-					collection_address : 'EcyG8sMStZwO2Rpe',
-					address : 'nhGerJvLwMFz8aPO',
-					owner_address : 'yQ1zC76ZRkDGTiPE',
-					index : '82iUNWOopGXjSxnu',
-					name : 'Ft4HZdGXiae7wQ5K',
-					description : 'AawcDEgnm1v8fk5V',
+					collection_address : '1X5hpaRD9xj6v7mP',
+					address : '6wa3nzNZfVdE2vbX',
+					owner_address : 'RzwMvJoUNyDjpdbC',
+					index : 'ndg9j3U70fwqXEl6',
+					name : 'AyUo2kif3uq5CVWN',
+					description : '2UDbEuAy9fBXh1Lq',
 					image : $client->webDocument(...),
 					image_small : $client->webDocument(...),
 					content_url : $client->webDocument(...),
@@ -80,17 +80,17 @@ $update = $client->updateInlineBotWidgetQuery(
 			),
 		),
 		bg_nft_item : $client->wallet->nftItem(
-			collection_address : '5tZIWqMQGoNpjvB2',
-			address : 'qrgoibLPAxDhQ83G',
-			owner_address : '4VBC2jcFseifIQRT',
-			index : 'GO3mtSvNnCME8H94',
-			name : 'VihmTxByUgeIc0au',
-			description : 'SWEm6TtuO1QviwP2',
+			collection_address : 'glt5zkSuXbKYeGZ4',
+			address : 'dEkA6zHLfQrvVu0T',
+			owner_address : 'JcxjOi5SD4s2F8R1',
+			index : 'WsXTKn0wHfM2iU5x',
+			name : '0sMJkLiQPo1Sfurh',
+			description : '7sGIHJFbkYrpNQm9',
 			image : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : -2851343909652928687,
-				size : 15,
-				mime_type : 'jvT8MCKGPAqYheir',
+				access_hash : -1916367260482555161,
+				size : 72,
+				mime_type : '1RBDg48aW6KwYkux',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -104,9 +104,9 @@ $update = $client->updateInlineBotWidgetQuery(
 			),
 			image_small : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : 1237722924754854347,
-				size : 99,
-				mime_type : 'FPNZuY0EfHGKDMpr',
+				access_hash : -6474429544743857612,
+				size : 23,
+				mime_type : 'MWyziTxvwFCZjnEo',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -120,9 +120,9 @@ $update = $client->updateInlineBotWidgetQuery(
 			),
 			content_url : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : 3540190544199041607,
-				size : 24,
-				mime_type : 'RMQjJiGsUAaWoHTb',
+				access_hash : -2501067721877928367,
+				size : 22,
+				mime_type : 'zMOu6eg7URHdq9wG',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -136,9 +136,9 @@ $update = $client->updateInlineBotWidgetQuery(
 			),
 			lottie : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : 4517291837309052296,
-				size : 17,
-				mime_type : 'qDZ9t2PFjHLGaWMV',
+				access_hash : -4192029054956495271,
+				size : 69,
+				mime_type : 'bdZS2KGyo7XEsapV',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -152,12 +152,12 @@ $update = $client->updateInlineBotWidgetQuery(
 			),
 			attributes : array(
 				$client->wallet->nftAttribute(
-					trait_type : 'k6XN5vlIHzFbmRTi',
-					value : '5LXmJFOl8RZHt7vo',
+					trait_type : 'jG8UkJ3smRvDoZgd',
+					value : 'ZkbWDQcN9lTGwJy2',
 				),
 			),
 			extra : $client->dataJSON(
-				data : '4JQXwWCIk8vlsgb5',
+				data : 'uvrRsIeTNOfXSQ7H',
 			),
 			gift : $client->starGift(
 				limited : true,
@@ -167,31 +167,32 @@ $update = $client->updateInlineBotWidgetQuery(
 				limited_per_user : true,
 				peer_color_available : true,
 				auction : true,
-				id : 5153055593165774364,
+				new : true,
+				id : -1554353138601107095,
 				sticker : $client->documentEmpty(...),
-				stars : -2641789350852046471,
-				availability_remains : 18,
-				availability_total : 89,
-				availability_resale : -7772176788503433640,
-				convert_stars : -66432846576721434,
-				first_sale_date : 27,
-				last_sale_date : 73,
-				upgrade_stars : -9111838501231749123,
-				resell_min_stars : 7939218851407129358,
-				title : 'PTbH4DkplqjzQUE5',
+				stars : -614432929574925991,
+				availability_remains : 41,
+				availability_total : 34,
+				availability_resale : -7103739455476558123,
+				convert_stars : -1335623300200581102,
+				first_sale_date : 0,
+				last_sale_date : 92,
+				upgrade_stars : 346884549780317975,
+				resell_min_stars : 3708413132322202791,
+				title : 'kMupgUmb0XKHQIPr',
 				released_by : $client->peerUser(...),
-				per_user_total : 63,
-				per_user_remains : 5,
-				locked_until_date : 80,
-				auction_slug : 'nRlpMZO015exUj7t',
-				gifts_per_round : 14,
-				auction_start_date : 21,
-				upgrade_variants : 7,
+				per_user_total : 0,
+				per_user_remains : 65,
+				locked_until_date : 83,
+				auction_slug : 'NHDFmZvzG4Ph8W1n',
+				gifts_per_round : 44,
+				auction_start_date : 45,
+				upgrade_variants : 27,
 				background : $client->starGiftBackground(...),
 			),
 		),
-		address : 'pD30I7eZ8XTjOviH',
-		balance : -8215855580007353472,
+		address : 'lEzwATO3I8KgaiQh',
+		balance : -4119480287025367238,
 	),
 );
 ```

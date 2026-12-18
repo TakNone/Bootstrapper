@@ -2,7 +2,7 @@
 
 **Description** : *Someone has requested to join a chat or channel \(bots only, users will receive an updatePendingJoinRequests, instead\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotChatInviteRequester#7cb34d79 flags:# peer:Peer date:int user_id:long about:string invite:ExportedChatInvite qts:int query_id:flags.0?long = Update;
@@ -36,31 +36,31 @@ updateBotChatInviteRequester#7cb34d79 flags:# peer:Peer date:int user_id:long ab
 ```php
 $update = $client->updateBotChatInviteRequester(
 	peer : $client->peerUser(
-		user_id : 5191251058424579448,
+		user_id : 1740804457482448692,
 	),
-	date : 76,
-	user_id : -1994489674673207221,
-	about : '24Mdh5PawcVyokrW',
+	date : 17,
+	user_id : -2745259423436683962,
+	about : '5yDq3pH2NEaZCTjo',
 	invite : $client->chatInviteExported(
 		revoked : true,
 		permanent : true,
 		request_needed : true,
-		link : 'b9CDd6XaHpu5tYf8',
-		admin_id : -8050466196809065949,
-		date : 57,
-		start_date : 22,
-		expire_date : 99,
-		usage_limit : 9,
-		usage : 17,
-		requested : 88,
-		subscription_expired : 7,
-		title : 'V9bXvqRQpIM0BOK6',
+		link : 'JvCp9ZYuTKnP7UFc',
+		admin_id : 3315127916951393645,
+		date : 55,
+		start_date : 99,
+		expire_date : 81,
+		usage_limit : 86,
+		usage : 54,
+		requested : 28,
+		subscription_expired : 61,
+		title : '6o72MGBVANr8j04t',
 		subscription_pricing : $client->starsSubscriptionPricing(
-			period : 42,
-			amount : -4205630050277421503,
+			period : 26,
+			amount : -6769248920405957237,
 		),
 	),
-	qts : 96,
-	query_id : -687383619039688225,
+	qts : 1,
+	query_id : 3267910597852931639,
 );
 ```

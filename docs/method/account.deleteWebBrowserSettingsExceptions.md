@@ -1,6 +1,6 @@
 # account.deleteWebBrowserSettingsExceptions
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.deleteWebBrowserSettingsExceptions#86a0765d = account.WebBrowserSettings;

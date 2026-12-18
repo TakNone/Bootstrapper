@@ -2,7 +2,7 @@
 
 **Description** : *Allow all users*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPrivacyValueAllowAll#184b35ce = InputPrivacyRule;

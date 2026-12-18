@@ -2,7 +2,7 @@
 
 **Description** : *Enable SMS jobs \(official clients only\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 smsjobs.join#a74ece2d = Bool;

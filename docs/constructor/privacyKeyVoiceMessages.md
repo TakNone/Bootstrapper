@@ -2,7 +2,7 @@
 
 **Description** : *Whether the user accepts voice messages*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyKeyVoiceMessages#697f414 = PrivacyKey;

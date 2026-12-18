@@ -2,7 +2,7 @@
 
 **Description** : *Web authorizations*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.webAuthorizations#ed56c9fc authorizations:Vector<WebAuthorization> users:Vector<User> = account.WebAuthorizations;
@@ -32,19 +32,19 @@ $accountWebAuthorizations = $client->account->webAuthorizations(
 	authorizations : array(
 		$client->webAuthorization(
 			hash : 0,
-			bot_id : 2292557831847397137,
-			domain : 'EsQbqjxoe6rDc3Hw',
-			browser : 'Ivb8QZHhtGgzdFkc',
-			platform : 'yVvKePzju3UdTa1x',
-			date_created : 16,
-			date_active : 31,
+			bot_id : -2707136866886667825,
+			domain : 'wdOgp7Q541GIMsjY',
+			browser : 'BPEhjJy8KAlXxI5Q',
+			platform : 'Duxf1QZ6U2Hiqlcg',
+			date_created : 60,
+			date_active : 100,
 			ip : '127.0.0.1',
-			region : '6sXWa4UwvbTnyLpS',
+			region : 'erwilMLok2PV7Nmq',
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : 4123797482579821835,
+			id : -4857766397476005033,
 		),
 		$client->user(
 			self : true,
@@ -78,24 +78,24 @@ $accountWebAuthorizations = $client->account->webAuthorizations(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -1460500231712085328,
-			access_hash : 7240230130054566569,
+			id : 1045122049593294956,
+			access_hash : 8961402107007782664,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 88,
+			bot_info_version : 58,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'JZ4KG3aLyf9ekhqH',
-					reason : 'urX3G5KnI8Tsifpd',
-					text : 'b8HSMqLQrFmzD4NW',
+					platform : 'OCZjXseSF9JoY5vQ',
+					reason : 'B58r4aoQVhzWOASb',
+					text : 'kSiL5K4YrosB9jA1',
 				),
 			),
-			bot_inline_placeholder : 'kiMVD41rXfzxm6YL',
-			lang_code : 'pwXemyurRWJ0gtvh',
+			bot_inline_placeholder : '1m7tuFhJeoM0UVIa',
+			lang_code : 'vP4qGukF6WhKU0Rc',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -108,20 +108,20 @@ $accountWebAuthorizations = $client->account->webAuthorizations(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 8,
+				max_id : 27,
 			),
 			color : $client->peerColor(
-				color : 30,
-				background_emoji_id : 8133119311330830565,
+				color : 29,
+				background_emoji_id : 3447710855966553204,
 			),
 			profile_color : $client->peerColor(
-				color : 44,
-				background_emoji_id : 7225115003560363999,
+				color : 70,
+				background_emoji_id : 6773256184571463902,
 			),
-			bot_active_users : 27,
-			bot_verification_icon : 1433589745278083417,
-			send_paid_messages_stars : 2034202418970065076,
-			linked_community_id : -36043799342996920,
+			bot_active_users : 44,
+			bot_verification_icon : 4003854184578120584,
+			send_paid_messages_stars : 2864730372905740780,
+			linked_community_id : 7325170390644768832,
 		),
 	),
 );

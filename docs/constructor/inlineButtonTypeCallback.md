@@ -1,6 +1,6 @@
 # inlineButtonTypeCallback
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineButtonTypeCallback#2955bc38 flags:# requires_password:flags.0?true data:bytes = InlineButtonType;

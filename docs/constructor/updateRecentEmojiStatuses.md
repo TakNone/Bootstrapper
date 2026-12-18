@@ -2,7 +2,7 @@
 
 **Description** : *The list of recent emoji statuses has changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateRecentEmojiStatuses#30f443db = Update;

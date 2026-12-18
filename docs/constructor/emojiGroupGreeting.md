@@ -2,7 +2,7 @@
 
 **Description** : *Represents an emoji category, that should be moved to the top of the list when choosing a sticker for a business introduction*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emojiGroupGreeting#80d26cc7 title:string icon_emoji_id:long emoticons:Vector<string> = EmojiGroup;
@@ -30,8 +30,8 @@ emojiGroupGreeting#80d26cc7 title:string icon_emoji_id:long emoticons:Vector<str
 
 ```php
 $emojiGroup = $client->emojiGroupGreeting(
-	title : 'XchIykZmoPSvsD9q',
-	icon_emoji_id : -2585100620893308950,
-	emoticons : array('058l96EPfYxGzpcu'),
+	title : 'Xr4sBm3vSIxOtl5W',
+	icon_emoji_id : 928263154317377087,
+	emoticons : array('hOtuZokvMg0TPeEz'),
 );
 ```

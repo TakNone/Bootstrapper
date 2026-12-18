@@ -2,7 +2,7 @@
 
 **Description** : *Describes a bid in an auction*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auctionBidLevel#310240cc pos:int amount:long date:int = AuctionBidLevel;

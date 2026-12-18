@@ -2,7 +2,7 @@
 
 **Description** : *Address*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureValueTypeAddress#cbe31e26 = SecureValueType;

@@ -1,6 +1,6 @@
 # joinChatBotResultDeclined
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 joinChatBotResultDeclined#efa0194 = JoinChatBotResult;

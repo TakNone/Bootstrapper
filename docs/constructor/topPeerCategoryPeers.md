@@ -2,7 +2,7 @@
 
 **Description** : *Top peer category*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 topPeerCategoryPeers#fb834291 category:TopPeerCategory count:int peers:Vector<TopPeer> = TopPeerCategoryPeers;
@@ -31,13 +31,13 @@ topPeerCategoryPeers#fb834291 category:TopPeerCategory count:int peers:Vector<To
 ```php
 $topPeerCategoryPeers = $client->topPeerCategoryPeers(
 	category : $client->topPeerCategoryBotsPM(),
-	count : 63,
+	count : 88,
 	peers : array(
 		$client->topPeer(
 			peer : $client->peerUser(
-				user_id : -4469400626753113285,
+				user_id : -7319902481564185050,
 			),
-			rating : -393533.068359375,
+			rating : -1664352.21484375,
 		),
 	),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Add a main mini app preview, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.addPreviewMedia#17aeb75a bot:InputUser lang_code:string media:InputMedia = BotPreviewMedia;
@@ -39,7 +39,7 @@ bots.addPreviewMedia#17aeb75a bot:InputUser lang_code:string media:InputMedia = 
 ```php
 $botPreviewMedia = $client->bots->addPreviewMedia(
 	bot : $client->get_input_user(user : '@TakNone'),
-	lang_code : 'xh70TQYCtGyZbvuz',
+	lang_code : 'apG6Jd2msXC1QMx3',
 	media : $client->get_input_media_uploaded(path : 'file.mp4',file_type : Tak\Liveproto\Enums\FileType::DOCUMENT),
 );
 ```

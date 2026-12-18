@@ -2,7 +2,7 @@
 
 **Description** : *Used to gift Telegram Stars to a friend*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputStorePaymentStarsGift#1d741ef7 user_id:InputUser stars:long currency:string amount:long = InputStorePaymentPurpose;
@@ -32,8 +32,8 @@ inputStorePaymentStarsGift#1d741ef7 user_id:InputUser stars:long currency:string
 ```php
 $inputStorePaymentPurpose = $client->inputStorePaymentStarsGift(
 	user_id : $client->get_input_user(user : '@TakNone'),
-	stars : -2844295207568162017,
-	currency : 'eIpXK40rUdnySG7E',
-	amount : -5634871099824935178,
+	stars : 3539282237319197253,
+	currency : '92H6meMxIKsAoERw',
+	amount : 5361705767333804962,
 );
 ```

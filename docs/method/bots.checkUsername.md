@@ -2,7 +2,7 @@
 
 **Description** : *Check whether a username is available and valid for use when creating a managed bot &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.checkUsername#e3ac4c61 flags:# additional:flags.0?true username:string = Bool;

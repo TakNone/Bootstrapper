@@ -2,7 +2,7 @@
 
 **Description** : *Indicates info about a certain user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 user#b1b8cc83 flags:# self:flags.10?true contact:flags.11?true mutual_contact:flags.12?true deleted:flags.13?true bot:flags.14?true bot_chat_history:flags.15?true bot_nochats:flags.16?true verified:flags.17?true restricted:flags.18?true min:flags.20?true bot_inline_geo:flags.21?true support:flags.23?true scam:flags.24?true apply_min_photo:flags.25?true fake:flags.26?true bot_attach_menu:flags.27?true premium:flags.28?true attach_menu_enabled:flags.29?true flags2:# bot_can_edit:flags2.1?true close_friend:flags2.2?true stories_hidden:flags2.3?true stories_unavailable:flags2.4?true contact_require_premium:flags2.10?true bot_business:flags2.11?true bot_has_main_app:flags2.13?true bot_forum_view:flags2.16?true bot_forum_can_manage_topics:flags2.17?true bot_can_manage_bots:flags2.18?true bot_guestchat:flags2.19?true bot_guard:flags2.20?true bot_forum_sidebar:flags2.22?true id:long access_hash:flags.0?long first_name:flags.1?string last_name:flags.2?string username:flags.3?string phone:flags.4?string photo:flags.5?UserProfilePhoto status:flags.6?UserStatus bot_info_version:flags.14?int restriction_reason:flags.18?Vector<RestrictionReason> bot_inline_placeholder:flags.19?string lang_code:flags.22?string emoji_status:flags.30?EmojiStatus usernames:flags2.0?Vector<Username> stories_max_id:flags2.5?RecentStory color:flags2.8?PeerColor profile_color:flags2.9?PeerColor bot_active_users:flags2.12?int bot_verification_icon:flags2.14?long send_paid_messages_stars:flags2.15?long linked_community_id:flags2.21?long = User;
@@ -112,24 +112,24 @@ $user = $client->user(
 	bot_guestchat : true,
 	bot_guard : true,
 	bot_forum_sidebar : true,
-	id : -5467157180654640814,
-	access_hash : -8698935823474304412,
+	id : -2069582792465293430,
+	access_hash : -206852289741120290,
 	first_name : 'Tak',
 	last_name : 'None',
 	username : 'TakNone',
 	phone : '+1234567890',
 	photo : $client->userProfilePhotoEmpty(),
 	status : $client->userStatusEmpty(),
-	bot_info_version : 11,
+	bot_info_version : 39,
 	restriction_reason : array(
 		$client->restrictionReason(
-			platform : 'AIULz2li4d1b9WYy',
-			reason : 'RlvySpi9V84fJE3o',
-			text : 'K6paH4XMyJuBs7Vk',
+			platform : 'JRVkmt3BQrCiDWT0',
+			reason : 'caQUBCzu7hydvfnZ',
+			text : 'ebBjHcFsLzPJ6v2q',
 		),
 	),
-	bot_inline_placeholder : 'eSmqIrEnN8AQiaOW',
-	lang_code : 'tH57Zv1i0IfoaFbY',
+	bot_inline_placeholder : 'knRe12h0UJMsYXua',
+	lang_code : 'Dme3R8xXCovTYUt7',
 	emoji_status : $client->emojiStatusEmpty(),
 	usernames : array(
 		$client->username(
@@ -142,19 +142,19 @@ $user = $client->user(
 	),
 	stories_max_id : $client->recentStory(
 		live : true,
-		max_id : 48,
+		max_id : 72,
 	),
 	color : $client->peerColor(
-		color : 76,
-		background_emoji_id : 4683370726910156342,
+		color : 46,
+		background_emoji_id : -6067621007193361900,
 	),
 	profile_color : $client->peerColor(
-		color : 74,
-		background_emoji_id : 6725112369383614995,
+		color : 17,
+		background_emoji_id : 8201960676566517884,
 	),
-	bot_active_users : 53,
-	bot_verification_icon : 7035576666363613319,
-	send_paid_messages_stars : 2015362154406610953,
-	linked_community_id : -6913795559352645751,
+	bot_active_users : 79,
+	bot_verification_icon : 3356315956802842299,
+	send_paid_messages_stars : 1446809251506591828,
+	linked_community_id : -6826103400781025063,
 );
 ```

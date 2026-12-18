@@ -2,7 +2,7 @@
 
 **Description** : *Refuse or end running call, see here &raquo; for more info on the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.discardCall#b2cbc1c0 flags:# video:flags.0?true peer:InputPhoneCall duration:int reason:PhoneCallDiscardReason connection_id:long = Updates;
@@ -45,11 +45,11 @@ phone.discardCall#b2cbc1c0 flags:# video:flags.0?true peer:InputPhoneCall durati
 $updates = $client->phone->discardCall(
 	video : true,
 	peer : $client->inputPhoneCall(
-		id : 4505967654833997234,
-		access_hash : 6093590681665053044,
+		id : -7092680377215308562,
+		access_hash : -5418319758086217831,
 	),
-	duration : 55,
+	duration : 42,
 	reason : $client->phoneCallDiscardReasonMissed(),
-	connection_id : -1405026221543505820,
+	connection_id : -5651426957824232567,
 );
 ```

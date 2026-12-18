@@ -2,7 +2,7 @@
 
 **Description** : *Always send Telegram Business away messages to users writing to us in private*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 businessAwayMessageScheduleAlways#c9b9e2b9 = BusinessAwayMessageSchedule;

@@ -2,7 +2,7 @@
 
 **Description** : *Link*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textUrl#3c2884c1 text:RichText url:string webpage_id:long = RichText;
@@ -32,6 +32,6 @@ textUrl#3c2884c1 text:RichText url:string webpage_id:long = RichText;
 $richText = $client->textUrl(
 	text : $client->textEmpty(),
 	url : 'https://docs.liveproto.dev',
-	webpage_id : -56118269086809637,
+	webpage_id : -2499764677455206347,
 );
 ```

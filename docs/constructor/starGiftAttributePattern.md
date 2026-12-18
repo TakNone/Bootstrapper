@@ -2,7 +2,7 @@
 
 **Description** : *A sticker applied on the backdrop of a collectible gift &raquo; using a repeating pattern*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftAttributePattern#4e7085ea name:string document:Document rarity:StarGiftAttributeRarity = StarGiftAttribute;
@@ -30,12 +30,12 @@ starGiftAttributePattern#4e7085ea name:string document:Document rarity:StarGiftA
 
 ```php
 $starGiftAttribute = $client->starGiftAttributePattern(
-	name : 'whFaZxumPINKO2A6',
+	name : 'kXdlQgYcjRv2JaOE',
 	document : $client->documentEmpty(
-		id : -6469872257361600403,
+		id : -1164869013969142465,
 	),
 	rarity : $client->starGiftAttributeRarity(
-		permille : 42,
+		permille : 33,
 	),
 );
 ```

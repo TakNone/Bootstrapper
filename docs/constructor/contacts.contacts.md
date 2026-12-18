@@ -2,7 +2,7 @@
 
 **Description** : *The current user&#039;s contact list and info on users*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.contacts#eae87e42 contacts:Vector<Contact> saved_count:int users:Vector<User> = contacts.Contacts;
@@ -32,14 +32,14 @@ contacts.contacts#eae87e42 contacts:Vector<Contact> saved_count:int users:Vector
 $contactsContacts = $client->contacts->contacts(
 	contacts : array(
 		$client->contact(
-			user_id : -7121406904356999736,
+			user_id : 664549886043459689,
 			mutual : false,
 		),
 	),
-	saved_count : 87,
+	saved_count : 68,
 	users : array(
 		$client->userEmpty(
-			id : -3090745402800765021,
+			id : 6790850693265301071,
 		),
 		$client->user(
 			self : true,
@@ -73,24 +73,24 @@ $contactsContacts = $client->contacts->contacts(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -8710641536991013748,
-			access_hash : 8453418215662043624,
+			id : -3340013064295564008,
+			access_hash : -3349495907143454325,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 62,
+			bot_info_version : 88,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : '9aljGIfTODK8Y6ix',
-					reason : 'q3pFkSX7Mus5t8Kf',
-					text : 'RGyzLUvrIcfuSekQ',
+					platform : '6I3l2W17wycZhD0j',
+					reason : 'UdqB8GMDg4bcsjRk',
+					text : 'ql7p0BJvzOnMYfkC',
 				),
 			),
-			bot_inline_placeholder : 'B45ALWCHtf6g23Ep',
-			lang_code : 'xwBF0V4l7XhCtQT3',
+			bot_inline_placeholder : 'cxEYnFebDRkvX9MK',
+			lang_code : 'JtlCFmnjik2bzpAc',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -103,20 +103,20 @@ $contactsContacts = $client->contacts->contacts(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 81,
+				max_id : 87,
 			),
 			color : $client->peerColor(
-				color : 67,
-				background_emoji_id : 2161350560409792405,
+				color : 88,
+				background_emoji_id : 7037561803263034184,
 			),
 			profile_color : $client->peerColor(
-				color : 16,
-				background_emoji_id : 3701524682675073122,
+				color : 51,
+				background_emoji_id : 5159025054392068177,
 			),
-			bot_active_users : 97,
-			bot_verification_icon : 7637284719936617829,
-			send_paid_messages_stars : -5463690267140362804,
-			linked_community_id : -6919160433958771947,
+			bot_active_users : 100,
+			bot_verification_icon : 4504349070085705084,
+			send_paid_messages_stars : -3445369581185098735,
+			linked_community_id : 7205708809578437156,
 		),
 	),
 );

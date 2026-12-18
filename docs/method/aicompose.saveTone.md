@@ -2,7 +2,7 @@
 
 **Description** : *Install or uninstall an AI composer tone &raquo;, adding it to or removing it from the list of saved tones of the current user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 aicompose.saveTone#1782cbb1 tone:InputAiComposeTone unsave:Bool = Bool;
@@ -38,8 +38,8 @@ aicompose.saveTone#1782cbb1 tone:InputAiComposeTone unsave:Bool = Bool;
 ```php
 $bool = $client->aicompose->saveTone(
 	tone : $client->inputAiComposeToneDefault(
-		tone : '8gZoH2PEhbIrueGl',
+		tone : 'xoWkZJLT14ceXlbQ',
 	),
-	unsave : true,
+	unsave : false,
 );
 ```

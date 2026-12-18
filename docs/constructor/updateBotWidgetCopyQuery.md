@@ -1,6 +1,6 @@
 # updateBotWidgetCopyQuery
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotWidgetCopyQuery#fa89bef7 flags:# query_id:long query_type:WidgetQueryType user_id:long data:bytes widget_id:long wallet_card:flags.1?wallet.Card = Update;
@@ -32,31 +32,31 @@ updateBotWidgetCopyQuery#fa89bef7 flags:# query_id:long query_type:WidgetQueryTy
 
 ```php
 $update = $client->updateBotWidgetCopyQuery(
-	query_id : 6077024834804583803,
+	query_id : 7176018341449182392,
 	query_type : $client->widgetQueryTypeData(
 		with_wallet : true,
 	),
-	user_id : -8256740755508381426,
+	user_id : 1772090204269859516,
 	data : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	widget_id : -3158863412987901319,
+	widget_id : -3304993776693031312,
 	wallet_card : $client->wallet->card(
 		stickers : array(
 			$client->wallet->cardSticker(
 				coordinates : $client->mediaAreaCoordinates(
-					x : 433014.3955078125,
-					y : 128566.4453125,
-					w : -1082158.431640625,
-					h : -926827.4501953125,
-					rotation : -878144.921875,
-					radius : 1881509.5185546875,
+					x : -793802.4541015625,
+					y : -257004.0849609375,
+					w : 485190.09375,
+					h : -1181227.140625,
+					rotation : -726968.6025390625,
+					radius : -896678.8740234375,
 				),
 				nft : $client->wallet->nftItem(
-					collection_address : 'Dt3f6rRjk81n0KgV',
-					address : '2BbGkR6Hx9ELXdAQ',
-					owner_address : 'wflL5Q8R496cu0Uz',
-					index : 'lBkWavPFgizydYn4',
-					name : 'vYotbzLQ0qMNEuFw',
-					description : '9WtcZAMLHIP5eu7V',
+					collection_address : 'YTrEi7bG5QCj8uOz',
+					address : '8eylI930xm2DtZLj',
+					owner_address : 'GLkQTmKDVzAlIr5J',
+					index : 'lvSDcICp1QVEdgqi',
+					name : '3s6DF5jqdZPKinNw',
+					description : 'tilURZp37u5aN82n',
 					image : $client->webDocument(...),
 					image_small : $client->webDocument(...),
 					content_url : $client->webDocument(...),
@@ -70,17 +70,17 @@ $update = $client->updateBotWidgetCopyQuery(
 			),
 		),
 		bg_nft_item : $client->wallet->nftItem(
-			collection_address : 'vQrWc2SOD0MRxbYh',
-			address : '9O25Kvb3geFsmnPr',
-			owner_address : 'GFekwLBuDWx86V1N',
-			index : 'I0rVhOi9vXBlJsmF',
-			name : 'G9j12CWDrSMuYZ3v',
-			description : '9GSuofUqcHyMhEZC',
+			collection_address : 'A7drQmJ3hITkqSuK',
+			address : 'rykU9e5SDzohPR6a',
+			owner_address : 'QX82IsqpLRbdPOyZ',
+			index : 'hd9Z0v45wQfNrMm2',
+			name : 'W9Xmj1KqTRwSeAhc',
+			description : 'mZ8vkdL4ewJrRGtM',
 			image : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : -7565615445868885932,
-				size : 86,
-				mime_type : 'muknKFD0rQtwjOLI',
+				access_hash : 815342187680661898,
+				size : 93,
+				mime_type : 'X8PkV4HQBriRjamb',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -94,9 +94,9 @@ $update = $client->updateBotWidgetCopyQuery(
 			),
 			image_small : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : -1801439143158192482,
-				size : 54,
-				mime_type : 'qxevtuga2TXU4d9f',
+				access_hash : -8154882370342237085,
+				size : 39,
+				mime_type : 'gKA1zdqtRkDSceuH',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -110,9 +110,9 @@ $update = $client->updateBotWidgetCopyQuery(
 			),
 			content_url : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : 1219816066166170575,
-				size : 77,
-				mime_type : 'QDqoFWx30L6clNb9',
+				access_hash : -6786525871321133974,
+				size : 21,
+				mime_type : 'rs0qX2Dc4ZEo6jum',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -126,9 +126,9 @@ $update = $client->updateBotWidgetCopyQuery(
 			),
 			lottie : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : -1933752025831883801,
-				size : 49,
-				mime_type : 'JBaMIHUyPp3u410X',
+				access_hash : 4842882557303044845,
+				size : 100,
+				mime_type : '0BIFSikX3acUCRyJ',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -142,12 +142,12 @@ $update = $client->updateBotWidgetCopyQuery(
 			),
 			attributes : array(
 				$client->wallet->nftAttribute(
-					trait_type : '9QalrtVuZ8pqnXim',
-					value : '95zsw47bGMINYh3k',
+					trait_type : 'W5ZAgICFDx47EBPi',
+					value : 'qkHJSh62KEBoOCy0',
 				),
 			),
 			extra : $client->dataJSON(
-				data : 'Lri5tqB3Kz07VC8e',
+				data : '3Uzr7ut0IjfiMlys',
 			),
 			gift : $client->starGift(
 				limited : true,
@@ -157,31 +157,32 @@ $update = $client->updateBotWidgetCopyQuery(
 				limited_per_user : true,
 				peer_color_available : true,
 				auction : true,
-				id : -4436155651958692337,
+				new : true,
+				id : 1296942703363792750,
 				sticker : $client->documentEmpty(...),
-				stars : -8746322115857418255,
-				availability_remains : 75,
-				availability_total : 98,
-				availability_resale : 685945248945429497,
-				convert_stars : 8316283264374307670,
-				first_sale_date : 91,
-				last_sale_date : 68,
-				upgrade_stars : -2236553494298055495,
-				resell_min_stars : 1559574456375638510,
-				title : 'kPIHwuKUDg4N50qC',
+				stars : -7022728108381886832,
+				availability_remains : 7,
+				availability_total : 97,
+				availability_resale : 3850761821862639777,
+				convert_stars : -5988320875131544502,
+				first_sale_date : 29,
+				last_sale_date : 22,
+				upgrade_stars : 1773618481786745583,
+				resell_min_stars : -7672231642966678371,
+				title : 'XdGDbkIYe3ul8Trp',
 				released_by : $client->peerUser(...),
-				per_user_total : 77,
-				per_user_remains : 68,
-				locked_until_date : 32,
-				auction_slug : 'm8B3wTrjeAxbiWLN',
-				gifts_per_round : 83,
-				auction_start_date : 69,
-				upgrade_variants : 83,
+				per_user_total : 20,
+				per_user_remains : 17,
+				locked_until_date : 80,
+				auction_slug : 'x6vRQgOFuGl3k9hr',
+				gifts_per_round : 87,
+				auction_start_date : 78,
+				upgrade_variants : 26,
 				background : $client->starGiftBackground(...),
 			),
 		),
-		address : 'c6hgHJEt9iK7T8U5',
-		balance : -2631975723152475981,
+		address : 'nhYZJp4qTSjr2PL5',
+		balance : 3212899670864334674,
 	),
 );
 ```

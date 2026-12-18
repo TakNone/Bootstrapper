@@ -1,6 +1,6 @@
 # payments.deleteStarGift
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.deleteStarGift#3cdaf8aa stargift:InputSavedStarGift = Bool;
@@ -27,7 +27,7 @@ payments.deleteStarGift#3cdaf8aa stargift:InputSavedStarGift = Bool;
 ```php
 $bool = $client->payments->deleteStarGift(
 	stargift : $client->inputSavedStarGiftUser(
-		msg_id : 7,
+		msg_id : 22,
 	),
 );
 ```

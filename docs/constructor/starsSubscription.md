@@ -2,7 +2,7 @@
 
 **Description** : *Represents a Telegram Star subscription &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starsSubscription#2e6eab1a flags:# canceled:flags.0?true can_refulfill:flags.1?true missing_balance:flags.2?true bot_canceled:flags.7?true id:string peer:Peer until_date:int pricing:StarsSubscriptionPricing chat_invite_hash:flags.3?string title:flags.4?string photo:flags.5?WebDocument invoice_slug:flags.6?string = StarsSubscription;
@@ -44,69 +44,69 @@ $starsSubscription = $client->starsSubscription(
 	can_refulfill : true,
 	missing_balance : true,
 	bot_canceled : true,
-	id : 'kPNAosFbMtq4XS2O',
+	id : 'Lwsb1qp6rVtMHil3',
 	peer : $client->peerUser(
-		user_id : -50528232855081801,
+		user_id : -385451121534769422,
 	),
-	until_date : 97,
+	until_date : 7,
 	pricing : $client->starsSubscriptionPricing(
-		period : 9,
-		amount : -8829510617430595085,
+		period : 6,
+		amount : 8390530655991976141,
 	),
-	chat_invite_hash : '85kIEViYQMl2DvHz',
-	title : '7biZLD86nT4xNRHF',
+	chat_invite_hash : 'FqSviOcRfuVIJr0N',
+	title : 'bVoASGUfFgYKDJHP',
 	photo : $client->webDocument(
 		url : 'https://docs.liveproto.dev',
-		access_hash : -7348483144564432183,
-		size : 74,
-		mime_type : 'uFNRfexVv3i47aOH',
+		access_hash : 4968153273165833369,
+		size : 52,
+		mime_type : '7Bk0rdzqoGpJcw5M',
 		attributes : array(
 			$client->documentAttributeImageSize(
-				w : 39,
-				h : 80,
+				w : 6,
+				h : 11,
 			),
 			$client->documentAttributeAnimated(),
 			$client->documentAttributeSticker(
 				mask : true,
-				alt : '4o65M8EYa2WLOqSe',
+				alt : 'EKQArJZVXDGn6fcz',
 				stickerset : $client->inputStickerSetEmpty(),
 				mask_coords : $client->maskCoords(
-					n : 78,
-					x : -1194667.9951171875,
-					y : 1202865.2822265625,
-					zoom : 2063006.8212890625,
+					n : 8,
+					x : 1785681.1513671875,
+					y : -1986900.4169921875,
+					zoom : -1317436.25,
 				),
 			),
 			$client->documentAttributeVideo(
 				round_message : true,
 				supports_streaming : true,
 				nosound : true,
-				duration : -1265138.9873046875,
-				w : 74,
-				h : 75,
-				preload_prefix_size : 34,
-				video_start_ts : 1720316.568359375,
-				video_codec : 'T6bAQxBraefFOYvq',
+				duration : 746620.388671875,
+				w : 30,
+				h : 31,
+				preload_prefix_size : 91,
+				video_start_ts : -607240.810546875,
+				video_codec : 'SGiYNDZmBzOLV0u2',
 			),
 			$client->documentAttributeAudio(
 				voice : true,
-				duration : 57,
-				title : 'xC6hMiBluOV2Jtg0',
-				performer : 'kOrvo5EFcKSym7jf',
+				duration : 35,
+				title : 'mbgJjUvLtYADOR12',
+				performer : 'kQC7DaVgbqonEAuS',
 				waveform : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 			$client->documentAttributeFilename(
-				file_name : 'yMVQxrSAaz0RLtqB',
+				file_name : 'TyPU6nxCz0GMAjbF',
 			),
 			$client->documentAttributeHasStickers(),
 			$client->documentAttributeCustomEmoji(
 				free : true,
 				text_color : true,
-				alt : 'ILkXoFCzYxGghPl8',
+				alt : 'bfYhZdIX3DCoa4i2',
 				stickerset : $client->inputStickerSetEmpty(),
 			),
 		),
 	),
-	invoice_slug : 'pYjcTG5XvKdRFfD3',
+	invoice_slug : 'LaloUFhO6qcjXB4R',
 );
 ```

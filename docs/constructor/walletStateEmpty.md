@@ -1,6 +1,6 @@
 # walletStateEmpty
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 walletStateEmpty#9cb9b2ec flags:# creating:flags.0?true = WalletState;

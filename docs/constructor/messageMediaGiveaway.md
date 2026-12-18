@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about a giveaway, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaGiveaway#aa073beb flags:# only_new_subscribers:flags.0?true winners_are_visible:flags.2?true channels:Vector<long> countries_iso2:flags.1?Vector<string> prize_description:flags.3?string quantity:int months:flags.4?int stars:flags.5?long until_date:int = MessageMedia;
@@ -39,12 +39,12 @@ messageMediaGiveaway#aa073beb flags:# only_new_subscribers:flags.0?true winners_
 $messageMedia = $client->messageMediaGiveaway(
 	only_new_subscribers : true,
 	winners_are_visible : true,
-	channels : array(7338507562250022290),
-	countries_iso2 : array('kNdhi7TYMc2Iy4Ha'),
-	prize_description : 'N5UoPxvVdZ4RBq1w',
-	quantity : 50,
-	months : 89,
-	stars : -1564982629870809449,
-	until_date : 61,
+	channels : array(5003041664163699828),
+	countries_iso2 : array('xhrEJDeuYGQkF5vI'),
+	prize_description : 'sbJvAKlrtYM753ZW',
+	quantity : 16,
+	months : 78,
+	stars : -5779646760466563974,
+	until_date : 81,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Request to create an encrypted chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 encryptedChatRequested#48f1d94c flags:# folder_id:flags.0?int id:int access_hash:long date:int admin_id:long participant_id:long g_a:bytes = EncryptedChat;
@@ -35,12 +35,12 @@ encryptedChatRequested#48f1d94c flags:# folder_id:flags.0?int id:int access_hash
 
 ```php
 $encryptedChat = $client->encryptedChatRequested(
-	folder_id : 34,
-	id : 68,
-	access_hash : -5227114153863339244,
-	date : 56,
-	admin_id : -5284619728232719332,
-	participant_id : -3670427806625025769,
+	folder_id : 2,
+	id : 57,
+	access_hash : -3874523026788024484,
+	date : 51,
+	admin_id : -8173969526636454749,
+	participant_id : -1600946094561656627,
 	g_a : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );
 ```

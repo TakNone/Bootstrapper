@@ -2,7 +2,7 @@
 
 **Description** : *Deletes some posted stories*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.deleteStories#ae59db5f peer:InputPeer id:Vector<int> = Vector<int>;
@@ -42,6 +42,6 @@ stories.deleteStories#ae59db5f peer:InputPeer id:Vector<int> = Vector<int>;
 ```php
 $int = $client->stories->deleteStories(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	id : array(72),
+	id : array(37),
 );
 ```

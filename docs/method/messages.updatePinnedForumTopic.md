@@ -2,7 +2,7 @@
 
 **Description** : *Pin or unpin forum topics*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.updatePinnedForumTopic#175df251 peer:InputPeer topic_id:int pinned:Bool = Updates;
@@ -39,7 +39,7 @@ messages.updatePinnedForumTopic#175df251 peer:InputPeer topic_id:int pinned:Bool
 ```php
 $updates = $client->messages->updatePinnedForumTopic(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	topic_id : 74,
+	topic_id : 86,
 	pinned : false,
 );
 ```

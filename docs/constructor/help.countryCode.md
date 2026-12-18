@@ -2,7 +2,7 @@
 
 **Description** : *Country code and phone number pattern of a specific country*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.countryCode#4203c5ef flags:# country_code:string prefixes:flags.0?Vector<string> patterns:flags.1?Vector<string> = help.CountryCode;
@@ -31,8 +31,8 @@ help.countryCode#4203c5ef flags:# country_code:string prefixes:flags.0?Vector<st
 
 ```php
 $helpCountryCode = $client->help->countryCode(
-	country_code : 'ApKZJ5FHzeu87YRc',
-	prefixes : array('ybwR3CDvWkIaQlfr'),
-	patterns : array('BSDGfhjMYungiF51'),
+	country_code : 'AFmyRkwzx9NoHpl2',
+	prefixes : array('lqe5bU46jmNQXWk8'),
+	patterns : array('VvxC6wN7PdnpGfLA'),
 );
 ```

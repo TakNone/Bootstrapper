@@ -2,7 +2,7 @@
 
 **Description** : *Indicates an already sent game*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputGameID#32c3e77 id:long access_hash:long = InputGame;
@@ -29,7 +29,7 @@ inputGameID#32c3e77 id:long access_hash:long = InputGame;
 
 ```php
 $inputGame = $client->inputGameID(
-	id : -1154382957445189811,
-	access_hash : 6219375326894020947,
+	id : -3625701731946857882,
+	access_hash : 5708406700548968737,
 );
 ```

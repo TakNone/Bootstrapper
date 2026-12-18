@@ -2,7 +2,7 @@
 
 **Description** : *Enable or disable forum functionality in a supergroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.toggleForum#a2952b54 channel:InputChannel enabled:Bool tabs:Bool sidebar:Bool = Updates;
@@ -44,8 +44,8 @@ channels.toggleForum#a2952b54 channel:InputChannel enabled:Bool tabs:Bool sideba
 ```php
 $updates = $client->channels->toggleForum(
 	channel : $client->get_input_channel(channel : '@LiveProto'),
-	enabled : false,
-	tabs : false,
-	sidebar : false,
+	enabled : true,
+	tabs : true,
+	sidebar : true,
 );
 ```

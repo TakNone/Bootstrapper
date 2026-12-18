@@ -2,7 +2,7 @@
 
 **Description** : *Fetch a default recommended list of saved message tag reactions*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getDefaultTagReactions#bdf93428 hash:long = messages.Reactions;

@@ -2,7 +2,7 @@
 
 **Description** : *Get messages in a reply thread*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getReplies#22ddd30c peer:InputPeer msg_id:int offset_id:int offset_date:int add_offset:int limit:int max_id:int min_id:int hash:long = messages.Messages;
@@ -49,13 +49,13 @@ messages.getReplies#22ddd30c peer:InputPeer msg_id:int offset_id:int offset_date
 ```php
 $messagesMessages = $client->messages->getReplies(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	msg_id : 78,
+	msg_id : 17,
 	offset_id : 0,
 	offset_date : 0,
-	add_offset : 42,
-	limit : 69,
-	max_id : 7,
-	min_id : 27,
+	add_offset : 59,
+	limit : 94,
+	max_id : 85,
+	min_id : 4,
 	hash : 0,
 );
 ```

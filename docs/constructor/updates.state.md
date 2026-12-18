@@ -2,7 +2,7 @@
 
 **Description** : *Updates state*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updates.state#a56c2a3e pts:int qts:int date:int seq:int unread_count:int = updates.State;
@@ -32,10 +32,10 @@ updates.state#a56c2a3e pts:int qts:int date:int seq:int unread_count:int = updat
 
 ```php
 $updatesState = $client->updates->state(
-	pts : 58,
-	qts : 31,
-	date : 20,
-	seq : 54,
-	unread_count : 3,
+	pts : 27,
+	qts : 38,
+	date : 44,
+	seq : 37,
+	unread_count : 32,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Represents a stickerset \(stickerpack\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stickerSet#2dd14edc flags:# archived:flags.1?true official:flags.2?true masks:flags.3?true emojis:flags.7?true text_color:flags.9?true channel_emoji_status:flags.10?true creator:flags.11?true installed_date:flags.0?int id:long access_hash:long title:string short_name:string thumbs:flags.4?Vector<PhotoSize> thumb_dc_id:flags.4?int thumb_version:flags.4?int thumb_document_id:flags.8?long count:int hash:int = StickerSet;
@@ -53,45 +53,45 @@ $stickerSet = $client->stickerSet(
 	text_color : true,
 	channel_emoji_status : true,
 	creator : true,
-	installed_date : 4,
-	id : -471755328634809904,
-	access_hash : -3429424274597964427,
-	title : '2Fn5r38zCXHNVyJh',
-	short_name : 'VugOXSPbs7lYmLdF',
+	installed_date : 24,
+	id : -4213966100851904724,
+	access_hash : -2899532685933408690,
+	title : 'ECJzqvfOlp1XMkYU',
+	short_name : 'y1oWhCIGrn4vQUeg',
 	thumbs : array(
 		$client->photoSizeEmpty(
-			type : 'twFkCOWYo9aG5ZEI',
+			type : 'kKgJT9pYsbRDuQ6O',
 		),
 		$client->photoSize(
-			type : '8dA9Ph3ItgFUNes6',
-			w : 93,
-			h : 66,
-			size : 76,
+			type : '0MIor95cOadh74V2',
+			w : 55,
+			h : 62,
+			size : 79,
 		),
 		$client->photoCachedSize(
-			type : '0hRouHmQLwj5SgXM',
-			w : 67,
-			h : 60,
+			type : 'Ftp6oTbIW3MSa0iZ',
+			w : 84,
+			h : 53,
 			bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		$client->photoStrippedSize(
-			type : 'MRDUXFGbOKQHAg15',
+			type : 'b7T5xO4vUGVdwFBZ',
 			bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		$client->photoSizeProgressive(
-			type : 'IioZ3asN7BU0xjge',
-			w : 69,
-			h : 38,
-			sizes : array(20),
+			type : '47XDajsmlBNo9pdz',
+			w : 45,
+			h : 20,
+			sizes : array(63),
 		),
 		$client->photoPathSize(
-			type : 'ZSWEmPkUhfnAQFqu',
+			type : 'LaQPXeR3KixNpk0d',
 			bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 	),
-	thumb_dc_id : 50,
-	thumb_version : 9,
-	thumb_document_id : 6564678693967721719,
+	thumb_dc_id : 66,
+	thumb_version : 12,
+	thumb_document_id : -3028741251566495881,
 	count : 13,
 	hash : 0,
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Describes a Telegram Star transaction used to pay for Telegram ads as specified here &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starsTransactionPeerAds#60682812 = StarsTransactionPeer;

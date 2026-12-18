@@ -1,6 +1,6 @@
 # wallet.UserAddresses
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.userAddresses#928e7b55 addresses:Vector<WalletUserAddress> users:Vector<User> = wallet.UserAddresses;

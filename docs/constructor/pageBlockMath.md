@@ -1,6 +1,6 @@
 # pageBlockMath
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageBlockMath#59080c20 source:string = PageBlock;
@@ -26,6 +26,6 @@ pageBlockMath#59080c20 source:string = PageBlock;
 
 ```php
 $pageBlock = $client->pageBlockMath(
-	source : '3mvoINcAUJyOiBWS',
+	source : 'cskfuDOdmWvEMHpt',
 );
 ```

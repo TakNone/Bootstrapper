@@ -2,7 +2,7 @@
 
 **Description** : *Reorder usernames associated to a bot we own*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.reorderUsernames#9709b1c2 bot:InputUser order:Vector<string> = Bool;
@@ -39,6 +39,6 @@ bots.reorderUsernames#9709b1c2 bot:InputUser order:Vector<string> = Bool;
 ```php
 $bool = $client->bots->reorderUsernames(
 	bot : $client->get_input_user(user : '@TakNone'),
-	order : array('C5PTDiatyqMjdlH1'),
+	order : array('jlkvbf5ryIFP7xD1'),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *DEPRECATED legacy photo file location*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPhotoLegacyFileLocation#d83466f3 id:long access_hash:long file_reference:bytes volume_id:long local_id:int secret:long = InputFileLocation;
@@ -33,11 +33,11 @@ inputPhotoLegacyFileLocation#d83466f3 id:long access_hash:long file_reference:by
 
 ```php
 $inputFileLocation = $client->inputPhotoLegacyFileLocation(
-	id : -8703368616161832572,
-	access_hash : 2667453312242972644,
+	id : 3099813746254914425,
+	access_hash : -6494294798042062993,
 	file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	volume_id : -6119637634194548070,
-	local_id : 6,
-	secret : -6964332592392948853,
+	volume_id : 6761148963196147095,
+	local_id : 24,
+	secret : -128704553447324822,
 );
 ```

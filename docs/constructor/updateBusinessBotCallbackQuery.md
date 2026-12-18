@@ -2,7 +2,7 @@
 
 **Description** : *A callback button sent via a business connection was pressed, and the button data was sent to the bot that created the button*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBusinessBotCallbackQuery#1ea2fda7 flags:# query_id:long user_id:long connection_id:string message:Message reply_to_message:flags.2?Message chat_instance:long data:flags.0?bytes = Update;
@@ -35,22 +35,22 @@ updateBusinessBotCallbackQuery#1ea2fda7 flags:# query_id:long user_id:long conne
 
 ```php
 $update = $client->updateBusinessBotCallbackQuery(
-	query_id : -6349123363858204477,
-	user_id : 7404620824109606470,
-	connection_id : 'xi1wYElRqNUmfSVM',
+	query_id : 1627684315237306278,
+	user_id : 9111560801761714751,
+	connection_id : 'OjZeK8qGMtmcSvy4',
 	message : $client->messageEmpty(
-		id : 43,
+		id : 100,
 		peer_id : $client->peerUser(
-			user_id : 7962736038564467301,
+			user_id : 8662648774231448515,
 		),
 	),
 	reply_to_message : $client->messageEmpty(
-		id : 19,
+		id : 50,
 		peer_id : $client->peerUser(
-			user_id : -2849737043484875267,
+			user_id : -6416259270496488556,
 		),
 	),
-	chat_instance : 7784677604410750050,
+	chat_instance : -3458729998486177279,
 	data : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );
 ```

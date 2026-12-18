@@ -2,7 +2,7 @@
 
 **Description** : *Returns extended user info by ID*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 users.getFullUser#b60f5918 id:InputUser = users.UserFull;

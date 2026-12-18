@@ -2,7 +2,7 @@
 
 **Description** : *Return only messages containing voice notes*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessagesFilterVoice#50f5c392 = MessagesFilter;

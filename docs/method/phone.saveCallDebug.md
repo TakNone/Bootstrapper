@@ -2,7 +2,7 @@
 
 **Description** : *Send phone call debug data to server*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.saveCallDebug#277add7e peer:InputPhoneCall debug:DataJSON = Bool;
@@ -39,11 +39,11 @@ phone.saveCallDebug#277add7e peer:InputPhoneCall debug:DataJSON = Bool;
 ```php
 $bool = $client->phone->saveCallDebug(
 	peer : $client->inputPhoneCall(
-		id : -3241126628155708638,
-		access_hash : -7309394128069533244,
+		id : 8395312108358959046,
+		access_hash : 7079187333982259389,
 	),
 	debug : $client->dataJSON(
-		data : '7bLzNB0mGWaDlTQH',
+		data : 'rpO2wqRuLHDQ8Gvf',
 	),
 );
 ```

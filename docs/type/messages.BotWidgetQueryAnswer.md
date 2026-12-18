@@ -1,6 +1,6 @@
 # messages.BotWidgetQueryAnswer
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.botWidgetQueryAnswer#95b73023 flags:# result:flags.0?string = messages.BotWidgetQueryAnswer;

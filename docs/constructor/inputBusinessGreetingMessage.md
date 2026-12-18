@@ -2,7 +2,7 @@
 
 **Description** : *Describes a Telegram Business greeting, automatically sent to new users writing to us in private for the first time, or after a certain inactivity period*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputBusinessGreetingMessage#194cb3b shortcut_id:int recipients:InputBusinessRecipients no_activity_days:int = InputBusinessGreetingMessage;
@@ -30,7 +30,7 @@ inputBusinessGreetingMessage#194cb3b shortcut_id:int recipients:InputBusinessRec
 
 ```php
 $inputBusinessGreetingMessage = $client->inputBusinessGreetingMessage(
-	shortcut_id : 35,
+	shortcut_id : 45,
 	recipients : $client->inputBusinessRecipients(
 		existing_chats : true,
 		new_chats : true,
@@ -39,6 +39,6 @@ $inputBusinessGreetingMessage = $client->inputBusinessGreetingMessage(
 		exclude_selected : true,
 		users : array($client->get_input_user(user : '@TakNone')),
 	),
-	no_activity_days : 40,
+	no_activity_days : 37,
 );
 ```

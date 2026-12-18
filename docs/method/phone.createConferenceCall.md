@@ -2,7 +2,7 @@
 
 **Description** : *Create and optionally join a new conference call &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.createConferenceCall#7d0444bb flags:# muted:flags.0?true video_stopped:flags.2?true join:flags.3?true random_id:int public_key:flags.3?int256 block:flags.3?bytes params:flags.3?DataJSON = Updates;
@@ -38,11 +38,11 @@ $updates = $client->phone->createConferenceCall(
 	muted : true,
 	video_stopped : true,
 	join : true,
-	random_id : 55,
-	public_key : '82918583122234845667873365535863527698165889788213870180995073690174606034467',
+	random_id : 51,
+	public_key : '113754588999549422023803410685762882495522447486295400201428309105073061869814',
 	block : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	params : $client->dataJSON(
-		data : 'zfmbIqeHsdwlDaoy',
+		data : 'B6HLtVwC5QjrWqvl',
 	),
 );
 ```

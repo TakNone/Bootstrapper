@@ -2,7 +2,7 @@
 
 **Description** : *Credit card info URL provided by the bank*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bankCardOpenUrl#f568028a url:string name:string = BankCardOpenUrl;
@@ -30,6 +30,6 @@ bankCardOpenUrl#f568028a url:string name:string = BankCardOpenUrl;
 ```php
 $bankCardOpenUrl = $client->bankCardOpenUrl(
 	url : 'https://docs.liveproto.dev',
-	name : 'KE0fY5swZ3oLPnjy',
+	name : 'iaQZjlt6GJkmBwC0',
 );
 ```

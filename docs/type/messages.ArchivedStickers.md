@@ -2,7 +2,7 @@
 
 **Description** : *Archived stickers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.archivedStickers#4fcba9c8 count:int sets:Vector<StickerSetCovered> = messages.ArchivedStickers;

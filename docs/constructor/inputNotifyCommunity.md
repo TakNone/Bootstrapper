@@ -1,6 +1,6 @@
 # inputNotifyCommunity
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputNotifyCommunity#27bb1adc community:InputChannel = InputNotifyPeer;

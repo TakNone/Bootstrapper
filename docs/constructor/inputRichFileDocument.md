@@ -1,6 +1,6 @@
 # inputRichFileDocument
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputRichFileDocument#83281dbd id:string document:InputDocument = InputRichFile;
@@ -27,7 +27,7 @@ inputRichFileDocument#83281dbd id:string document:InputDocument = InputRichFile;
 
 ```php
 $inputRichFile = $client->inputRichFileDocument(
-	id : 'wOIlyuNCKZf1mBXG',
+	id : 'qiCkl9nGNZF8VoEm',
 	document : $client->inputDocumentEmpty(),
 );
 ```

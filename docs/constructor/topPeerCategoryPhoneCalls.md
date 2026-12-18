@@ -2,7 +2,7 @@
 
 **Description** : *Most frequently called users*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 topPeerCategoryPhoneCalls#1e76a78c = TopPeerCategory;

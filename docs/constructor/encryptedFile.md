@@ -2,7 +2,7 @@
 
 **Description** : *Encrypted file*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 encryptedFile#a8008cd8 id:long access_hash:long size:long dc_id:int key_fingerprint:int = EncryptedFile;
@@ -32,10 +32,10 @@ encryptedFile#a8008cd8 id:long access_hash:long size:long dc_id:int key_fingerpr
 
 ```php
 $encryptedFile = $client->encryptedFile(
-	id : -8352315697729856035,
-	access_hash : -554918229473632234,
-	size : -2336976273641145248,
-	dc_id : 85,
-	key_fingerprint : 39,
+	id : -5258885142073894194,
+	access_hash : -2414827487139903851,
+	size : -6409346897967874407,
+	dc_id : 75,
+	key_fingerprint : 33,
 );
 ```

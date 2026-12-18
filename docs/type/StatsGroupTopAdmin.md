@@ -2,7 +2,7 @@
 
 **Description** : *Most active admin in a supergroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 statsGroupTopAdmin#d7584c87 user_id:long deleted:int kicked:int banned:int = StatsGroupTopAdmin;

@@ -1,6 +1,6 @@
 # messages.editMessageWidgetData
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.editMessageWidgetData#f624bc1e flags:# peer:InputPeer id:int public_data:flags.0?string chat_data:flags.1?string = Updates;
@@ -31,8 +31,8 @@ messages.editMessageWidgetData#f624bc1e flags:# peer:InputPeer id:int public_dat
 ```php
 $updates = $client->messages->editMessageWidgetData(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	id : 17,
-	public_data : 'rH1UGmsC2tRPM3cp',
-	chat_data : 'fepbhGQxntJXaNRL',
+	id : 88,
+	public_data : 'B4ZRCSaLG8Pn6eA3',
+	chat_data : '8yg1LKBTPnkSIWrv',
 );
 ```

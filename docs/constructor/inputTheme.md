@@ -2,7 +2,7 @@
 
 **Description** : *Theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputTheme#3c5693e9 id:long access_hash:long = InputTheme;
@@ -29,7 +29,7 @@ inputTheme#3c5693e9 id:long access_hash:long = InputTheme;
 
 ```php
 $inputTheme = $client->inputTheme(
-	id : -939195185538563847,
-	access_hash : -396942347032092443,
+	id : 3449396162928656144,
+	access_hash : 552996929226562766,
 );
 ```

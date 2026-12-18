@@ -2,7 +2,7 @@
 
 **Description** : *Fetch dice game information*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getEmojiGameInfo#fb7e8ca7 = messages.EmojiGameInfo;

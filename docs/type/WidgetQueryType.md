@@ -1,6 +1,6 @@
 # WidgetQueryType
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 widgetQueryTypeData#16d8cf0b flags:# with_wallet:flags.0?true = WidgetQueryType;

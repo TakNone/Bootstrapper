@@ -2,7 +2,7 @@
 
 **Description** : *Media autodownload settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.autoDownloadSettings#63cacf26 low:AutoDownloadSettings medium:AutoDownloadSettings high:AutoDownloadSettings = account.AutoDownloadSettings;
@@ -36,12 +36,12 @@ $accountAutoDownloadSettings = $client->account->autoDownloadSettings(
 		audio_preload_next : true,
 		phonecalls_less_data : true,
 		stories_preload : true,
-		photo_size_max : 22,
-		video_size_max : 6586208386699065070,
-		file_size_max : 3225402431716082657,
-		video_upload_maxbitrate : 11,
-		small_queue_active_operations_max : 52,
-		large_queue_active_operations_max : 86,
+		photo_size_max : 64,
+		video_size_max : 8524876657689524632,
+		file_size_max : 8117641574767508212,
+		video_upload_maxbitrate : 63,
+		small_queue_active_operations_max : 63,
+		large_queue_active_operations_max : 70,
 	),
 	medium : $client->autoDownloadSettings(
 		disabled : true,
@@ -49,12 +49,12 @@ $accountAutoDownloadSettings = $client->account->autoDownloadSettings(
 		audio_preload_next : true,
 		phonecalls_less_data : true,
 		stories_preload : true,
-		photo_size_max : 91,
-		video_size_max : 728510364438752979,
-		file_size_max : -718817661269679205,
-		video_upload_maxbitrate : 33,
-		small_queue_active_operations_max : 26,
-		large_queue_active_operations_max : 93,
+		photo_size_max : 52,
+		video_size_max : -5769121620372735721,
+		file_size_max : 4831429268224496325,
+		video_upload_maxbitrate : 12,
+		small_queue_active_operations_max : 10,
+		large_queue_active_operations_max : 85,
 	),
 	high : $client->autoDownloadSettings(
 		disabled : true,
@@ -62,12 +62,12 @@ $accountAutoDownloadSettings = $client->account->autoDownloadSettings(
 		audio_preload_next : true,
 		phonecalls_less_data : true,
 		stories_preload : true,
-		photo_size_max : 49,
-		video_size_max : -8378989975614497621,
-		file_size_max : 4357442185936306559,
-		video_upload_maxbitrate : 81,
-		small_queue_active_operations_max : 67,
-		large_queue_active_operations_max : 18,
+		photo_size_max : 50,
+		video_size_max : 2438964096772418036,
+		file_size_max : 2886862584984550326,
+		video_upload_maxbitrate : 50,
+		small_queue_active_operations_max : 35,
+		large_queue_active_operations_max : 100,
 	),
 );
 ```

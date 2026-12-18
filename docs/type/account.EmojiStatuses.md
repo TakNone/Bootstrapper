@@ -2,7 +2,7 @@
 
 **Description** : *A list of emoji statuses*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.emojiStatusesNotModified#d08ce645 = account.EmojiStatuses;

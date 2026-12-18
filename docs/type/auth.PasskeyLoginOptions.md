@@ -2,7 +2,7 @@
 
 **Description** : *Passkey login options, see here &raquo; for more info on the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.passkeyLoginOptions#e2037789 options:DataJSON = auth.PasskeyLoginOptions;

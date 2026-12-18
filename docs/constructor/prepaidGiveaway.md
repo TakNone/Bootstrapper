@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about a prepaid giveaway &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 prepaidGiveaway#b2539d54 id:long months:int quantity:int date:int = PrepaidGiveaway;
@@ -31,9 +31,9 @@ prepaidGiveaway#b2539d54 id:long months:int quantity:int date:int = PrepaidGivea
 
 ```php
 $prepaidGiveaway = $client->prepaidGiveaway(
-	id : 3632105003626549602,
-	months : 1,
-	quantity : 85,
-	date : 58,
+	id : 2196662048076907001,
+	months : 19,
+	quantity : 64,
+	date : 13,
 );
 ```

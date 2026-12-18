@@ -2,7 +2,7 @@
 
 **Description** : *Indicates a supported peer type for a bot mini app attachment menu*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 attachMenuPeerTypeSameBotPM#7d6be90e = AttachMenuPeerType;

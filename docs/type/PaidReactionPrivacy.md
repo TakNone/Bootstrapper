@@ -2,7 +2,7 @@
 
 **Description** : *Paid reaction privacy settings &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 paidReactionPrivacyDefault#206ad49e = PaidReactionPrivacy;

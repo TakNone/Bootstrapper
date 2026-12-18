@@ -1,6 +1,6 @@
 # payments.depositStarGift
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.depositStarGift#c0a2ea9f flags:# hide_sender:flags.0?true peer:InputPeer slug:string = payments.StarGiftDepositPayload;
@@ -31,6 +31,6 @@ payments.depositStarGift#c0a2ea9f flags:# hide_sender:flags.0?true peer:InputPee
 $paymentsStarGiftDepositPayload = $client->payments->depositStarGift(
 	hide_sender : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	slug : 'uEXt9aZiHq8CQWbh',
+	slug : '9KhbBt6NVik2Z8Lf',
 );
 ```

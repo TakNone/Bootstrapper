@@ -2,7 +2,7 @@
 
 **Description** : *A story found using global story search &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 foundStory#e87acbc0 peer:Peer story:StoryItem = FoundStory;
@@ -30,10 +30,10 @@ foundStory#e87acbc0 peer:Peer story:StoryItem = FoundStory;
 ```php
 $foundStory = $client->foundStory(
 	peer : $client->peerUser(
-		user_id : -5426150671847435173,
+		user_id : 7192884281638823400,
 	),
 	story : $client->storyItemDeleted(
-		id : 19,
+		id : 50,
 	),
 );
 ```

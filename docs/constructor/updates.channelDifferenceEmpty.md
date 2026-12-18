@@ -2,7 +2,7 @@
 
 **Description** : *There are no new updates*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updates.channelDifferenceEmpty#3e11affb flags:# final:flags.0?true pts:int timeout:flags.1?int = updates.ChannelDifference;
@@ -32,7 +32,7 @@ updates.channelDifferenceEmpty#3e11affb flags:# final:flags.0?true pts:int timeo
 ```php
 $updatesChannelDifference = $client->updates->channelDifferenceEmpty(
 	final : true,
-	pts : 45,
-	timeout : 48,
+	pts : 31,
+	timeout : 95,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Fetch only bot participants*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelParticipantsBots#b0d1865b = ChannelParticipantsFilter;

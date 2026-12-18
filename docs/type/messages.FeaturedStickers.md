@@ -2,7 +2,7 @@
 
 **Description** : *Featured stickers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.featuredStickersNotModified#c6dc0c66 count:int = messages.FeaturedStickers;

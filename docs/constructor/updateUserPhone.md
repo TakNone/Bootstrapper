@@ -2,7 +2,7 @@
 
 **Description** : *A user&#039;s phone number was changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateUserPhone#5492a13 user_id:long phone:string = Update;
@@ -29,7 +29,7 @@ updateUserPhone#5492a13 user_id:long phone:string = Update;
 
 ```php
 $update = $client->updateUserPhone(
-	user_id : 7063431492574711976,
+	user_id : -6994846238356164915,
 	phone : '+1234567890',
 );
 ```

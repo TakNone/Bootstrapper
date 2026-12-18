@@ -2,7 +2,7 @@
 
 **Description** : *Classic theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 baseThemeClassic#c3a12462 = BaseTheme;

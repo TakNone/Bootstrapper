@@ -2,7 +2,7 @@
 
 **Description** : *Submit requested order information for validation*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.validateRequestedInfo#b6c8f12b flags:# save:flags.0?true invoice:InputInvoice info:PaymentRequestedInfo = payments.ValidatedRequestedInfo;
@@ -43,19 +43,19 @@ $paymentsValidatedRequestedInfo = $client->payments->validateRequestedInfo(
 	save : true,
 	invoice : $client->inputInvoiceMessage(
 		peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-		msg_id : 42,
+		msg_id : 97,
 	),
 	info : $client->paymentRequestedInfo(
-		name : '9dTzuWxPZiAbmQE6',
+		name : 'QOlv546ZASp9tHwg',
 		phone : '+1234567890',
 		email : 'reply@liveproto.dev',
 		shipping_address : $client->postAddress(
-			street_line1 : 'o6fgD14WPYsAldzU',
-			street_line2 : 'k0L95lnMIpRCtdXT',
-			city : 'ivYCgJtmSbq0kIyl',
-			state : 'P3z8ZWwB4HxRErOA',
-			country_iso2 : '6YUTX54lvRGDMELo',
-			post_code : 'DO8iUhmdyNRB0s4j',
+			street_line1 : 'dNym8kLBpgtDTVUH',
+			street_line2 : 'KzLZ4DwSobGcXmWA',
+			city : 'pkwBeEib1FPjrc7R',
+			state : 'lyKDwiISE0XAChuk',
+			country_iso2 : 'hnPSecksTp93a5Bx',
+			post_code : 'jYrsi3Tn6DxB49mb',
 		),
 	),
 );

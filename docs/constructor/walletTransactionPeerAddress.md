@@ -1,6 +1,6 @@
 # walletTransactionPeerAddress
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 walletTransactionPeerAddress#62cc1bc flags:# address:string domain:flags.0?string = WalletTransactionPeer;
@@ -28,7 +28,7 @@ walletTransactionPeerAddress#62cc1bc flags:# address:string domain:flags.0?strin
 
 ```php
 $walletTransactionPeer = $client->walletTransactionPeerAddress(
-	address : 'jnL9gImBpAO1Nrua',
-	domain : 'KS2hBHD5LgvanN8t',
+	address : 'FoznUG2NSirgme3d',
+	domain : 'quE7aLVGBPjfYDtN',
 );
 ```

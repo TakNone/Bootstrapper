@@ -2,7 +2,7 @@
 
 **Description** : *Email verification code*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emailVerificationCode#922e55a9 code:string = EmailVerification;
@@ -28,6 +28,6 @@ emailVerificationCode#922e55a9 code:string = EmailVerification;
 
 ```php
 $emailVerification = $client->emailVerificationCode(
-	code : 'acNrvy4OWknMVljE',
+	code : 'QzHaPZ1yGSw3J92r',
 );
 ```

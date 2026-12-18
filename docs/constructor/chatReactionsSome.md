@@ -2,7 +2,7 @@
 
 **Description** : *Some reactions are allowed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatReactionsSome#661d4037 reactions:Vector<Reaction> = ChatReactions;
@@ -31,10 +31,10 @@ $chatReactions = $client->chatReactionsSome(
 	reactions : array(
 		$client->reactionEmpty(),
 		$client->reactionEmoji(
-			emoticon : '60t39fUvY71FoWj8',
+			emoticon : 'esHa2ENjgtf86IwK',
 		),
 		$client->reactionCustomEmoji(
-			document_id : -4324389396141549010,
+			document_id : 1858621781279405640,
 		),
 		$client->reactionPaid(),
 	),

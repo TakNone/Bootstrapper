@@ -2,7 +2,7 @@
 
 **Description** : *Get the RTMP URL and stream key used by the single external streamer that publishes all audio and video for an RTMP\-mode video chat, livestream or live story*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.getGroupCallStreamRtmpUrl#5af4c73a flags:# live_story:flags.0?true peer:InputPeer revoke:Bool = phone.GroupCallStreamRtmpUrl;
@@ -42,6 +42,6 @@ phone.getGroupCallStreamRtmpUrl#5af4c73a flags:# live_story:flags.0?true peer:In
 $phoneGroupCallStreamRtmpUrl = $client->phone->getGroupCallStreamRtmpUrl(
 	live_story : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	revoke : true,
+	revoke : false,
 );
 ```

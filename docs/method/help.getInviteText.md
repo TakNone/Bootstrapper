@@ -2,7 +2,7 @@
 
 **Description** : *Returns localized text of a text message with an invitation*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.getInviteText#4d392343 = help.InviteText;

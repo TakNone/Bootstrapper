@@ -2,7 +2,7 @@
 
 **Description** : *Indicates the channel was migrated from the specified chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionChannelMigrateFrom#ea3948e9 title:string chat_id:long = MessageAction;
@@ -29,7 +29,7 @@ messageActionChannelMigrateFrom#ea3948e9 title:string chat_id:long = MessageActi
 
 ```php
 $messageAction = $client->messageActionChannelMigrateFrom(
-	title : 'SiAajMdUsOf9PLKD',
-	chat_id : -5952234996046806382,
+	title : 'CtZxbTLgz73Wc9Ea',
+	chat_id : 4746168023048270829,
 );
 ```

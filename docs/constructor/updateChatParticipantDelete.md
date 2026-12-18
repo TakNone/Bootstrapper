@@ -2,7 +2,7 @@
 
 **Description** : *A member has left the basic group*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateChatParticipantDelete#e32f3d77 chat_id:long user_id:long version:int = Update;
@@ -30,8 +30,8 @@ updateChatParticipantDelete#e32f3d77 chat_id:long user_id:long version:int = Upd
 
 ```php
 $update = $client->updateChatParticipantDelete(
-	chat_id : 3517458787941091860,
-	user_id : 1177241749244348335,
-	version : 34,
+	chat_id : -3599967668911740320,
+	user_id : -8614817967224738746,
+	version : 50,
 );
 ```

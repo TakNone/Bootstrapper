@@ -2,7 +2,7 @@
 
 **Description** : *Represents a channel*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputChannel#f35aec28 channel_id:long access_hash:long = InputChannel;
@@ -29,7 +29,7 @@ inputChannel#f35aec28 channel_id:long access_hash:long = InputChannel;
 
 ```php
 $inputChannel = $client->inputChannel(
-	channel_id : -3298762525847162567,
-	access_hash : -1145789547064481269,
+	channel_id : -5477603072449460387,
+	access_hash : -5772613508382662219,
 );
 ```

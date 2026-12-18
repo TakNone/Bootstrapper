@@ -1,6 +1,6 @@
 # wallet.encryptedSecretPhrasePart
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.encryptedSecretPhrasePart#18e82537 data:bytes = wallet.EncryptedSecretPhrasePart;

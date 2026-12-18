@@ -2,7 +2,7 @@
 
 **Description** : *Available chat reactions*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatReactionsNone#eafc32bc = ChatReactions;

@@ -2,7 +2,7 @@
 
 **Description** : *Disallow bots and mini apps*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyValueDisallowBots#f6a5f82f = PrivacyRule;

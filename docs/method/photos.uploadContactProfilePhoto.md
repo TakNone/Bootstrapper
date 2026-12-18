@@ -2,7 +2,7 @@
 
 **Description** : *Upload a custom profile picture for a contact, or suggest a new profile picture to a contact*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 photos.uploadContactProfilePhoto#e14c4a71 flags:# suggest:flags.3?true save:flags.4?true user_id:InputUser file:flags.0?InputFile video:flags.1?InputFile video_start_ts:flags.2?double video_emoji_markup:flags.5?VideoSize = photos.Photo;
@@ -50,13 +50,13 @@ $photosPhoto = $client->photos->uploadContactProfilePhoto(
 	user_id : $client->get_input_user(user : '@TakNone'),
 	file : $client->upload_file(path : 'file.png'),
 	video : $client->upload_file(path : 'file.png'),
-	video_start_ts : 397782.7421875,
+	video_start_ts : 1212248.9150390625,
 	video_emoji_markup : $client->videoSize(
-		type : 'BTbtF7xufY36Nq1Q',
-		w : 32,
-		h : 100,
-		size : 34,
-		video_start_ts : -703259.1240234375,
+		type : 'Mw7leaytf1iuTqW9',
+		w : 71,
+		h : 62,
+		size : 45,
+		video_start_ts : 526654.4228515625,
 	),
 );
 ```

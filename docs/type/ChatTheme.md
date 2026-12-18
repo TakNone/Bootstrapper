@@ -2,7 +2,7 @@
 
 **Description** : *A chat theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatTheme#c3dffc04 emoticon:string = ChatTheme;

@@ -2,7 +2,7 @@
 
 **Description** : *Channel/supergroup participant*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelParticipant#1bd54456 flags:# user_id:long date:int subscription_until_date:flags.0?int rank:flags.2?string = ChannelParticipant;
@@ -32,9 +32,9 @@ channelParticipant#1bd54456 flags:# user_id:long date:int subscription_until_dat
 
 ```php
 $channelParticipant = $client->channelParticipant(
-	user_id : 2375610886873029869,
-	date : 26,
-	subscription_until_date : 47,
-	rank : 'zKPEYrx1OCNyTu32',
+	user_id : -3463298698675172288,
+	date : 68,
+	subscription_until_date : 49,
+	rank : 'aIQlrXtN47K3znS5',
 );
 ```

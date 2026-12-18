@@ -1,6 +1,6 @@
 # toncenter.StreamingUrl
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 toncenter.streamingUrl#19887601 url:string expires:int = toncenter.StreamingUrl;

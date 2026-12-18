@@ -1,6 +1,6 @@
 # messages.editInlineBotMessageWidgetData
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.editInlineBotMessageWidgetData#6396ce2b flags:# id:InputBotInlineMessageID public_data:flags.0?string chat_data:flags.1?string = Bool;
@@ -30,11 +30,11 @@ messages.editInlineBotMessageWidgetData#6396ce2b flags:# id:InputBotInlineMessag
 ```php
 $bool = $client->messages->editInlineBotMessageWidgetData(
 	id : $client->inputBotInlineMessageID(
-		dc_id : 50,
-		id : -2318396628889636159,
-		access_hash : -5287587196440173940,
+		dc_id : 15,
+		id : -3516981778980406310,
+		access_hash : 4497400679260201853,
 	),
-	public_data : '2dR6xlwySUDPojaT',
-	chat_data : 'OFVWGCPQHRUdA9KX',
+	public_data : 'ytdhHan28JlvjePG',
+	chat_data : '74jmPt3dNSKTiZ0C',
 );
 ```

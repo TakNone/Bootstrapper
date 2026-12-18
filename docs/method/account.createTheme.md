@@ -2,7 +2,7 @@
 
 **Description** : *Create a theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.createTheme#652e4400 flags:# slug:string title:string document:flags.2?InputDocument settings:flags.3?Vector<InputThemeSettings> = Theme;
@@ -41,30 +41,30 @@ account.createTheme#652e4400 flags:# slug:string title:string document:flags.2?I
 
 ```php
 $theme = $client->account->createTheme(
-	slug : 'n9hcPbQwN13xAvDa',
-	title : 'wpHb5Fo30xP6WiGk',
+	slug : 'w1JMjZkKmP3eCas5',
+	title : 'W6xFOKd1j2giS7eB',
 	document : $client->inputDocumentEmpty(),
 	settings : array(
 		$client->inputThemeSettings(
 			message_colors_animated : true,
 			base_theme : $client->baseThemeClassic(),
-			accent_color : 77,
-			outbox_accent_color : 43,
-			message_colors : array(39),
+			accent_color : 49,
+			outbox_accent_color : 70,
+			message_colors : array(22),
 			wallpaper : $client->inputWallPaper(
-				id : 3758359006291704646,
-				access_hash : -3301064851038385659,
+				id : 5105539153434541738,
+				access_hash : -9074480009606011065,
 			),
 			wallpaper_settings : $client->wallPaperSettings(
 				blur : true,
 				motion : true,
-				background_color : 18,
-				second_background_color : 100,
-				third_background_color : 47,
-				fourth_background_color : 63,
-				intensity : 18,
-				rotation : 27,
-				emoticon : 'BXsCN7tAwdyoYaDv',
+				background_color : 77,
+				second_background_color : 27,
+				third_background_color : 46,
+				fourth_background_color : 79,
+				intensity : 79,
+				rotation : 19,
+				emoticon : '3uFDq0HNEWrvsZJ8',
 			),
 		),
 	),

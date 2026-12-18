@@ -2,7 +2,7 @@
 
 **Description** : *Image description*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 photoSize#75c78e60 type:string w:int h:int size:int = PhotoSize;
@@ -31,9 +31,9 @@ photoSize#75c78e60 type:string w:int h:int size:int = PhotoSize;
 
 ```php
 $photoSize = $client->photoSize(
-	type : 'JcfbtpSBDqu53Q6T',
-	w : 20,
-	h : 11,
-	size : 19,
+	type : 'lY93iTFo0AhKs84v',
+	w : 40,
+	h : 43,
+	size : 97,
 );
 ```

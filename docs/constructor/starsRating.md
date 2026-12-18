@@ -2,7 +2,7 @@
 
 **Description** : *Represents the profile&#039;s star rating, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starsRating#1b0e4f07 flags:# level:int current_level_stars:long stars:long next_level_stars:flags.0?long = StarsRating;
@@ -32,9 +32,9 @@ starsRating#1b0e4f07 flags:# level:int current_level_stars:long stars:long next_
 
 ```php
 $starsRating = $client->starsRating(
-	level : 40,
-	current_level_stars : -6255957479458925532,
-	stars : 4444344396260547153,
-	next_level_stars : 1208338378854371161,
+	level : 70,
+	current_level_stars : -7108422076398307459,
+	stars : 1887649003298325898,
+	next_level_stars : 6253215303565922214,
 );
 ```

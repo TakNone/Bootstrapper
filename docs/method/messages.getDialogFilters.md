@@ -2,7 +2,7 @@
 
 **Description** : *Get folders*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getDialogFilters#efd48c89 = messages.DialogFilters;

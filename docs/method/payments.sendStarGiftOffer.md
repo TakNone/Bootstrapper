@@ -2,7 +2,7 @@
 
 **Description** : *Send an offer to purchase a collectible gift &raquo;, see here &raquo; for the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.sendStarGiftOffer#8fb86b41 flags:# peer:InputPeer slug:string price:StarsAmount duration:int random_id:long allow_paid_stars:flags.0?long = Updates;
@@ -51,13 +51,13 @@ payments.sendStarGiftOffer#8fb86b41 flags:# peer:InputPeer slug:string price:Sta
 ```php
 $updates = $client->payments->sendStarGiftOffer(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	slug : 'DLWwRB7AfV9ldHP6',
+	slug : 'uAdo9ymE2l6e7MjY',
 	price : $client->starsAmount(
-		amount : -585189521636611216,
-		nanos : 66,
+		amount : -988987529940858264,
+		nanos : 31,
 	),
-	duration : 4,
-	random_id : -1205550623672086981,
-	allow_paid_stars : -5140785177731056528,
+	duration : 16,
+	random_id : 1023496825599830061,
+	allow_paid_stars : -6388130990241577893,
 );
 ```

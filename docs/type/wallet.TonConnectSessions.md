@@ -1,6 +1,6 @@
 # wallet.TonConnectSessions
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectSessions#e1f6896 sessions:Vector<TonConnectSession> = wallet.TonConnectSessions;

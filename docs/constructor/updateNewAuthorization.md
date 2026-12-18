@@ -2,7 +2,7 @@
 
 **Description** : *A new session logged into the current user&#039;s account through an unknown device*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateNewAuthorization#8951abef flags:# unconfirmed:flags.0?true hash:long date:flags.0?int device:flags.0?string location:flags.0?string = Update;
@@ -35,8 +35,8 @@ updateNewAuthorization#8951abef flags:# unconfirmed:flags.0?true hash:long date:
 $update = $client->updateNewAuthorization(
 	unconfirmed : true,
 	hash : 0,
-	date : 7,
-	device : '5loAZmExnBfiekO8',
-	location : 'OhyG3iavfUduWmcX',
+	date : 35,
+	device : '12aRPLBIVZwEkW5o',
+	location : '9NgSbxdlWovXOYhG',
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *fixed\-width rich text*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textFixed#6c3f19b9 text:RichText = RichText;

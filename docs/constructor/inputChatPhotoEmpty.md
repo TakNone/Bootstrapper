@@ -2,7 +2,7 @@
 
 **Description** : *Empty constructor, remove group photo*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputChatPhotoEmpty#1ca48f57 = InputChatPhoto;

@@ -2,7 +2,7 @@
 
 **Description** : *Apply changes to multiple stickersets*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.toggleStickerSets#b5052fea flags:# uninstall:flags.0?true archive:flags.1?true unarchive:flags.2?true stickersets:Vector<InputStickerSet> = Bool;
@@ -38,15 +38,15 @@ $bool = $client->messages->toggleStickerSets(
 	stickersets : array(
 		$client->inputStickerSetEmpty(),
 		$client->inputStickerSetID(
-			id : -4495047112259669542,
-			access_hash : 5510308886583545703,
+			id : -3069763166170490584,
+			access_hash : 8997521781134410160,
 		),
 		$client->inputStickerSetShortName(
-			short_name : 'xWH8Oevy7ltNQUM4',
+			short_name : '1VFWGtpRUEoxmsqe',
 		),
 		$client->inputStickerSetAnimatedEmoji(),
 		$client->inputStickerSetDice(
-			emoticon : 'yG6OdmuKckzZMP1a',
+			emoticon : 'dQ1xjI5CpF3fBGam',
 		),
 		$client->inputStickerSetAnimatedEmojiAnimations(),
 		$client->inputStickerSetPremiumGifts(),

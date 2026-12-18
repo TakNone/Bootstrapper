@@ -2,7 +2,7 @@
 
 **Description** : *Native antispam functionality was enabled or disabled*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionToggleAntiSpam#64f36dfc new_value:Bool = ChannelAdminLogEventAction;

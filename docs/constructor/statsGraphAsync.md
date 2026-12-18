@@ -2,7 +2,7 @@
 
 **Description** : *This channel statistics graph must be generated asynchronously using stats\.loadAsyncGraph to reduce server load*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 statsGraphAsync#4a27eb2d token:string = StatsGraph;
@@ -28,6 +28,6 @@ statsGraphAsync#4a27eb2d token:string = StatsGraph;
 
 ```php
 $statsGraph = $client->statsGraphAsync(
-	token : '3ql26TIMhXBEi7DH',
+	token : 'T81G3LEVz2BpKy9X',
 );
 ```

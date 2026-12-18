@@ -2,7 +2,7 @@
 
 **Description** : *WEBP image\. MIME type: image/webp*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storage.fileWebp#1081464c = storage.FileType;

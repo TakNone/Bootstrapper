@@ -2,7 +2,7 @@
 
 **Description** : *Fetch only admin participants*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelParticipantsAdmins#b4608969 = ChannelParticipantsFilter;

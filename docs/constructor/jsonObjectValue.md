@@ -2,7 +2,7 @@
 
 **Description** : *JSON key: value pair*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 jsonObjectValue#c0de1bd9 key:string value:JSONValue = JSONObjectValue;
@@ -29,7 +29,7 @@ jsonObjectValue#c0de1bd9 key:string value:JSONValue = JSONObjectValue;
 
 ```php
 $jSONObjectValue = $client->jsonObjectValue(
-	key : 'FL6UqDtc8THdJKyX',
+	key : '3L1pI9qlEDrQWkPJ',
 	value : $client->jsonNull(),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Notifies a change of a message draft*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateDraftMessage#edfc111e flags:# peer:Peer top_msg_id:flags.0?int saved_peer_id:flags.1?Peer draft:DraftMessage = Update;
@@ -33,14 +33,22 @@ updateDraftMessage#edfc111e flags:# peer:Peer top_msg_id:flags.0?int saved_peer_
 ```php
 $update = $client->updateDraftMessage(
 	peer : $client->peerUser(
-		user_id : -9010793690795782652,
+		user_id : -7063440070485426364,
 	),
-	top_msg_id : 28,
+	top_msg_id : 5,
 	saved_peer_id : $client->peerUser(
-		user_id : 200354034018351452,
+		user_id : 3365049723482999097,
 	),
 	draft : $client->draftMessageEmpty(
-		date : 83,
+		date : 100,
+		ai_style : $client->inputAiComposeStyle(
+			emojify : true,
+			proofread : true,
+			tone : $client->inputAiComposeToneDefault(
+				tone : 'MSXOiEkyxqWPZabG',
+			),
+			to_lang : 'cN3pe7EOa9Uho5As',
+		),
 	),
 );
 ```

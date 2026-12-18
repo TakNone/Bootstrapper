@@ -1,6 +1,6 @@
 # inputWalletNew
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputWalletNew#63a440dc = InputWalletReplacement;

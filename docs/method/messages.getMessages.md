@@ -2,7 +2,7 @@
 
 **Description** : *Returns the list of messages by their IDs*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getMessages#63c66506 id:Vector<InputMessage> = messages.Messages;
@@ -39,15 +39,15 @@ messages.getMessages#63c66506 id:Vector<InputMessage> = messages.Messages;
 $messagesMessages = $client->messages->getMessages(
 	id : array(
 		$client->inputMessageID(
-			id : 25,
+			id : 79,
 		),
 		$client->inputMessageReplyTo(
-			id : 21,
+			id : 92,
 		),
 		$client->inputMessagePinned(),
 		$client->inputMessageCallbackQuery(
-			id : 53,
-			query_id : 8273906201008513668,
+			id : 83,
+			query_id : 5242265450243832608,
 		),
 	),
 );

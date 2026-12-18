@@ -2,7 +2,7 @@
 
 **Description** : *Convert a collectible gift &raquo; to an NFT on the TON blockchain*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getStarGiftWithdrawalUrl#c8ca817b flags:# stargift:InputSavedStarGift tmp_password:bytes = payments.StarGiftWithdrawalUrl;
@@ -41,7 +41,7 @@ payments.getStarGiftWithdrawalUrl#c8ca817b flags:# stargift:InputSavedStarGift t
 ```php
 $paymentsStarGiftWithdrawalUrl = $client->payments->getStarGiftWithdrawalUrl(
 	stargift : $client->inputSavedStarGiftUser(
-		msg_id : 28,
+		msg_id : 99,
 	),
 	tmp_password : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );

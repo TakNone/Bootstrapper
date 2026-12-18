@@ -2,7 +2,7 @@
 
 **Description** : *Info about pinned MTProxy or Public Service Announcement peers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.promoDataEmpty#98f6ac75 expires:int = help.PromoData;

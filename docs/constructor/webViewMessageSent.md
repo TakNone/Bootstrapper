@@ -2,7 +2,7 @@
 
 **Description** : *Info about a sent inline webview message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 webViewMessageSent#c94511c flags:# msg_id:flags.0?InputBotInlineMessageID = WebViewMessageSent;
@@ -30,9 +30,9 @@ webViewMessageSent#c94511c flags:# msg_id:flags.0?InputBotInlineMessageID = WebV
 ```php
 $webViewMessageSent = $client->webViewMessageSent(
 	msg_id : $client->inputBotInlineMessageID(
-		dc_id : 79,
-		id : 8724168738139777809,
-		access_hash : -3413469898773534500,
+		dc_id : 17,
+		id : -3576500136262545084,
+		access_hash : 1507427344250588117,
 	),
 );
 ```

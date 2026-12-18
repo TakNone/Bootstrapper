@@ -2,7 +2,7 @@
 
 **Description** : *Sent from peer A to B, indicates that A refunded all stars B previously paid to send messages to A, see here &raquo; for more info on paid messages*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionPaidMessagesRefunded#ac1f1fcd count:int stars:long = MessageAction;
@@ -29,7 +29,7 @@ messageActionPaidMessagesRefunded#ac1f1fcd count:int stars:long = MessageAction;
 
 ```php
 $messageAction = $client->messageActionPaidMessagesRefunded(
-	count : 33,
-	stars : 27119197086422826,
+	count : 41,
+	stars : 7053848791929393656,
 );
 ```

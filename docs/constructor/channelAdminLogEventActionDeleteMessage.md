@@ -2,7 +2,7 @@
 
 **Description** : *A message was deleted*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionDeleteMessage#42e047bb message:Message = ChannelAdminLogEventAction;
@@ -29,9 +29,9 @@ channelAdminLogEventActionDeleteMessage#42e047bb message:Message = ChannelAdminL
 ```php
 $channelAdminLogEventAction = $client->channelAdminLogEventActionDeleteMessage(
 	message : $client->messageEmpty(
-		id : 33,
+		id : 8,
 		peer_id : $client->peerUser(
-			user_id : -7566971934102881449,
+			user_id : 48499295212686888,
 		),
 	),
 );

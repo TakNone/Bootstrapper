@@ -2,7 +2,7 @@
 
 **Description** : *Send a venue*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botInlineMessageMediaVenue#8a86659c flags:# geo:GeoPoint title:string address:string provider:string venue_id:string venue_type:string reply_markup:flags.2?ReplyMarkup = BotInlineMessage;
@@ -36,11 +36,11 @@ botInlineMessageMediaVenue#8a86659c flags:# geo:GeoPoint title:string address:st
 ```php
 $botInlineMessage = $client->botInlineMessageMediaVenue(
 	geo : $client->geoPointEmpty(),
-	title : 'KZYjgtMSU9hiInxV',
-	address : '2SWY68KC3JcFgzo0',
-	provider : 'u69dcB21ryNhWw48',
-	venue_id : 'ACKQW1TEjPXF85Dq',
-	venue_type : 'jZKugYzyUBoaiwxA',
+	title : 'So25J8iWNCRcF1rn',
+	address : 'LGPN4ElQeJmarp3h',
+	provider : 'wemNtkuiG9XryxH1',
+	venue_id : '9YbmlNfapW3O05tM',
+	venue_type : 'eJzcsS3vFCO1MTlZ',
 	reply_markup : $client->replyKeyboardHide(
 		selective : true,
 	),

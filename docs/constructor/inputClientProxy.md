@@ -2,7 +2,7 @@
 
 **Description** : *Info about an MTProxy used to connect*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputClientProxy#75588b3f address:string port:int = InputClientProxy;
@@ -29,7 +29,7 @@ inputClientProxy#75588b3f address:string port:int = InputClientProxy;
 
 ```php
 $inputClientProxy = $client->inputClientProxy(
-	address : 'VxMocN2EWsaGAbBu',
-	port : 88,
+	address : 'XzuUAQtRl3Ij8cwT',
+	port : 64,
 );
 ```

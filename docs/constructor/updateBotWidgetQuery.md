@@ -1,6 +1,6 @@
 # updateBotWidgetQuery
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotWidgetQuery#b373fe68 flags:# query_id:long query_type:WidgetQueryType user_id:long peer:Peer msg_id:int chat_instance:long chat_type:string data:bytes widget_id:flags.0?long wallet_card:flags.1?wallet.Card = Update;
@@ -36,37 +36,37 @@ updateBotWidgetQuery#b373fe68 flags:# query_id:long query_type:WidgetQueryType u
 
 ```php
 $update = $client->updateBotWidgetQuery(
-	query_id : 3308200024583658876,
+	query_id : 1549049697679287108,
 	query_type : $client->widgetQueryTypeData(
 		with_wallet : true,
 	),
-	user_id : 693113401789099338,
+	user_id : -1230146496817953272,
 	peer : $client->peerUser(
-		user_id : -4585673550070889578,
+		user_id : -3913661737790826348,
 	),
-	msg_id : 31,
-	chat_instance : 3165264519324601443,
-	chat_type : 'DoEO9Mrwsb6gNnai',
+	msg_id : 49,
+	chat_instance : 8885805439855227020,
+	chat_type : 'untXvga0I7T3qpmk',
 	data : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	widget_id : -8367104320199754628,
+	widget_id : -9110799028347390105,
 	wallet_card : $client->wallet->card(
 		stickers : array(
 			$client->wallet->cardSticker(
 				coordinates : $client->mediaAreaCoordinates(
-					x : -99626.0283203125,
-					y : -576032.63671875,
-					w : 1868372.3466796875,
-					h : 853219.8095703125,
-					rotation : -1167875.27734375,
-					radius : 1954549.0654296875,
+					x : 1888049.2294921875,
+					y : 842089.4287109375,
+					w : -660417.41015625,
+					h : 940684.2392578125,
+					rotation : -446190.232421875,
+					radius : 1377719.9521484375,
 				),
 				nft : $client->wallet->nftItem(
-					collection_address : 'MIEQ80kl53y4HTaU',
-					address : 'mKAhD5MYRS3c7lWN',
-					owner_address : '1FW0U854OLTI9GJE',
-					index : 'qtYWRK1Ni94uzPf0',
-					name : 'CQh01IPubZyS6xfq',
-					description : 'RwiTUyIVsEZDHKF2',
+					collection_address : 'D4msgxe025hZXMkl',
+					address : 'DkHgebfchu5dZBUG',
+					owner_address : 'ygD9nu4iONdKtovf',
+					index : '2Ftk3AGYDcqWLRZn',
+					name : 'U6TmtCHefcSO0MZE',
+					description : '60inxS9WNG347RLK',
 					image : $client->webDocument(...),
 					image_small : $client->webDocument(...),
 					content_url : $client->webDocument(...),
@@ -80,17 +80,17 @@ $update = $client->updateBotWidgetQuery(
 			),
 		),
 		bg_nft_item : $client->wallet->nftItem(
-			collection_address : 'hCTfxDOnz24qINJ7',
-			address : 'FOMWIQR6pv9Ktm5k',
-			owner_address : '4bpavTKVlXsD2CRo',
-			index : 'rlK71MZVxp05osD8',
-			name : 'Ag7fJZY4UueaxbnB',
-			description : 'XGxWM5FUk0wT4QOt',
+			collection_address : 'kMrjodpUtiCYhm7V',
+			address : 'BwL60oZTfkhclFmW',
+			owner_address : '97w8DhS4jy2sFUNJ',
+			index : 'fg1UwSHILhDbBzpN',
+			name : 'D534AGrw7giKCm9R',
+			description : 'oIxsYQ87LOzGmhjE',
 			image : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : 8456657877882627288,
-				size : 47,
-				mime_type : 'Sunthw3LmI0GXTYd',
+				access_hash : -6050665937914074824,
+				size : 88,
+				mime_type : 'mfSUFQMKJWg5vAYX',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -104,9 +104,9 @@ $update = $client->updateBotWidgetQuery(
 			),
 			image_small : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : 4847404784876640486,
-				size : 81,
-				mime_type : 'FL6k1y7vRmMBf9KV',
+				access_hash : -1077559711602209671,
+				size : 11,
+				mime_type : 'dJDHhxCAnp8sEVNM',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -120,9 +120,9 @@ $update = $client->updateBotWidgetQuery(
 			),
 			content_url : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : -342998580889067372,
-				size : 24,
-				mime_type : 'xQ4BAKdcv0hbFPMR',
+				access_hash : -4120102961546999619,
+				size : 30,
+				mime_type : 'hWfZG9k07BvIixFa',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -136,9 +136,9 @@ $update = $client->updateBotWidgetQuery(
 			),
 			lottie : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : 4605029498279550427,
-				size : 87,
-				mime_type : '5Urh2uXl4yqZW13f',
+				access_hash : -721049093163011198,
+				size : 40,
+				mime_type : 'FLQ4inaxoWVImGsh',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -152,12 +152,12 @@ $update = $client->updateBotWidgetQuery(
 			),
 			attributes : array(
 				$client->wallet->nftAttribute(
-					trait_type : 'ofMNqWDgdwP2JYj7',
-					value : 'GQ4cRqHbVJFl619e',
+					trait_type : 'W706Up1RxwGciODk',
+					value : 'm7rS1Dc9zPCkWeY4',
 				),
 			),
 			extra : $client->dataJSON(
-				data : 'n1jVUatE3dLJP4uH',
+				data : '4PHIK7R5usVOYhzi',
 			),
 			gift : $client->starGift(
 				limited : true,
@@ -167,31 +167,32 @@ $update = $client->updateBotWidgetQuery(
 				limited_per_user : true,
 				peer_color_available : true,
 				auction : true,
-				id : -4447908419547878252,
+				new : true,
+				id : -5196665476927517383,
 				sticker : $client->documentEmpty(...),
-				stars : -1409984024868640251,
-				availability_remains : 19,
-				availability_total : 27,
-				availability_resale : -9005202985800890865,
-				convert_stars : 3778827230780839035,
-				first_sale_date : 29,
-				last_sale_date : 69,
-				upgrade_stars : 3369571299135444451,
-				resell_min_stars : -2540284430871469404,
-				title : 'j9SBMeshy6uEmtQJ',
+				stars : 3437495693738301883,
+				availability_remains : 58,
+				availability_total : 8,
+				availability_resale : 2299785601146188834,
+				convert_stars : -4798085955986222670,
+				first_sale_date : 7,
+				last_sale_date : 97,
+				upgrade_stars : 5919442545743694573,
+				resell_min_stars : 4071089607462546742,
+				title : 'n15xaJwZ6ASHTRv9',
 				released_by : $client->peerUser(...),
-				per_user_total : 91,
-				per_user_remains : 30,
-				locked_until_date : 49,
-				auction_slug : 'LRaczv40fo13WUHG',
-				gifts_per_round : 14,
-				auction_start_date : 74,
-				upgrade_variants : 72,
+				per_user_total : 87,
+				per_user_remains : 73,
+				locked_until_date : 58,
+				auction_slug : '3rVxyR0lDmgNA4hU',
+				gifts_per_round : 11,
+				auction_start_date : 73,
+				upgrade_variants : 8,
 				background : $client->starGiftBackground(...),
 			),
 		),
-		address : '9ixd5NcJZfCKbEe3',
-		balance : -4935034597764253147,
+		address : 'DLZY6zMQqpmGJ2ij',
+		balance : 1448086560598273367,
 	),
 );
 ```

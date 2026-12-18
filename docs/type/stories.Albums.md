@@ -2,7 +2,7 @@
 
 **Description** : *Represents a list of story albums &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.albumsNotModified#564edaeb = stories.Albums;

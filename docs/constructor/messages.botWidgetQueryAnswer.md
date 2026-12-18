@@ -1,6 +1,6 @@
 # messages.botWidgetQueryAnswer
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.botWidgetQueryAnswer#95b73023 flags:# result:flags.0?string = messages.BotWidgetQueryAnswer;
@@ -27,6 +27,6 @@ messages.botWidgetQueryAnswer#95b73023 flags:# result:flags.0?string = messages.
 
 ```php
 $messagesBotWidgetQueryAnswer = $client->messages->botWidgetQueryAnswer(
-	result : 'nsUOHEey3jWTkZ9r',
+	result : 'YZbVH0a8f7Scr2uN',
 );
 ```

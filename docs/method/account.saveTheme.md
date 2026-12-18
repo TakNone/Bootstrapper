@@ -2,7 +2,7 @@
 
 **Description** : *Save a theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.saveTheme#f257106c theme:InputTheme unsave:Bool = Bool;
@@ -38,8 +38,8 @@ account.saveTheme#f257106c theme:InputTheme unsave:Bool = Bool;
 ```php
 $bool = $client->account->saveTheme(
 	theme : $client->inputTheme(
-		id : 8792750378867552274,
-		access_hash : -5740257829317355209,
+		id : -456390136926026724,
+		access_hash : -7348928962803795735,
 	),
 	unsave : false,
 );

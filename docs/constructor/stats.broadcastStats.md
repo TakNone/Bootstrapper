@@ -2,7 +2,7 @@
 
 **Description** : *Channel statistics*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stats.broadcastStats#396ca5fc period:StatsDateRangeDays followers:StatsAbsValueAndPrev views_per_post:StatsAbsValueAndPrev shares_per_post:StatsAbsValueAndPrev reactions_per_post:StatsAbsValueAndPrev views_per_story:StatsAbsValueAndPrev shares_per_story:StatsAbsValueAndPrev reactions_per_story:StatsAbsValueAndPrev enabled_notifications:StatsPercentValue growth_graph:StatsGraph followers_graph:StatsGraph mute_graph:StatsGraph top_hours_graph:StatsGraph interactions_graph:StatsGraph iv_interactions_graph:StatsGraph views_by_source_graph:StatsGraph new_followers_by_source_graph:StatsGraph languages_graph:StatsGraph reactions_by_emotion_graph:StatsGraph story_interactions_graph:StatsGraph story_reactions_by_emotion_graph:StatsGraph recent_posts_interactions:Vector<PostInteractionCounters> = stats.BroadcastStats;
@@ -50,89 +50,89 @@ stats.broadcastStats#396ca5fc period:StatsDateRangeDays followers:StatsAbsValueA
 ```php
 $statsBroadcastStats = $client->stats->broadcastStats(
 	period : $client->statsDateRangeDays(
-		min_date : 36,
-		max_date : 23,
+		min_date : 33,
+		max_date : 85,
 	),
 	followers : $client->statsAbsValueAndPrev(
-		current : -20398.50390625,
-		previous : 326541.19140625,
+		current : -1202471.7626953125,
+		previous : -1144081.4609375,
 	),
 	views_per_post : $client->statsAbsValueAndPrev(
-		current : 1796600.9697265625,
-		previous : -1942422.76171875,
+		current : -963501.2578125,
+		previous : -1209552.2490234375,
 	),
 	shares_per_post : $client->statsAbsValueAndPrev(
-		current : -422377.7587890625,
-		previous : 1050724.0478515625,
+		current : 572720.974609375,
+		previous : -998241.7763671875,
 	),
 	reactions_per_post : $client->statsAbsValueAndPrev(
-		current : 1725120.4765625,
-		previous : 1705440.962890625,
+		current : -398169.802734375,
+		previous : -835319.453125,
 	),
 	views_per_story : $client->statsAbsValueAndPrev(
-		current : 878712.5205078125,
-		previous : 1204454.810546875,
+		current : -1511304.39453125,
+		previous : 1861521.1357421875,
 	),
 	shares_per_story : $client->statsAbsValueAndPrev(
-		current : 452414.52734375,
-		previous : -1708542.0908203125,
+		current : -1574017.939453125,
+		previous : -998612.443359375,
 	),
 	reactions_per_story : $client->statsAbsValueAndPrev(
-		current : 1536592.2763671875,
-		previous : 470936.2158203125,
+		current : 1410403.638671875,
+		previous : -856486.48828125,
 	),
 	enabled_notifications : $client->statsPercentValue(
-		part : 1710459.9716796875,
-		total : 1167103.078125,
+		part : 364744.4404296875,
+		total : 932639.5869140625,
 	),
 	growth_graph : $client->statsGraphAsync(
-		token : 'sSQ2VTya4w1jBbAz',
+		token : 'i8tZy9qC7MRHPwfD',
 	),
 	followers_graph : $client->statsGraphAsync(
-		token : 'DSnWXKMdp20rAlwU',
+		token : '2fsCkgrvWLQApa7h',
 	),
 	mute_graph : $client->statsGraphAsync(
-		token : 'fdkDNZElBwQI0onc',
+		token : 'hXfPctEmiZ4wJV96',
 	),
 	top_hours_graph : $client->statsGraphAsync(
-		token : 'WOR9epaInSJB3ji2',
+		token : 'UV9bTRZk75vFjf2G',
 	),
 	interactions_graph : $client->statsGraphAsync(
-		token : 'NucrndsEeo9qJFVC',
+		token : 'ViMULDRu6CNKP8k0',
 	),
 	iv_interactions_graph : $client->statsGraphAsync(
-		token : 'zfUebKTuLlnCa3Sm',
+		token : 'mV1cu6eRobAd0KEv',
 	),
 	views_by_source_graph : $client->statsGraphAsync(
-		token : '1n3XudxcjeKBHsVo',
+		token : 'sQhoUutPqkYEiR9L',
 	),
 	new_followers_by_source_graph : $client->statsGraphAsync(
-		token : 'odBwnzeAfF1l4u60',
+		token : '5F8WSvQoKB3gJ6El',
 	),
 	languages_graph : $client->statsGraphAsync(
-		token : 'NGaAU6RkbvfjFpYD',
+		token : 'wQZ3VTy6EsI9dlbq',
 	),
 	reactions_by_emotion_graph : $client->statsGraphAsync(
-		token : 'qzEX9mlBrIivptT7',
+		token : 'MFbcOTIKfnRdmE4r',
 	),
 	story_interactions_graph : $client->statsGraphAsync(
-		token : 'aeVxXr3fYJGMvOd4',
+		token : 'NOjtQYmf7VyCDZow',
 	),
 	story_reactions_by_emotion_graph : $client->statsGraphAsync(
-		token : 'MoUbuYlOtcSeL5im',
+		token : 'MnIg2sePkFCDdoVY',
 	),
 	recent_posts_interactions : array(
 		$client->postInteractionCountersMessage(
-			msg_id : 73,
-			views : 31,
-			forwards : 92,
-			reactions : 85,
+			msg_id : 30,
+			views : 54,
+			forwards : 6,
+			reactions : 91,
 		),
 		$client->postInteractionCountersStory(
-			story_id : 91,
-			views : 49,
-			forwards : 35,
-			reactions : 23,
+			story_id : 83,
+			views : 26,
+			forwards : 89,
+			reactions : 35,
 		),
 	),
 );

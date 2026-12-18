@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about one or more peers that the a user shared with the me \(the bot\) after clicking on a keyboardButtonRequestPeer button \(service message received by the bot\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionRequestedPeerSentMe#93b31848 button_id:int peers:Vector<RequestedPeer> = MessageAction;
@@ -29,30 +29,30 @@ messageActionRequestedPeerSentMe#93b31848 button_id:int peers:Vector<RequestedPe
 
 ```php
 $messageAction = $client->messageActionRequestedPeerSentMe(
-	button_id : 55,
+	button_id : 99,
 	peers : array(
 		$client->requestedPeerUser(
-			user_id : 3794655765692494993,
+			user_id : -9198260962334427426,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			photo : $client->photoEmpty(
-				id : -8962342120692677853,
+				id : -7854162481704346964,
 			),
 		),
 		$client->requestedPeerChat(
-			chat_id : -6847856251447506437,
-			title : 'HxRigvmIt7Y5CBOM',
+			chat_id : -5327926186800768932,
+			title : 'xN0FRKV7lE835Mob',
 			photo : $client->photoEmpty(
-				id : -1926353629403770896,
+				id : -8197921371511824313,
 			),
 		),
 		$client->requestedPeerChannel(
-			channel_id : -8319565198690216444,
-			title : '9Tf6OqyVEUZQDbp7',
+			channel_id : 1677155921343236130,
+			title : 'J5unphIwUxMltibe',
 			username : 'TakNone',
 			photo : $client->photoEmpty(
-				id : -1082072515199083527,
+				id : 2861493635657243213,
 			),
 		),
 	),

@@ -2,7 +2,7 @@
 
 **Description** : *Info about a chat invite*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.exportedChatInvite#1871be50 invite:ExportedChatInvite users:Vector<User> = messages.ExportedChatInvite;
@@ -33,24 +33,24 @@ $messagesExportedChatInvite = $client->messages->exportedChatInvite(
 		revoked : true,
 		permanent : true,
 		request_needed : true,
-		link : 'x19DHXRzuM53QlFd',
-		admin_id : 1347002317233207063,
-		date : 27,
-		start_date : 13,
-		expire_date : 12,
-		usage_limit : 36,
-		usage : 64,
-		requested : 66,
-		subscription_expired : 89,
-		title : '4L2ZVx3OTubeQI8t',
+		link : 'rhdTcDP2ISzsoqbk',
+		admin_id : 9190833770948393267,
+		date : 59,
+		start_date : 51,
+		expire_date : 82,
+		usage_limit : 17,
+		usage : 38,
+		requested : 51,
+		subscription_expired : 78,
+		title : 'HGkEWdU3rJCm1YMj',
 		subscription_pricing : $client->starsSubscriptionPricing(
-			period : 43,
-			amount : -4734280686497107520,
+			period : 16,
+			amount : 6755144800852611685,
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -4555002131585288225,
+			id : -5695301461020322042,
 		),
 		$client->user(
 			self : true,
@@ -84,24 +84,24 @@ $messagesExportedChatInvite = $client->messages->exportedChatInvite(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -3003474496081992909,
-			access_hash : 5433253999718438505,
+			id : 7408850743162109438,
+			access_hash : -5939613771855688229,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 86,
+			bot_info_version : 89,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'BLu8Zs3MTfoDp027',
-					reason : 'n2St5HiIDLUEluya',
-					text : 'AaXBxI7vWefuy48P',
+					platform : 'EW5aVZIFuXnBgLec',
+					reason : '1G80bZNnSClzte9g',
+					text : 'nOJWR1bcYX3Vw7P5',
 				),
 			),
-			bot_inline_placeholder : 'U6tZ1iKor7ng9pPv',
-			lang_code : '7Rly3HmpKCMTEoXB',
+			bot_inline_placeholder : 'hcAEGCaDTQ4nduqv',
+			lang_code : 'Oas07d8rLQGRijHS',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -114,20 +114,20 @@ $messagesExportedChatInvite = $client->messages->exportedChatInvite(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 50,
+				max_id : 49,
 			),
 			color : $client->peerColor(
-				color : 45,
-				background_emoji_id : 3396556994845261509,
+				color : 18,
+				background_emoji_id : 7713251944282136357,
 			),
 			profile_color : $client->peerColor(
-				color : 14,
-				background_emoji_id : -1492964405292881512,
+				color : 41,
+				background_emoji_id : -6444489473054530610,
 			),
-			bot_active_users : 41,
-			bot_verification_icon : -6850084079482988142,
-			send_paid_messages_stars : 56987312143873717,
-			linked_community_id : 4754805469232975061,
+			bot_active_users : 4,
+			bot_verification_icon : 79360773684102727,
+			send_paid_messages_stars : 4607026526335111197,
+			linked_community_id : 8170883976044138739,
 		),
 	),
 );

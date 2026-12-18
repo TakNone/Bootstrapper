@@ -2,10 +2,10 @@
 
 **Description** : *Logged\-in session*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
-authorization#ad01d61d flags:# current:flags.0?true official_app:flags.1?true password_pending:flags.2?true encrypted_requests_disabled:flags.3?true call_requests_disabled:flags.4?true unconfirmed:flags.5?true hash:long device_model:string platform:string system_version:string api_id:int app_name:string app_version:string date_created:int date_active:int ip:string country:string region:string = Authorization;
+authorization#ad01d61d flags:# current:flags.0?true official_app:flags.1?true password_pending:flags.2?true encrypted_requests_disabled:flags.3?true call_requests_disabled:flags.4?true unconfirmed:flags.5?true sim_bind_primary:flags.6?true hash:long device_model:string platform:string system_version:string api_id:int app_name:string app_version:string date_created:int date_active:int ip:string country:string region:string = Authorization;
 ```
 
 ---
@@ -21,6 +21,7 @@ authorization#ad01d61d flags:# current:flags.0?true official_app:flags.1?true pa
 | **encrypted_requests_disabled** | [`flags.3?true`](type/true) | Whether this session will accept encrypted chats |
 | **call_requests_disabled** | [`flags.4?true`](type/true) | Whether this session will accept phone calls |
 | **unconfirmed** | [`flags.5?true`](type/true) | Whether the session is unconfirmed, see here » for more info |
+| **sim_bind_primary** | [`flags.6?true`](type/true) | NOTHING |
 | <mark>hash</mark> | [`long`](type/long) | Identifier |
 | <mark>device_model</mark> | [`string`](type/string) | Device model |
 | <mark>platform</mark> | [`string`](type/string) | Platform |
@@ -52,17 +53,18 @@ $authorization = $client->authorization(
 	encrypted_requests_disabled : true,
 	call_requests_disabled : true,
 	unconfirmed : true,
+	sim_bind_primary : true,
 	hash : 0,
-	device_model : 'VthL4vKPR1mwDF9k',
-	platform : 'JqyZ6ozArgM2Lnkf',
-	system_version : 'xagQRAti39INsjCX',
-	api_id : 51,
-	app_name : 'MSeTdKtIqb7O8D0V',
-	app_version : 's1zGtX8gFMZ3EWa2',
-	date_created : 70,
-	date_active : 53,
+	device_model : 'Py7M5ki9a1zox2Ws',
+	platform : 'baVYmUuygL8jz7Zc',
+	system_version : 'rnN26vl1YjoB0cIO',
+	api_id : 17,
+	app_name : '4e2rVw6vJmAbUxEs',
+	app_version : 'xAiHsO8kz435qaRT',
+	date_created : 37,
+	date_active : 43,
 	ip : '127.0.0.1',
-	country : 'isPCx6e9cAjOzTRf',
-	region : '6BEnjo3SihzPRpf7',
+	country : 'oe5gqYAkQOWsb2ih',
+	region : 'E8QtcyT40zRHSrsN',
 );
 ```

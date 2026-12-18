@@ -2,7 +2,7 @@
 
 **Description** : *Reorder pinned forum topics*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.reorderPinnedForumTopics#e7841f0 flags:# force:flags.0?true peer:InputPeer order:Vector<int> = Updates;
@@ -41,6 +41,6 @@ messages.reorderPinnedForumTopics#e7841f0 flags:# force:flags.0?true peer:InputP
 $updates = $client->messages->reorderPinnedForumTopics(
 	force : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	order : array(84),
+	order : array(69),
 );
 ```

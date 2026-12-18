@@ -1,6 +1,6 @@
 # wallet.secretPhraseParts
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.secretPhraseParts#e6d0ef01 token:string dcs:Vector<int> = wallet.SecretPhraseParts;
@@ -27,7 +27,7 @@ wallet.secretPhraseParts#e6d0ef01 token:string dcs:Vector<int> = wallet.SecretPh
 
 ```php
 $walletSecretPhraseParts = $client->wallet->secretPhraseParts(
-	token : 'PBo2lLNGbZg0yrEi',
-	dcs : array(51),
+	token : 'qzlgyAkQp2JjnwTi',
+	dcs : array(58),
 );
 ```

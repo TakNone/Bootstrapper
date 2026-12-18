@@ -2,7 +2,7 @@
 
 **Description** : *Identity card*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureValueTypeIdentityCard#a0d0744b = SecureValueType;

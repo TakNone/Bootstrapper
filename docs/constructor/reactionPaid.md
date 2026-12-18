@@ -2,7 +2,7 @@
 
 **Description** : *Represents a paid Telegram Star reaction &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 reactionPaid#523da4eb = Reaction;

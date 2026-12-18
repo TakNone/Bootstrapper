@@ -2,7 +2,7 @@
 
 **Description** : *Details about an accepted authorization request, for more info click here &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 urlAuthResultDefault#a9d6db1f = UrlAuthResult;

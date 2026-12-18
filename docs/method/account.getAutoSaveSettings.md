@@ -2,7 +2,7 @@
 
 **Description** : *Get autosave settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getAutoSaveSettings#adcbbcda = account.AutoSaveSettings;

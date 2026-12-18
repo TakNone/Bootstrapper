@@ -2,7 +2,7 @@
 
 **Description** : *Shipping address*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 postAddress#1e8caaeb street_line1:string street_line2:string city:string state:string country_iso2:string post_code:string = PostAddress;
@@ -33,11 +33,11 @@ postAddress#1e8caaeb street_line1:string street_line2:string city:string state:s
 
 ```php
 $postAddress = $client->postAddress(
-	street_line1 : 'JPVM0kA8s3ibHxeI',
-	street_line2 : 'HR85IDVXktOKy4wQ',
-	city : 'YqvFncoQeKShxf5m',
-	state : 'pdt9E8ZXGr6RBmq3',
-	country_iso2 : 'NzEjtL4UigZWqPsd',
-	post_code : 'KfDeUdhlavNPqs6O',
+	street_line1 : 'AroV5NtjgXlF3pR2',
+	street_line2 : 'HLtJq07R3PuvWrz2',
+	city : 'MDNo0ly5ebEOxPf4',
+	state : 'oxzWtiX8NgRFvDT0',
+	country_iso2 : 'BQkF0dpAyqtXi4SI',
+	post_code : '83eqnHAEQrvPth5l',
 );
 ```

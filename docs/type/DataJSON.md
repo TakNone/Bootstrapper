@@ -2,7 +2,7 @@
 
 **Description** : *Represent a JSON\-encoded object*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 dataJSON#7d748d04 data:string = DataJSON;

@@ -2,7 +2,7 @@
 
 **Description** : *Restriction reason*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 restrictionReason#d072acb4 platform:string reason:string text:string = RestrictionReason;

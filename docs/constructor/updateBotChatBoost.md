@@ -2,7 +2,7 @@
 
 **Description** : *A channel/supergroup boost has changed \(bots only\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotChatBoost#904dd49c peer:Peer boost:Boost qts:int = Update;
@@ -31,21 +31,21 @@ updateBotChatBoost#904dd49c peer:Peer boost:Boost qts:int = Update;
 ```php
 $update = $client->updateBotChatBoost(
 	peer : $client->peerUser(
-		user_id : -3997302042045900419,
+		user_id : 6516337507300454246,
 	),
 	boost : $client->boost(
 		gift : true,
 		giveaway : true,
 		unclaimed : true,
-		id : '8WXOSjZnhQeLgt4U',
-		user_id : -165386251719080549,
-		giveaway_msg_id : 83,
-		date : 48,
-		expires : 53,
-		used_gift_slug : 'wlrq7BUoHCIiaEy4',
-		multiplier : 61,
-		stars : 7835342959849942904,
+		id : 'NS2ZghzlYBcweH7E',
+		user_id : 3389134213385888466,
+		giveaway_msg_id : 53,
+		date : 22,
+		expires : 80,
+		used_gift_slug : 'nQZSWh6HibMjt18B',
+		multiplier : 10,
+		stars : -993036355336253897,
 	),
-	qts : 18,
+	qts : 8,
 );
 ```

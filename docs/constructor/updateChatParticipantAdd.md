@@ -2,7 +2,7 @@
 
 **Description** : *New group member*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateChatParticipantAdd#3dda5451 chat_id:long user_id:long inviter_id:long date:int version:int = Update;
@@ -32,10 +32,10 @@ updateChatParticipantAdd#3dda5451 chat_id:long user_id:long inviter_id:long date
 
 ```php
 $update = $client->updateChatParticipantAdd(
-	chat_id : 9191382393158455359,
-	user_id : 1646046175764098664,
-	inviter_id : -4934438597854781735,
-	date : 51,
-	version : 80,
+	chat_id : -2309191273600463586,
+	user_id : 5497687275768264547,
+	inviter_id : 5475394198933569325,
+	date : 81,
+	version : 75,
 );
 ```

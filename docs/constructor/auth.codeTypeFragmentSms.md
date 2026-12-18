@@ -2,7 +2,7 @@
 
 **Description** : *The next time, the authentication code will be delivered via fragment\.com*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.codeTypeFragmentSms#6ed998c = auth.CodeType;

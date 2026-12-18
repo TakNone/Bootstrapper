@@ -2,7 +2,7 @@
 
 **Description** : *Folder information*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.dialogFilters#2ad93719 flags:# tags_enabled:flags.0?true filters:Vector<DialogFilter> = messages.DialogFilters;

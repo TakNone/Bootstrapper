@@ -2,7 +2,7 @@
 
 **Description** : *Pin some stories to the top of the profile, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.togglePinnedToTop#b297e9b peer:InputPeer id:Vector<int> = Bool;
@@ -39,6 +39,6 @@ stories.togglePinnedToTop#b297e9b peer:InputPeer id:Vector<int> = Bool;
 ```php
 $bool = $client->stories->togglePinnedToTop(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	id : array(18),
+	id : array(81),
 );
 ```

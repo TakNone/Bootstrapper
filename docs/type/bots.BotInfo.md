@@ -2,7 +2,7 @@
 
 **Description** : *Localized name, about text and description of a bot*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.botInfo#e8a775b0 name:string about:string description:string = bots.BotInfo;

@@ -1,6 +1,6 @@
 # messages.getWidgetPublicData
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getWidgetPublicData#6fc53181 peer:InputPeer msg_id:int hash:long = messages.WidgetPublicData;
@@ -29,7 +29,7 @@ messages.getWidgetPublicData#6fc53181 peer:InputPeer msg_id:int hash:long = mess
 ```php
 $messagesWidgetPublicData = $client->messages->getWidgetPublicData(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	msg_id : 39,
+	msg_id : 37,
 	hash : 0,
 );
 ```

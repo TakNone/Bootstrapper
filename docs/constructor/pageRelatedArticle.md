@@ -2,7 +2,7 @@
 
 **Description** : *Related article*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageRelatedArticle#b390dc08 flags:# url:string webpage_id:long title:flags.0?string description:flags.1?string photo_id:flags.2?long author:flags.3?string published_date:flags.4?int = PageRelatedArticle;
@@ -36,11 +36,11 @@ pageRelatedArticle#b390dc08 flags:# url:string webpage_id:long title:flags.0?str
 ```php
 $pageRelatedArticle = $client->pageRelatedArticle(
 	url : 'https://docs.liveproto.dev',
-	webpage_id : -6259833644094244680,
-	title : 'm7BC6hvSzlx2JaY1',
-	description : 'whVKj8xv04pzQEs2',
-	photo_id : -2941778644160512219,
-	author : 'V3Q1CToDABrJUxwg',
-	published_date : 8,
+	webpage_id : -1524816262479849801,
+	title : '0MN1Ueqma9xiZ6gc',
+	description : 'MeFIhG98Tio354dj',
+	photo_id : -395281616130294548,
+	author : 'ayrC0kOwVFzZMY17',
+	published_date : 93,
 );
 ```

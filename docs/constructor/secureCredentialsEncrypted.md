@@ -2,7 +2,7 @@
 
 **Description** : *Encrypted credentials required to decrypt telegram passport data*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureCredentialsEncrypted#33f0ea47 data:bytes hash:bytes secret:bytes = SecureCredentialsEncrypted;

@@ -2,7 +2,7 @@
 
 **Description** : *GIF image\. MIME type: image/gif*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storage.fileGif#cae1aadf = storage.FileType;

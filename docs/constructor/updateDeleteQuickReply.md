@@ -2,7 +2,7 @@
 
 **Description** : *A quick reply shortcut &raquo; was deleted\. This will not emit updateDeleteQuickReplyMessages updates, even if all the messages in the shortcut are also deleted by this update*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateDeleteQuickReply#53e6f1ec shortcut_id:int = Update;
@@ -28,6 +28,6 @@ updateDeleteQuickReply#53e6f1ec shortcut_id:int = Update;
 
 ```php
 $update = $client->updateDeleteQuickReply(
-	shortcut_id : 27,
+	shortcut_id : 23,
 );
 ```

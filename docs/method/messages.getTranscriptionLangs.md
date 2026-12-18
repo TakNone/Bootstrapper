@@ -1,6 +1,6 @@
 # messages.getTranscriptionLangs
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getTranscriptionLangs#ba6cd9aa flags:# peer:flags.0?InputPeer = Vector<string>;

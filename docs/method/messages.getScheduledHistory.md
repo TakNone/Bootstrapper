@@ -2,7 +2,7 @@
 
 **Description** : *Get scheduled messages*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getScheduledHistory#f516760b peer:InputPeer hash:long = messages.Messages;

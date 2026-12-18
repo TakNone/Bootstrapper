@@ -2,7 +2,7 @@
 
 **Description** : *Send paid reactions as the specified peer, fetched using channels\.getSendAs with the for\_paid\_reactions flag set*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 paidReactionPrivacyPeer#dc6cfcf0 peer:InputPeer = PaidReactionPrivacy;

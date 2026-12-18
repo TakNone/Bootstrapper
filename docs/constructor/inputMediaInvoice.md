@@ -2,7 +2,7 @@
 
 **Description** : *Generated invoice of a bot payment*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaInvoice#405fef0d flags:# title:string description:string photo:flags.0?InputWebDocument invoice:Invoice payload:bytes provider:flags.3?string provider_data:DataJSON start_param:flags.1?string extended_media:flags.2?InputMedia = InputMedia;
@@ -37,55 +37,55 @@ inputMediaInvoice#405fef0d flags:# title:string description:string photo:flags.0
 
 ```php
 $inputMedia = $client->inputMediaInvoice(
-	title : 'hPmvYSy1RFOl7NZd',
-	description : 'NRuxpvGLPghkljbE',
+	title : 'uf6pwdKHgiW24tN5',
+	description : 'p0yWX3bPHJelUhas',
 	photo : $client->inputWebDocument(
 		url : 'https://docs.liveproto.dev',
-		size : 11,
-		mime_type : 'dpV19PmXTyCk6ijW',
+		size : 24,
+		mime_type : 'DTQIKFrJwhYixp4e',
 		attributes : array(
 			$client->documentAttributeImageSize(
-				w : 11,
-				h : 68,
+				w : 34,
+				h : 75,
 			),
 			$client->documentAttributeAnimated(),
 			$client->documentAttributeSticker(
 				mask : true,
-				alt : 'A86E247SVGcwXRg9',
+				alt : 'W7zNM3BskQbZHLhS',
 				stickerset : $client->inputStickerSetEmpty(),
 				mask_coords : $client->maskCoords(
-					n : 94,
-					x : 983710.1728515625,
-					y : -1921091.607421875,
-					zoom : 342795.7294921875,
+					n : 34,
+					x : 276699.3017578125,
+					y : 2051553.1923828125,
+					zoom : 206637.48046875,
 				),
 			),
 			$client->documentAttributeVideo(
 				round_message : true,
 				supports_streaming : true,
 				nosound : true,
-				duration : 102707.8203125,
-				w : 83,
-				h : 87,
-				preload_prefix_size : 100,
-				video_start_ts : 1965999.9921875,
-				video_codec : 'EkUq15p9CZrm7olL',
+				duration : -1862847.7802734375,
+				w : 37,
+				h : 76,
+				preload_prefix_size : 34,
+				video_start_ts : -213072.306640625,
+				video_codec : 'oJmjkYW0S5fgcyIB',
 			),
 			$client->documentAttributeAudio(
 				voice : true,
-				duration : 66,
-				title : 'UEykTLC6NAfbiJnp',
-				performer : '9gwLH0CzrxhNTF6A',
+				duration : 1,
+				title : '8T5njN1gzY7HRAWc',
+				performer : 'zoSIPcuZypjDhB8U',
 				waveform : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 			$client->documentAttributeFilename(
-				file_name : 'RAEHklGNJDZKx8Xv',
+				file_name : 'Pw5U2LE3JtC9krKG',
 			),
 			$client->documentAttributeHasStickers(),
 			$client->documentAttributeCustomEmoji(
 				free : true,
 				text_color : true,
-				alt : 'wX2n7zN1KdRFjlSr',
+				alt : 'oUjWezS8Xm9uB76A',
 				stickerset : $client->inputStickerSetEmpty(),
 			),
 		),
@@ -100,24 +100,24 @@ $inputMedia = $client->inputMediaInvoice(
 		phone_to_provider : true,
 		email_to_provider : true,
 		recurring : true,
-		currency : '6ysvWaZ7dlI8foGp',
+		currency : '4KVgwmeHhyOsv2UG',
 		prices : array(
 			$client->labeledPrice(
-				label : 'bA1DsoRmNQ2ig7H6',
-				amount : 5411148117766519302,
+				label : 'WBwiTquRplMxdVzD',
+				amount : 1543921609635265363,
 			),
 		),
-		max_tip_amount : 1492808388206570804,
-		suggested_tip_amounts : array(7970887006144779367),
+		max_tip_amount : -3058018093514901042,
+		suggested_tip_amounts : array(-341823499902329223),
 		terms_url : 'https://docs.liveproto.dev',
-		subscription_period : 25,
+		subscription_period : 9,
 	),
 	payload : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	provider : 'iyx5lNPoJgVf7c1O',
+	provider : 'c7AbjZ2zWkXGgKHd',
 	provider_data : $client->dataJSON(
-		data : 'yuLFPOapUMWT9zSN',
+		data : 'SqwQD0bTXzgEc2a8',
 	),
-	start_param : 'DEN3wRnxizhPfrYQ',
+	start_param : 'CP34nkhgJXNzcBv7',
 	extended_media : $client->get_input_media_uploaded(path : 'file.mp4',file_type : Tak\Liveproto\Enums\FileType::DOCUMENT),
 );
 ```

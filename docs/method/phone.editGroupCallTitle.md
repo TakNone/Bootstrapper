@@ -2,7 +2,7 @@
 
 **Description** : *Edit the title of a video chat or livestream\. This method cannot be used with live stories or conferences, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.editGroupCallTitle#1ca6ac0a call:InputGroupCall title:string = Updates;
@@ -39,9 +39,9 @@ phone.editGroupCallTitle#1ca6ac0a call:InputGroupCall title:string = Updates;
 ```php
 $updates = $client->phone->editGroupCallTitle(
 	call : $client->inputGroupCall(
-		id : 7699321596107059618,
-		access_hash : 7427532173602368236,
+		id : 8935532553133283654,
+		access_hash : -5357751441289773954,
 	),
-	title : 'FaxDy36zLtXeUwBf',
+	title : '5FJWf3edwqV4vQD2',
 );
 ```

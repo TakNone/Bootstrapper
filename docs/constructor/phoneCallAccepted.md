@@ -2,7 +2,7 @@
 
 **Description** : *An accepted phone call, see here &raquo; for more info on the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phoneCallAccepted#3660c311 flags:# video:flags.6?true id:long access_hash:long date:int admin_id:long participant_id:long g_b:bytes protocol:PhoneCallProtocol = PhoneCall;
@@ -37,18 +37,18 @@ phoneCallAccepted#3660c311 flags:# video:flags.6?true id:long access_hash:long d
 ```php
 $phoneCall = $client->phoneCallAccepted(
 	video : true,
-	id : 8743982685158480115,
-	access_hash : 4053952907739116110,
-	date : 41,
-	admin_id : 8193688849212291980,
-	participant_id : -1544222919300802433,
+	id : -5387332919727989606,
+	access_hash : -1727701707024008962,
+	date : 29,
+	admin_id : -433158818047848483,
+	participant_id : -3972621221529882373,
 	g_b : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	protocol : $client->phoneCallProtocol(
 		udp_p2p : true,
 		udp_reflector : true,
-		min_layer : 83,
-		max_layer : 62,
-		library_versions : array('TCJDmqH1ylWFE6Gg'),
+		min_layer : 27,
+		max_layer : 76,
+		library_versions : array('qO6RgMjoZ0IUFPXd'),
 	),
 );
 ```

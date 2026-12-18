@@ -1,6 +1,6 @@
 # onrampLimits
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 onrampLimits#7be2677e base_currency:string base_min_amount:string base_max_amount:string crypto_min_amount:string crypto_max_amount:string payment_method:string = OnrampLimits;
@@ -31,11 +31,11 @@ onrampLimits#7be2677e base_currency:string base_min_amount:string base_max_amoun
 
 ```php
 $onrampLimits = $client->onrampLimits(
-	base_currency : 'srI936vgJPWcXa8H',
-	base_min_amount : 'NHpyQok6FMsIlgdJ',
-	base_max_amount : '43CLaPXA0I7vNBj5',
-	crypto_min_amount : 'FCockWq4ThPdgMNZ',
-	crypto_max_amount : 'Bp0FZd1cW4T9zECl',
-	payment_method : 'u4vZjitaV5Smy3f2',
+	base_currency : 'ly9TFYqbvJoCL3KR',
+	base_min_amount : 'eCux1ai7ljIFSwZb',
+	base_max_amount : 'WGV3vhKE91Htc28R',
+	crypto_min_amount : 'lNEBgesRDIUcb3Mx',
+	crypto_max_amount : 'uVtEWXC8DMrHIdz3',
+	payment_method : 'vCcgGAHU1Y5VOFpx',
 );
 ```

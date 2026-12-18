@@ -2,7 +2,7 @@
 
 **Description** : *Clear recently used message reactions*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.clearRecentReactions#9dfeefb4 = Bool;

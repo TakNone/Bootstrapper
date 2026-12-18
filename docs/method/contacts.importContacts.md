@@ -2,7 +2,7 @@
 
 **Description** : *Imports contacts: saves a full list on the server, adds already registered contacts to the contact list, returns added contacts and their info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.importContacts#2c800be5 contacts:Vector<InputContact> = contacts.ImportedContacts;
@@ -30,102 +30,102 @@ contacts.importContacts#2c800be5 contacts:Vector<InputContact> = contacts.Import
 $contactsImportedContacts = $client->contacts->importContacts(
 	contacts : array(
 		$client->inputPhoneContact(
-			client_id : -2983334140172726463,
+			client_id : 7794038328536252584,
 			phone : '+1234567890',
 			first_name : 'Tak',
 			last_name : 'None',
 			note : $client->textWithEntities(
-				text : '8ocGB3YTIa5fAFu9',
+				text : 'bWglizRUqMXyJGEH',
 				entities : array(
 					$client->messageEntityUnknown(
 						offset : 0,
-						length : 18,
+						length : 36,
 					),
 					$client->messageEntityMention(
 						offset : 0,
-						length : 43,
+						length : 82,
 					),
 					$client->messageEntityHashtag(
 						offset : 0,
-						length : 28,
+						length : 45,
 					),
 					$client->messageEntityBotCommand(
 						offset : 0,
-						length : 56,
+						length : 99,
 					),
 					$client->messageEntityUrl(
 						offset : 0,
-						length : 90,
+						length : 7,
 					),
 					$client->messageEntityEmail(
 						offset : 0,
-						length : 91,
+						length : 2,
 					),
 					$client->messageEntityBold(
 						offset : 0,
-						length : 40,
+						length : 82,
 					),
 					$client->messageEntityItalic(
 						offset : 0,
-						length : 83,
+						length : 63,
 					),
 					$client->messageEntityCode(
 						offset : 0,
-						length : 34,
+						length : 57,
 					),
 					$client->messageEntityPre(
 						offset : 0,
-						length : 10,
-						language : 'VaNbLYAPW3RJU72h',
+						length : 8,
+						language : 'gPOaqdZsHEhb4RWk',
 					),
 					$client->messageEntityTextUrl(
 						offset : 0,
-						length : 90,
+						length : 91,
 						url : 'https://docs.liveproto.dev',
 					),
 					$client->messageEntityMentionName(
 						offset : 0,
-						length : 55,
-						user_id : 1696059051768092040,
+						length : 60,
+						user_id : -7907326185807104445,
 					),
 					$client->inputMessageEntityMentionName(
 						offset : 0,
-						length : 41,
+						length : 76,
 						user_id : $client->get_input_user(user : '@TakNone'),
 					),
 					$client->messageEntityPhone(
 						offset : 0,
-						length : 22,
+						length : 53,
 					),
 					$client->messageEntityCashtag(
 						offset : 0,
-						length : 2,
+						length : 32,
 					),
 					$client->messageEntityUnderline(
 						offset : 0,
-						length : 38,
+						length : 49,
 					),
 					$client->messageEntityStrike(
 						offset : 0,
-						length : 74,
+						length : 68,
 					),
 					$client->messageEntityBankCard(
 						offset : 0,
-						length : 58,
+						length : 26,
 					),
 					$client->messageEntitySpoiler(
 						offset : 0,
-						length : 12,
+						length : 70,
 					),
 					$client->messageEntityCustomEmoji(
 						offset : 0,
-						length : 55,
-						document_id : 8618364382657601404,
+						length : 92,
+						document_id : -9211269936405618717,
 					),
 					$client->messageEntityBlockquote(
 						collapsed : true,
 						offset : 0,
-						length : 11,
+						length : 10,
 					),
 					$client->messageEntityFormattedDate(
 						relative : true,
@@ -135,25 +135,25 @@ $contactsImportedContacts = $client->contacts->importContacts(
 						long_date : true,
 						day_of_week : true,
 						offset : 0,
-						length : 54,
-						date : 7,
+						length : 38,
+						date : 5,
 					),
 					$client->messageEntityDiffInsert(
 						offset : 0,
-						length : 16,
+						length : 25,
 					),
 					$client->messageEntityDiffReplace(
 						offset : 0,
-						length : 3,
-						old_text : '7wYZiMQGXBV0sDKL',
+						length : 92,
+						old_text : 'inCmR4WgQo51DvuN',
 					),
 					$client->messageEntityDiffDelete(
 						offset : 0,
-						length : 52,
+						length : 41,
 					),
 					$client->messageEntityTonAddress(
 						offset : 0,
-						length : 78,
+						length : 17,
 					),
 				),
 			),

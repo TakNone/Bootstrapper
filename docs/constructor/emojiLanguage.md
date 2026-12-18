@@ -2,7 +2,7 @@
 
 **Description** : *Emoji language*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emojiLanguage#b3fb5361 lang_code:string = EmojiLanguage;
@@ -28,6 +28,6 @@ emojiLanguage#b3fb5361 lang_code:string = EmojiLanguage;
 
 ```php
 $emojiLanguage = $client->emojiLanguage(
-	lang_code : '5XSRQp9AHTN1J30k',
+	lang_code : 'LlrJf8UoXqVB629x',
 );
 ```

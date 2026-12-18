@@ -2,7 +2,7 @@
 
 **Description** : *Object contains info on the user&#039;s profile photo*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 userProfilePhotoEmpty#4f11bae1 = UserProfilePhoto;

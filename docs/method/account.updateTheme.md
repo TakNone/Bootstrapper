@@ -2,7 +2,7 @@
 
 **Description** : *Update theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.updateTheme#2bf40ccc flags:# format:string theme:InputTheme slug:flags.0?string title:flags.1?string document:flags.2?InputDocument settings:flags.3?Vector<InputThemeSettings> = Theme;
@@ -42,35 +42,35 @@ account.updateTheme#2bf40ccc flags:# format:string theme:InputTheme slug:flags.0
 
 ```php
 $theme = $client->account->updateTheme(
-	format : 'MysOfLboWkTHrQmj',
+	format : '15o9Airq34MnUeEf',
 	theme : $client->inputTheme(
-		id : 3191065115375586154,
-		access_hash : 9216354419881354713,
+		id : -2499696891515540975,
+		access_hash : -9158879728087778129,
 	),
-	slug : '2MDLS36pemq8ysdK',
-	title : 'EKawNmJu1OBsV5xS',
+	slug : 'IFu2ZRVQANzchDaq',
+	title : 'sQXhtgbuoqeSkxNv',
 	document : $client->inputDocumentEmpty(),
 	settings : array(
 		$client->inputThemeSettings(
 			message_colors_animated : true,
 			base_theme : $client->baseThemeClassic(),
-			accent_color : 77,
-			outbox_accent_color : 90,
-			message_colors : array(1),
+			accent_color : 79,
+			outbox_accent_color : 73,
+			message_colors : array(6),
 			wallpaper : $client->inputWallPaper(
-				id : 2402941225787688772,
-				access_hash : -3357179043377024673,
+				id : -4792912801897126529,
+				access_hash : 8056839965122327852,
 			),
 			wallpaper_settings : $client->wallPaperSettings(
 				blur : true,
 				motion : true,
-				background_color : 23,
-				second_background_color : 47,
-				third_background_color : 25,
-				fourth_background_color : 73,
-				intensity : 22,
-				rotation : 34,
-				emoticon : 'vEKBFd7moMLt0Tug',
+				background_color : 42,
+				second_background_color : 12,
+				third_background_color : 76,
+				fourth_background_color : 9,
+				intensity : 14,
+				rotation : 26,
+				emoticon : 'g2U8SDMsKPyvCuoA',
 			),
 		),
 	),

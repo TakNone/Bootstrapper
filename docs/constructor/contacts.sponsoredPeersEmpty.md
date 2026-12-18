@@ -2,7 +2,7 @@
 
 **Description** : *There are no sponsored peers for this query*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.sponsoredPeersEmpty#ea32b4b1 = contacts.SponsoredPeers;

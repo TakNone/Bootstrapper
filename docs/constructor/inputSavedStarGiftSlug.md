@@ -2,7 +2,7 @@
 
 **Description** : *Points to a collectible gift obtained from a collectible gift link &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputSavedStarGiftSlug#2085c238 slug:string = InputSavedStarGift;
@@ -28,6 +28,6 @@ inputSavedStarGiftSlug#2085c238 slug:string = InputSavedStarGift;
 
 ```php
 $inputSavedStarGift = $client->inputSavedStarGiftSlug(
-	slug : 'ZA6iqkWe8V9yRCLn',
+	slug : 'DimkruRv0J2HEzwP',
 );
 ```

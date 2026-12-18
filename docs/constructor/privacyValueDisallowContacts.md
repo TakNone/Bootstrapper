@@ -2,7 +2,7 @@
 
 **Description** : *Disallow only contacts*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyValueDisallowContacts#f888fa1a = PrivacyRule;

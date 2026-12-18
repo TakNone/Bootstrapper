@@ -2,7 +2,7 @@
 
 **Description** : *Describes a Telegram Star transaction with the Play Store, used when purchasing Telegram Stars through the Play Store*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starsTransactionPeerPlayMarket#7b560a0b = StarsTransactionPeer;

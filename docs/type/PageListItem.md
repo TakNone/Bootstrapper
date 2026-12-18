@@ -2,7 +2,7 @@
 
 **Description** : *Item in block list*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageListItemText#2f58683c flags:# checkbox:flags.0?true checked:flags.1?true text:RichText = PageListItem;

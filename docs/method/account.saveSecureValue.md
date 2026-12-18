@@ -2,7 +2,7 @@
 
 **Description** : *Securely save Telegram Passport document, for more info see the passport docs &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.saveSecureValue#899fe31d value:InputSecureValue secure_secret_id:long = SecureValue;
@@ -46,56 +46,56 @@ $secureValue = $client->account->saveSecureValue(
 			secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		front_side : $client->inputSecureFileUploaded(
-			id : -8651743730521224851,
-			parts : 50,
+			id : 4990118374640693370,
+			parts : 45,
 			md5_checksum : 'b362bee8a21feedcbd20d5b0bef421e4',
 			file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		reverse_side : $client->inputSecureFileUploaded(
-			id : 4894141861617354734,
-			parts : 87,
+			id : 6153878955641542087,
+			parts : 46,
 			md5_checksum : 'b362bee8a21feedcbd20d5b0bef421e4',
 			file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		selfie : $client->inputSecureFileUploaded(
-			id : -6718489275621423964,
-			parts : 70,
+			id : -4406960021784884660,
+			parts : 67,
 			md5_checksum : 'b362bee8a21feedcbd20d5b0bef421e4',
 			file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		translation : array(
 			$client->inputSecureFileUploaded(
-				id : 3262345936889606139,
-				parts : 4,
+				id : -1976054931494023697,
+				parts : 95,
 				md5_checksum : 'b362bee8a21feedcbd20d5b0bef421e4',
 				file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 			$client->inputSecureFile(
-				id : -3610482416278386147,
-				access_hash : 71016190242322971,
+				id : 5822595544274404537,
+				access_hash : -6838553644496601723,
 			),
 		),
 		files : array(
 			$client->inputSecureFileUploaded(
-				id : 8844248170167309874,
-				parts : 83,
+				id : 553884662490516565,
+				parts : 26,
 				md5_checksum : 'b362bee8a21feedcbd20d5b0bef421e4',
 				file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 			$client->inputSecureFile(
-				id : 7036448983405937971,
-				access_hash : -4658089595926700828,
+				id : 5509399879355030628,
+				access_hash : -3481239216211590429,
 			),
 		),
 		plain_data : $client->securePlainPhone(
 			phone : '+1234567890',
 		),
 	),
-	secure_secret_id : 9025858272845770138,
+	secure_secret_id : -1145892764127520787,
 );
 ```

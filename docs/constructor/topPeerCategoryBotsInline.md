@@ -2,7 +2,7 @@
 
 **Description** : *Most used inline bots*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 topPeerCategoryBotsInline#148677e2 = TopPeerCategory;

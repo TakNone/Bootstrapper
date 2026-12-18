@@ -2,7 +2,7 @@
 
 **Description** : *This object represents a portion of the price for goods or services*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 labeledPrice#cb296bf8 label:string amount:long = LabeledPrice;
@@ -29,7 +29,7 @@ labeledPrice#cb296bf8 label:string amount:long = LabeledPrice;
 
 ```php
 $labeledPrice = $client->labeledPrice(
-	label : 'WA5kg7JxKVYL3Dr6',
-	amount : -5607434913651559020,
+	label : 'v8QePLrVh5oMDqZS',
+	amount : -2445782160571420094,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Allow only users with a Premium subscription &raquo;, currently only usable for inputPrivacyKeyChatInvite*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPrivacyValueAllowPremium#77cdc9f1 = InputPrivacyRule;

@@ -2,7 +2,7 @@
 
 **Description** : *Group created*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionChatCreate#bd47cbad title:string users:Vector<long> = MessageAction;
@@ -29,7 +29,7 @@ messageActionChatCreate#bd47cbad title:string users:Vector<long> = MessageAction
 
 ```php
 $messageAction = $client->messageActionChatCreate(
-	title : 'T1SJpxFLytCq7lQW',
-	users : array(3079249914652096522),
+	title : 'w7j8lJXrTk4h0yBO',
+	users : array(8482155981029350012),
 );
 ```

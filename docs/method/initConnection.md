@@ -2,7 +2,7 @@
 
 **Description** : *Initialize connection*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 initConnection#c1cd5ea9 {X:Type} flags:# api_id:int device_model:string system_version:string app_version:string system_lang_code:string lang_pack:string lang_code:string proxy:flags.0?InputClientProxy params:flags.1?JSONValue query:!X = X;
@@ -46,16 +46,16 @@ initConnection#c1cd5ea9 {X:Type} flags:# api_id:int device_model:string system_v
 
 ```php
 $x = $client->initConnection(
-	api_id : 16,
-	device_model : 'TjmEW15BUVIgtweo',
-	system_version : 'OgMPbhYa0iIQUXy2',
-	app_version : '3OfWal519zpgwUHT',
-	system_lang_code : 'TF8PiA7CYE3kqpnz',
-	lang_pack : 'GeDd4OxBPCVs30jK',
-	lang_code : 'x9upoiIwrHeBLhv7',
+	api_id : 59,
+	device_model : 'VMiKbksOSGIW6JLe',
+	system_version : 'x0Nlz295FS1gCHcJ',
+	app_version : 'EuHV4wID0aPGsCJT',
+	system_lang_code : 'GWBuynrdOSpR80sE',
+	lang_pack : 'r4JYE27bpIq1CHzf',
+	lang_code : 'g6VpjofeqTOkumSl',
 	proxy : $client->inputClientProxy(
-		address : 'TXQ6uHJgzIMUtyPo',
-		port : 28,
+		address : 'hE7TzRqVDGvMxUem',
+		port : 15,
 	),
 	params : $client->jsonNull(),
 	query : $client->help->getConfig(raw : true),

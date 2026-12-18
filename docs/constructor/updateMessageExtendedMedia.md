@@ -2,7 +2,7 @@
 
 **Description** : *You bought a paid media &raquo;: this update contains the revealed media*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateMessageExtendedMedia#d5a41724 peer:Peer msg_id:int extended_media:Vector<MessageExtendedMedia> = Update;
@@ -31,17 +31,17 @@ updateMessageExtendedMedia#d5a41724 peer:Peer msg_id:int extended_media:Vector<M
 ```php
 $update = $client->updateMessageExtendedMedia(
 	peer : $client->peerUser(
-		user_id : 1717724464920705486,
+		user_id : 2887199358723733745,
 	),
-	msg_id : 26,
+	msg_id : 72,
 	extended_media : array(
 		$client->messageExtendedMediaPreview(
-			w : 14,
-			h : 55,
+			w : 48,
+			h : 79,
 			thumb : $client->photoSizeEmpty(
-				type : 'k16dPVpONWFSqAgZ',
+				type : '2Ufnl8vWPJSQHgjt',
 			),
-			video_duration : 69,
+			video_duration : 20,
 		),
 		$client->messageExtendedMedia(
 			media : $client->messageMediaEmpty(),

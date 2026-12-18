@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about a Telegram Star giveaway option*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starsGiveawayOption#94ce852a flags:# extended:flags.0?true default:flags.1?true stars:long yearly_boosts:int store_product:flags.2?string currency:string amount:long winners:Vector<StarsGiveawayWinnersOption> = StarsGiveawayOption;
@@ -38,16 +38,16 @@ starsGiveawayOption#94ce852a flags:# extended:flags.0?true default:flags.1?true 
 $starsGiveawayOption = $client->starsGiveawayOption(
 	extended : true,
 	default : true,
-	stars : -8141114214929083379,
-	yearly_boosts : 3,
-	store_product : 'nQ5YcwXRI3kHT9OW',
-	currency : 'cnBqLYCOXHzyeW10',
-	amount : -8298939216582010128,
+	stars : -4100780830936215085,
+	yearly_boosts : 33,
+	store_product : '2Gnd0OgrIbNKDckX',
+	currency : 'eKItQyZWBN4smnfj',
+	amount : 6457999794954249370,
 	winners : array(
 		$client->starsGiveawayWinnersOption(
 			default : true,
-			users : 23,
-			per_user_stars : 4418443151273961253,
+			users : 54,
+			per_user_stars : -3298013619187825999,
 		),
 	),
 );

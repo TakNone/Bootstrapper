@@ -2,7 +2,7 @@
 
 **Description** : *Delete a star gift collection &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.deleteStarGiftCollection#ad5648e8 peer:InputPeer collection_id:int = Bool;
@@ -38,6 +38,6 @@ payments.deleteStarGiftCollection#ad5648e8 peer:InputPeer collection_id:int = Bo
 ```php
 $bool = $client->payments->deleteStarGiftCollection(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	collection_id : 11,
+	collection_id : 99,
 );
 ```

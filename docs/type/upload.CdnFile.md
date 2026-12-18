@@ -2,7 +2,7 @@
 
 **Description** : *Represents the download status of a CDN file*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 upload.cdnFileReuploadNeeded#eea8e46e request_token:bytes = upload.CdnFile;

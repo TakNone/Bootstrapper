@@ -2,7 +2,7 @@
 
 **Description** : *Dismiss new pending peers recently added to a chat folder deep link &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatlists.hideChatlistUpdates#66e486fb chatlist:InputChatlist = Bool;
@@ -38,7 +38,7 @@ chatlists.hideChatlistUpdates#66e486fb chatlist:InputChatlist = Bool;
 ```php
 $bool = $client->chatlists->hideChatlistUpdates(
 	chatlist : $client->inputChatlistDialogFilter(
-		filter_id : 56,
+		filter_id : 65,
 	),
 );
 ```

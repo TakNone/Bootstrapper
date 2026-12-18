@@ -1,6 +1,6 @@
 # inputPageBlockMap
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPageBlockMap#574b617f geo:InputGeoPoint zoom:int w:int h:int caption:PageCaption = PageBlock;
@@ -31,9 +31,9 @@ inputPageBlockMap#574b617f geo:InputGeoPoint zoom:int w:int h:int caption:PageCa
 ```php
 $pageBlock = $client->inputPageBlockMap(
 	geo : $client->inputGeoPointEmpty(),
-	zoom : 4,
-	w : 92,
-	h : 1,
+	zoom : 37,
+	w : 45,
+	h : 31,
 	caption : $client->pageCaption(
 		text : $client->textEmpty(),
 		credit : $client->textEmpty(),

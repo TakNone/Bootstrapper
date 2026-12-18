@@ -2,7 +2,7 @@
 
 **Description** : *Info about chat invites exported by a certain admin*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.exportedChatInvites#bdc62dcc count:int invites:Vector<ExportedChatInvite> users:Vector<User> = messages.ExportedChatInvites;
@@ -30,32 +30,32 @@ messages.exportedChatInvites#bdc62dcc count:int invites:Vector<ExportedChatInvit
 
 ```php
 $messagesExportedChatInvites = $client->messages->exportedChatInvites(
-	count : 70,
+	count : 83,
 	invites : array(
 		$client->chatInviteExported(
 			revoked : true,
 			permanent : true,
 			request_needed : true,
-			link : 'WjeFi9KhQPAHTlk6',
-			admin_id : -7267128633321705041,
-			date : 66,
-			start_date : 21,
-			expire_date : 71,
-			usage_limit : 44,
-			usage : 96,
-			requested : 40,
-			subscription_expired : 55,
-			title : 'lbn8sLXD6AZCxwUS',
+			link : 'pDn1A5KNwzERmSuk',
+			admin_id : -1366976747775389921,
+			date : 68,
+			start_date : 91,
+			expire_date : 2,
+			usage_limit : 25,
+			usage : 22,
+			requested : 7,
+			subscription_expired : 42,
+			title : 'yAiOk019N8TJcQDj',
 			subscription_pricing : $client->starsSubscriptionPricing(
-				period : 87,
-				amount : 6652434076592172578,
+				period : 22,
+				amount : 3521043800316817917,
 			),
 		),
 		$client->chatInvitePublicJoinRequests(),
 	),
 	users : array(
 		$client->userEmpty(
-			id : 5535587222582294847,
+			id : 819415543269022165,
 		),
 		$client->user(
 			self : true,
@@ -89,24 +89,24 @@ $messagesExportedChatInvites = $client->messages->exportedChatInvites(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -4838668368391503064,
-			access_hash : 6949898999390450225,
+			id : -3061398752541180338,
+			access_hash : -8503683519665076743,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 54,
+			bot_info_version : 85,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'Y9qB4fzNy2wcioI8',
-					reason : '6SmlkLdnNgJzMHUX',
-					text : 'KcX5G7SJrymToVqu',
+					platform : 'ShsiF2BUbdeLzIf0',
+					reason : 'GBJu7e2ciRQVv5kT',
+					text : 'FzyHKarfEtOPxR0m',
 				),
 			),
-			bot_inline_placeholder : '1LcNpUIYrvMdDSm4',
-			lang_code : 'sPkRIaVpCXJl6DAv',
+			bot_inline_placeholder : '4hgHdurtjysCP6Rq',
+			lang_code : 'Qx5ZOEty3FhBdW19',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -119,20 +119,20 @@ $messagesExportedChatInvites = $client->messages->exportedChatInvites(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 44,
+				max_id : 82,
 			),
 			color : $client->peerColor(
-				color : 82,
-				background_emoji_id : 3687505178461861309,
+				color : 60,
+				background_emoji_id : -512894210762664878,
 			),
 			profile_color : $client->peerColor(
-				color : 33,
-				background_emoji_id : 4975658633053306918,
+				color : 25,
+				background_emoji_id : 8065967089281704912,
 			),
-			bot_active_users : 62,
-			bot_verification_icon : 7581645626378571646,
-			send_paid_messages_stars : -824308772283195825,
-			linked_community_id : -4581604707862074424,
+			bot_active_users : 28,
+			bot_verification_icon : 6396804541206098932,
+			send_paid_messages_stars : 1154277997325706427,
+			linked_community_id : -7993327386770721383,
 		),
 	),
 );

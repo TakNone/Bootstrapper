@@ -2,7 +2,7 @@
 
 **Description** : *Get peer settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getPeerSettings#efd9a6a2 peer:InputPeer = messages.PeerSettings;

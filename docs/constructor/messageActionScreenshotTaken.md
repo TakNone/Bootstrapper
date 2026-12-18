@@ -2,7 +2,7 @@
 
 **Description** : *A screenshot of the chat was taken*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionScreenshotTaken#4792929b = MessageAction;

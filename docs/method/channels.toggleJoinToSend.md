@@ -2,7 +2,7 @@
 
 **Description** : *Set whether all users should join a discussion group in order to comment on a post &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.toggleJoinToSend#e4cb9580 channel:InputChannel enabled:Bool = Updates;
@@ -41,6 +41,6 @@ channels.toggleJoinToSend#e4cb9580 channel:InputChannel enabled:Bool = Updates;
 ```php
 $updates = $client->channels->toggleJoinToSend(
 	channel : $client->get_input_channel(channel : '@LiveProto'),
-	enabled : true,
+	enabled : false,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Fetch an example showing how an AI composer tone &raquo; rephrases a sample message, used as a preview in the tone picker*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 aicompose.getToneExample#d1b4ab14 tone:InputAiComposeTone num:int = AiComposeToneExample;
@@ -38,8 +38,8 @@ aicompose.getToneExample#d1b4ab14 tone:InputAiComposeTone num:int = AiComposeTon
 ```php
 $aiComposeToneExample = $client->aicompose->getToneExample(
 	tone : $client->inputAiComposeToneDefault(
-		tone : 'QuU24blicmHhYwXn',
+		tone : 'vk4ZoCqWJmDI6yrn',
 	),
-	num : 95,
+	num : 94,
 );
 ```

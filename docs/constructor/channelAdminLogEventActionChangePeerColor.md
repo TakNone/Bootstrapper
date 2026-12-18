@@ -2,7 +2,7 @@
 
 **Description** : *The message accent color was changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionChangePeerColor#5796e780 prev_value:PeerColor new_value:PeerColor = ChannelAdminLogEventAction;
@@ -30,12 +30,12 @@ channelAdminLogEventActionChangePeerColor#5796e780 prev_value:PeerColor new_valu
 ```php
 $channelAdminLogEventAction = $client->channelAdminLogEventActionChangePeerColor(
 	prev_value : $client->peerColor(
-		color : 23,
-		background_emoji_id : -4767012336388724885,
+		color : 100,
+		background_emoji_id : -203503311239683617,
 	),
 	new_value : $client->peerColor(
-		color : 57,
-		background_emoji_id : -4030523014016058666,
+		color : 27,
+		background_emoji_id : -6378745152608835150,
 	),
 );
 ```

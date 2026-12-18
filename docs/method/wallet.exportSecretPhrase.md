@@ -1,6 +1,6 @@
 # wallet.exportSecretPhrase
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.exportSecretPhrase#9077c9ac flags:# password:flags.0?InputCheckPasswordSRP = wallet.SecretPhraseParts;

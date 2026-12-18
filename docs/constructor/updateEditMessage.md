@@ -2,7 +2,7 @@
 
 **Description** : *A message was edited*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateEditMessage#e40370a3 message:Message pts:int pts_count:int = Update;
@@ -31,12 +31,12 @@ updateEditMessage#e40370a3 message:Message pts:int pts_count:int = Update;
 ```php
 $update = $client->updateEditMessage(
 	message : $client->messageEmpty(
-		id : 95,
+		id : 56,
 		peer_id : $client->peerUser(
-			user_id : 7434830022456332112,
+			user_id : -8314182662752810203,
 		),
 	),
-	pts : 73,
-	pts_count : 98,
+	pts : 67,
+	pts_count : 10,
 );
 ```

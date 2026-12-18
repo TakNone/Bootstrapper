@@ -2,7 +2,7 @@
 
 **Description** : *Represents epic collectible gift attribute rarity*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftAttributeRarityEpic#78fbf3a8 = StarGiftAttributeRarity;

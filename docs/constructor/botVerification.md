@@ -2,7 +2,7 @@
 
 **Description** : *Describes a bot verification icon &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botVerification#f72e0ed9 bot_id:long icon:long description:TextWithEntities = BotVerification;
@@ -30,100 +30,100 @@ botVerification#f72e0ed9 bot_id:long icon:long description:TextWithEntities = Bo
 
 ```php
 $botVerification = $client->botVerification(
-	bot_id : 6157882137457814953,
-	icon : 3782512894372243859,
+	bot_id : 7581239201954108711,
+	icon : 1767911732704499518,
 	description : $client->textWithEntities(
-		text : 'MJtIRx1g3knjSd20',
+		text : 'Je5CdK7XrZyaIWDj',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 57,
+				length : 78,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 2,
+				length : 60,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 7,
+				length : 77,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 78,
+				length : 31,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 48,
+				length : 12,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 43,
+				length : 77,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 85,
+				length : 2,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 71,
+				length : 51,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 75,
+				length : 21,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 39,
-				language : '5hgQcjXmoMPvt3Y6',
+				length : 83,
+				language : '5b3Adyo7zkDQwaR2',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 95,
+				length : 3,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 31,
-				user_id : 6245649981559508218,
+				length : 80,
+				user_id : -2003811039742376836,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 13,
+				length : 38,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 47,
+				length : 20,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 24,
+				length : 99,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 54,
+				length : 3,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 24,
+				length : 8,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 26,
+				length : 83,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 57,
+				length : 3,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 63,
-				document_id : -4534440301351069258,
+				length : 44,
+				document_id : -7724990138083179410,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 23,
+				length : 69,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -133,25 +133,25 @@ $botVerification = $client->botVerification(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 47,
-				date : 74,
+				length : 95,
+				date : 59,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 81,
+				length : 52,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 48,
-				old_text : 'MwS4FlzD3iOKAmrG',
+				length : 8,
+				old_text : 'v3qaEdC2mf6LVwG5',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 13,
+				length : 18,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 10,
+				length : 68,
 			),
 		),
 	),

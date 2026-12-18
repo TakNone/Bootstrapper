@@ -2,7 +2,7 @@
 
 **Description** : *Add a sticker to a stickerset\. The sticker set must have been created by the current user/bot*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stickers.addStickerToSet#8653febe stickerset:InputStickerSet sticker:InputStickerSetItem = messages.StickerSet;
@@ -44,14 +44,14 @@ $messagesStickerSet = $client->stickers->addStickerToSet(
 	stickerset : $client->inputStickerSetEmpty(),
 	sticker : $client->inputStickerSetItem(
 		document : $client->inputDocumentEmpty(),
-		emoji : 'c4RZIypCYNrT7QL2',
+		emoji : 'Vkle8yXxbIzM72ip',
 		mask_coords : $client->maskCoords(
-			n : 69,
-			x : 447076.1962890625,
-			y : 1410605.7763671875,
-			zoom : 1378696.4560546875,
+			n : 68,
+			x : 1466921.6591796875,
+			y : 2069912.416015625,
+			zoom : -1113315.5634765625,
 		),
-		keywords : 'puhzgH3ZbX51xkin',
+		keywords : 'aXDHWzIc6q3dOFip',
 	),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about a business chat deep link &raquo; created by the current account*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 businessChatLink#b4ae666f flags:# link:string message:string entities:flags.0?Vector<MessageEntity> title:flags.1?string views:int = BusinessChatLink;
@@ -33,98 +33,98 @@ businessChatLink#b4ae666f flags:# link:string message:string entities:flags.0?Ve
 
 ```php
 $businessChatLink = $client->businessChatLink(
-	link : 'ZxJ7q1s6tfr4HD5i',
-	message : 'jAC6fQLbTI3hq1FE',
+	link : 'aykbjViUQxonAEBm',
+	message : '9cjE1F5fS0ItOQlW',
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 8,
+			length : 22,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 24,
+			length : 86,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 93,
+			length : 80,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 69,
+			length : 100,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 45,
+			length : 6,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 90,
+			length : 19,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 29,
+			length : 32,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 45,
+			length : 64,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 30,
+			length : 38,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 0,
-			language : 'Wbejsx9O8oVup5AL',
+			length : 11,
+			language : 'TWUJFANXtRs4i5bo',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 18,
+			length : 88,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 48,
-			user_id : -1512740905539441811,
+			length : 94,
+			user_id : 8145988378233939350,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 45,
+			length : 79,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 41,
+			length : 93,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 94,
+			length : 78,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 60,
+			length : 28,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 86,
+			length : 44,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 69,
+			length : 30,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 64,
+			length : 36,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 68,
-			document_id : 6923353072432622315,
+			length : 70,
+			document_id : -1001374012122656375,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 45,
+			length : 95,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -134,28 +134,28 @@ $businessChatLink = $client->businessChatLink(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 13,
-			date : 61,
+			length : 27,
+			date : 64,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 58,
+			length : 94,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 76,
-			old_text : 'DFTpj9ALSbQHmOMy',
+			length : 99,
+			old_text : 's6ZpPg2CQBFTXVDU',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 21,
+			length : 49,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 49,
+			length : 67,
 		),
 	),
-	title : 'd526vSiuT0ltrcUV',
-	views : 90,
+	title : 'Nxp8rRjEFd0u425f',
+	views : 33,
 );
 ```

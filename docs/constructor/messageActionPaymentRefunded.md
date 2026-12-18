@@ -2,7 +2,7 @@
 
 **Description** : *Describes a payment refund \(service message received by both users and bots\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionPaymentRefunded#41b3e202 flags:# peer:Peer currency:string total_amount:long payload:flags.0?bytes charge:PaymentCharge = MessageAction;
@@ -34,14 +34,14 @@ messageActionPaymentRefunded#41b3e202 flags:# peer:Peer currency:string total_am
 ```php
 $messageAction = $client->messageActionPaymentRefunded(
 	peer : $client->peerUser(
-		user_id : -4543414769455898385,
+		user_id : -5700708783925670381,
 	),
-	currency : '07JuijRm6QVEgPtr',
-	total_amount : -3548120913056072944,
+	currency : 'CG4T0AHuhjdFrtUp',
+	total_amount : -1491160260434575065,
 	payload : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	charge : $client->paymentCharge(
-		id : '9CF0O36kWf5R7aKc',
-		provider_charge_id : 'S7hOmHveui30aT4y',
+		id : 'IfFEHGTor4RucWde',
+		provider_charge_id : 'zS3itdX6uMAkjb9f',
 	),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Secure telegram passport values were received*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionSecureValuesSentMe#1b287353 values:Vector<SecureValue> credentials:SecureCredentialsEncrypted = MessageAction;
@@ -43,11 +43,11 @@ $messageAction = $client->messageActionSecureValuesSentMe(
 			translation : array(
 				$client->secureFileEmpty(),
 				$client->secureFile(
-					id : 8862434964609773579,
-					access_hash : -1237620899240317291,
-					size : 7751373748867201664,
+					id : -885547873086406456,
+					access_hash : 5452397963405299480,
+					size : -850343497411225091,
 					dc_id : 11,
-					date : 49,
+					date : 74,
 					file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 					secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
@@ -55,11 +55,11 @@ $messageAction = $client->messageActionSecureValuesSentMe(
 			files : array(
 				$client->secureFileEmpty(),
 				$client->secureFile(
-					id : -7814881032474167947,
-					access_hash : -6993839748032452699,
-					size : -3811173035559712036,
-					dc_id : 60,
-					date : 79,
+					id : -5943111657666605129,
+					access_hash : -8218367488737469477,
+					size : -5855016139950926624,
+					dc_id : 78,
+					date : 13,
 					file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 					secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),

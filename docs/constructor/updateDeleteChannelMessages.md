@@ -2,7 +2,7 @@
 
 **Description** : *Some messages in a supergroup/channel were deleted*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateDeleteChannelMessages#c32d5b12 channel_id:long messages:Vector<int> pts:int pts_count:int = Update;
@@ -31,9 +31,9 @@ updateDeleteChannelMessages#c32d5b12 channel_id:long messages:Vector<int> pts:in
 
 ```php
 $update = $client->updateDeleteChannelMessages(
-	channel_id : 6583736843875342321,
-	messages : array(35),
-	pts : 72,
-	pts_count : 36,
+	channel_id : -3927647695383306742,
+	messages : array(34),
+	pts : 99,
+	pts_count : 45,
 );
 ```

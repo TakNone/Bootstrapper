@@ -2,7 +2,7 @@
 
 **Description** : *Admin*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelParticipantAdmin#34c3bb53 flags:# can_edit:flags.0?true self:flags.1?true user_id:long inviter_id:flags.1?long promoted_by:long date:int admin_rights:ChatAdminRights rank:flags.2?string = ChannelParticipant;
@@ -38,10 +38,10 @@ channelParticipantAdmin#34c3bb53 flags:# can_edit:flags.0?true self:flags.1?true
 $channelParticipant = $client->channelParticipantAdmin(
 	can_edit : true,
 	self : true,
-	user_id : 3281823442508055607,
-	inviter_id : -6736885704380133899,
-	promoted_by : 1182312703414463559,
-	date : 87,
+	user_id : -1786962564365639582,
+	inviter_id : 2386173519419409915,
+	promoted_by : -4680493878098188381,
+	date : 2,
 	admin_rights : $client->chatAdminRights(
 		change_info : true,
 		post_messages : true,
@@ -63,6 +63,6 @@ $channelParticipant = $client->channelParticipantAdmin(
 		manage_linked_peers : true,
 		manage_welcome_messages : true,
 	),
-	rank : 'FQTa2RnUMB4ly5Lt',
+	rank : 'dZtHbk2rs3B5VujK',
 );
 ```

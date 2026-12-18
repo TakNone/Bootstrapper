@@ -2,7 +2,7 @@
 
 **Description** : *Describes a bid in an auction*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auctionBidLevel#310240cc pos:int amount:long date:int = AuctionBidLevel;
@@ -30,8 +30,8 @@ auctionBidLevel#310240cc pos:int amount:long date:int = AuctionBidLevel;
 
 ```php
 $auctionBidLevel = $client->auctionBidLevel(
-	pos : 30,
-	amount : -702355221705737372,
-	date : 82,
+	pos : 0,
+	amount : 3766557619547253311,
+	date : 96,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Bots only: a user has purchased a paid media*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotPurchasedPaidMedia#283bd312 user_id:long payload:string qts:int = Update;
@@ -30,8 +30,8 @@ updateBotPurchasedPaidMedia#283bd312 user_id:long payload:string qts:int = Updat
 
 ```php
 $update = $client->updateBotPurchasedPaidMedia(
-	user_id : -7274270231291303656,
-	payload : 'UDgLBdvEiGwnVXtY',
-	qts : 94,
+	user_id : -9002839552993946880,
+	payload : 'czeNlr7UAao0TpOb',
+	qts : 70,
 );
 ```

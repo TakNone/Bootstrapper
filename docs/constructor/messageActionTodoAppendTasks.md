@@ -2,7 +2,7 @@
 
 **Description** : *Items were appended to the todo list &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionTodoAppendTasks#c7edbc83 list:Vector<TodoItem> = MessageAction;
@@ -30,99 +30,99 @@ messageActionTodoAppendTasks#c7edbc83 list:Vector<TodoItem> = MessageAction;
 $messageAction = $client->messageActionTodoAppendTasks(
 	list : array(
 		$client->todoItem(
-			id : 2,
+			id : 64,
 			title : $client->textWithEntities(
-				text : '4UMNPikRzu0JEVyn',
+				text : 'c7LgrKtj43mixHbs',
 				entities : array(
 					$client->messageEntityUnknown(
 						offset : 0,
-						length : 9,
+						length : 4,
 					),
 					$client->messageEntityMention(
 						offset : 0,
-						length : 39,
+						length : 31,
 					),
 					$client->messageEntityHashtag(
 						offset : 0,
-						length : 5,
+						length : 27,
 					),
 					$client->messageEntityBotCommand(
 						offset : 0,
-						length : 55,
+						length : 32,
 					),
 					$client->messageEntityUrl(
 						offset : 0,
-						length : 48,
+						length : 40,
 					),
 					$client->messageEntityEmail(
 						offset : 0,
-						length : 42,
+						length : 75,
 					),
 					$client->messageEntityBold(
 						offset : 0,
-						length : 8,
+						length : 99,
 					),
 					$client->messageEntityItalic(
 						offset : 0,
-						length : 4,
+						length : 87,
 					),
 					$client->messageEntityCode(
 						offset : 0,
-						length : 63,
+						length : 3,
 					),
 					$client->messageEntityPre(
 						offset : 0,
-						length : 15,
-						language : 'Wpm5GnTPswhVKur8',
+						length : 72,
+						language : 'gARzdTtZlsNrqSWn',
 					),
 					$client->messageEntityTextUrl(
 						offset : 0,
-						length : 59,
+						length : 45,
 						url : 'https://docs.liveproto.dev',
 					),
 					$client->messageEntityMentionName(
 						offset : 0,
-						length : 98,
-						user_id : 7108868834468997698,
+						length : 33,
+						user_id : -8225109630927157112,
 					),
 					$client->inputMessageEntityMentionName(
 						offset : 0,
-						length : 99,
+						length : 13,
 						user_id : $client->get_input_user(user : '@TakNone'),
 					),
 					$client->messageEntityPhone(
 						offset : 0,
-						length : 15,
+						length : 86,
 					),
 					$client->messageEntityCashtag(
 						offset : 0,
-						length : 51,
+						length : 61,
 					),
 					$client->messageEntityUnderline(
 						offset : 0,
-						length : 2,
+						length : 18,
 					),
 					$client->messageEntityStrike(
 						offset : 0,
-						length : 92,
+						length : 24,
 					),
 					$client->messageEntityBankCard(
 						offset : 0,
-						length : 29,
+						length : 2,
 					),
 					$client->messageEntitySpoiler(
 						offset : 0,
-						length : 67,
+						length : 90,
 					),
 					$client->messageEntityCustomEmoji(
 						offset : 0,
-						length : 53,
-						document_id : -8645397560327559634,
+						length : 63,
+						document_id : -18047022120508747,
 					),
 					$client->messageEntityBlockquote(
 						collapsed : true,
 						offset : 0,
-						length : 75,
+						length : 88,
 					),
 					$client->messageEntityFormattedDate(
 						relative : true,
@@ -132,25 +132,25 @@ $messageAction = $client->messageActionTodoAppendTasks(
 						long_date : true,
 						day_of_week : true,
 						offset : 0,
-						length : 45,
-						date : 12,
+						length : 1,
+						date : 28,
 					),
 					$client->messageEntityDiffInsert(
 						offset : 0,
-						length : 74,
+						length : 2,
 					),
 					$client->messageEntityDiffReplace(
 						offset : 0,
-						length : 20,
-						old_text : 'NV3alTLZRvY9MX8I',
+						length : 45,
+						old_text : '8nxIC0pbEJR5MwWH',
 					),
 					$client->messageEntityDiffDelete(
 						offset : 0,
-						length : 73,
+						length : 49,
 					),
 					$client->messageEntityTonAddress(
 						offset : 0,
-						length : 37,
+						length : 71,
 					),
 				),
 			),

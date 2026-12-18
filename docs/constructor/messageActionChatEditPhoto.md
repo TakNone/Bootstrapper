@@ -2,7 +2,7 @@
 
 **Description** : *Group profile changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionChatEditPhoto#7fcb13a8 photo:Photo = MessageAction;
@@ -29,7 +29,7 @@ messageActionChatEditPhoto#7fcb13a8 photo:Photo = MessageAction;
 ```php
 $messageAction = $client->messageActionChatEditPhoto(
 	photo : $client->photoEmpty(
-		id : 8197168062285402292,
+		id : 4984424314159153864,
 	),
 );
 ```

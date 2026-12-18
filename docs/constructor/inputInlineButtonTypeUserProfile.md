@@ -1,6 +1,6 @@
 # inputInlineButtonTypeUserProfile
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputInlineButtonTypeUserProfile#53f3ce5a user_id:InputUser = InlineButtonType;

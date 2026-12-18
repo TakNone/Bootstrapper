@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about a collectible gift auction &raquo; for a webPage preview of an auction &raquo; \(the webPage will have a type of telegram\_auction\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 webPageAttributeStarGiftAuction#1c641c2 gift:StarGift end_date:int = WebPageAttribute;
@@ -37,36 +37,37 @@ $webPageAttribute = $client->webPageAttributeStarGiftAuction(
 		limited_per_user : true,
 		peer_color_available : true,
 		auction : true,
-		id : 5408851638759616946,
+		new : true,
+		id : -6108613899525184266,
 		sticker : $client->documentEmpty(
-			id : -6717287586796647594,
+			id : -1285113371093208690,
 		),
-		stars : 2340001093908626175,
-		availability_remains : 64,
-		availability_total : 84,
-		availability_resale : -4793588112151606237,
-		convert_stars : 8674709409523408563,
-		first_sale_date : 53,
-		last_sale_date : 23,
-		upgrade_stars : -8451808036766554034,
-		resell_min_stars : 721705347942537882,
-		title : 'psxDYmPJ8ZIrXeKC',
+		stars : 2908960189070987372,
+		availability_remains : 40,
+		availability_total : 50,
+		availability_resale : 5181815411732217092,
+		convert_stars : 8736508685953374857,
+		first_sale_date : 15,
+		last_sale_date : 90,
+		upgrade_stars : -7595855803841105389,
+		resell_min_stars : -9164145618415492677,
+		title : 'M8CBT0K9kAwdvE5x',
 		released_by : $client->peerUser(
-			user_id : -493992232471894828,
+			user_id : -5228449534446302555,
 		),
-		per_user_total : 47,
-		per_user_remains : 55,
-		locked_until_date : 30,
-		auction_slug : 'uMhVOw6E1BeHZFfp',
-		gifts_per_round : 27,
-		auction_start_date : 28,
-		upgrade_variants : 36,
+		per_user_total : 69,
+		per_user_remains : 94,
+		locked_until_date : 57,
+		auction_slug : '8pKdJEGNan6eQAs9',
+		gifts_per_round : 49,
+		auction_start_date : 73,
+		upgrade_variants : 21,
 		background : $client->starGiftBackground(
-			center_color : 88,
-			edge_color : 46,
-			text_color : 52,
+			center_color : 90,
+			edge_color : 23,
+			text_color : 56,
 		),
 	),
-	end_date : 10,
+	end_date : 14,
 );
 ```

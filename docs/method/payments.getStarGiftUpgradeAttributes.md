@@ -2,7 +2,7 @@
 
 **Description** : *Obtains the full list of just the collectible attributes that may appear for a gift type once it&#039;s upgraded to a collectible gift &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getStarGiftUpgradeAttributes#6d038b58 gift_id:long = payments.StarGiftUpgradeAttributes;
@@ -36,6 +36,6 @@ payments.getStarGiftUpgradeAttributes#6d038b58 gift_id:long = payments.StarGiftU
 
 ```php
 $paymentsStarGiftUpgradeAttributes = $client->payments->getStarGiftUpgradeAttributes(
-	gift_id : 4486633750436083504,
+	gift_id : -8963173733781317028,
 );
 ```

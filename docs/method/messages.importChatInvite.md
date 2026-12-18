@@ -2,7 +2,7 @@
 
 **Description** : *Import a chat invite and join a private chat/supergroup/channel*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.importChatInvite#de91436e hash:string = messages.ChatInviteJoinResult;
@@ -49,6 +49,6 @@ messages.importChatInvite#de91436e hash:string = messages.ChatInviteJoinResult;
 
 ```php
 $messagesChatInviteJoinResult = $client->messages->importChatInvite(
-	hash : 'fJRmQ3CDk1wtcOnd',
+	hash : 'tAOo2YDNQIcmybRx',
 );
 ```

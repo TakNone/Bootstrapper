@@ -2,7 +2,7 @@
 
 **Description** : *User is recording a video*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 sendMessageRecordVideoAction#a187d66f = SendMessageAction;

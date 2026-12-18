@@ -2,7 +2,7 @@
 
 **Description** : *Validated user\-provided info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.validatedRequestedInfo#d1451883 flags:# id:flags.0?string shipping_options:flags.1?Vector<ShippingOption> = payments.ValidatedRequestedInfo;
@@ -30,15 +30,15 @@ payments.validatedRequestedInfo#d1451883 flags:# id:flags.0?string shipping_opti
 
 ```php
 $paymentsValidatedRequestedInfo = $client->payments->validatedRequestedInfo(
-	id : 'l6Vi3FzIE4OMRhBg',
+	id : 'tW1eswqkphzyarIA',
 	shipping_options : array(
 		$client->shippingOption(
-			id : '41YeHCSE6h975rsn',
-			title : 'azVxSlbyh7I2N1Po',
+			id : 'yArOSuVLQFf0ICWv',
+			title : '1cLgW0VtJyBHPnIm',
 			prices : array(
 				$client->labeledPrice(
-					label : 'U0ZYDMxiKQNpEmGX',
-					amount : 8414510415669583319,
+					label : 'mxAvTOtNRFP6bing',
+					amount : 1668255516129865800,
 				),
 			),
 		),

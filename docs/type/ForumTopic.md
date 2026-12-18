@@ -2,7 +2,7 @@
 
 **Description** : *Contains information about a forum topic*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 forumTopicDeleted#23f109b id:int = ForumTopic;

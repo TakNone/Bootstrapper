@@ -2,7 +2,7 @@
 
 **Description** : *The wallpaper &raquo; of the current chat was changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionSetChatWallPaper#5060a3f4 flags:# same:flags.0?true for_both:flags.1?true wallpaper:WallPaper = MessageAction;
@@ -34,26 +34,26 @@ $messageAction = $client->messageActionSetChatWallPaper(
 	same : true,
 	for_both : true,
 	wallpaper : $client->wallPaper(
-		id : 2882247396780132553,
+		id : -319625617367835582,
 		creator : true,
 		default : true,
 		pattern : true,
 		dark : true,
-		access_hash : 4415694376970046622,
-		slug : 'zL0NPVeFajoub3Ac',
+		access_hash : -9200212467703863406,
+		slug : 'lT51Vibj2ewXNgmh',
 		document : $client->documentEmpty(
-			id : -768576456607737515,
+			id : -7232856371080345776,
 		),
 		settings : $client->wallPaperSettings(
 			blur : true,
 			motion : true,
-			background_color : 96,
-			second_background_color : 55,
-			third_background_color : 43,
-			fourth_background_color : 83,
-			intensity : 60,
-			rotation : 69,
-			emoticon : 'yBd3LtUYEPOGQjH6',
+			background_color : 24,
+			second_background_color : 48,
+			third_background_color : 41,
+			fourth_background_color : 86,
+			intensity : 88,
+			rotation : 54,
+			emoticon : '9P47oTmqgAtVcYUB',
 		),
 	),
 );

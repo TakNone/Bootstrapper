@@ -1,6 +1,6 @@
 # bots.addUsername
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.addUsername#3501c08a bot:InputUser username:string = Bool;

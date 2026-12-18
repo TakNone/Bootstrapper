@@ -2,7 +2,7 @@
 
 **Description** : *A message was deleted in a connected business chat &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotDeleteBusinessMessage#a02a982e connection_id:string peer:Peer messages:Vector<int> qts:int = Update;
@@ -31,11 +31,11 @@ updateBotDeleteBusinessMessage#a02a982e connection_id:string peer:Peer messages:
 
 ```php
 $update = $client->updateBotDeleteBusinessMessage(
-	connection_id : 'pr0J97PFKEiQTAxl',
+	connection_id : 'n8N7HS3vxXl1ARQd',
 	peer : $client->peerUser(
-		user_id : -999167384764204789,
+		user_id : 261723530221008927,
 	),
-	messages : array(16),
-	qts : 18,
+	messages : array(67),
+	qts : 12,
 );
 ```

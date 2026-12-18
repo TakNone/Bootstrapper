@@ -2,7 +2,7 @@
 
 **Description** : *A suggested post &raquo; was approved or rejected*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionSuggestedPostApproval#ee7a1596 flags:# rejected:flags.0?true balance_too_low:flags.1?true reject_comment:flags.2?string schedule_date:flags.3?int price:flags.4?StarsAmount = MessageAction;
@@ -35,11 +35,11 @@ messageActionSuggestedPostApproval#ee7a1596 flags:# rejected:flags.0?true balanc
 $messageAction = $client->messageActionSuggestedPostApproval(
 	rejected : true,
 	balance_too_low : true,
-	reject_comment : 'UFSk9ITEJpAQDis8',
-	schedule_date : 65,
+	reject_comment : 'JEKtLAxD4IrRGSzk',
+	schedule_date : 94,
 	price : $client->starsAmount(
-		amount : 72183847976852601,
-		nanos : 87,
+		amount : 511571026582816713,
+		nanos : 41,
 	),
 );
 ```

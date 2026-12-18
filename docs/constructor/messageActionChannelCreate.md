@@ -2,7 +2,7 @@
 
 **Description** : *The channel was created*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionChannelCreate#95d2ac92 title:string = MessageAction;
@@ -28,6 +28,6 @@ messageActionChannelCreate#95d2ac92 title:string = MessageAction;
 
 ```php
 $messageAction = $client->messageActionChannelCreate(
-	title : 'ne5kjTG0fZqDUCup',
+	title : 'igvjCEwTXpq29sHc',
 );
 ```

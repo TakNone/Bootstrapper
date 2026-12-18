@@ -1,6 +1,6 @@
 # messages.widgetPublicDataNotModified
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.widgetPublicDataNotModified#b9196e57 period:int = messages.WidgetPublicData;
@@ -26,6 +26,6 @@ messages.widgetPublicDataNotModified#b9196e57 period:int = messages.WidgetPublic
 
 ```php
 $messagesWidgetPublicData = $client->messages->widgetPublicDataNotModified(
-	period : 20,
+	period : 70,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *A specific invite link was revoked*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionExportedInviteRevoke#410a134e invite:ExportedChatInvite = ChannelAdminLogEventAction;
@@ -32,19 +32,19 @@ $channelAdminLogEventAction = $client->channelAdminLogEventActionExportedInviteR
 		revoked : true,
 		permanent : true,
 		request_needed : true,
-		link : 'QtuPNhf2pXYazKLq',
-		admin_id : 1873243155376891088,
-		date : 61,
-		start_date : 98,
-		expire_date : 99,
-		usage_limit : 82,
-		usage : 25,
-		requested : 10,
-		subscription_expired : 43,
-		title : 'XQURAD6YWPKeuqmv',
+		link : 'zrSRAaeiLufj90Bb',
+		admin_id : -8991887078033077655,
+		date : 84,
+		start_date : 69,
+		expire_date : 68,
+		usage_limit : 33,
+		usage : 21,
+		requested : 1,
+		subscription_expired : 33,
+		title : 'yDSnpIYAsjRkNd1r',
 		subscription_pricing : $client->starsSubscriptionPricing(
-			period : 33,
-			amount : 913348651847651741,
+			period : 0,
+			amount : -3160692699650201861,
 		),
 	),
 );

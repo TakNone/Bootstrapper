@@ -2,7 +2,7 @@
 
 **Description** : *Contains the available channels of an RTMP\-mode group call, see playing an RTMP livestream &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.groupCallStreamChannels#d0e482b2 channels:Vector<GroupCallStreamChannel> = phone.GroupCallStreamChannels;
@@ -30,9 +30,9 @@ phone.groupCallStreamChannels#d0e482b2 channels:Vector<GroupCallStreamChannel> =
 $phoneGroupCallStreamChannels = $client->phone->groupCallStreamChannels(
 	channels : array(
 		$client->groupCallStreamChannel(
-			channel : 96,
-			scale : 52,
-			last_timestamp_ms : -1047588265151954502,
+			channel : 54,
+			scale : 2,
+			last_timestamp_ms : -230645638989384612,
 		),
 	),
 );

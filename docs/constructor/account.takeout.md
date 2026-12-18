@@ -2,7 +2,7 @@
 
 **Description** : *Takeout info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.takeout#4dba4501 id:long = account.Takeout;
@@ -28,6 +28,6 @@ account.takeout#4dba4501 id:long = account.Takeout;
 
 ```php
 $accountTakeout = $client->account->takeout(
-	id : -4964386592309370327,
+	id : 814570068501926567,
 );
 ```

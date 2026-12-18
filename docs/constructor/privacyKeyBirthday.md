@@ -2,7 +2,7 @@
 
 **Description** : *Whether the user can see our birthday*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyKeyBirthday#2000a518 = PrivacyKey;

@@ -1,6 +1,6 @@
 # messageActionWalletTonConnectRequest
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionWalletTonConnectRequest#69b8c4bf flags:# accepted:flags.2?true declined:flags.3?true session_id:long expires:int topic:flags.0?string trace_id:flags.1?string dapp_name:flags.4?string = MessageAction;
@@ -35,10 +35,10 @@ messageActionWalletTonConnectRequest#69b8c4bf flags:# accepted:flags.2?true decl
 $messageAction = $client->messageActionWalletTonConnectRequest(
 	accepted : true,
 	declined : true,
-	session_id : 4787179008758716161,
-	expires : 5,
-	topic : 'v7YNGKc8suVCeAlJ',
-	trace_id : 'iItq7Uok6b58K92D',
-	dapp_name : 'DdQqsbP8G3RexhcL',
+	session_id : 4930593343281166351,
+	expires : 15,
+	topic : 'UpeCZF7rfNE21Iu8',
+	trace_id : 'lMh0HIvJqXDcVYtf',
+	dapp_name : 'yISOUBeCdPHJxQNn',
 );
 ```

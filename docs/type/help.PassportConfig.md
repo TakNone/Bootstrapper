@@ -2,7 +2,7 @@
 
 **Description** : *Telegram passport configuration*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.passportConfigNotModified#bfb9f457 = help.PassportConfig;

@@ -2,7 +2,7 @@
 
 **Description** : *Whether messages forwarded from you will be anonymous*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPrivacyKeyForwards#a4dd4c08 = InputPrivacyKey;

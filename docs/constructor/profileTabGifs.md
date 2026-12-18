@@ -2,7 +2,7 @@
 
 **Description** : *Represents the gifs tab of a profile page*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 profileTabGifs#a2c0f695 = ProfileTab;

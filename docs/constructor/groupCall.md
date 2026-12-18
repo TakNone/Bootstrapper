@@ -2,7 +2,7 @@
 
 **Description** : *Describes a group call*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 groupCall#efb2b617 flags:# join_muted:flags.1?true can_change_join_muted:flags.2?true join_date_asc:flags.6?true schedule_start_subscribed:flags.8?true can_start_video:flags.9?true record_video_active:flags.11?true rtmp_stream:flags.12?true listeners_hidden:flags.13?true conference:flags.14?true creator:flags.15?true messages_enabled:flags.17?true can_change_messages_enabled:flags.18?true min:flags.19?true id:long access_hash:long participants_count:int title:flags.3?string stream_dc_id:flags.4?int record_start_date:flags.5?int schedule_date:flags.7?int unmuted_video_count:flags.10?int unmuted_video_limit:int version:int invite_link:flags.16?string send_paid_messages_stars:flags.20?long default_send_as:flags.21?Peer = GroupCall;
@@ -67,20 +67,20 @@ $groupCall = $client->groupCall(
 	messages_enabled : true,
 	can_change_messages_enabled : true,
 	min : true,
-	id : -5517832294564039309,
-	access_hash : 1046467813352171810,
-	participants_count : 47,
-	title : 'Xd9ajPN5coMrKJiy',
-	stream_dc_id : 8,
-	record_start_date : 18,
-	schedule_date : 52,
-	unmuted_video_count : 44,
-	unmuted_video_limit : 46,
-	version : 57,
-	invite_link : 'OrT2jpHmC37bt6ML',
-	send_paid_messages_stars : 2840326978781891913,
+	id : 7838942511333483937,
+	access_hash : -1065291060142653817,
+	participants_count : 43,
+	title : 'N7ith6AVW8dP0lcz',
+	stream_dc_id : 56,
+	record_start_date : 43,
+	schedule_date : 89,
+	unmuted_video_count : 60,
+	unmuted_video_limit : 35,
+	version : 12,
+	invite_link : 'QeAyGRg8pKDHqnNi',
+	send_paid_messages_stars : -1465117361481241442,
 	default_send_as : $client->peerUser(
-		user_id : -4509693362753933741,
+		user_id : 2793438594085207364,
 	),
 );
 ```

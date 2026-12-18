@@ -1,6 +1,6 @@
 # toncenter.apiResponse
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 toncenter.apiResponse#ac8dfe19 response:DataJSON = toncenter.ApiResponse;
@@ -27,7 +27,7 @@ toncenter.apiResponse#ac8dfe19 response:DataJSON = toncenter.ApiResponse;
 ```php
 $toncenterApiResponse = $client->toncenter->apiResponse(
 	response : $client->dataJSON(
-		data : 'hEJ4RP8kQ0FXZTGy',
+		data : 'QfrqYJwl7zxFBEZg',
 	),
 );
 ```

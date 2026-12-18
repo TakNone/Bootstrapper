@@ -2,7 +2,7 @@
 
 **Description** : *Existing photo to be set as a chat profile photo*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputChatPhoto#8953ad37 id:InputPhoto = InputChatPhoto;

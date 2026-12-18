@@ -2,7 +2,7 @@
 
 **Description** : *The model of a collectible gift &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftAttributeModel#565251e2 flags:# crafted:flags.0?true name:string document:Document rarity:StarGiftAttributeRarity = StarGiftAttribute;
@@ -33,12 +33,12 @@ starGiftAttributeModel#565251e2 flags:# crafted:flags.0?true name:string documen
 ```php
 $starGiftAttribute = $client->starGiftAttributeModel(
 	crafted : true,
-	name : 'aBUguKc3TfOI1ZRt',
+	name : 'TypLjquYZrMBdNbt',
 	document : $client->documentEmpty(
-		id : -6330783784341988620,
+		id : 7412215125740473239,
 	),
 	rarity : $client->starGiftAttributeRarity(
-		permille : 83,
+		permille : 88,
 	),
 );
 ```

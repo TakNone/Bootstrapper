@@ -2,7 +2,7 @@
 
 **Description** : *User is recording a voice message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 sendMessageRecordAudioAction#d52f73f7 = SendMessageAction;

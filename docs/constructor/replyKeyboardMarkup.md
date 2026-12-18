@@ -2,7 +2,7 @@
 
 **Description** : *Represents a reply keyboard*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 replyKeyboardMarkup#85dd99d1 flags:# resize:flags.0?true single_use:flags.1?true selective:flags.2?true persistent:flags.4?true force_reply:flags.5?true rows:Vector<KeyboardButtonRow> placeholder:flags.3?string = ReplyMarkup;
@@ -48,14 +48,14 @@ $replyMarkup = $client->replyKeyboardMarkup(
 						bg_primary : true,
 						bg_danger : true,
 						bg_success : true,
-						icon : 8165843061071677249,
+						icon : -5832323191457008048,
 					),
-					text : 'Uhl0MoZj7XiLQFI9',
+					text : 'pISKBolRJvcnxdAM',
 					type : $client->buttonTypeDefault(),
 				),
 			),
 		),
 	),
-	placeholder : 'ZbDMl53RdHaLQ1wO',
+	placeholder : '0YB79o8SRGcOUrze',
 );
 ```

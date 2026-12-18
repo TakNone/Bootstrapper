@@ -1,6 +1,6 @@
 # shareThemeBackdropOption
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 shareThemeBackdropOption#45c1d652 backdrop_id:int name:string center_color:int edge_color:int pattern_color:int text_color:int = ShareThemeBackdropOption;
@@ -31,11 +31,11 @@ shareThemeBackdropOption#45c1d652 backdrop_id:int name:string center_color:int e
 
 ```php
 $shareThemeBackdropOption = $client->shareThemeBackdropOption(
-	backdrop_id : 34,
-	name : 'hHwyalbnzu9g8VtD',
-	center_color : 79,
-	edge_color : 34,
-	pattern_color : 52,
-	text_color : 83,
+	backdrop_id : 13,
+	name : 'ZxVpc8S5FD7d6PRK',
+	center_color : 94,
+	edge_color : 10,
+	pattern_color : 31,
+	text_color : 97,
 );
 ```

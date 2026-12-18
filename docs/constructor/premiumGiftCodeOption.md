@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about a giveaway/gift option*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 premiumGiftCodeOption#257e962b flags:# users:int months:int store_product:flags.0?string store_quantity:flags.1?int currency:string amount:long = PremiumGiftCodeOption;
@@ -34,11 +34,11 @@ premiumGiftCodeOption#257e962b flags:# users:int months:int store_product:flags.
 
 ```php
 $premiumGiftCodeOption = $client->premiumGiftCodeOption(
-	users : 47,
-	months : 24,
-	store_product : 'QR8enLMYDr307Ecb',
-	store_quantity : 3,
-	currency : 'zcjNm1Ro7Lfqw9Xn',
-	amount : -3275698359364879653,
+	users : 74,
+	months : 65,
+	store_product : 'aTbnMj6WguDG4Yw2',
+	store_quantity : 33,
+	currency : 'RZlHMEaz5JF9dVXe',
+	amount : -569977347892807482,
 );
 ```

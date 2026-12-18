@@ -1,6 +1,6 @@
 # inputTonConnectOauthSession
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputTonConnectOauthSession#629f66ce session_id:long challenge_answer:bytes body:bytes proof:WalletOwnershipProof = InputTonConnectOauthSession;
@@ -29,11 +29,11 @@ inputTonConnectOauthSession#629f66ce session_id:long challenge_answer:bytes body
 
 ```php
 $inputTonConnectOauthSession = $client->inputTonConnectOauthSession(
-	session_id : 202262317255606151,
+	session_id : 6328925418026406791,
 	challenge_answer : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	body : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	proof : $client->walletOwnershipProof(
-		timestamp : 89,
+		timestamp : 22,
 		signature : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	),
 );

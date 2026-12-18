@@ -2,7 +2,7 @@
 
 **Description** : *Chat history was cleared*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionHistoryClear#9fbab604 = MessageAction;

@@ -2,7 +2,7 @@
 
 **Description** : *Report an irrelevant geogroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputReportReasonGeoIrrelevant#dbd4feed = ReportReason;

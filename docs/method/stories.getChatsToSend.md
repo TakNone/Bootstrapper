@@ -2,7 +2,7 @@
 
 **Description** : *Obtain a list of channels where the user can post stories*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.getChatsToSend#a56a8b60 = messages.Chats;

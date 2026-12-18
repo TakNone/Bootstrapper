@@ -1,6 +1,6 @@
 # tonConnectNextEventId
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 tonConnectNextEventId#582464e3 event_id:long = TonConnectNextEventId;
@@ -26,6 +26,6 @@ tonConnectNextEventId#582464e3 event_id:long = TonConnectNextEventId;
 
 ```php
 $tonConnectNextEventId = $client->tonConnectNextEventId(
-	event_id : 5361844805424953631,
+	event_id : -5462011126383107873,
 );
 ```

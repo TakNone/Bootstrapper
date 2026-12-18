@@ -2,7 +2,7 @@
 
 **Description** : *Indicates a discarded phone call, see here &raquo; for more info on the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phoneCallDiscarded#50ca4de1 flags:# need_rating:flags.2?true need_debug:flags.3?true video:flags.6?true id:long reason:flags.0?PhoneCallDiscardReason duration:flags.1?int = PhoneCall;
@@ -37,8 +37,8 @@ $phoneCall = $client->phoneCallDiscarded(
 	need_rating : true,
 	need_debug : true,
 	video : true,
-	id : 7151533573539926747,
+	id : -8253195919292986720,
 	reason : $client->phoneCallDiscardReasonMissed(),
-	duration : 6,
+	duration : 13,
 );
 ```

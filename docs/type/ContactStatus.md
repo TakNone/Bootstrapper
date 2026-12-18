@@ -2,7 +2,7 @@
 
 **Description** : *Contact status: online / offline*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contactStatus#16d9703b user_id:long status:UserStatus = ContactStatus;

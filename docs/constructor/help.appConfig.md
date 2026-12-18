@@ -2,7 +2,7 @@
 
 **Description** : *Contains various client configuration parameters*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.appConfig#dd18782e hash:int config:JSONValue = help.AppConfig;

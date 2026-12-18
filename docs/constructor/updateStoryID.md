@@ -2,7 +2,7 @@
 
 **Description** : *A story was successfully uploaded*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateStoryID#1bf335b9 id:int random_id:long = Update;
@@ -29,7 +29,7 @@ updateStoryID#1bf335b9 id:int random_id:long = Update;
 
 ```php
 $update = $client->updateStoryID(
-	id : 1,
-	random_id : 6351344960353942144,
+	id : 75,
+	random_id : -711797755721875644,
 );
 ```

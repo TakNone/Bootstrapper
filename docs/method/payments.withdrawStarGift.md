@@ -1,6 +1,6 @@
 # payments.withdrawStarGift
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.withdrawStarGift#ec2030ae flags:# keep_on_profile:flags.0?true stargift:InputSavedStarGift tmp_password:bytes = Bool;
@@ -31,7 +31,7 @@ payments.withdrawStarGift#ec2030ae flags:# keep_on_profile:flags.0?true stargift
 $bool = $client->payments->withdrawStarGift(
 	keep_on_profile : true,
 	stargift : $client->inputSavedStarGiftUser(
-		msg_id : 67,
+		msg_id : 89,
 	),
 	tmp_password : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );

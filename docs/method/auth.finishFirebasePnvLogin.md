@@ -1,6 +1,6 @@
 # auth.finishFirebasePnvLogin
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.finishFirebasePnvLogin#2c85094c google_token:string = auth.Authorization;
@@ -26,6 +26,6 @@ auth.finishFirebasePnvLogin#2c85094c google_token:string = auth.Authorization;
 
 ```php
 $authAuthorization = $client->auth->finishFirebasePnvLogin(
-	google_token : 'ofeWgwsV06abcRkt',
+	google_token : '4GsEXWQAVyOmYH08',
 );
 ```

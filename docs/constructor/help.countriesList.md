@@ -2,7 +2,7 @@
 
 **Description** : *Name, ISO code, localized name and phone codes/patterns of all available countries*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.countriesList#87d0759e countries:Vector<help.Country> hash:int = help.CountriesList;
@@ -32,14 +32,14 @@ $helpCountriesList = $client->help->countriesList(
 	countries : array(
 		$client->help->country(
 			hidden : true,
-			iso2 : 'Og7inbr916jTI0Wd',
-			default_name : 'DfUzLjdpbT934xBO',
-			name : 'LG81Rt9PypCbmYev',
+			iso2 : 'vBU7EX8M5WVuDpAn',
+			default_name : 'BE2XNPcLZw9V3uq4',
+			name : '5U2EZunYyxelSVP0',
 			country_codes : array(
 				$client->help->countryCode(
-					country_code : 'HEJRWTBjQ6K72GUa',
-					prefixes : array('0c8Yzl6wAFiWXroH'),
-					patterns : array('3YgWXrP2VydjCZAq'),
+					country_code : 'hwDoVblTBSOnHA3y',
+					prefixes : array('JdbHDp9oRqUhtjvO'),
+					patterns : array('Iq0xBL5asfdioXp1'),
 				),
 			),
 		),

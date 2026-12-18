@@ -2,7 +2,7 @@
 
 **Description** : *User is typing*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 sendMessageTypingAction#16bf744e = SendMessageAction;

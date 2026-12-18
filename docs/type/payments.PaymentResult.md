@@ -2,7 +2,7 @@
 
 **Description** : *Payment result*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.paymentResult#4e5f810d updates:Updates = payments.PaymentResult;

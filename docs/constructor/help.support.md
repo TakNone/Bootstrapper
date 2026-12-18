@@ -2,7 +2,7 @@
 
 **Description** : *Info on support user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.support#17c6b5f6 phone_number:string user:User = help.Support;
@@ -31,7 +31,7 @@ help.support#17c6b5f6 phone_number:string user:User = help.Support;
 $helpSupport = $client->help->support(
 	phone_number : '+1234567890',
 	user : $client->userEmpty(
-		id : 110139867189933276,
+		id : 4955107479503043202,
 	),
 );
 ```

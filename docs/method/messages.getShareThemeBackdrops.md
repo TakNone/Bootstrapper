@@ -1,6 +1,6 @@
 # messages.getShareThemeBackdrops
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getShareThemeBackdrops#f4599ef2 hash:int = ShareThemeBackdrops;

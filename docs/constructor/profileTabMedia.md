@@ -2,7 +2,7 @@
 
 **Description** : *Represents the media tab of a profile page*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 profileTabMedia#72c64955 = ProfileTab;

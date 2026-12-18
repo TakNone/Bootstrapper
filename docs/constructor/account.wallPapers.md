@@ -2,7 +2,7 @@
 
 **Description** : *Installed wallpapers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.wallPapers#cdc3858c hash:long wallpapers:Vector<WallPaper> = account.WallPapers;
@@ -32,42 +32,42 @@ $accountWallPapers = $client->account->wallPapers(
 	hash : 0,
 	wallpapers : array(
 		$client->wallPaper(
-			id : 906377968345167632,
+			id : -215061962228275995,
 			creator : true,
 			default : true,
 			pattern : true,
 			dark : true,
-			access_hash : -8842929172928625123,
-			slug : 'Ki408X2BbpeqgoF5',
+			access_hash : 5497491097328232982,
+			slug : '3MPB9AUCganlVYe0',
 			document : $client->documentEmpty(
-				id : 996539470775201378,
+				id : 7617017956453756409,
 			),
 			settings : $client->wallPaperSettings(
 				blur : true,
 				motion : true,
-				background_color : 62,
-				second_background_color : 92,
-				third_background_color : 60,
-				fourth_background_color : 77,
-				intensity : 42,
-				rotation : 40,
-				emoticon : 'DCtFqVInU3jweGpm',
+				background_color : 48,
+				second_background_color : 32,
+				third_background_color : 48,
+				fourth_background_color : 96,
+				intensity : 34,
+				rotation : 64,
+				emoticon : 'uVGXROSMgEIAxiUW',
 			),
 		),
 		$client->wallPaperNoFile(
-			id : -3183991253918952421,
+			id : -8251567993733768825,
 			default : true,
 			dark : true,
 			settings : $client->wallPaperSettings(
 				blur : true,
 				motion : true,
-				background_color : 100,
-				second_background_color : 74,
-				third_background_color : 59,
-				fourth_background_color : 28,
-				intensity : 11,
-				rotation : 60,
-				emoticon : 'Nwxg1CB8mioTsnSG',
+				background_color : 22,
+				second_background_color : 31,
+				third_background_color : 21,
+				fourth_background_color : 6,
+				intensity : 8,
+				rotation : 71,
+				emoticon : 'qrn4H51zb9oU6pFS',
 			),
 		),
 	),

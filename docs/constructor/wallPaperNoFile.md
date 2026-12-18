@@ -2,7 +2,7 @@
 
 **Description** : *Represents a wallpaper only based on colors/gradients*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallPaperNoFile#e0804116 id:long flags:# default:flags.1?true dark:flags.4?true settings:flags.2?WallPaperSettings = WallPaper;
@@ -32,19 +32,19 @@ wallPaperNoFile#e0804116 id:long flags:# default:flags.1?true dark:flags.4?true 
 
 ```php
 $wallPaper = $client->wallPaperNoFile(
-	id : -8201126775787694399,
+	id : 7016018889276031649,
 	default : true,
 	dark : true,
 	settings : $client->wallPaperSettings(
 		blur : true,
 		motion : true,
-		background_color : 43,
-		second_background_color : 60,
-		third_background_color : 72,
-		fourth_background_color : 93,
-		intensity : 92,
-		rotation : 22,
-		emoticon : 'IlnXwNQZq70crTsW',
+		background_color : 21,
+		second_background_color : 4,
+		third_background_color : 90,
+		fourth_background_color : 49,
+		intensity : 15,
+		rotation : 73,
+		emoticon : 'FRM9IUYq0OvAVHdN',
 	),
 );
 ```

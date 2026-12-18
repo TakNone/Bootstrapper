@@ -1,6 +1,6 @@
 # wallet.tonConnectNextEventId
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectNextEventId#775d7244 session_id:long = TonConnectNextEventId;
@@ -26,6 +26,6 @@ wallet.tonConnectNextEventId#775d7244 session_id:long = TonConnectNextEventId;
 
 ```php
 $tonConnectNextEventId = $client->wallet->tonConnectNextEventId(
-	session_id : 2355339312727372245,
+	session_id : -6147676704657794665,
 );
 ```

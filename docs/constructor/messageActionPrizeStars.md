@@ -2,7 +2,7 @@
 
 **Description** : *You won some Telegram Stars in a Telegram Star giveaway &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionPrizeStars#b00c47a2 flags:# unclaimed:flags.0?true stars:long transaction_id:string boost_peer:Peer giveaway_msg_id:int = MessageAction;
@@ -34,11 +34,11 @@ messageActionPrizeStars#b00c47a2 flags:# unclaimed:flags.0?true stars:long trans
 ```php
 $messageAction = $client->messageActionPrizeStars(
 	unclaimed : true,
-	stars : 445595274998634871,
-	transaction_id : '27oaRlL6pMzFuS4U',
+	stars : -1874136000163793700,
+	transaction_id : 'RgvMDHlZbP6kfaSc',
 	boost_peer : $client->peerUser(
-		user_id : -6850371538636485997,
+		user_id : 7630089681134076057,
 	),
-	giveaway_msg_id : 47,
+	giveaway_msg_id : 69,
 );
 ```

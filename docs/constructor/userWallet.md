@@ -1,6 +1,6 @@
 # userWallet
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 userWallet#454d2737 flags:# address:string balance:long public_key:flags.0?bytes state_init:flags.0?bytes = UserWallet;
@@ -30,8 +30,8 @@ userWallet#454d2737 flags:# address:string balance:long public_key:flags.0?bytes
 
 ```php
 $userWallet = $client->userWallet(
-	address : '5MuhTU8HqPIQkZra',
-	balance : -6715350639001907318,
+	address : 'KwmE2iVDr3hLZPRJ',
+	balance : 4937951732210159741,
 	public_key : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	state_init : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );

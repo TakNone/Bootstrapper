@@ -2,7 +2,7 @@
 
 **Description** : *Login as a bot*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.importBotAuthorization#67a3ff2c flags:int api_id:int api_hash:string bot_auth_token:string = auth.Authorization;
@@ -42,9 +42,9 @@ auth.importBotAuthorization#67a3ff2c flags:int api_id:int api_hash:string bot_au
 
 ```php
 $authAuthorization = $client->auth->importBotAuthorization(
-	flags : 94,
-	api_id : 57,
-	api_hash : 'GivK9Lpa12uVhxjz',
-	bot_auth_token : '9qrehW7tBFavTOD2',
+	flags : 63,
+	api_id : 27,
+	api_hash : 'u1sTJob9SERcLZ46',
+	bot_auth_token : 'reXFdCbB4SKQtD8c',
 );
 ```

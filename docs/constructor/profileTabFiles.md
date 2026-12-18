@@ -2,7 +2,7 @@
 
 **Description** : *Represents the shared files tab of a profile*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 profileTabFiles#ab339c00 = ProfileTab;

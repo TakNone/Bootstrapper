@@ -2,7 +2,7 @@
 
 **Description** : *Concatenation of rich texts*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textConcat#7e6260d7 texts:Vector<RichText> = RichText;
@@ -31,7 +31,7 @@ $richText = $client->textConcat(
 	texts : array(
 		$client->textEmpty(),
 		$client->textPlain(
-			text : 'Wxq4rQbc1RGKelVa',
+			text : 'wdNrJTXz8U3LcnZ5',
 		),
 		$client->textBold(
 			text : $client->textEmpty(),
@@ -51,7 +51,7 @@ $richText = $client->textConcat(
 		$client->textUrl(
 			text : $client->textEmpty(),
 			url : 'https://docs.liveproto.dev',
-			webpage_id : 7168556568640188677,
+			webpage_id : -2526543094169398154,
 		),
 		$client->textEmail(
 			text : $client->textEmpty(),
@@ -61,7 +61,7 @@ $richText = $client->textConcat(
 			texts : array(
 				$client->textEmpty(),
 				$client->textPlain(
-					text : 'GDrR3qtZX1nU8AYj',
+					text : 'uR3rfSYAZpi4Q5k7',
 				),
 				$client->textBold(
 					text : $client->textEmpty(),
@@ -81,7 +81,7 @@ $richText = $client->textConcat(
 				$client->textUrl(
 					text : $client->textEmpty(),
 					url : 'https://docs.liveproto.dev',
-					webpage_id : 9048109821044437471,
+					webpage_id : 2658041865848520044,
 				),
 				$client->textEmail(
 					text : $client->textEmpty(),
@@ -91,7 +91,7 @@ $richText = $client->textConcat(
 					texts : array(
 						$client->textEmpty(),
 						$client->textPlain(
-							text : 'pwtum9fB1rnS7EWY',
+							text : 'AkurecsXd6zqbWYm',
 						),
 						$client->textBold(
 							text : $client->textEmpty(...),
@@ -111,7 +111,7 @@ $richText = $client->textConcat(
 						$client->textUrl(
 							text : $client->textEmpty(...),
 							url : 'https://docs.liveproto.dev',
-							webpage_id : 2547387523846218509,
+							webpage_id : -7083320436886856332,
 						),
 						$client->textEmail(
 							text : $client->textEmpty(...),
@@ -167,20 +167,20 @@ $richText = $client->textConcat(
 							phone : '+1234567890',
 						),
 						$client->textImage(
-							document_id : 7591621710102906484,
-							w : 25,
-							h : 62,
+							document_id : -9221464718221237777,
+							w : 64,
+							h : 59,
 						),
 						$client->textAnchor(
 							text : $client->textEmpty(...),
-							name : 'wgAmFEHqNQxh3YuX',
+							name : 'ongciFtSxr8Q0daN',
 						),
 						$client->textMath(
-							source : 'jdMTQGiv5fq8Z1m4',
+							source : '7prdznCvIHxDwM9B',
 						),
 						$client->textCustomEmoji(
-							document_id : -4705120472964519888,
-							alt : 'QwsmO10tA8p9T5JN',
+							document_id : -8280130728903891514,
+							alt : 'LzIulBa1D76vC9yZ',
 						),
 						$client->textSpoiler(
 							text : $client->textEmpty(...),
@@ -211,7 +211,7 @@ $richText = $client->textConcat(
 						),
 						$client->textMentionName(
 							text : $client->textEmpty(...),
-							user_id : -1454702032381916292,
+							user_id : -1631012058828723238,
 						),
 						$client->textDate(
 							relative : true,
@@ -221,7 +221,7 @@ $richText = $client->textConcat(
 							long_date : true,
 							day_of_week : true,
 							text : $client->textEmpty(...),
-							date : 41,
+							date : 90,
 						),
 						$client->textDiff(
 							text : $client->textEmpty(...),
@@ -251,20 +251,20 @@ $richText = $client->textConcat(
 					phone : '+1234567890',
 				),
 				$client->textImage(
-					document_id : 1325969521911129941,
-					w : 54,
-					h : 87,
+					document_id : 2763087149474492391,
+					w : 28,
+					h : 41,
 				),
 				$client->textAnchor(
 					text : $client->textEmpty(),
-					name : 'WwsCEyXUJA3rOgoL',
+					name : '3SljZJALcikez9TC',
 				),
 				$client->textMath(
-					source : 'WGLRqFbtsup817Yx',
+					source : 'RWmZjM0f6n15FlOy',
 				),
 				$client->textCustomEmoji(
-					document_id : -7192095746687996548,
-					alt : 'eMPyEZaNFV6SbJx5',
+					document_id : 378413488052396381,
+					alt : 'Csq3kM2AOnXZ8mLQ',
 				),
 				$client->textSpoiler(
 					text : $client->textEmpty(),
@@ -295,7 +295,7 @@ $richText = $client->textConcat(
 				),
 				$client->textMentionName(
 					text : $client->textEmpty(),
-					user_id : 9041138682404195425,
+					user_id : 8690637940402297032,
 				),
 				$client->textDate(
 					relative : true,
@@ -305,7 +305,7 @@ $richText = $client->textConcat(
 					long_date : true,
 					day_of_week : true,
 					text : $client->textEmpty(),
-					date : 87,
+					date : 88,
 				),
 				$client->textDiff(
 					text : $client->textEmpty(),
@@ -342,20 +342,20 @@ $richText = $client->textConcat(
 			phone : '+1234567890',
 		),
 		$client->textImage(
-			document_id : -1511196341922930799,
-			w : 91,
-			h : 6,
+			document_id : 5012089796355922566,
+			w : 11,
+			h : 85,
 		),
 		$client->textAnchor(
 			text : $client->textEmpty(),
-			name : 'GXZD8K7xwJqF04u9',
+			name : 'unj72OBcFvCyTgEL',
 		),
 		$client->textMath(
-			source : 'HXPNiYlqnOLrgvzB',
+			source : 'kluo39C5GN1ZYJQT',
 		),
 		$client->textCustomEmoji(
-			document_id : -4505328116098307270,
-			alt : 'hAaqexX8ILWr3NQy',
+			document_id : 4365143759931954416,
+			alt : 'BudoSY2zK8NDcLCt',
 		),
 		$client->textSpoiler(
 			text : $client->textEmpty(),
@@ -386,7 +386,7 @@ $richText = $client->textConcat(
 		),
 		$client->textMentionName(
 			text : $client->textEmpty(),
-			user_id : 8037562715137635445,
+			user_id : 2712420581694760243,
 		),
 		$client->textDate(
 			relative : true,
@@ -396,7 +396,7 @@ $richText = $client->textConcat(
 			long_date : true,
 			day_of_week : true,
 			text : $client->textEmpty(),
-			date : 75,
+			date : 51,
 		),
 		$client->textDiff(
 			text : $client->textEmpty(),

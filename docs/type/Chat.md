@@ -2,7 +2,7 @@
 
 **Description** : *Object defines a group*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatEmpty#29562865 id:long = Chat;

@@ -2,7 +2,7 @@
 
 **Description** : *Telegram Stars topup option*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starsTopupOption#bd915c0 flags:# extended:flags.1?true stars:long store_product:flags.0?string currency:string amount:long = StarsTopupOption;
@@ -34,9 +34,9 @@ starsTopupOption#bd915c0 flags:# extended:flags.1?true stars:long store_product:
 ```php
 $starsTopupOption = $client->starsTopupOption(
 	extended : true,
-	stars : -4425968504956070726,
-	store_product : 'eujSqI9dWTYBApot',
-	currency : 'qruv2toHw40XLAI9',
-	amount : 7106873686315227524,
+	stars : 1478751155270039102,
+	store_product : 'jlSJ74gdZbHVtYXQ',
+	currency : 'gaoFVQB83je9MtLv',
+	amount : 3531358607561515296,
 );
 ```

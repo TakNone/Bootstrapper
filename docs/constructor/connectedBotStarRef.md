@@ -2,7 +2,7 @@
 
 **Description** : *Info about an active affiliate program we have with a Mini App*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 connectedBotStarRef#19a13f71 flags:# revoked:flags.1?true url:string date:int bot_id:long commission_permille:int duration_months:flags.0?int participants:long revenue:long = ConnectedBotStarRef;
@@ -38,11 +38,11 @@ connectedBotStarRef#19a13f71 flags:# revoked:flags.1?true url:string date:int bo
 $connectedBotStarRef = $client->connectedBotStarRef(
 	revoked : true,
 	url : 'https://docs.liveproto.dev',
-	date : 24,
-	bot_id : 5364085989127226646,
-	commission_permille : 58,
-	duration_months : 5,
-	participants : -4279361975252492129,
-	revenue : 778892199756653930,
+	date : 52,
+	bot_id : -5151190960410026359,
+	commission_permille : 57,
+	duration_months : 92,
+	participants : -5098614995529460978,
+	revenue : -2816304735834383831,
 );
 ```

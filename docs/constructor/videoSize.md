@@ -2,7 +2,7 @@
 
 **Description** : *An animated profile picture in MPEG4 format*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 videoSize#de33b094 flags:# type:string w:int h:int size:int video_start_ts:flags.0?double = VideoSize;
@@ -33,10 +33,10 @@ videoSize#de33b094 flags:# type:string w:int h:int size:int video_start_ts:flags
 
 ```php
 $videoSize = $client->videoSize(
-	type : 'UpOo1Hgq4cKlYsPy',
-	w : 16,
-	h : 2,
-	size : 6,
-	video_start_ts : -1304164.6513671875,
+	type : 'RrzT1fPtELjIy4Fx',
+	w : 34,
+	h : 97,
+	size : 82,
+	video_start_ts : 55889.0625,
 );
 ```

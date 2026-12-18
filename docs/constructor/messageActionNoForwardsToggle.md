@@ -2,7 +2,7 @@
 
 **Description** : *Emitted only in private chats when enabling or disabling content protection &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionNoForwardsToggle#bf7d6572 prev_value:Bool new_value:Bool = MessageAction;

@@ -2,7 +2,7 @@
 
 **Description** : *Delete scheduled messages*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.deleteScheduledMessages#59ae2b16 peer:InputPeer id:Vector<int> = Updates;
@@ -40,6 +40,6 @@ messages.deleteScheduledMessages#59ae2b16 peer:InputPeer id:Vector<int> = Update
 ```php
 $updates = $client->messages->deleteScheduledMessages(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	id : array(7),
+	id : array(61),
 );
 ```

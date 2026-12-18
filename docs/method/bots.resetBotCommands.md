@@ -2,7 +2,7 @@
 
 **Description** : *Clear bot commands for the specified bot scope and language code*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.resetBotCommands#3d8de0f9 scope:BotCommandScope lang_code:string = Bool;
@@ -39,6 +39,6 @@ bots.resetBotCommands#3d8de0f9 scope:BotCommandScope lang_code:string = Bool;
 ```php
 $bool = $client->bots->resetBotCommands(
 	scope : $client->botCommandScopeDefault(),
-	lang_code : 'ZjdE9Rftsi0vyhSe',
+	lang_code : '6Rv1Dsp3CqJBLnlN',
 );
 ```

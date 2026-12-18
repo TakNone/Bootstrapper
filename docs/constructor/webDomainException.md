@@ -1,6 +1,6 @@
 # webDomainException
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 webDomainException#933ca597 flags:# domain:string url:string title:string favicon:flags.0?long = WebDomainException;
@@ -30,9 +30,9 @@ webDomainException#933ca597 flags:# domain:string url:string title:string favico
 
 ```php
 $webDomainException = $client->webDomainException(
-	domain : 'AxQzlw6mdkiuFVoN',
+	domain : 'xv6ByzgkAtjerQNo',
 	url : 'https://docs.liveproto.dev',
-	title : 'KZbBDh9rd715s0yF',
-	favicon : -7535335022916437605,
+	title : 'xd53lNZLDhtGo14E',
+	favicon : -4496460809145961625,
 );
 ```

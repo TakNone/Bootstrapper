@@ -2,7 +2,7 @@
 
 **Description** : *A giveaway with public winners has finished, this constructor contains info about the winners*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaGiveawayResults#ceaa3ea1 flags:# only_new_subscribers:flags.0?true refunded:flags.2?true channel_id:long additional_peers_count:flags.3?int launch_msg_id:int winners_count:int unclaimed_count:int winners:Vector<long> months:flags.4?int stars:flags.5?long prize_description:flags.1?string until_date:int = MessageMedia;
@@ -42,15 +42,15 @@ messageMediaGiveawayResults#ceaa3ea1 flags:# only_new_subscribers:flags.0?true r
 $messageMedia = $client->messageMediaGiveawayResults(
 	only_new_subscribers : true,
 	refunded : true,
-	channel_id : -1582618314305358240,
-	additional_peers_count : 53,
-	launch_msg_id : 10,
-	winners_count : 55,
-	unclaimed_count : 58,
-	winners : array(3411427053596438066),
-	months : 55,
-	stars : 1639585082676498556,
-	prize_description : 'jMvRbs8uUnN5eLx1',
-	until_date : 97,
+	channel_id : 3329503370215279293,
+	additional_peers_count : 33,
+	launch_msg_id : 23,
+	winners_count : 46,
+	unclaimed_count : 11,
+	winners : array(5090920412733196571),
+	months : 54,
+	stars : 676325527014521359,
+	prize_description : 'iD62fyFxtzuMwgUm',
+	until_date : 39,
 );
 ```

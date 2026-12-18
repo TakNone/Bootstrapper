@@ -2,7 +2,7 @@
 
 **Description** : *A contact just signed up to telegram*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionContactSignUp#f3f25f76 = MessageAction;

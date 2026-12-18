@@ -1,6 +1,6 @@
 # TonConnectManifest
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 tonConnectManifest#12229264 flags:# url:string name:string icon:flags.0?WebDocument = TonConnectManifest;

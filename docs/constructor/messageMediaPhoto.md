@@ -2,7 +2,7 @@
 
 **Description** : *Attached photo*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaPhoto#e216eb63 flags:# spoiler:flags.3?true live_photo:flags.4?true photo:flags.0?Photo ttl_seconds:flags.2?int video:flags.4?Document = MessageMedia;
@@ -36,11 +36,11 @@ $messageMedia = $client->messageMediaPhoto(
 	spoiler : true,
 	live_photo : true,
 	photo : $client->photoEmpty(
-		id : -7873989914733734243,
+		id : -5093124404149975195,
 	),
-	ttl_seconds : 52,
+	ttl_seconds : 80,
 	video : $client->documentEmpty(
-		id : 5950880637981460900,
+		id : 77637030609853719,
 	),
 );
 ```

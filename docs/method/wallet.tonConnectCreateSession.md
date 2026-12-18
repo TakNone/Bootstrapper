@@ -1,6 +1,6 @@
 # wallet.tonConnectCreateSession
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectCreateSession#cc931046 dapp_client_id:string manifest_url:string = TonConnectSession;
@@ -27,7 +27,7 @@ wallet.tonConnectCreateSession#cc931046 dapp_client_id:string manifest_url:strin
 
 ```php
 $tonConnectSession = $client->wallet->tonConnectCreateSession(
-	dapp_client_id : 'pkoaQ5RzgX6iWutU',
+	dapp_client_id : 'ZpKzbmCsy7cX2FQU',
 	manifest_url : 'https://docs.liveproto.dev',
 );
 ```

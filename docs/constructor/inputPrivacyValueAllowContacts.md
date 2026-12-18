@@ -2,7 +2,7 @@
 
 **Description** : *Allow only contacts*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPrivacyValueAllowContacts#d09e07b = InputPrivacyRule;

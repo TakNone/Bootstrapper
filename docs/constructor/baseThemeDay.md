@@ -2,7 +2,7 @@
 
 **Description** : *Day theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 baseThemeDay#fbd81688 = BaseTheme;

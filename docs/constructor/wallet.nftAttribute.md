@@ -1,6 +1,6 @@
 # wallet.nftAttribute
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.nftAttribute#4c1ef10e trait_type:string value:string = wallet.NftAttribute;
@@ -27,7 +27,7 @@ wallet.nftAttribute#4c1ef10e trait_type:string value:string = wallet.NftAttribut
 
 ```php
 $walletNftAttribute = $client->wallet->nftAttribute(
-	trait_type : 'blfKVu63WnXJghTP',
-	value : 'ilzTyYpVfF3ZWSIm',
+	trait_type : '1fRaO4lWgSZ2brQX',
+	value : 'JjanWOIKFAc4go9V',
 );
 ```

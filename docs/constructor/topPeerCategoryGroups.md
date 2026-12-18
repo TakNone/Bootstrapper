@@ -2,7 +2,7 @@
 
 **Description** : *Often\-opened groups and supergroups*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 topPeerCategoryGroups#bd17a14a = TopPeerCategory;

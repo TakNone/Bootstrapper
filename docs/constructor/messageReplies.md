@@ -2,7 +2,7 @@
 
 **Description** : *Info about the comment section of a channel post, a simple message thread, a forum topic, or a direct messages topic \(all features ultimately based on message threads\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageReplies#83d60fc2 flags:# comments:flags.0?true replies:int replies_pts:int recent_repliers:flags.1?Vector<Peer> channel_id:flags.0?long max_id:flags.2?int read_max_id:flags.3?int = MessageReplies;
@@ -36,21 +36,21 @@ messageReplies#83d60fc2 flags:# comments:flags.0?true replies:int replies_pts:in
 ```php
 $messageReplies = $client->messageReplies(
 	comments : true,
-	replies : 98,
-	replies_pts : 69,
+	replies : 44,
+	replies_pts : 72,
 	recent_repliers : array(
 		$client->peerUser(
-			user_id : 8269005402986536141,
+			user_id : -7768127658192584058,
 		),
 		$client->peerChat(
-			chat_id : 1250594852134631060,
+			chat_id : 2206131928968004880,
 		),
 		$client->peerChannel(
-			channel_id : 7456180282397407567,
+			channel_id : -8208820935259585018,
 		),
 	),
-	channel_id : -7577130315584430199,
-	max_id : 94,
-	read_max_id : 92,
+	channel_id : -6464272386179150667,
+	max_id : 34,
+	read_max_id : 67,
 );
 ```

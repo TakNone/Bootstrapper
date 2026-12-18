@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about the forwards of a story as a message to public chats and reposts by public channels*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stats.publicForwards#93037e20 flags:# count:int forwards:Vector<PublicForward> next_offset:flags.0?string chats:Vector<Chat> users:Vector<User> = stats.PublicForwards;
@@ -33,29 +33,29 @@ stats.publicForwards#93037e20 flags:# count:int forwards:Vector<PublicForward> n
 
 ```php
 $statsPublicForwards = $client->stats->publicForwards(
-	count : 36,
+	count : 5,
 	forwards : array(
 		$client->publicForwardMessage(
 			message : $client->messageEmpty(
-				id : 76,
+				id : 13,
 				peer_id : $client->peerUser(
-					user_id : 5912882453151591988,
+					user_id : 6232741703049464936,
 				),
 			),
 		),
 		$client->publicForwardStory(
 			peer : $client->peerUser(
-				user_id : -8778664344306239585,
+				user_id : 2997495052496128383,
 			),
 			story : $client->storyItemDeleted(
-				id : 32,
+				id : 77,
 			),
 		),
 	),
-	next_offset : 'vYRmFDXxhBgdQLrs',
+	next_offset : 'AG81en0sBbirEVvR',
 	chats : array(
 		$client->chatEmpty(
-			id : -2065801003194675627,
+			id : -4233251746696964198,
 		),
 		$client->chat(
 			creator : true,
@@ -64,12 +64,12 @@ $statsPublicForwards = $client->stats->publicForwards(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : -1182169067224990766,
-			title : 'pbVfTKjX0I5kHquO',
+			id : -4810197019440603717,
+			title : 'A4efisk6E7YxRNu2',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 90,
-			date : 22,
-			version : 83,
+			participants_count : 18,
+			date : 95,
+			version : 97,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -116,12 +116,12 @@ $statsPublicForwards = $client->stats->publicForwards(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 84,
+				until_date : 20,
 			),
 		),
 		$client->chatForbidden(
-			id : 5885164150106149580,
-			title : 'XP4ojt7TEz2qcNyC',
+			id : 2546643387448117517,
+			title : 'A3emwZU0OQoPIDav',
 		),
 		$client->channel(
 			creator : true,
@@ -154,17 +154,17 @@ $statsPublicForwards = $client->stats->publicForwards(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : 6999889431907318494,
-			access_hash : -8793581130223153408,
-			title : 'gx1X6EUoBiVukCON',
+			id : -7114060252162501277,
+			access_hash : 7836682919463511548,
+			title : 't0hcfs9dFEvOLHm3',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 1,
+			date : 91,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'd2zSXrNaleAkmD8p',
-					reason : 'y8UxV4oarceHTLtG',
-					text : 'Ojbn3GtY92uMescl',
+					platform : '8hqsQJpzOWouE7Uv',
+					reason : 'dVjGhpCI9Sqz0HnY',
+					text : 't9MgszuP67f1FN5I',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -212,7 +212,7 @@ $statsPublicForwards = $client->stats->publicForwards(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 39,
+				until_date : 45,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -238,9 +238,9 @@ $statsPublicForwards = $client->stats->publicForwards(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 90,
+				until_date : 80,
 			),
-			participants_count : 84,
+			participants_count : 5,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -252,49 +252,49 @@ $statsPublicForwards = $client->stats->publicForwards(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 43,
+				max_id : 63,
 			),
 			color : $client->peerColor(
-				color : 39,
-				background_emoji_id : -5885168428815463333,
+				color : 82,
+				background_emoji_id : -1639754087469559730,
 			),
 			profile_color : $client->peerColor(
-				color : 81,
-				background_emoji_id : -5064228447257612259,
+				color : 2,
+				background_emoji_id : 1608492940568944479,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 81,
-			subscription_until_date : 78,
-			bot_verification_icon : 3723142479234407950,
-			send_paid_messages_stars : 6755526066806706447,
-			linked_monoforum_id : 8832794691717542476,
-			linked_community_id : 57178000874377546,
-			pinned_msg_id : 86,
+			level : 90,
+			subscription_until_date : 14,
+			bot_verification_icon : -2593162399010063617,
+			send_paid_messages_stars : 3644098908469612928,
+			linked_monoforum_id : -8373703810914612164,
+			linked_community_id : -1588952466981832132,
+			pinned_msg_id : 22,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : -1206592703149915638,
-			access_hash : -4764782988290290848,
-			title : 'lst4JCnyuR0FMN69',
-			until_date : 22,
+			id : 8868671278653163295,
+			access_hash : 1690041529992131543,
+			title : '0t9gXBU5YK7xybCZ',
+			until_date : 74,
 		),
 		$client->communityForbidden(
-			id : -5248480640999846928,
-			access_hash : -4019451017112945895,
-			title : 'jnyO8UH9P4poskzl',
+			id : -7062245619891080544,
+			access_hash : 6358258114344849659,
+			title : 'tC2R1PnXkfM8ws96',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : -500881767303811133,
-			access_hash : 878210182154295143,
-			title : 'EUNmYK8yv057gWoz',
+			id : -4938055739444257720,
+			access_hash : -6133190245984377876,
+			title : 'Mf1WR7z2yIEaHGiq',
 			photo : $client->chatPhotoEmpty(),
-			date : 80,
+			date : 54,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -340,13 +340,13 @@ $statsPublicForwards = $client->stats->publicForwards(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 63,
+				until_date : 19,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : 5393022017800263065,
+			id : -7734191880691675728,
 		),
 		$client->user(
 			self : true,
@@ -380,24 +380,24 @@ $statsPublicForwards = $client->stats->publicForwards(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -3774887587132350475,
-			access_hash : 702530024339410874,
+			id : 4562152375611422365,
+			access_hash : 4397243939987841076,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 41,
+			bot_info_version : 60,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'YlthGzcP6BFNb2wE',
-					reason : 'GNv9w1XukRf35WgK',
-					text : 'BsXZR41Lnv53fGtm',
+					platform : 'z0SoT93KjsW8CXNU',
+					reason : 'PbkySF6rDAg4f1wR',
+					text : 'zJdy4M9ONchrP0H1',
 				),
 			),
-			bot_inline_placeholder : 'RequWVDk4NOc3KJo',
-			lang_code : '5DyrjlgUKI6GPSFs',
+			bot_inline_placeholder : 'YPoJEIRXQqaMvAHs',
+			lang_code : 'g6wTfo2xiuUSlEOz',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -410,20 +410,20 @@ $statsPublicForwards = $client->stats->publicForwards(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 38,
+				max_id : 93,
 			),
 			color : $client->peerColor(
-				color : 92,
-				background_emoji_id : -4564398490650623656,
+				color : 94,
+				background_emoji_id : -2463128414418896068,
 			),
 			profile_color : $client->peerColor(
-				color : 39,
-				background_emoji_id : -6767025990587681869,
+				color : 36,
+				background_emoji_id : -8338561498583970401,
 			),
-			bot_active_users : 4,
-			bot_verification_icon : -7671526526540864602,
-			send_paid_messages_stars : -8542028109942995976,
-			linked_community_id : -1132572556162527449,
+			bot_active_users : 34,
+			bot_verification_icon : -4638290767256095794,
+			send_paid_messages_stars : 4530811814670287985,
+			linked_community_id : 8584236708493298232,
 		),
 	),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Specifies options that must be used to generate the link preview for the message, or even a standalone link preview without an attached message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botInlineMessageMediaWebPage#809ad9a6 flags:# invert_media:flags.3?true force_large_media:flags.4?true force_small_media:flags.5?true manual:flags.7?true safe:flags.8?true message:string entities:flags.1?Vector<MessageEntity> url:string reply_markup:flags.2?ReplyMarkup = BotInlineMessage;
@@ -42,83 +42,83 @@ $botInlineMessage = $client->botInlineMessageMediaWebPage(
 	force_small_media : true,
 	manual : true,
 	safe : true,
-	message : 'ZBUSAxMPnNdHwbuO',
+	message : 'MW8cGDyJn6hRjHuz',
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 95,
+			length : 49,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 28,
+			length : 14,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 26,
+			length : 4,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 12,
+			length : 10,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 77,
+			length : 73,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 86,
+			length : 40,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 85,
+			length : 47,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 8,
+			length : 21,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 86,
+			length : 54,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 58,
-			language : 'cJVNzYnp30XFAu5x',
+			length : 6,
+			language : 'I3U8JKZ1XyTACS4u',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 49,
+			length : 70,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 86,
-			user_id : -8745893327258934026,
+			length : 13,
+			user_id : -7899031614767701601,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 46,
+			length : 16,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 45,
+			length : 61,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 81,
+			length : 31,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 39,
+			length : 24,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 12,
+			length : 95,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 6,
+			length : 28,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
@@ -126,13 +126,13 @@ $botInlineMessage = $client->botInlineMessageMediaWebPage(
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 52,
-			document_id : 8936493412378673571,
+			length : 2,
+			document_id : -2050484971773889808,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 9,
+			length : 53,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -142,17 +142,17 @@ $botInlineMessage = $client->botInlineMessageMediaWebPage(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 78,
-			date : 55,
+			length : 71,
+			date : 0,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 89,
+			length : 98,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 95,
-			old_text : 'wnSRCdQuvKWl3TeM',
+			length : 79,
+			old_text : 'eOS12EgdzLM7TJ5I',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
@@ -160,7 +160,7 @@ $botInlineMessage = $client->botInlineMessageMediaWebPage(
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 100,
+			length : 4,
 		),
 	),
 	url : 'https://docs.liveproto.dev',

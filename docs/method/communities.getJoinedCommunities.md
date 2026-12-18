@@ -1,6 +1,6 @@
 # communities.getJoinedCommunities
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 communities.getJoinedCommunities#a663e830 = messages.Chats;

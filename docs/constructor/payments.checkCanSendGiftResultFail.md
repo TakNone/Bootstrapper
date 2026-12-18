@@ -2,7 +2,7 @@
 
 **Description** : *The specified gift cannot be sent yet for the specified reason*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.checkCanSendGiftResultFail#d5e58274 reason:TextWithEntities = payments.CheckCanSendGiftResult;
@@ -29,97 +29,97 @@ payments.checkCanSendGiftResultFail#d5e58274 reason:TextWithEntities = payments.
 ```php
 $paymentsCheckCanSendGiftResult = $client->payments->checkCanSendGiftResultFail(
 	reason : $client->textWithEntities(
-		text : 'jroa9Jg4TuQOPKUz',
+		text : '0I7d1ZymgA5uCBcG',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 16,
+				length : 43,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 69,
+				length : 0,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 72,
+				length : 4,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 13,
+				length : 68,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 51,
+				length : 20,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 18,
+				length : 34,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 71,
+				length : 2,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 19,
+				length : 40,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 100,
+				length : 67,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 29,
-				language : 'AxIeYfaV8Zni92pg',
+				length : 31,
+				language : 'fo54yJQ7hKBbaXxZ',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 58,
+				length : 96,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 78,
-				user_id : 8542452796789458145,
+				length : 60,
+				user_id : 2888257761422196086,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 60,
+				length : 27,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 41,
+				length : 67,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 57,
+				length : 52,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 2,
+				length : 56,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 71,
+				length : 100,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 95,
+				length : 29,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 48,
+				length : 68,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 21,
-				document_id : -3774141998359627345,
+				length : 68,
+				document_id : -4585219296193050132,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 23,
+				length : 33,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -129,25 +129,25 @@ $paymentsCheckCanSendGiftResult = $client->payments->checkCanSendGiftResultFail(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 70,
-				date : 79,
+				length : 3,
+				date : 83,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 21,
+				length : 7,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 29,
-				old_text : 'u3KIeMycvZSWCAkp',
+				length : 71,
+				old_text : 'YDgLGuEfxzFtHPJ8',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 49,
+				length : 63,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 63,
+				length : 44,
 			),
 		),
 	),

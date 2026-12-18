@@ -1,6 +1,6 @@
 # payments.StarGiftDepositPayload
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.starGiftDepositPayload#725bb4eb nft_address:string payload:bytes amount:long = payments.StarGiftDepositPayload;

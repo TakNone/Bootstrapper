@@ -1,6 +1,6 @@
 # wallet.replaceWallet
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.replaceWallet#d8c72eec flags:# wallet:InputWalletReplacement password:flags.0?InputCheckPasswordSRP = WalletState;

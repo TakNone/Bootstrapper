@@ -2,7 +2,7 @@
 
 **Description** : *No new recent sticker was found*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.recentStickersNotModified#b17f890 = messages.RecentStickers;

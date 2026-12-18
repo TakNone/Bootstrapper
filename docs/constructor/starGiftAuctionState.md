@@ -2,7 +2,7 @@
 
 **Description** : *Represents an active or pending auction &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftAuctionState#771a4e66 version:int start_date:int end_date:int min_bid_amount:long bid_levels:Vector<AuctionBidLevel> top_bidders:Vector<long> next_round_at:int last_gift_num:int gifts_left:int current_round:int total_rounds:int rounds:Vector<StarGiftAuctionRound> = StarGiftAuctionState;
@@ -39,33 +39,33 @@ starGiftAuctionState#771a4e66 version:int start_date:int end_date:int min_bid_am
 
 ```php
 $starGiftAuctionState = $client->starGiftAuctionState(
-	version : 56,
-	start_date : 75,
-	end_date : 3,
-	min_bid_amount : 2507426556135760420,
+	version : 49,
+	start_date : 20,
+	end_date : 77,
+	min_bid_amount : -4691579034005858460,
 	bid_levels : array(
 		$client->auctionBidLevel(
-			pos : 37,
-			amount : 319984940889239306,
-			date : 74,
+			pos : 31,
+			amount : -7063629281226123095,
+			date : 35,
 		),
 	),
-	top_bidders : array(-5714617228461526860),
-	next_round_at : 10,
-	last_gift_num : 44,
-	gifts_left : 44,
-	current_round : 79,
-	total_rounds : 6,
+	top_bidders : array(4338993077616470113),
+	next_round_at : 79,
+	last_gift_num : 7,
+	gifts_left : 53,
+	current_round : 83,
+	total_rounds : 71,
 	rounds : array(
 		$client->starGiftAuctionRound(
-			num : 66,
-			duration : 38,
+			num : 0,
+			duration : 26,
 		),
 		$client->starGiftAuctionRoundExtendable(
-			num : 80,
-			duration : 37,
-			extend_top : 85,
-			extend_window : 86,
+			num : 85,
+			duration : 13,
+			extend_top : 68,
+			extend_window : 25,
 		),
 	),
 );

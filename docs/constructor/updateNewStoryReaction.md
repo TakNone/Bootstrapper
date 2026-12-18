@@ -2,7 +2,7 @@
 
 **Description** : *Represents a new reaction to a story*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateNewStoryReaction#1824e40b story_id:int peer:Peer reaction:Reaction = Update;
@@ -30,9 +30,9 @@ updateNewStoryReaction#1824e40b story_id:int peer:Peer reaction:Reaction = Updat
 
 ```php
 $update = $client->updateNewStoryReaction(
-	story_id : 21,
+	story_id : 83,
 	peer : $client->peerUser(
-		user_id : 7456294918158123794,
+		user_id : -6024789631097181482,
 	),
 	reaction : $client->reactionEmpty(),
 );

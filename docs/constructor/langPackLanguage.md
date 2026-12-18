@@ -2,7 +2,7 @@
 
 **Description** : *Identifies a localization pack*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 langPackLanguage#eeca5ce3 flags:# official:flags.0?true rtl:flags.2?true beta:flags.3?true name:string native_name:string lang_code:string base_lang_code:flags.1?string plural_code:string strings_count:int translated_count:int translations_url:string = LangPackLanguage;
@@ -42,13 +42,13 @@ $langPackLanguage = $client->langPackLanguage(
 	official : true,
 	rtl : true,
 	beta : true,
-	name : 'CKiQW0O8szRwNrk5',
-	native_name : 'CrAyYxE9ap8bVlKs',
-	lang_code : '0V9nNBpwcbiAjYrD',
-	base_lang_code : 'BFdQ2mbtAz9Ek06n',
-	plural_code : 'agn3SK8FvOBWXVCe',
-	strings_count : 53,
-	translated_count : 58,
+	name : 'NjVTpMfU1JrsCkEv',
+	native_name : 'JsVywvh5ZuWEtYl4',
+	lang_code : 'dYLeTi3bl4M9NCIA',
+	base_lang_code : 'UWfnyR7siNDOux1j',
+	plural_code : 'GSqMBP65NY9VH370',
+	strings_count : 12,
+	translated_count : 32,
 	translations_url : 'https://docs.liveproto.dev',
 );
 ```

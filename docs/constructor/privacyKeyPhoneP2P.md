@@ -2,7 +2,7 @@
 
 **Description** : *Whether P2P connections in phone calls with this user are allowed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyKeyPhoneP2P#39491cc8 = PrivacyKey;

@@ -2,7 +2,7 @@
 
 **Description** : *Document location \(video, voice, audio, basically every type except photo\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputDocumentFileLocation#bad07584 id:long access_hash:long file_reference:bytes thumb_size:string = InputFileLocation;
@@ -31,9 +31,9 @@ inputDocumentFileLocation#bad07584 id:long access_hash:long file_reference:bytes
 
 ```php
 $inputFileLocation = $client->inputDocumentFileLocation(
-	id : 4282248534216114415,
-	access_hash : -6207162223044656445,
+	id : -4739789386026429263,
+	access_hash : -2809696882491249428,
 	file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	thumb_size : 'eqLKwzaxVHGyh1vp',
+	thumb_size : 'wpjFZrzH4VulIMKg',
 );
 ```

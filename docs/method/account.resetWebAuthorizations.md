@@ -2,7 +2,7 @@
 
 **Description** : *Reset all active web telegram login sessions*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.resetWebAuthorizations#682d2594 = Bool;

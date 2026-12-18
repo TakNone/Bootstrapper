@@ -2,7 +2,7 @@
 
 **Description** : *Report menu option*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageReportOption#7903e3d9 text:string option:bytes = MessageReportOption;
@@ -29,7 +29,7 @@ messageReportOption#7903e3d9 text:string option:bytes = MessageReportOption;
 
 ```php
 $messageReportOption = $client->messageReportOption(
-	text : 'Ktiw9IVuPJfGxp8d',
+	text : '9AQZmV2oOqYivHGr',
 	option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );
 ```

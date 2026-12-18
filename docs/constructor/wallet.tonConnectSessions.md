@@ -1,6 +1,6 @@
 # wallet.tonConnectSessions
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectSessions#e1f6896 sessions:Vector<TonConnectSession> = wallet.TonConnectSessions;
@@ -31,18 +31,18 @@ $walletTonConnectSessions = $client->wallet->tonConnectSessions(
 			pending : true,
 			closing : true,
 			closed : true,
-			id : -6676074795901479781,
-			dapp_client_id : 'iz0oaQ3EA2cp9SYW',
-			client_id : 'mWziR6ZSbyBJ1X3P',
+			id : 9158222384119703654,
+			dapp_client_id : 'k1s5RrhlByZtSH9P',
+			client_id : 'BRTWUweE8IklrnPm',
 			nonce : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			manifest : $client->tonConnectManifest(
 				url : 'https://docs.liveproto.dev',
-				name : 'nj0DMcBLWgTA7PQr',
+				name : 'wmZFpP2cTJDb5kI6',
 				icon : $client->webDocument(
 					url : 'https://docs.liveproto.dev',
-					access_hash : 9148963617494937536,
-					size : 8,
-					mime_type : 'Hv6lNTDwYUJrbgKZ',
+					access_hash : -4148210068365036985,
+					size : 18,
+					mime_type : 'sT29uOiJ7pDLhtXe',
 					attributes : array(
 						$client->documentAttributeImageSize(...),
 						$client->documentAttributeAnimated(...),
@@ -55,8 +55,8 @@ $walletTonConnectSessions = $client->wallet->tonConnectSessions(
 					),
 				),
 			),
-			manifest_error : 40,
-			date : 91,
+			manifest_error : 71,
+			date : 29,
 		),
 	),
 );

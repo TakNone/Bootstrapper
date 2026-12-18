@@ -1,6 +1,6 @@
 # textBotCommand
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textBotCommand#2ff29d3 text:RichText = RichText;

@@ -2,7 +2,7 @@
 
 **Description** : *Whether the user can be invited to chats*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyKeyChatInvite#500e6dfa = PrivacyKey;

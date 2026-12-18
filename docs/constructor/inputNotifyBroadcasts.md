@@ -2,7 +2,7 @@
 
 **Description** : *All channels*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputNotifyBroadcasts#b1db7c7e = InputNotifyPeer;

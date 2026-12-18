@@ -2,7 +2,7 @@
 
 **Description** : *Mark a thread as read*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.readDiscussion#f731a9f4 peer:InputPeer msg_id:int read_max_id:int = Bool;
@@ -41,7 +41,7 @@ messages.readDiscussion#f731a9f4 peer:InputPeer msg_id:int read_max_id:int = Boo
 ```php
 $bool = $client->messages->readDiscussion(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	msg_id : 81,
-	read_max_id : 48,
+	msg_id : 79,
+	read_max_id : 88,
 );
 ```

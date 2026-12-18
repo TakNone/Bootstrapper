@@ -2,7 +2,7 @@
 
 **Description** : *Indicates that a crafting &raquo; attempt did not produce a new collectible gift*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateStarGiftCraftFail#ac072444 = Update;

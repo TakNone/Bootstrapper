@@ -2,7 +2,7 @@
 
 **Description** : *Allow all participants of certain chats*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyValueAllowChatParticipants#6b134e8e chats:Vector<long> = PrivacyRule;
@@ -28,6 +28,6 @@ privacyValueAllowChatParticipants#6b134e8e chats:Vector<long> = PrivacyRule;
 
 ```php
 $privacyRule = $client->privacyValueAllowChatParticipants(
-	chats : array(4828142687280146056),
+	chats : array(3026627110486503186),
 );
 ```

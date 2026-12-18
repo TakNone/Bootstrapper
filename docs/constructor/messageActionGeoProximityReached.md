@@ -2,7 +2,7 @@
 
 **Description** : *A user of the chat is now in proximity of another user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionGeoProximityReached#98e0d697 from_id:Peer to_id:Peer distance:int = MessageAction;
@@ -31,11 +31,11 @@ messageActionGeoProximityReached#98e0d697 from_id:Peer to_id:Peer distance:int =
 ```php
 $messageAction = $client->messageActionGeoProximityReached(
 	from_id : $client->peerUser(
-		user_id : 7664541156840673848,
+		user_id : -3444607127011592199,
 	),
 	to_id : $client->peerUser(
-		user_id : 5074339706892079967,
+		user_id : -7468068974416395785,
 	),
-	distance : 18,
+	distance : 49,
 );
 ```

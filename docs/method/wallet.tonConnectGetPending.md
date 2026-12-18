@@ -1,6 +1,6 @@
 # wallet.tonConnectGetPending
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectGetPending#11aee065 flags:# dapp_client_id:flags.0?string session_id:flags.1?long = wallet.TonConnectPending;
@@ -28,7 +28,7 @@ wallet.tonConnectGetPending#11aee065 flags:# dapp_client_id:flags.0?string sessi
 
 ```php
 $walletTonConnectPending = $client->wallet->tonConnectGetPending(
-	dapp_client_id : 'V8UsPJbrAYwgu0QO',
-	session_id : 4790611385097574264,
+	dapp_client_id : 'FkxQVw2ayUYNb3iM',
+	session_id : 8161600529769456548,
 );
 ```

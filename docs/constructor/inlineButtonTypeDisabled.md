@@ -1,6 +1,6 @@
 # inlineButtonTypeDisabled
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineButtonTypeDisabled#a438619d = InlineButtonType;

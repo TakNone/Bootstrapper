@@ -1,6 +1,6 @@
 # currencyRate
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 currencyRate#30d9743c currency:string rate:double = CurrencyRate;
@@ -27,7 +27,7 @@ currencyRate#30d9743c currency:string rate:double = CurrencyRate;
 
 ```php
 $currencyRate = $client->currencyRate(
-	currency : 'QluNs1knjA9FzLd2',
-	rate : 378478.21484375,
+	currency : '5zh1tc9NlXKqbQVe',
+	rate : 601168.4609375,
 );
 ```

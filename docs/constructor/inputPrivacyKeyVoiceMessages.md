@@ -2,7 +2,7 @@
 
 **Description** : *Whether people can send you voice messages or round videos \(Premium users only\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPrivacyKeyVoiceMessages#aee69d68 = InputPrivacyKey;

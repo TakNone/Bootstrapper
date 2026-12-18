@@ -2,7 +2,7 @@
 
 **Description** : *Fetches all the gifts that the current user won in an auction*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getStarGiftAuctionAcquiredGifts#6ba2cbec gift_id:long = payments.StarGiftAuctionAcquiredGifts;
@@ -36,6 +36,6 @@ payments.getStarGiftAuctionAcquiredGifts#6ba2cbec gift_id:long = payments.StarGi
 
 ```php
 $paymentsStarGiftAuctionAcquiredGifts = $client->payments->getStarGiftAuctionAcquiredGifts(
-	gift_id : -2293026351588139667,
+	gift_id : -351894796789926712,
 );
 ```

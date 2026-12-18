@@ -2,7 +2,7 @@
 
 **Description** : *List all currently connected business bots &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getConnectedBots#4ea4c80f = account.ConnectedBots;

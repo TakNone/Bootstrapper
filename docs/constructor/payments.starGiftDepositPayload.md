@@ -1,6 +1,6 @@
 # payments.starGiftDepositPayload
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.starGiftDepositPayload#725bb4eb nft_address:string payload:bytes amount:long = payments.StarGiftDepositPayload;
@@ -28,8 +28,8 @@ payments.starGiftDepositPayload#725bb4eb nft_address:string payload:bytes amount
 
 ```php
 $paymentsStarGiftDepositPayload = $client->payments->starGiftDepositPayload(
-	nft_address : 'I1X6dMUQeJL9GhsO',
+	nft_address : 'UcxnV9Dul0rIqTY5',
 	payload : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	amount : -7417499873121045540,
+	amount : -2060412266888586248,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *A peer*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputDialogPeer#fcaafeb7 peer:InputPeer = InputDialogPeer;

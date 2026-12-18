@@ -1022,6 +1022,48 @@ This method can be used to fetch info about a not\-yet\-cached business connecti
 
 ---
 
+##### account requestSimBind
+
+:link: [*NOTHING*](method/account.requestSimBind)
+
+---
+
+##### account confirmSimBind
+
+:link: [*NOTHING*](method/account.confirmSimBind)
+
+---
+
+##### account requestSimBindOutbound
+
+:link: [*NOTHING*](method/account.requestSimBindOutbound)
+
+---
+
+##### account confirmSimBindOutbound
+
+:link: [*NOTHING*](method/account.confirmSimBindOutbound)
+
+---
+
+##### account getSimBindState
+
+:link: [*NOTHING*](method/account.getSimBindState)
+
+---
+
+##### account reportSimState
+
+:link: [*NOTHING*](method/account.reportSimState)
+
+---
+
+##### account reportSimBindDiagnostics
+
+:link: [*NOTHING*](method/account.reportSimBindDiagnostics)
+
+---
+
 ##### users getUsers
 
 :link: [*Returns basic user info according to their identifiers*](method/users.getUsers)
@@ -2867,6 +2909,36 @@ This will also emit an updateDeleteQuickReply update to other logged\-in session
 
 ---
 
+##### messages inviteUsersToBot
+
+:link: [*NOTHING*](method/messages.inviteUsersToBot)
+
+---
+
+##### messages getTranscriptionModels
+
+:link: [*NOTHING*](method/messages.getTranscriptionModels)
+
+---
+
+##### messages reportFeedEvents
+
+:link: [*NOTHING*](method/messages.reportFeedEvents)
+
+---
+
+##### messages reportNotSpam
+
+:link: [*NOTHING*](method/messages.reportNotSpam)
+
+---
+
+##### messages getVoipModels
+
+:link: [*NOTHING*](method/messages.getVoipModels)
+
+---
+
 ##### updates getState
 
 :link: [*Returns a current state of updates*](method/updates.getState)
@@ -3461,6 +3533,12 @@ This will also emit an updateDeleteQuickReply update to other logged\-in session
 
 ---
 
+##### channels editChannelNews
+
+:link: [*NOTHING*](method/channels.editChannelNews)
+
+---
+
 ##### bots sendCustomRequest
 
 :link: [*Sends a custom request; for bots only*](method/bots.sendCustomRequest)
@@ -3698,6 +3776,36 @@ This will also emit an updateDeleteQuickReply update to other logged\-in session
 ##### bots removeUsername
 
 :link: [*NOTHING*](method/bots.removeUsername)
+
+---
+
+##### bots setBotSettings
+
+:link: [*NOTHING*](method/bots.setBotSettings)
+
+---
+
+##### bots getProfileWidgetQueryAnswer
+
+:link: [*NOTHING*](method/bots.getProfileWidgetQueryAnswer)
+
+---
+
+##### bots editProfileWidgetData
+
+:link: [*NOTHING*](method/bots.editProfileWidgetData)
+
+---
+
+##### bots editProfileWidgetChatData
+
+:link: [*NOTHING*](method/bots.editProfileWidgetChatData)
+
+---
+
+##### bots getProfileWidgetPublicData
+
+:link: [*NOTHING*](method/bots.getProfileWidgetPublicData)
 
 ---
 
@@ -4154,6 +4262,60 @@ This will also emit an updateDeleteQuickReply update to other logged\-in session
 ##### payments deleteStarGift
 
 :link: [*NOTHING*](method/payments.deleteStarGift)
+
+---
+
+##### payments withdrawStarsRevenueToWallet
+
+:link: [*NOTHING*](method/payments.withdrawStarsRevenueToWallet)
+
+---
+
+##### payments buyStarGiftOnchain
+
+:link: [*NOTHING*](method/payments.buyStarGiftOnchain)
+
+---
+
+##### payments updateStarGiftOnchainPrice
+
+:link: [*NOTHING*](method/payments.updateStarGiftOnchainPrice)
+
+---
+
+##### payments cancelStarGiftOnchainSale
+
+:link: [*NOTHING*](method/payments.cancelStarGiftOnchainSale)
+
+---
+
+##### payments sendStarGiftOnchainOffer
+
+:link: [*NOTHING*](method/payments.sendStarGiftOnchainOffer)
+
+---
+
+##### payments acceptStarGiftOnchainOffer
+
+:link: [*NOTHING*](method/payments.acceptStarGiftOnchainOffer)
+
+---
+
+##### payments declineStarGiftOnchainOffer
+
+:link: [*NOTHING*](method/payments.declineStarGiftOnchainOffer)
+
+---
+
+##### payments cancelStarGiftOnchainOffer
+
+:link: [*NOTHING*](method/payments.cancelStarGiftOnchainOffer)
+
+---
+
+##### payments getResaleStarGiftsMerged
+
+:link: [*NOTHING*](method/payments.getResaleStarGiftsMerged)
 
 ---
 
@@ -4951,6 +5113,12 @@ Will return a list of messages with peer\_id equal to the public channel to whic
 
 ---
 
+##### aicompose setChatStyle
+
+:link: [*NOTHING*](method/aicompose.setChatStyle)
+
+---
+
 ##### communities create
 
 :link: [*NOTHING*](method/communities.create)
@@ -5218,3 +5386,111 @@ Will return a list of messages with peer\_id equal to the public channel to whic
 ##### wallet setCardStickers
 
 :link: [*NOTHING*](method/wallet.setCardStickers)
+
+---
+
+##### wallet getStakingInfo
+
+:link: [*NOTHING*](method/wallet.getStakingInfo)
+
+---
+
+##### wallet stake
+
+:link: [*NOTHING*](method/wallet.stake)
+
+---
+
+##### wallet unstake
+
+:link: [*NOTHING*](method/wallet.unstake)
+
+---
+
+##### feed getFeed
+
+:link: [*NOTHING*](method/feed.getFeed)
+
+---
+
+##### feed readFeed
+
+:link: [*NOTHING*](method/feed.readFeed)
+
+---
+
+##### feed getForYou
+
+:link: [*NOTHING*](method/feed.getForYou)
+
+---
+
+##### feed getInterestCategories
+
+:link: [*NOTHING*](method/feed.getInterestCategories)
+
+---
+
+##### feed setInterestCategories
+
+:link: [*NOTHING*](method/feed.setInterestCategories)
+
+---
+
+##### feed likePost
+
+:link: [*NOTHING*](method/feed.likePost)
+
+---
+
+##### feed dislikePost
+
+:link: [*NOTHING*](method/feed.dislikePost)
+
+---
+
+##### feed getSponsoredMessages
+
+:link: [*NOTHING*](method/feed.getSponsoredMessages)
+
+---
+
+##### feed getSettings
+
+:link: [*NOTHING*](method/feed.getSettings)
+
+---
+
+##### feed setSelectedTab
+
+:link: [*NOTHING*](method/feed.setSelectedTab)
+
+---
+
+##### feed setExpandedView
+
+:link: [*NOTHING*](method/feed.setExpandedView)
+
+---
+
+##### feed setForYouSettings
+
+:link: [*NOTHING*](method/feed.setForYouSettings)
+
+---
+
+##### feed translatePosts
+
+:link: [*NOTHING*](method/feed.translatePosts)
+
+---
+
+##### feed getHiddenChannels
+
+:link: [*NOTHING*](method/feed.getHiddenChannels)
+
+---
+
+##### feed setChannelHidden
+
+:link: [*NOTHING*](method/feed.setChannelHidden)

@@ -2,7 +2,7 @@
 
 **Description** : *Represents a story album &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storyAlbum#9325705a flags:# album_id:int title:string icon_photo:flags.0?Photo icon_video:flags.1?Document = StoryAlbum;
@@ -32,13 +32,13 @@ storyAlbum#9325705a flags:# album_id:int title:string icon_photo:flags.0?Photo i
 
 ```php
 $storyAlbum = $client->storyAlbum(
-	album_id : 8,
-	title : 'rL0icxC1psRNjS4w',
+	album_id : 19,
+	title : 'NVXZDRdzOj7mg4nQ',
 	icon_photo : $client->photoEmpty(
-		id : 6881305165568656680,
+		id : 7940742742735382336,
 	),
 	icon_video : $client->documentEmpty(
-		id : 3612119175901945500,
+		id : 2710233140816809610,
 	),
 );
 ```

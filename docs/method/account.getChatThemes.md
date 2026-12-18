@@ -2,7 +2,7 @@
 
 **Description** : *Get all available chat themes &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getChatThemes#d638de89 hash:long = account.Themes;

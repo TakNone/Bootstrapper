@@ -1,6 +1,6 @@
 # wallet.tonConnectCloseSession
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectCloseSession#d63f61ce flags:# session_id:long body:flags.0?bytes = Bool;
@@ -28,7 +28,7 @@ wallet.tonConnectCloseSession#d63f61ce flags:# session_id:long body:flags.0?byte
 
 ```php
 $bool = $client->wallet->tonConnectCloseSession(
-	session_id : 2279911813254101047,
+	session_id : 8754933752439185917,
 	body : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );
 ```

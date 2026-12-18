@@ -2,7 +2,7 @@
 
 **Description** : *Get dialog info of specified peers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getPeerDialogs#e470bcfd peers:Vector<InputDialogPeer> = messages.PeerDialogs;
@@ -46,7 +46,7 @@ $messagesPeerDialogs = $client->messages->getPeerDialogs(
 			peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 		),
 		$client->inputDialogPeerFolder(
-			folder_id : 11,
+			folder_id : 35,
 		),
 		$client->inputDialogPeerCommunity(
 			community : $client->get_input_channel(channel : '@LiveProto'),

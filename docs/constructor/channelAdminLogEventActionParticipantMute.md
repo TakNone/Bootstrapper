@@ -2,7 +2,7 @@
 
 **Description** : *A group call participant was muted*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionParticipantMute#f92424d2 participant:GroupCallParticipant = ChannelAdminLogEventAction;
@@ -40,37 +40,37 @@ $channelAdminLogEventAction = $client->channelAdminLogEventActionParticipantMute
 		self : true,
 		video_joined : true,
 		peer : $client->peerUser(
-			user_id : 352264274775371626,
+			user_id : -8510730378262799256,
 		),
-		date : 0,
-		active_date : 88,
-		source : 78,
-		volume : 9,
-		about : 'hQK1bvYXAGd0i2yI',
-		raise_hand_rating : -6058482764318943266,
+		date : 51,
+		active_date : 61,
+		source : 32,
+		volume : 23,
+		about : '4U0IvO7fXNihjFxT',
+		raise_hand_rating : -6232047461022223597,
 		video : $client->groupCallParticipantVideo(
 			paused : true,
-			endpoint : '1Ts4MnYa2g6z70Cm',
+			endpoint : '7qQZhsdDwpWGPXmR',
 			source_groups : array(
 				$client->groupCallParticipantVideoSourceGroup(
-					semantics : 'KeJdny1uVap42BTc',
-					sources : array(91),
+					semantics : '0rOy9GQDUjcklmNZ',
+					sources : array(63),
 				),
 			),
-			audio_source : 70,
+			audio_source : 74,
 		),
 		presentation : $client->groupCallParticipantVideo(
 			paused : true,
-			endpoint : 'eorqag1WnH0EtiA9',
+			endpoint : 'pBAU2klI9QuzDSjh',
 			source_groups : array(
 				$client->groupCallParticipantVideoSourceGroup(
-					semantics : '0kUG9uoXBnqRIDZc',
-					sources : array(79),
+					semantics : 'aruB9Mzo2gWcEG5J',
+					sources : array(32),
 				),
 			),
-			audio_source : 99,
+			audio_source : 36,
 		),
-		paid_stars_total : 2002274389332113742,
+		paid_stars_total : -7208735154151291325,
 	),
 );
 ```

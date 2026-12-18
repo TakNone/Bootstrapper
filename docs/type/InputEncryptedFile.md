@@ -2,7 +2,7 @@
 
 **Description** : *Object sets encrypted file for attachment*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputEncryptedFileEmpty#1837c364 = InputEncryptedFile;

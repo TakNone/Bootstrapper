@@ -2,7 +2,7 @@
 
 **Description** : *Represents the absence of a channel*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputChannelEmpty#ee8c1e86 = InputChannel;

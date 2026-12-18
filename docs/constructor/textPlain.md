@@ -2,7 +2,7 @@
 
 **Description** : *Plain text*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textPlain#744694e0 text:string = RichText;
@@ -28,6 +28,6 @@ textPlain#744694e0 text:string = RichText;
 
 ```php
 $richText = $client->textPlain(
-	text : 'tiB7H8PAvMT1pmIn',
+	text : 'tnjlWgkhbNOFRTuJ',
 );
 ```

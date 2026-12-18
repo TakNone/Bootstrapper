@@ -2,7 +2,7 @@
 
 **Description** : *Available gifts &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.starGiftsNotModified#a388a368 = payments.StarGifts;

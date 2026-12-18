@@ -1,6 +1,6 @@
 # onrampProviderInfo
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 onrampProviderInfo#dc27582 flags:# supports_base_currencies:flags.0?true supports_limits:flags.1?true supports_quote:flags.2?true id:string name:string crypto_currencies:Vector<string> = OnrampProviderInfo;
@@ -35,8 +35,8 @@ $onrampProviderInfo = $client->onrampProviderInfo(
 	supports_base_currencies : true,
 	supports_limits : true,
 	supports_quote : true,
-	id : '2HFyvYpiQRBTbPXK',
-	name : 'Hz6GCD1rduMcQ9fI',
-	crypto_currencies : array('nhvqzeFralIj7TNR'),
+	id : 'KFgvTVndk93Qwx7p',
+	name : 'a5iBXF2JtVe3Yy9I',
+	crypto_currencies : array('IZM5NDegTGqiVnYd'),
 );
 ```

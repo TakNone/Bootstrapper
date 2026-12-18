@@ -2,7 +2,7 @@
 
 **Description** : *Info about a forwarded message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageFwdHeader#4e4df4bb flags:# imported:flags.7?true saved_out:flags.11?true from_id:flags.0?Peer from_name:flags.5?string date:int channel_post:flags.2?int post_author:flags.3?string saved_from_peer:flags.4?Peer saved_from_msg_id:flags.4?int saved_from_id:flags.8?Peer saved_from_name:flags.9?string saved_date:flags.10?int psa_type:flags.6?string = MessageFwdHeader;
@@ -44,21 +44,21 @@ $messageFwdHeader = $client->messageFwdHeader(
 	imported : true,
 	saved_out : true,
 	from_id : $client->peerUser(
-		user_id : -7174153671229056197,
+		user_id : -2804422178607437400,
 	),
-	from_name : 's0FtCS4fEj3AR6uc',
-	date : 54,
-	channel_post : 58,
-	post_author : 'IU05fnHMsZurPzpS',
+	from_name : 'kR05U7lSVfBt4NIw',
+	date : 96,
+	channel_post : 85,
+	post_author : 'g9WA4TwQ1SY5KGlm',
 	saved_from_peer : $client->peerUser(
-		user_id : -1360428889554198207,
+		user_id : -4834462995068808198,
 	),
-	saved_from_msg_id : 83,
+	saved_from_msg_id : 57,
 	saved_from_id : $client->peerUser(
-		user_id : 3034571005471932061,
+		user_id : -6853832813832536840,
 	),
-	saved_from_name : '68vhwtOErj2uIGiY',
-	saved_date : 86,
-	psa_type : 'L5W1Zs7FDoUCOhri',
+	saved_from_name : 'M0YXNiosHRy2egDr',
+	saved_date : 67,
+	psa_type : '9KLOqNXVF6S0B3jI',
 );
 ```

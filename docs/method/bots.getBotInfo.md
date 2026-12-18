@@ -2,7 +2,7 @@
 
 **Description** : *Get localized name, about text and description of a bot \(or of the current account, if called by a bot\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.getBotInfo#dcd914fd flags:# bot:flags.0?InputUser lang_code:string = bots.BotInfo;
@@ -41,6 +41,6 @@ bots.getBotInfo#dcd914fd flags:# bot:flags.0?InputUser lang_code:string = bots.B
 ```php
 $botsBotInfo = $client->bots->getBotInfo(
 	bot : $client->get_input_user(user : '@TakNone'),
-	lang_code : 'tR7Y14xeuFOKshNG',
+	lang_code : 'Fqwzci7fMOlBU1s8',
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Animations and metadata associated with message reactions &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.availableReactions#768e3aad hash:int reactions:Vector<AvailableReaction> = messages.AvailableReactions;
@@ -34,28 +34,28 @@ $messagesAvailableReactions = $client->messages->availableReactions(
 		$client->availableReaction(
 			inactive : true,
 			premium : true,
-			reaction : 'EpU56nlHRy3W2CKt',
-			title : '8bMCQc0sklN6uImp',
+			reaction : 'k8sVf6CXgdNZKerl',
+			title : 'x5KVGCwu0Yb3yWkF',
 			static_icon : $client->documentEmpty(
-				id : 1098207682131008373,
+				id : -928957185520707503,
 			),
 			appear_animation : $client->documentEmpty(
-				id : 1027779653547533763,
+				id : 949380614291328155,
 			),
 			select_animation : $client->documentEmpty(
-				id : 6328030522743511914,
+				id : 2145586754041446187,
 			),
 			activate_animation : $client->documentEmpty(
-				id : -7185622597921234165,
+				id : -1250450182939716739,
 			),
 			effect_animation : $client->documentEmpty(
-				id : -4678317189206637497,
+				id : -317117261805498476,
 			),
 			around_animation : $client->documentEmpty(
-				id : 6795747411732023200,
+				id : 4483176783341293900,
 			),
 			center_icon : $client->documentEmpty(
-				id : -6247852858283628960,
+				id : -7071103439776125192,
 			),
 		),
 	),

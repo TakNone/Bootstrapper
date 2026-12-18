@@ -2,7 +2,7 @@
 
 **Description** : *Invokes telegram&#039;s AI Editor that can translate, transform, fixup and/or emojify your message in a number of different ways, privately powered by Cocoon, see here &raquo; for more info\!*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.composeMessageWithAI#daecc589 flags:# proofread:flags.0?true emojify:flags.3?true text:TextWithEntities translate_to_lang:flags.1?string tone:flags.2?InputAiComposeTone = messages.ComposedMessageWithAI;
@@ -47,7 +47,7 @@ $messagesComposedMessageWithAI = $client->messages->composeMessageWithAI(
 	proofread : true,
 	emojify : true,
 	text : $client->textWithEntities(
-		text : 'RMsUvpwqyEKmlrGc',
+		text : 'zg3i5N4Wkp1vJUZM',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
@@ -55,89 +55,89 @@ $messagesComposedMessageWithAI = $client->messages->composeMessageWithAI(
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 72,
+				length : 78,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 79,
+				length : 10,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 29,
+				length : 81,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 92,
+				length : 17,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 16,
+				length : 85,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 6,
+				length : 55,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 90,
+				length : 10,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 76,
+				length : 3,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 62,
-				language : 'EbIDSwGUKCi52aFW',
+				length : 66,
+				language : 'xJ56cuCAF1iLUWSK',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 71,
+				length : 18,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 70,
-				user_id : 4456789497753794976,
+				length : 52,
+				user_id : 2340598115582283352,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 39,
+				length : 11,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 21,
+				length : 23,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 10,
+				length : 96,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 23,
+				length : 66,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 72,
+				length : 4,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 72,
+				length : 75,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 97,
+				length : 35,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 40,
-				document_id : -971957603055036054,
+				length : 27,
+				document_id : 8182516139102696987,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 18,
+				length : 41,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -147,31 +147,31 @@ $messagesComposedMessageWithAI = $client->messages->composeMessageWithAI(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 53,
-				date : 48,
+				length : 80,
+				date : 86,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 66,
+				length : 3,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 11,
-				old_text : 'ntK9gav5JkBypRW6',
+				length : 92,
+				old_text : 'TGF2h9SjuEcpd8kP',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 75,
+				length : 76,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 43,
+				length : 83,
 			),
 		),
 	),
-	translate_to_lang : 'UYFLS43QJjKNd9iH',
+	translate_to_lang : 'OZ5iVtpycF0kQ4Cs',
 	tone : $client->inputAiComposeToneDefault(
-		tone : 'WYZ5hGkLXFEp0B8u',
+		tone : 'FTq6UfLrd4czK3Wy',
 	),
 );
 ```

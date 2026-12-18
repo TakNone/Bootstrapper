@@ -2,7 +2,7 @@
 
 **Description** : *Empty constructor*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputStickerSetEmpty#ffb62b95 = InputStickerSet;

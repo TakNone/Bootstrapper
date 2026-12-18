@@ -2,7 +2,7 @@
 
 **Description** : *A user has joined or left a specific basic group &raquo;: this update can only be received by bots, see here &raquo; for the user version of this update*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateChatParticipant#d087663a flags:# chat_id:long date:int actor_id:long user_id:long prev_participant:flags.0?ChatParticipant new_participant:flags.1?ChatParticipant invite:flags.2?ExportedChatInvite qts:int = Update;
@@ -36,41 +36,41 @@ updateChatParticipant#d087663a flags:# chat_id:long date:int actor_id:long user_
 
 ```php
 $update = $client->updateChatParticipant(
-	chat_id : 5183734272283347064,
-	date : 85,
-	actor_id : -8807418972672999229,
-	user_id : -2071325970579058102,
+	chat_id : -96000841686768717,
+	date : 52,
+	actor_id : 7256483385534774886,
+	user_id : -1749621999422505030,
 	prev_participant : $client->chatParticipant(
-		user_id : 3631054672972638532,
-		inviter_id : 1825344351759146959,
-		date : 51,
-		rank : 'SF6MnovX7PrhmEsL',
+		user_id : -5085654839444933621,
+		inviter_id : -9036841659812095530,
+		date : 29,
+		rank : 'C76qBYDlSGZzyAcU',
 	),
 	new_participant : $client->chatParticipant(
-		user_id : -7555958426344177552,
-		inviter_id : -975876811121112873,
-		date : 5,
-		rank : 'W4SdfPVTKRbMHtya',
+		user_id : 8522399500762003637,
+		inviter_id : -2088406613280246519,
+		date : 45,
+		rank : 's0Iehfu1aT86CdNx',
 	),
 	invite : $client->chatInviteExported(
 		revoked : true,
 		permanent : true,
 		request_needed : true,
-		link : 'vWs71e0cwzD84ApC',
-		admin_id : -6398478521654669378,
-		date : 14,
-		start_date : 20,
-		expire_date : 30,
-		usage_limit : 99,
-		usage : 51,
-		requested : 92,
-		subscription_expired : 43,
-		title : 'r5MU7eH4aRQ8wc9O',
+		link : 'Eu7il1pCUeyFD5WA',
+		admin_id : 3735247389321497485,
+		date : 0,
+		start_date : 56,
+		expire_date : 67,
+		usage_limit : 23,
+		usage : 75,
+		requested : 72,
+		subscription_expired : 66,
+		title : 'VyMLD31fNTr9BvCl',
 		subscription_pricing : $client->starsSubscriptionPricing(
-			period : 22,
-			amount : 8184020108422912337,
+			period : 73,
+			amount : -876073730310767894,
 		),
 	),
-	qts : 29,
+	qts : 66,
 );
 ```

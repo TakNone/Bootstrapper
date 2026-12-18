@@ -2,7 +2,7 @@
 
 **Description** : *The timezone list has not changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.timezonesListNotModified#970708cc = help.TimezonesList;

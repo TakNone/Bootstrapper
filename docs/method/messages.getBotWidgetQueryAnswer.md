@@ -1,6 +1,6 @@
 # messages.getBotWidgetQueryAnswer
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getBotWidgetQueryAnswer#5c550579 peer:InputPeer msg_id:int query_type:WidgetQueryType data:bytes = messages.BotWidgetQueryAnswer;
@@ -30,7 +30,7 @@ messages.getBotWidgetQueryAnswer#5c550579 peer:InputPeer msg_id:int query_type:W
 ```php
 $messagesBotWidgetQueryAnswer = $client->messages->getBotWidgetQueryAnswer(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	msg_id : 86,
+	msg_id : 31,
 	query_type : $client->widgetQueryTypeData(
 		with_wallet : true,
 	),

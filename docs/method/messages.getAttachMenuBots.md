@@ -2,7 +2,7 @@
 
 **Description** : *Returns installed attachment menu bot mini apps &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getAttachMenuBots#16fcc2cb hash:long = AttachMenuBots;

@@ -2,7 +2,7 @@
 
 **Description** : *Represents a payment form for a gift, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.paymentFormStarGift#b425cfe1 form_id:long invoice:Invoice = payments.PaymentForm;
@@ -29,7 +29,7 @@ payments.paymentFormStarGift#b425cfe1 form_id:long invoice:Invoice = payments.Pa
 
 ```php
 $paymentsPaymentForm = $client->payments->paymentFormStarGift(
-	form_id : 816127832784742622,
+	form_id : 1834995527658307788,
 	invoice : $client->invoice(
 		test : true,
 		name_requested : true,
@@ -40,17 +40,17 @@ $paymentsPaymentForm = $client->payments->paymentFormStarGift(
 		phone_to_provider : true,
 		email_to_provider : true,
 		recurring : true,
-		currency : 'IghRqmDL8MKSAcrT',
+		currency : 'jaVPGkNxHIbfKR74',
 		prices : array(
 			$client->labeledPrice(
-				label : 'LQwjhTgPtbOHX8N1',
-				amount : 3150070925841075373,
+				label : 'VfTneZoUqwx5EPyd',
+				amount : 1211687171394512757,
 			),
 		),
-		max_tip_amount : -3795720322665306976,
-		suggested_tip_amounts : array(-3357258170523775829),
+		max_tip_amount : -8428525163165521151,
+		suggested_tip_amounts : array(2970069607995851255),
 		terms_url : 'https://docs.liveproto.dev',
-		subscription_period : 87,
+		subscription_period : 60,
 	),
 );
 ```

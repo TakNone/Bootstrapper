@@ -2,7 +2,7 @@
 
 **Description** : *Venue*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaVenue#2ec0533f geo:GeoPoint title:string address:string provider:string venue_id:string venue_type:string = MessageMedia;
@@ -34,10 +34,10 @@ messageMediaVenue#2ec0533f geo:GeoPoint title:string address:string provider:str
 ```php
 $messageMedia = $client->messageMediaVenue(
 	geo : $client->geoPointEmpty(),
-	title : 'y0HrWkKZAbNVQ4P7',
-	address : 'FVU9CDWKjYB6Msbi',
-	provider : 'exd2HK8acXhjbCyR',
-	venue_id : 'gowKSMZU4Gux8lHX',
-	venue_type : 'TdQLBig1py8F2JWV',
+	title : '3Xofpg0IA7qR5YZr',
+	address : '98IRFjNmEdr2kT0U',
+	provider : 'FO2BDYPA50zlT3mG',
+	venue_id : 'Lqi8EUIsp0Pf3K2Q',
+	venue_type : 'rcjRBsV3obUaPqWX',
 );
 ```

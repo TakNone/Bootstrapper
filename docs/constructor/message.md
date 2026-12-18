@@ -2,7 +2,7 @@
 
 **Description** : *A message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 message#7600b9d3 flags:# out:flags.1?true mentioned:flags.4?true media_unread:flags.5?true silent:flags.13?true post:flags.14?true from_scheduled:flags.18?true legacy:flags.19?true edit_hide:flags.21?true pinned:flags.24?true noforwards:flags.26?true invert_media:flags.27?true flags2:# offline:flags2.1?true video_processing_pending:flags2.4?true paid_suggested_post_stars:flags2.8?true paid_suggested_post_ton:flags2.9?true id:int from_id:flags.8?Peer from_boosts_applied:flags.29?int from_rank:flags2.12?string peer_id:Peer saved_peer_id:flags.28?Peer fwd_from:flags.2?MessageFwdHeader via_bot_id:flags.11?long via_business_bot_id:flags2.0?long guestchat_via_from:flags2.19?Peer reply_to:flags.3?MessageReplyHeader date:int message:string media:flags.9?MessageMedia reply_markup:flags.6?ReplyMarkup entities:flags.7?Vector<MessageEntity> views:flags.10?int forwards:flags.10?int replies:flags.23?MessageReplies edit_date:flags.15?int post_author:flags.16?string grouped_id:flags.17?long reactions:flags.20?MessageReactions restriction_reason:flags.22?Vector<RestrictionReason> ttl_period:flags.25?int quick_reply_shortcut_id:flags.30?int effect:flags2.2?long factcheck:flags2.3?FactCheck report_delivery_until_date:flags2.5?int paid_message_stars:flags2.6?long suggested_post:flags2.7?SuggestedPost schedule_repeat_period:flags2.10?int summary_from_language:flags2.11?string rich_message:flags2.13?RichMessage = Message;
@@ -93,137 +93,137 @@ $message = $client->message(
 	video_processing_pending : true,
 	paid_suggested_post_stars : true,
 	paid_suggested_post_ton : true,
-	id : 19,
+	id : 12,
 	from_id : $client->peerUser(
-		user_id : -1598055265237314623,
+		user_id : 4932109614880942443,
 	),
-	from_boosts_applied : 38,
-	from_rank : 'm7jyaSg82T6UwbcN',
+	from_boosts_applied : 4,
+	from_rank : 'hG9vj3eMwRPCsidu',
 	peer_id : $client->peerUser(
-		user_id : -4215392968073644768,
+		user_id : -4425672983156977672,
 	),
 	saved_peer_id : $client->peerUser(
-		user_id : 1946245033186833169,
+		user_id : 1859121880678277686,
 	),
 	fwd_from : $client->messageFwdHeader(
 		imported : true,
 		saved_out : true,
 		from_id : $client->peerUser(
-			user_id : 51587735977910877,
+			user_id : -8490328697533764094,
 		),
-		from_name : 'cIQLr7OYZm2dSRuF',
-		date : 99,
-		channel_post : 95,
-		post_author : 'm3VZu52BGDQRObl1',
+		from_name : 'XwuQLKZ8k7MrGsxc',
+		date : 4,
+		channel_post : 22,
+		post_author : 'uLQDqHiJSFpos5tB',
 		saved_from_peer : $client->peerUser(
-			user_id : 5800865768763300117,
+			user_id : 5403869665626642665,
 		),
-		saved_from_msg_id : 33,
+		saved_from_msg_id : 59,
 		saved_from_id : $client->peerUser(
-			user_id : -7080336997603013007,
+			user_id : 6550018207924220652,
 		),
-		saved_from_name : 'QGUK1tcwEYyXzNOV',
-		saved_date : 28,
-		psa_type : 'zMiWTZauKPNj1UYy',
+		saved_from_name : 'OlWAmaS2bQ8jCqg1',
+		saved_date : 80,
+		psa_type : '1jnqBsL8eOYNGVrH',
 	),
-	via_bot_id : 4643042678214605543,
-	via_business_bot_id : -4360994655614262484,
+	via_bot_id : -5424748234073382701,
+	via_business_bot_id : -855342902931413138,
 	guestchat_via_from : $client->peerUser(
-		user_id : -6896540404233211584,
+		user_id : -5658887485494635865,
 	),
 	reply_to : $client->messageReplyHeader(
 		reply_to_scheduled : true,
 		forum_topic : true,
 		quote : true,
 		reply_to_ephemeral : true,
-		reply_to_msg_id : 22,
+		reply_to_msg_id : 11,
 		reply_to_peer_id : $client->peerUser(
-			user_id : 3572495215054003127,
+			user_id : 356154847174927195,
 		),
 		reply_from : $client->messageFwdHeader(
 			imported : true,
 			saved_out : true,
 			from_id : $client->peerUser(
-				user_id : -951631766782469256,
+				user_id : -2251989557179063758,
 			),
-			from_name : 'iMoPVUlzT5qdj7gX',
-			date : 85,
-			channel_post : 38,
-			post_author : 'KDqM9WGopaFTl0Y1',
+			from_name : 'GFfkWt3bQIRO82Xj',
+			date : 31,
+			channel_post : 92,
+			post_author : 'cTyXC8HDOo9LhiF3',
 			saved_from_peer : $client->peerUser(
-				user_id : 4548169166975851108,
+				user_id : -5832532045209261755,
 			),
-			saved_from_msg_id : 86,
+			saved_from_msg_id : 89,
 			saved_from_id : $client->peerUser(
-				user_id : -7253671886649883152,
+				user_id : 6557538849728226089,
 			),
-			saved_from_name : '0jPbVFz6u8f5hsWp',
-			saved_date : 4,
-			psa_type : 'R8QvC4trPWxqzUET',
+			saved_from_name : '6YNo039dSREVfvzM',
+			saved_date : 17,
+			psa_type : 'Y5bAEpxatdGho0Zl',
 		),
 		reply_media : $client->messageMediaEmpty(),
-		reply_to_top_id : 1,
-		quote_text : 'IvrmWQVcdT9PFzCS',
+		reply_to_top_id : 51,
+		quote_text : 'oTHgvf12dUZtQFYb',
 		quote_entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 35,
+				length : 0,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 46,
+				length : 27,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 58,
+				length : 44,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 18,
+				length : 70,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 65,
+				length : 87,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 75,
+				length : 2,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 13,
+				length : 11,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 17,
+				length : 69,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 45,
+				length : 20,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 82,
-				language : 'mwO0hJoVvNRiT56S',
+				length : 24,
+				language : '8NtGU0unbWIkAaCf',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 3,
+				length : 94,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 52,
-				user_id : -1771191802281497266,
+				length : 77,
+				user_id : -8364096362465558929,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 23,
+				length : 27,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 6,
+				length : 64,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
@@ -231,29 +231,29 @@ $message = $client->message(
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 49,
+				length : 88,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 91,
+				length : 100,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 26,
+				length : 68,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 6,
+				length : 61,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 31,
-				document_id : 1629618036963212581,
+				length : 72,
+				document_id : -2439103967910634200,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 24,
+				length : 97,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -263,34 +263,34 @@ $message = $client->message(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 38,
-				date : 100,
+				length : 64,
+				date : 63,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 41,
+				length : 78,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 45,
-				old_text : 'ZVCiDvXzntwOdkIS',
+				length : 55,
+				old_text : 'Y8x6vgE3QfDlm7KU',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 42,
+				length : 68,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 29,
+				length : 26,
 			),
 		),
-		quote_offset : 50,
-		todo_item_id : 2,
+		quote_offset : 0,
+		todo_item_id : 6,
 		poll_option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		quote_rich : array(
 			$client->textEmpty(),
 			$client->textPlain(
-				text : '3TH51GFrA0ltC8kP',
+				text : 'mFUAVhzntZgoe6Cs',
 			),
 			$client->textBold(
 				text : $client->textEmpty(),
@@ -310,7 +310,7 @@ $message = $client->message(
 			$client->textUrl(
 				text : $client->textEmpty(),
 				url : 'https://docs.liveproto.dev',
-				webpage_id : -5694844469720002414,
+				webpage_id : 7146433920898565498,
 			),
 			$client->textEmail(
 				text : $client->textEmpty(),
@@ -320,7 +320,7 @@ $message = $client->message(
 				texts : array(
 					$client->textEmpty(),
 					$client->textPlain(
-						text : 'tPIvw4rVKxODU2kY',
+						text : 'kM7J2YNOnTAH6GFf',
 					),
 					$client->textBold(
 						text : $client->textEmpty(...),
@@ -340,7 +340,7 @@ $message = $client->message(
 					$client->textUrl(
 						text : $client->textEmpty(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -5781208069650463639,
+						webpage_id : -2618754043786621762,
 					),
 					$client->textEmail(
 						text : $client->textEmpty(...),
@@ -396,20 +396,20 @@ $message = $client->message(
 						phone : '+1234567890',
 					),
 					$client->textImage(
-						document_id : 1371518622211645041,
-						w : 87,
-						h : 19,
+						document_id : 2654375708473437978,
+						w : 31,
+						h : 35,
 					),
 					$client->textAnchor(
 						text : $client->textEmpty(...),
-						name : 'Th8SL1saxWpXfOIn',
+						name : 'MWCd7qyOxzv83FSD',
 					),
 					$client->textMath(
-						source : 'JPXr0kCYTzqvOAIW',
+						source : '4TNLCdFP7foKIQZ6',
 					),
 					$client->textCustomEmoji(
-						document_id : -2709052975289698173,
-						alt : 'WH7iUvOZqSArTJ3s',
+						document_id : -1262186569209989650,
+						alt : '7w5BI0WTpuPbaCER',
 					),
 					$client->textSpoiler(
 						text : $client->textEmpty(...),
@@ -440,7 +440,7 @@ $message = $client->message(
 					),
 					$client->textMentionName(
 						text : $client->textEmpty(...),
-						user_id : -69696083609268872,
+						user_id : 795626372133635734,
 					),
 					$client->textDate(
 						relative : true,
@@ -450,7 +450,7 @@ $message = $client->message(
 						long_date : true,
 						day_of_week : true,
 						text : $client->textEmpty(...),
-						date : 61,
+						date : 41,
 					),
 					$client->textDiff(
 						text : $client->textEmpty(...),
@@ -480,20 +480,20 @@ $message = $client->message(
 				phone : '+1234567890',
 			),
 			$client->textImage(
-				document_id : -5290154655636580704,
-				w : 43,
-				h : 82,
+				document_id : 4616659026446141844,
+				w : 34,
+				h : 71,
 			),
 			$client->textAnchor(
 				text : $client->textEmpty(),
-				name : 'O0Rh1pyVqNowjZXs',
+				name : 'l8RHGgswE41KUMTm',
 			),
 			$client->textMath(
-				source : 'sZjXCmDA5vr3cuWH',
+				source : 'Mbp4ec9w16jQunzL',
 			),
 			$client->textCustomEmoji(
-				document_id : 3388366762308352983,
-				alt : 'Uvqp2FWC0ejkwKQh',
+				document_id : -3441358004097277187,
+				alt : 'qtaAPZxpK6FQE9U8',
 			),
 			$client->textSpoiler(
 				text : $client->textEmpty(),
@@ -524,7 +524,7 @@ $message = $client->message(
 			),
 			$client->textMentionName(
 				text : $client->textEmpty(),
-				user_id : 6870636698004060355,
+				user_id : -534782940953677871,
 			),
 			$client->textDate(
 				relative : true,
@@ -534,7 +534,7 @@ $message = $client->message(
 				long_date : true,
 				day_of_week : true,
 				text : $client->textEmpty(),
-				date : 47,
+				date : 71,
 			),
 			$client->textDiff(
 				text : $client->textEmpty(),
@@ -557,8 +557,8 @@ $message = $client->message(
 			),
 		),
 	),
-	date : 84,
-	message : 'wTi4CpuGA10Qhx5D',
+	date : 9,
+	message : 'hP0Wj1iCXFxZJbpt',
 	media : $client->messageMediaEmpty(),
 	reply_markup : $client->replyKeyboardHide(
 		selective : true,
@@ -566,93 +566,93 @@ $message = $client->message(
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 19,
+			length : 67,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 5,
+			length : 14,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 41,
+			length : 39,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 76,
+			length : 21,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 44,
+			length : 74,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 14,
+			length : 30,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 10,
+			length : 37,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 22,
+			length : 60,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 46,
+			length : 1,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 55,
-			language : 'SCW3f8b45NLyZMAx',
+			length : 92,
+			language : 'BHIiu57PYepag1As',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 58,
+			length : 57,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 55,
-			user_id : 5038959280926871470,
+			length : 27,
+			user_id : -1222186403634276226,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 13,
+			length : 36,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 43,
+			length : 95,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 36,
+			length : 44,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 24,
+			length : 23,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 100,
+			length : 87,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 33,
+			length : 71,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 35,
+			length : 52,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 17,
-			document_id : 7975801582177799186,
+			length : 21,
+			document_id : -8174005236784676793,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 89,
+			length : 73,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -662,60 +662,60 @@ $message = $client->message(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 74,
-			date : 37,
+			length : 90,
+			date : 79,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 34,
+			length : 98,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 55,
-			old_text : 'hGZCxzaMRyUkbB93',
+			length : 78,
+			old_text : 'ATYUnBbFgNw2te3l',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 1,
+			length : 23,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 53,
+			length : 26,
 		),
 	),
-	views : 70,
-	forwards : 90,
+	views : 79,
+	forwards : 2,
 	replies : $client->messageReplies(
 		comments : true,
-		replies : 20,
-		replies_pts : 69,
+		replies : 65,
+		replies_pts : 59,
 		recent_repliers : array(
 			$client->peerUser(
-				user_id : -4991335984052100163,
+				user_id : -290595417517794227,
 			),
 			$client->peerChat(
-				chat_id : -4507022322598854566,
+				chat_id : 7084646612982053386,
 			),
 			$client->peerChannel(
-				channel_id : 1562236750457983964,
+				channel_id : 253474128272716718,
 			),
 		),
-		channel_id : 4711489360994051169,
-		max_id : 74,
-		read_max_id : 59,
+		channel_id : 6988581202465648295,
+		max_id : 8,
+		read_max_id : 55,
 	),
-	edit_date : 74,
-	post_author : 'I9Ci1OQuZ8dT20Rv',
-	grouped_id : 380812985021464460,
+	edit_date : 59,
+	post_author : 'MEKdnPFhliHrf91k',
+	grouped_id : -5595985296292264624,
 	reactions : $client->messageReactions(
 		min : true,
 		can_see_list : true,
 		reactions_as_tags : true,
 		results : array(
 			$client->reactionCount(
-				chosen_order : 96,
+				chosen_order : 86,
 				reaction : $client->reactionEmpty(),
-				count : 53,
+				count : 28,
 			),
 		),
 		recent_reactions : array(
@@ -724,9 +724,9 @@ $message = $client->message(
 				unread : true,
 				my : true,
 				peer_id : $client->peerUser(
-					user_id : -6792526881152562959,
+					user_id : -8641690731643569904,
 				),
-				date : 70,
+				date : 83,
 				reaction : $client->reactionEmpty(),
 			),
 		),
@@ -736,7 +736,7 @@ $message = $client->message(
 				my : true,
 				anonymous : true,
 				peer_id : $client->peerUser(
-					user_id : 512814730572390850,
+					user_id : 6937480171530966624,
 				),
 				count : 53,
 			),
@@ -744,109 +744,109 @@ $message = $client->message(
 	),
 	restriction_reason : array(
 		$client->restrictionReason(
-			platform : 'skqCVaY4wSK1WplL',
-			reason : 'V1Y5LbMDUvdOpHxi',
-			text : 'LEWPgxUX6b57vrG0',
+			platform : 'VRHLaAzTbXdoglPE',
+			reason : '48iMrqUzvNEux25w',
+			text : '8i9rYB6dA0HJQFIZ',
 		),
 	),
-	ttl_period : 72,
-	quick_reply_shortcut_id : 27,
-	effect : -4343053784210019225,
+	ttl_period : 60,
+	quick_reply_shortcut_id : 55,
+	effect : -4979621534398931576,
 	factcheck : $client->factCheck(
 		need_check : true,
-		country : 'rXktKqYE0ybfeQz5',
+		country : '6VpAosQ1Ltdza3jK',
 		text : $client->textWithEntities(
-			text : '2iWMbF0THBumoQSc',
+			text : 'wybA6XVcKn82ULzl',
 			entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
-					length : 29,
+					length : 100,
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 37,
+					length : 6,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 23,
+					length : 87,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 97,
+					length : 54,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 30,
+					length : 36,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 88,
+					length : 4,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 88,
+					length : 79,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 51,
+					length : 37,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 75,
+					length : 42,
 				),
 				$client->messageEntityPre(
 					offset : 0,
-					length : 78,
-					language : '3t1MIXN5YnyF6URd',
+					length : 98,
+					language : '8D4LrziSfhqJxVZM',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
-					length : 36,
+					length : 0,
 					url : 'https://docs.liveproto.dev',
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
-					length : 59,
-					user_id : 5167227274483994386,
+					length : 65,
+					user_id : 8249738246607542848,
 				),
 				$client->inputMessageEntityMentionName(
 					offset : 0,
-					length : 32,
+					length : 54,
 					user_id : $client->get_input_user(user : '@TakNone'),
 				),
 				$client->messageEntityPhone(
 					offset : 0,
-					length : 95,
+					length : 83,
 				),
 				$client->messageEntityCashtag(
 					offset : 0,
-					length : 35,
+					length : 65,
 				),
 				$client->messageEntityUnderline(
 					offset : 0,
-					length : 37,
+					length : 91,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 3,
+					length : 59,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 67,
+					length : 66,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 91,
+					length : 51,
 				),
 				$client->messageEntityCustomEmoji(
 					offset : 0,
-					length : 68,
-					document_id : 2046941501991879201,
+					length : 34,
+					document_id : -3242296563557665515,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 57,
+					length : 68,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -856,43 +856,43 @@ $message = $client->message(
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 34,
-					date : 65,
+					length : 84,
+					date : 34,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 99,
+					length : 7,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 18,
-					old_text : '0jWPzfK7CFSBimEM',
+					length : 97,
+					old_text : 'GwQrBjCLKOAXUP4u',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 80,
+					length : 41,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 46,
+					length : 56,
 				),
 			),
 		),
 		hash : 0,
 	),
-	report_delivery_until_date : 32,
-	paid_message_stars : -7587620404522850569,
+	report_delivery_until_date : 83,
+	paid_message_stars : 775666737151026300,
 	suggested_post : $client->suggestedPost(
 		accepted : true,
 		rejected : true,
 		price : $client->starsAmount(
-			amount : -6736960177976011948,
-			nanos : 70,
+			amount : 3363514459313047055,
+			nanos : 52,
 		),
-		schedule_date : 43,
+		schedule_date : 10,
 	),
-	schedule_repeat_period : 29,
-	summary_from_language : '5TbKxFVcUq37Yrgh',
+	schedule_repeat_period : 73,
+	summary_from_language : 'R3eLw8DgKcifV7oH',
 	rich_message : $client->richMessage(
 		rtl : true,
 		part : true,
@@ -906,7 +906,7 @@ $message = $client->message(
 			),
 			$client->pageBlockAuthorDate(
 				author : $client->textEmpty(),
-				published_date : 57,
+				published_date : 13,
 			),
 			$client->pageBlockHeader(
 				text : $client->textEmpty(),
@@ -919,14 +919,14 @@ $message = $client->message(
 			),
 			$client->pageBlockPreformatted(
 				text : $client->textEmpty(),
-				language : 'RCINpwFJjV29a6z3',
+				language : 'mPdx8DApabsMC2Tz',
 			),
 			$client->pageBlockFooter(
 				text : $client->textEmpty(),
 			),
 			$client->pageBlockDivider(),
 			$client->pageBlockAnchor(
-				name : 'mS2FMIrGQXP3VAdf',
+				name : '60RixguZjCQy7TeW',
 			),
 			$client->pageBlockList(
 				items : array(
@@ -995,19 +995,19 @@ $message = $client->message(
 			),
 			$client->pageBlockPhoto(
 				spoiler : true,
-				photo_id : -5967102438323922722,
+				photo_id : 686823941443419771,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
 				),
 				url : 'https://docs.liveproto.dev',
-				webpage_id : -8421648807505412127,
+				webpage_id : 3700330868175262344,
 			),
 			$client->pageBlockVideo(
 				autoplay : true,
 				loop : true,
 				spoiler : true,
-				video_id : 1530780644000196959,
+				video_id : -4217361123691770774,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -1020,10 +1020,10 @@ $message = $client->message(
 				full_width : true,
 				allow_scrolling : true,
 				url : 'https://docs.liveproto.dev',
-				html : 'TNHwmcRi2zenDo8p',
-				poster_photo_id : -1626287515552692288,
-				w : 41,
-				h : 26,
+				html : 'w0TAqJ8cFrBMxevN',
+				poster_photo_id : -6536367578097256211,
+				w : 5,
+				h : 47,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -1031,10 +1031,10 @@ $message = $client->message(
 			),
 			$client->pageBlockEmbedPost(
 				url : 'https://docs.liveproto.dev',
-				webpage_id : 5844592791948876048,
-				author_photo_id : 2012144844664674019,
-				author : 'dI9fNGWPkqZJRV5O',
-				date : 56,
+				webpage_id : 254523628759155705,
+				author_photo_id : 2526361390532815497,
+				author : 'l26qsVaJDkKWxESC',
+				date : 46,
 				blocks : array(
 					$client->pageBlockUnsupported(),
 					$client->pageBlockTitle(
@@ -1045,7 +1045,7 @@ $message = $client->message(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 6,
+						published_date : 0,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -1058,14 +1058,14 @@ $message = $client->message(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'pmZU3t5EeHTgM4uo',
+						language : 'twNrQ6LZo1b8Ez2T',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'PeA30RjNDEV8Hn1w',
+						name : '7gTKzyA36NOiG5Sj',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -1084,16 +1084,16 @@ $message = $client->message(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -3808799280652624558,
+						photo_id : -644473516925755786,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 3019723254814725842,
+						webpage_id : -838264519694911540,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : -8482528903612481259,
+						video_id : 7601927124519911101,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -1103,18 +1103,18 @@ $message = $client->message(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : '7IlwbKsUhavNGSg2',
-						poster_photo_id : -3844949124228794535,
-						w : 39,
-						h : 64,
+						html : 'oZCmrUltdbExJfns',
+						poster_photo_id : -252020464282688593,
+						w : 1,
+						h : 69,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -5044236340813905832,
-						author_photo_id : 257776442724277610,
-						author : 'z0mp2DqFJXS4MQ9H',
-						date : 20,
+						webpage_id : 777881649060100744,
+						author_photo_id : 1372273076613160000,
+						author : '4My1iSloZOWmx0ps',
+						date : 100,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1256,7 +1256,7 @@ $message = $client->message(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : 4483004554933538077,
+						audio_id : 2938123183122208263,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -1277,8 +1277,8 @@ $message = $client->message(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 0,
-						type : 'p39ldZbjhBknoDiH',
+						start : 77,
+						type : 'lGncQb2SsazgymE7',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -1335,9 +1335,9 @@ $message = $client->message(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 3,
-						w : 50,
-						h : 88,
+						zoom : 6,
+						w : 83,
+						h : 2,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -1359,19 +1359,20 @@ $message = $client->message(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'lmKYZHVnUqXieS5u',
+						source : '7Fnzx8LfB3Z1TijI',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 74,
-						w : 75,
-						h : 15,
+						zoom : 85,
+						w : 37,
+						h : 46,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1426,7 +1427,7 @@ $message = $client->message(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : -3802589321886187751,
+						document_id : 5178958124119359564,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -1446,7 +1447,7 @@ $message = $client->message(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 72,
+						published_date : 86,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -1459,14 +1460,14 @@ $message = $client->message(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : '1uvi0FCxXgjS7nIm',
+						language : '4jZUXgJN23dIcrwY',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'PoAxIgumCX1iEfy4',
+						name : 'ZiDgVeGcFotuU2NX',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -1485,16 +1486,16 @@ $message = $client->message(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -6086280674538884912,
+						photo_id : -861849701459211811,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 5032996190616657501,
+						webpage_id : 3891476428776092824,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 1855672964342458115,
+						video_id : -3175081427311651010,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -1504,18 +1505,18 @@ $message = $client->message(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'IdrtV1Wis7wvLXj6',
-						poster_photo_id : 4555334059355516041,
-						w : 27,
-						h : 98,
+						html : '7jt1FQiVhvNTB3xr',
+						poster_photo_id : -268531334143547098,
+						w : 96,
+						h : 0,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 4626780073184732454,
-						author_photo_id : -4792784058750056386,
-						author : 'PdzWgBf4RUm1uAxh',
-						date : 78,
+						webpage_id : 7918241329935955991,
+						author_photo_id : 452163154548285256,
+						author : 'QWKCnFovikhNBleG',
+						date : 32,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1657,7 +1658,7 @@ $message = $client->message(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : -7408414705674756057,
+						audio_id : 6920261751450950660,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -1678,8 +1679,8 @@ $message = $client->message(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 14,
-						type : 'QDZzPBia1SXHKWON',
+						start : 40,
+						type : 'OgQvK5GSmB4WdneZ',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -1736,9 +1737,9 @@ $message = $client->message(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 52,
-						w : 23,
-						h : 48,
+						zoom : 19,
+						w : 17,
+						h : 27,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -1760,19 +1761,20 @@ $message = $client->message(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'bP6yJYkUXE5VmKOl',
+						source : 'soGgZ9CrTzLJlMEI',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 27,
-						w : 25,
-						h : 51,
+						zoom : 49,
+						w : 82,
+						h : 0,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1827,7 +1829,7 @@ $message = $client->message(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : -8420837568554644088,
+						document_id : -4633160271102950311,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -1847,7 +1849,7 @@ $message = $client->message(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 55,
+						published_date : 52,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -1860,14 +1862,14 @@ $message = $client->message(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'MQuJnCHcLv5dWi2V',
+						language : 'fEZ6JsoNHTp05WGz',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : '62dF3oaArNPKqpet',
+						name : 'WoA8lsidC2JwrjQV',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -1886,16 +1888,16 @@ $message = $client->message(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -3515746715500918821,
+						photo_id : 8885574786293985573,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -957411295118788874,
+						webpage_id : -1298900812513891995,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 453480633156867635,
+						video_id : 7897707404892543659,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -1905,18 +1907,18 @@ $message = $client->message(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : '3c8XRVv5KWYaSOfl',
-						poster_photo_id : -2940491353589294570,
-						w : 89,
-						h : 43,
+						html : 'abUEhJART25xnyYf',
+						poster_photo_id : -9073065776229556246,
+						w : 31,
+						h : 97,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -7926795446305355358,
-						author_photo_id : 3072851453195399547,
-						author : 'ens2zJj7B6PgOrUi',
-						date : 37,
+						webpage_id : -8646389935893356883,
+						author_photo_id : 1953470458411244327,
+						author : '52P4orIvp3SwaKcb',
+						date : 96,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2058,7 +2060,7 @@ $message = $client->message(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : 6784140184437548576,
+						audio_id : 8752654129470161813,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -2079,8 +2081,8 @@ $message = $client->message(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 64,
-						type : 'r6tpcxWdC9PovU4X',
+						start : 34,
+						type : 'ze2YXSM3Z6K7aBVl',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -2137,9 +2139,9 @@ $message = $client->message(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 72,
-						w : 81,
-						h : 96,
+						zoom : 18,
+						w : 59,
+						h : 70,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -2161,19 +2163,20 @@ $message = $client->message(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'gme9TqaAH1Yc8ZnJ',
+						source : 'czMe0YSICBkfFLZR',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 97,
-						w : 73,
-						h : 72,
+						zoom : 2,
+						w : 92,
+						h : 13,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2228,7 +2231,7 @@ $message = $client->message(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 4370404830395664142,
+						document_id : -1119408857403725055,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -2239,11 +2242,11 @@ $message = $client->message(
 			),
 			$client->pageBlockChannel(
 				channel : $client->chatEmpty(
-					id : 4467667307445255099,
+					id : -713407853728385983,
 				),
 			),
 			$client->pageBlockAudio(
-				audio_id : -3954489912333266553,
+				audio_id : -4165305740627854920,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -2271,15 +2274,15 @@ $message = $client->message(
 					$client->pageListOrderedItemText(
 						checkbox : true,
 						checked : true,
-						num : 'huJVnIqGHC0lk8Af',
+						num : '6FUzCYgNmfqcGBbD',
 						text : $client->textEmpty(...),
-						value : 60,
-						type : 'mek0bYqfSE9nu5Bp',
+						value : 68,
+						type : '9CvjRH7E8MDFGltJ',
 					),
 					$client->pageListOrderedItemBlocks(
 						checkbox : true,
 						checked : true,
-						num : 'jzIsGoWSnVuEafBt',
+						num : '31X8OV7UWkgmMbdr',
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2323,12 +2326,12 @@ $message = $client->message(
 							$client->pageBlockButtonRow(...),
 							$client->pageBlockDocument(...),
 						),
-						value : 62,
-						type : 'ptCaXP9TVwl7emOK',
+						value : 5,
+						type : 'rg2OKzVtcne8pFGQ',
 					),
 				),
-				start : 77,
-				type : 'NT8zvKU7LxluMPjt',
+				start : 26,
+				type : 'Mn2G4xsuCeaEHqLQ',
 			),
 			$client->pageBlockDetails(
 				open : true,
@@ -2342,7 +2345,7 @@ $message = $client->message(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 20,
+						published_date : 88,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -2355,14 +2358,14 @@ $message = $client->message(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'A0mL4nPwb85RrzFy',
+						language : 'PUMvhwxgoTznLeiy',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'F7p9YRxavKhUQTJV',
+						name : '7342TARxpEiyoSUl',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -2381,16 +2384,16 @@ $message = $client->message(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -162005896720289718,
+						photo_id : -7184720024482997155,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -5429562668680465290,
+						webpage_id : -7335892980169226464,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 5211612284910756459,
+						video_id : 332907940201867579,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -2400,18 +2403,18 @@ $message = $client->message(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'UfaHAVnZBlKIrkGx',
-						poster_photo_id : -5525347081492949404,
-						w : 67,
-						h : 18,
+						html : 'YIFSXQKc5MGrNmO3',
+						poster_photo_id : 5902026261158834882,
+						w : 56,
+						h : 25,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -1601464340652840170,
-						author_photo_id : -8488590817219359007,
-						author : 'ZbjkIcwmKpEDq7WA',
-						date : 82,
+						webpage_id : 4584643196659194495,
+						author_photo_id : 9187656152217096315,
+						author : 'fjci7qAUDmadwFro',
+						date : 41,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2553,7 +2556,7 @@ $message = $client->message(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : 6083702646826892235,
+						audio_id : 5587757462100908770,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -2574,8 +2577,8 @@ $message = $client->message(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 17,
-						type : 'H4abPlNfiKrhXs06',
+						start : 58,
+						type : 'exO1kJy4nwzFGviN',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -2632,9 +2635,9 @@ $message = $client->message(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 73,
-						w : 97,
-						h : 60,
+						zoom : 75,
+						w : 47,
+						h : 97,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -2656,19 +2659,20 @@ $message = $client->message(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : '9zYoLUPWbQljk5cr',
+						source : 'PjSZxUnD30FV5p2L',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 54,
-						w : 28,
-						h : 89,
+						zoom : 73,
+						w : 85,
+						h : 78,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2723,7 +2727,7 @@ $message = $client->message(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 93968680655187634,
+						document_id : -1607677236566407744,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -2734,20 +2738,20 @@ $message = $client->message(
 				articles : array(
 					$client->pageRelatedArticle(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 2908761635340230706,
-						title : '0dRo3bEABzGgWJ56',
-						description : 'zklSAO2pMHGcfFEe',
-						photo_id : 1169943038030258513,
-						author : 'XzOQkwd4DpUyaxM5',
-						published_date : 37,
+						webpage_id : -4634187216280439131,
+						title : 'Zz1w8v7pgebXHCY4',
+						description : '1xhfQHmGcyYO4r5e',
+						photo_id : 8379459000798591360,
+						author : '1CfgXWEzwva7Hutk',
+						published_date : 70,
 					),
 				),
 			),
 			$client->pageBlockMap(
 				geo : $client->geoPointEmpty(),
-				zoom : 19,
-				w : 74,
-				h : 78,
+				zoom : 99,
+				w : 92,
+				h : 34,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -2772,22 +2776,23 @@ $message = $client->message(
 				text : $client->textEmpty(),
 			),
 			$client->pageBlockMath(
-				source : 'tYkwv4QqCOh5nL9J',
+				source : 'MRqvIE2D7xgnoAXs',
 			),
 			$client->pageBlockThinking(
 				text : $client->textEmpty(),
 			),
 			$client->inputPageBlockMap(
 				geo : $client->inputGeoPointEmpty(),
-				zoom : 39,
-				w : 82,
-				h : 8,
+				zoom : 64,
+				w : 52,
+				h : 81,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
 				),
 			),
 			$client->pageBlockBlockquoteBlocks(
+				collapsed : true,
 				blocks : array(
 					$client->pageBlockUnsupported(),
 					$client->pageBlockTitle(
@@ -2798,7 +2803,7 @@ $message = $client->message(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 40,
+						published_date : 14,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -2811,14 +2816,14 @@ $message = $client->message(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'kpW4jGxtod86hTAD',
+						language : 'sG3Ebf6z1CtBDdIe',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'BKlOkLwYFyaEit17',
+						name : 'ctVl7BgfdmZONWjs',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -2837,16 +2842,16 @@ $message = $client->message(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : 6992152478311621240,
+						photo_id : 982911832087171209,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -1185303754050590998,
+						webpage_id : 6319692507346880466,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 4251614759079598782,
+						video_id : 1967135955129971020,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -2856,18 +2861,18 @@ $message = $client->message(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'DW48ou1OlqPNmG3e',
-						poster_photo_id : 9059619174931131653,
-						w : 99,
-						h : 1,
+						html : 'Pvs5hpFftVXCKGBk',
+						poster_photo_id : 5503040279320718156,
+						w : 51,
+						h : 10,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 3951433862008951284,
-						author_photo_id : 4398606057070393905,
-						author : 'CMyYrma7b1LelSnB',
-						date : 74,
+						webpage_id : 939775108193973787,
+						author_photo_id : 9194173020216504887,
+						author : 'tYSmHIbFcj97MZQd',
+						date : 12,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -3009,7 +3014,7 @@ $message = $client->message(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : -9132832045510472925,
+						audio_id : -6339725536220980617,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -3030,8 +3035,8 @@ $message = $client->message(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 47,
-						type : 'gZCQMGxn2lhqDoA7',
+						start : 92,
+						type : 'Al5YhagMJnUC1cKq',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -3088,9 +3093,9 @@ $message = $client->message(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 27,
-						w : 82,
-						h : 93,
+						zoom : 51,
+						w : 87,
+						h : 71,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -3112,19 +3117,20 @@ $message = $client->message(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'ruhDIq35mHc9Q2Zx',
+						source : '0IrMPnaTkAXbfEWl',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 62,
-						w : 53,
-						h : 64,
+						zoom : 41,
+						w : 89,
+						h : 40,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -3179,7 +3185,7 @@ $message = $client->message(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 5045660406813184086,
+						document_id : 7399759611958807870,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -3198,7 +3204,7 @@ $message = $client->message(
 				),
 			),
 			$client->pageBlockDocument(
-				document_id : -4760936341478683382,
+				document_id : 6523099565037103880,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -3207,136 +3213,136 @@ $message = $client->message(
 		),
 		photos : array(
 			$client->photoEmpty(
-				id : -5145885002052881301,
+				id : 4246872954612354093,
 			),
 			$client->photo(
 				has_stickers : true,
-				id : 9072074215641597980,
-				access_hash : -7244305283767345782,
+				id : 5558920223668711157,
+				access_hash : -1865583283870972236,
 				file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-				date : 49,
+				date : 83,
 				sizes : array(
 					$client->photoSizeEmpty(
-						type : 'ZcDFArweX372OPHB',
+						type : '5ZvW6S2Y7aUP1Vrl',
 					),
 					$client->photoSize(
-						type : 'gjOWIthKHYm79CB0',
-						w : 93,
-						h : 93,
-						size : 38,
+						type : 'tdqXC5ZmOAIoNKgJ',
+						w : 99,
+						h : 25,
+						size : 25,
 					),
 					$client->photoCachedSize(
-						type : 'TpcHtfI95A23OY4k',
-						w : 33,
-						h : 72,
+						type : '5eg9lpG3otLsyiv1',
+						w : 100,
+						h : 59,
 						bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 					),
 					$client->photoStrippedSize(
-						type : '1WaXep43vxgRb9Ld',
+						type : 'L9WJxM4NyEGIZDFV',
 						bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 					),
 					$client->photoSizeProgressive(
-						type : 'ordFOQkLWyAgxR2N',
-						w : 63,
-						h : 26,
-						sizes : array(10),
+						type : 'RegB3bjnVyKLm9Q0',
+						w : 60,
+						h : 71,
+						sizes : array(29),
 					),
 					$client->photoPathSize(
-						type : 'Vo2X9mqGJnsaA4Zz',
+						type : 'VXbGd1Qklh52syUK',
 						bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 					),
 				),
 				video_sizes : array(
 					$client->videoSize(
-						type : 'Ss02jy5O3ImHbroD',
-						w : 42,
-						h : 53,
-						size : 37,
-						video_start_ts : -1408671.630859375,
+						type : 'kcjQbd36e87NC9Er',
+						w : 22,
+						h : 70,
+						size : 79,
+						video_start_ts : 1757575.013671875,
 					),
 					$client->videoSizeEmojiMarkup(
-						emoji_id : 3706071627248023444,
-						background_colors : array(86),
+						emoji_id : 610499228857700206,
+						background_colors : array(55),
 					),
 					$client->videoSizeStickerMarkup(
 						stickerset : $client->inputStickerSetEmpty(...),
-						sticker_id : 3548228581182076049,
-						background_colors : array(48),
+						sticker_id : 5126813869858220855,
+						background_colors : array(71),
 					),
 				),
-				dc_id : 47,
+				dc_id : 51,
 			),
 		),
 		documents : array(
 			$client->documentEmpty(
-				id : -1504606047196482827,
+				id : 8691385045297242559,
 			),
 			$client->document(
-				id : 216028780492065350,
-				access_hash : -4152822024836680895,
+				id : 664733565792035885,
+				access_hash : -2246047311280154169,
 				file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-				date : 31,
-				mime_type : '8KVHyg5jToJGaPnM',
-				size : 8167105643277552322,
+				date : 3,
+				mime_type : 'fOwvVT8mKF3oWX6C',
+				size : 8400253863784117510,
 				thumbs : array(
 					$client->photoSizeEmpty(
-						type : '4iyG2fqW3JrOn6LU',
+						type : '2Mp5j9lx6BmNFwb8',
 					),
 					$client->photoSize(
-						type : 'RZMECz4b0te251Xq',
-						w : 50,
-						h : 70,
-						size : 63,
+						type : '6uglTk254m3vQSjp',
+						w : 38,
+						h : 33,
+						size : 25,
 					),
 					$client->photoCachedSize(
-						type : 'XoFbnrmtCA1T3ap9',
-						w : 5,
-						h : 32,
+						type : 'kwyWeORQgELtBZrx',
+						w : 22,
+						h : 41,
 						bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 					),
 					$client->photoStrippedSize(
-						type : 'VUSPifh1xY74F2rC',
+						type : 'BQtmWxJ6uFiP3opV',
 						bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 					),
 					$client->photoSizeProgressive(
-						type : 'Li19uBHcjWCTUMmf',
-						w : 46,
-						h : 27,
-						sizes : array(0),
+						type : 'c3lYq0iHdOnBGgkI',
+						w : 96,
+						h : 7,
+						sizes : array(75),
 					),
 					$client->photoPathSize(
-						type : 'XDZ4ohtsegFEGwcA',
+						type : 'dVRHn2jfKbECT37J',
 						bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 					),
 				),
 				video_thumbs : array(
 					$client->videoSize(
-						type : 'qI82Tk37btGuwPMN',
-						w : 50,
-						h : 45,
-						size : 72,
-						video_start_ts : 843525.0966796875,
+						type : 'JlBzUFrsZoMbx0aP',
+						w : 58,
+						h : 18,
+						size : 23,
+						video_start_ts : -1962732.8056640625,
 					),
 					$client->videoSizeEmojiMarkup(
-						emoji_id : 7587468191753787487,
-						background_colors : array(24),
+						emoji_id : 7329919228002809634,
+						background_colors : array(75),
 					),
 					$client->videoSizeStickerMarkup(
 						stickerset : $client->inputStickerSetEmpty(...),
-						sticker_id : -6226921085827720901,
-						background_colors : array(69),
+						sticker_id : -478390284957763083,
+						background_colors : array(61),
 					),
 				),
-				dc_id : 85,
+				dc_id : 18,
 				attributes : array(
 					$client->documentAttributeImageSize(
-						w : 4,
-						h : 67,
+						w : 100,
+						h : 56,
 					),
 					$client->documentAttributeAnimated(),
 					$client->documentAttributeSticker(
 						mask : true,
-						alt : '6mzDdFslMHh3pEwb',
+						alt : 'jMlFZW9bs7wYpCtA',
 						stickerset : $client->inputStickerSetEmpty(...),
 						mask_coords : $client->maskCoords(...),
 					),
@@ -3344,28 +3350,28 @@ $message = $client->message(
 						round_message : true,
 						supports_streaming : true,
 						nosound : true,
-						duration : 1399345.607421875,
-						w : 79,
-						h : 29,
-						preload_prefix_size : 75,
-						video_start_ts : -167751.1728515625,
-						video_codec : 'zoAcFfMidDKgRX4S',
+						duration : 1316308.244140625,
+						w : 67,
+						h : 20,
+						preload_prefix_size : 25,
+						video_start_ts : -833370.5693359375,
+						video_codec : '137gkElD9z4qACJy',
 					),
 					$client->documentAttributeAudio(
 						voice : true,
-						duration : 56,
-						title : 'pM8zFcNa9KYQOgA4',
-						performer : 'Uuj8c1BNTm3DrfhF',
+						duration : 52,
+						title : 'XT4FdH8JEtak6M1r',
+						performer : 'Qo5nO4FPf8t7R9M3',
 						waveform : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 					),
 					$client->documentAttributeFilename(
-						file_name : 'r1c2nqWwAsjaQOVI',
+						file_name : 'CK8l9xXYghnFuTW6',
 					),
 					$client->documentAttributeHasStickers(),
 					$client->documentAttributeCustomEmoji(
 						free : true,
 						text_color : true,
-						alt : 'jsYyVbuLpnJHo9zP',
+						alt : 'rYAlH7doPLzsCq6G',
 						stickerset : $client->inputStickerSetEmpty(...),
 					),
 				),

@@ -2,7 +2,7 @@
 
 **Description** : *Current peer*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 peerSelfLocated#f8ec284b expires:int = PeerLocated;
@@ -28,6 +28,6 @@ peerSelfLocated#f8ec284b expires:int = PeerLocated;
 
 ```php
 $peerLocated = $client->peerSelfLocated(
-	expires : 65,
+	expires : 30,
 );
 ```

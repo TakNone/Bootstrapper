@@ -2,7 +2,7 @@
 
 **Description** : *Whether people can see your bio*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPrivacyKeyAbout#3823cc40 = InputPrivacyKey;

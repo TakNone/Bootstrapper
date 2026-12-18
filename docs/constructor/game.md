@@ -2,7 +2,7 @@
 
 **Description** : *Indicates an already sent game*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 game#bdf9653b flags:# id:long access_hash:long short_name:string title:string description:string photo:Photo document:flags.0?Document = Game;
@@ -35,16 +35,16 @@ game#bdf9653b flags:# id:long access_hash:long short_name:string title:string de
 
 ```php
 $game = $client->game(
-	id : -3057705720151688770,
-	access_hash : 4383635179812793507,
-	short_name : 'B7kTsPanYtGFhSKl',
-	title : 'uITfUnJ4zYhPxFQN',
-	description : '4kMsDjAvQcFtXPqW',
+	id : -227865623116223236,
+	access_hash : 9189874558196619410,
+	short_name : 'V2lGm40D79PLXcqy',
+	title : 'goTs92FBYPp60x3c',
+	description : 'VWtY2UvPzcOBZrsF',
 	photo : $client->photoEmpty(
-		id : 583352988449980565,
+		id : -6769311257789263772,
 	),
 	document : $client->documentEmpty(
-		id : -861662670019960875,
+		id : 443250103562349500,
 	),
 );
 ```

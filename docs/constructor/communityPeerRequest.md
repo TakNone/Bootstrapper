@@ -1,6 +1,6 @@
 # communityPeerRequest
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 communityPeerRequest#7beafa85 flags:# visible:flags.0?true peer:Peer requested_by:long date:int = CommunityPeerRequest;
@@ -32,9 +32,9 @@ communityPeerRequest#7beafa85 flags:# visible:flags.0?true peer:Peer requested_b
 $communityPeerRequest = $client->communityPeerRequest(
 	visible : true,
 	peer : $client->peerUser(
-		user_id : -3474787366726379544,
+		user_id : -6007113125810720423,
 	),
-	requested_by : -1705904147990635230,
-	date : 95,
+	requested_by : -6303958736094011054,
+	date : 0,
 );
 ```

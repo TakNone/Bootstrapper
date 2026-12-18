@@ -2,7 +2,7 @@
 
 **Description** : *Restriction reason*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 restrictionReason#d072acb4 platform:string reason:string text:string = RestrictionReason;
@@ -30,8 +30,8 @@ restrictionReason#d072acb4 platform:string reason:string text:string = Restricti
 
 ```php
 $restrictionReason = $client->restrictionReason(
-	platform : '3hUOcJlWLmgYvjE1',
-	reason : 'nFErk7UK5D2YW8xq',
-	text : 'DkRQdKmP1GvEhTgx',
+	platform : 'f7pVZR6zS1UCAvOe',
+	reason : 'UlzORuKkZ1FwHeL4',
+	text : '4yXxdu8WqFmiD9jM',
 );
 ```

@@ -1,6 +1,6 @@
 # communityForbidden
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 communityForbidden#fd3cdab8 flags:# id:long access_hash:flags.13?long title:string = Chat;
@@ -29,8 +29,8 @@ communityForbidden#fd3cdab8 flags:# id:long access_hash:flags.13?long title:stri
 
 ```php
 $chat = $client->communityForbidden(
-	id : -7615897353694966343,
-	access_hash : -3532602589872329009,
-	title : 'PlJtXDN1hHw7gykf',
+	id : 1999762059626667976,
+	access_hash : 4344050731365750927,
+	title : 'V9lyEeBCrjLG7KMa',
 );
 ```

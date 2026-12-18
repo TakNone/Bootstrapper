@@ -2,7 +2,7 @@
 
 **Description** : *A simple document with a file name*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 documentAttributeFilename#15590068 file_name:string = DocumentAttribute;
@@ -28,6 +28,6 @@ documentAttributeFilename#15590068 file_name:string = DocumentAttribute;
 
 ```php
 $documentAttribute = $client->documentAttributeFilename(
-	file_name : 'oBNtenJ9yGsiqL36',
+	file_name : '7e5tyPxNG6R2ihVF',
 );
 ```

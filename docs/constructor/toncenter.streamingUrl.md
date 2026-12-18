@@ -1,6 +1,6 @@
 # toncenter.streamingUrl
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 toncenter.streamingUrl#19887601 url:string expires:int = toncenter.StreamingUrl;
@@ -28,6 +28,6 @@ toncenter.streamingUrl#19887601 url:string expires:int = toncenter.StreamingUrl;
 ```php
 $toncenterStreamingUrl = $client->toncenter->streamingUrl(
 	url : 'https://docs.liveproto.dev',
-	expires : 17,
+	expires : 62,
 );
 ```

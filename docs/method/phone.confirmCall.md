@@ -2,7 +2,7 @@
 
 **Description** : *Complete phone call E2E encryption key exchange &raquo;, see here &raquo; for more info on the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.confirmCall#2efe1722 peer:InputPhoneCall g_a:bytes key_fingerprint:long protocol:PhoneCallProtocol = phone.PhoneCall;
@@ -41,17 +41,17 @@ phone.confirmCall#2efe1722 peer:InputPhoneCall g_a:bytes key_fingerprint:long pr
 ```php
 $phonePhoneCall = $client->phone->confirmCall(
 	peer : $client->inputPhoneCall(
-		id : 749783788025687611,
-		access_hash : -7164125742650394600,
+		id : 335023223600468071,
+		access_hash : 5995188255524883420,
 	),
 	g_a : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	key_fingerprint : -7033765208048240810,
+	key_fingerprint : -5718078039103812774,
 	protocol : $client->phoneCallProtocol(
 		udp_p2p : true,
 		udp_reflector : true,
-		min_layer : 51,
-		max_layer : 89,
-		library_versions : array('IHVdyl7Q0DihYOof'),
+		min_layer : 96,
+		max_layer : 6,
+		library_versions : array('6h8sn3LkojaezAGE'),
 	),
 );
 ```

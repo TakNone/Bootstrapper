@@ -2,7 +2,7 @@
 
 **Description** : *Sends a Telegram Passport authorization form, effectively sharing data with the service*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.acceptAuthorization#f3ed4c73 bot_id:long scope:string public_key:string value_hashes:Vector<SecureValueHash> credentials:SecureCredentialsEncrypted = Bool;
@@ -41,9 +41,9 @@ account.acceptAuthorization#f3ed4c73 bot_id:long scope:string public_key:string 
 
 ```php
 $bool = $client->account->acceptAuthorization(
-	bot_id : -7855893639055482316,
-	scope : 'B3zJwQ7AvH8juUgp',
-	public_key : 'M1Hd4skjVfrQgwbh',
+	bot_id : 1241833780284168923,
+	scope : 'B6dO30Nq8cK4ymEA',
+	public_key : 'JxFiVZpzY1yQwans',
 	value_hashes : array(
 		$client->secureValueHash(
 			type : $client->secureValueTypePersonalDetails(),

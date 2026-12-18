@@ -2,7 +2,7 @@
 
 **Description** : *Statistics for a poll sent in a message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stats.pollStats#2999beed votes_graph:StatsGraph = stats.PollStats;

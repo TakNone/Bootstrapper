@@ -1,6 +1,6 @@
 # inputMediaWidgetId
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaWidgetId#7c855cb5 flags:# widget_id:long chat_data:flags.0?string = InputMedia;
@@ -28,7 +28,7 @@ inputMediaWidgetId#7c855cb5 flags:# widget_id:long chat_data:flags.0?string = In
 
 ```php
 $inputMedia = $client->inputMediaWidgetId(
-	widget_id : 7971772671548157689,
-	chat_data : '8RaQq9vtLxUWoFgr',
+	widget_id : 6519598896031921997,
+	chat_data : 'wOC5ZcarXTL7QpN8',
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Obtain the list of users that have viewed a specific story we posted*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.getStoryViewsList#7ed23c57 flags:# just_contacts:flags.0?true reactions_first:flags.2?true forwards_first:flags.3?true peer:InputPeer q:flags.1?string id:int offset:string limit:int = stories.StoryViewsList;
@@ -49,9 +49,9 @@ $storiesStoryViewsList = $client->stories->getStoryViewsList(
 	reactions_first : true,
 	forwards_first : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	q : '3eASNatqWZijTEQr',
-	id : 47,
-	offset : 'Grksipou3NBcXzOC',
-	limit : 69,
+	q : 'untH9xcE8Dm27yGi',
+	id : 54,
+	offset : 'DWP2Nr7RTzGeVKpn',
+	limit : 98,
 );
 ```

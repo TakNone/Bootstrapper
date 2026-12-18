@@ -2,7 +2,7 @@
 
 **Description** : *The Telegram Star balance of a channel/bot we own has changed &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateStarsRevenueStatus#a584b019 peer:Peer status:StarsRevenueStatus = Update;
@@ -30,23 +30,23 @@ updateStarsRevenueStatus#a584b019 peer:Peer status:StarsRevenueStatus = Update;
 ```php
 $update = $client->updateStarsRevenueStatus(
 	peer : $client->peerUser(
-		user_id : -5314920681494269335,
+		user_id : 2916653026524364110,
 	),
 	status : $client->starsRevenueStatus(
 		withdrawal_enabled : true,
 		current_balance : $client->starsAmount(
-			amount : 8997962826821543851,
-			nanos : 73,
+			amount : -1934192344803305051,
+			nanos : 86,
 		),
 		available_balance : $client->starsAmount(
-			amount : -6585445405416119116,
-			nanos : 17,
+			amount : -7582709025117034244,
+			nanos : 22,
 		),
 		overall_revenue : $client->starsAmount(
-			amount : 1368881544304782251,
-			nanos : 77,
+			amount : 7398046658669608105,
+			nanos : 37,
 		),
-		next_withdrawal_at : 56,
+		next_withdrawal_at : 84,
 	),
 );
 ```

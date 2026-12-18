@@ -2,7 +2,7 @@
 
 **Description** : *Get new strings in language pack*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 langpack.getDifference#cd984aa5 lang_pack:string lang_code:string from_version:int = LangPackDifference;
@@ -38,8 +38,8 @@ langpack.getDifference#cd984aa5 lang_pack:string lang_code:string from_version:i
 
 ```php
 $langPackDifference = $client->langpack->getDifference(
-	lang_pack : 'VXFv7HJZ1z6SE9RM',
-	lang_code : 'p8j209VPFLHCYE7S',
-	from_version : 41,
+	lang_pack : 'FY9ZGuCj07cJwtSz',
+	lang_code : 'yZ9v1QFVN6RofAsq',
+	from_version : 51,
 );
 ```

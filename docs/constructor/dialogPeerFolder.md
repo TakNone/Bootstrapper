@@ -2,7 +2,7 @@
 
 **Description** : *Peer folder*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 dialogPeerFolder#514519e2 folder_id:int = DialogPeer;

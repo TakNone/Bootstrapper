@@ -2,7 +2,7 @@
 
 **Description** : *Install a stickerset*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.installStickerSet#c78fe460 stickerset:InputStickerSet archived:Bool = messages.StickerSetInstallResult;

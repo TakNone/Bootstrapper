@@ -2,7 +2,7 @@
 
 **Description** : *Reorder active usernames*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.reorderUsernames#b45ced1d channel:InputChannel order:Vector<string> = Bool;
@@ -39,6 +39,6 @@ channels.reorderUsernames#b45ced1d channel:InputChannel order:Vector<string> = B
 ```php
 $bool = $client->channels->reorderUsernames(
 	channel : $client->get_input_channel(channel : '@LiveProto'),
-	order : array('OvnQPcWst3z95ReI'),
+	order : array('nTpfBE4yl1NHuOb7'),
 );
 ```

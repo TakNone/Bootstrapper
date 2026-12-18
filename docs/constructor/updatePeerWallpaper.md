@@ -2,7 +2,7 @@
 
 **Description** : *The wallpaper &raquo; of a given peer has changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updatePeerWallpaper#ae3f101d flags:# wallpaper_overridden:flags.1?true peer:Peer wallpaper:flags.0?WallPaper = Update;
@@ -33,29 +33,29 @@ updatePeerWallpaper#ae3f101d flags:# wallpaper_overridden:flags.1?true peer:Peer
 $update = $client->updatePeerWallpaper(
 	wallpaper_overridden : true,
 	peer : $client->peerUser(
-		user_id : 8308653582896192261,
+		user_id : 3681949265786029130,
 	),
 	wallpaper : $client->wallPaper(
-		id : 3232385496964715526,
+		id : 2169016156241671417,
 		creator : true,
 		default : true,
 		pattern : true,
 		dark : true,
-		access_hash : 881163269822535507,
-		slug : 'bpEjXdg7Mq2faIhZ',
+		access_hash : 3789149808172723986,
+		slug : 'aFgHVNj3rty1WxDL',
 		document : $client->documentEmpty(
-			id : -4475828387952317036,
+			id : -5876727927257980543,
 		),
 		settings : $client->wallPaperSettings(
 			blur : true,
 			motion : true,
-			background_color : 73,
-			second_background_color : 93,
-			third_background_color : 1,
-			fourth_background_color : 64,
-			intensity : 81,
-			rotation : 57,
-			emoticon : 'B0Gxfo5p6LU37i9s',
+			background_color : 18,
+			second_background_color : 16,
+			third_background_color : 70,
+			fourth_background_color : 13,
+			intensity : 76,
+			rotation : 63,
+			emoticon : 'Ezu48fGjsL032Ooc',
 		),
 	),
 );

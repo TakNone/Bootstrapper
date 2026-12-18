@@ -2,7 +2,7 @@
 
 **Description** : *Represents a forum topic*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 forumTopic#fcdad815 flags:# my:flags.1?true closed:flags.2?true pinned:flags.3?true short:flags.5?true hidden:flags.6?true title_missing:flags.7?true id:int date:int peer:Peer title:string icon_color:int icon_emoji_id:flags.0?long top_message:int read_inbox_max_id:int read_outbox_max_id:int unread_count:int unread_mentions_count:int unread_reactions_count:int unread_poll_votes_count:int from_id:Peer notify_settings:PeerNotifySettings draft:flags.4?DraftMessage = ForumTopic;
@@ -56,39 +56,47 @@ $forumTopic = $client->forumTopic(
 	short : true,
 	hidden : true,
 	title_missing : true,
-	id : 63,
-	date : 0,
+	id : 89,
+	date : 62,
 	peer : $client->peerUser(
-		user_id : 464554291106691251,
+		user_id : 2218187098718276035,
 	),
-	title : 'HCfA7kKpVo14EYXQ',
-	icon_color : 32,
-	icon_emoji_id : 3545469225090115652,
-	top_message : 33,
-	read_inbox_max_id : 77,
-	read_outbox_max_id : 32,
-	unread_count : 90,
-	unread_mentions_count : 64,
-	unread_reactions_count : 48,
-	unread_poll_votes_count : 51,
+	title : 'Zi26NjMKGu0vTLXF',
+	icon_color : 34,
+	icon_emoji_id : -8386391217379024192,
+	top_message : 36,
+	read_inbox_max_id : 0,
+	read_outbox_max_id : 64,
+	unread_count : 44,
+	unread_mentions_count : 67,
+	unread_reactions_count : 92,
+	unread_poll_votes_count : 96,
 	from_id : $client->peerUser(
-		user_id : 4948473083989338428,
+		user_id : -9115827240745210545,
 	),
 	notify_settings : $client->peerNotifySettings(
 		show_previews : true,
-		silent : true,
-		mute_until : 87,
+		silent : false,
+		mute_until : 38,
 		ios_sound : $client->notificationSoundDefault(),
 		android_sound : $client->notificationSoundDefault(),
 		other_sound : $client->notificationSoundDefault(),
-		stories_muted : true,
+		stories_muted : false,
 		stories_hide_sender : false,
 		stories_ios_sound : $client->notificationSoundDefault(),
 		stories_android_sound : $client->notificationSoundDefault(),
 		stories_other_sound : $client->notificationSoundDefault(),
 	),
 	draft : $client->draftMessageEmpty(
-		date : 49,
+		date : 3,
+		ai_style : $client->inputAiComposeStyle(
+			emojify : true,
+			proofread : true,
+			tone : $client->inputAiComposeToneDefault(
+				tone : 'ApOG0a8t5EIgfeHX',
+			),
+			to_lang : 'kePcCfitsSJbIOLT',
+		),
 	),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Event that occurred in the application*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputAppEvent#1d1b1245 time:double type:string peer:long data:JSONValue = InputAppEvent;
@@ -31,9 +31,9 @@ inputAppEvent#1d1b1245 time:double type:string peer:long data:JSONValue = InputA
 
 ```php
 $inputAppEvent = $client->inputAppEvent(
-	time : -1030922.78515625,
-	type : 'HcorMCm5yWnBxiaz',
-	peer : 4448697157888125936,
+	time : -432761.3046875,
+	type : 'JPbrlSa1jqByUG5f',
+	peer : -769481494839294608,
 	data : $client->jsonNull(),
 );
 ```

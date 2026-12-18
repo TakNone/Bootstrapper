@@ -2,7 +2,7 @@
 
 **Description** : *Page footer*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageBlockFooter#48870999 text:RichText = PageBlock;

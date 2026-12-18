@@ -2,7 +2,7 @@
 
 **Description** : *Ordered list of text items*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageListOrderedItemText#15031189 flags:# checkbox:flags.0?true checked:flags.1?true num:flags.2?string text:RichText value:flags.3?int type:flags.4?string = PageListOrderedItem;
@@ -36,9 +36,9 @@ pageListOrderedItemText#15031189 flags:# checkbox:flags.0?true checked:flags.1?t
 $pageListOrderedItem = $client->pageListOrderedItemText(
 	checkbox : true,
 	checked : true,
-	num : 'cO479xfyhnPAi2eH',
+	num : 'CuOBgWmVLaPUZY0q',
 	text : $client->textEmpty(),
-	value : 66,
-	type : 'tHNrCDjki8nF6syq',
+	value : 30,
+	type : 'DxBIN6h7aqrbyngz',
 );
 ```

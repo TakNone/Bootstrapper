@@ -1,6 +1,6 @@
 # InputRichFile
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputRichFilePhoto#9b00622b id:string photo:InputPhoto = InputRichFile;

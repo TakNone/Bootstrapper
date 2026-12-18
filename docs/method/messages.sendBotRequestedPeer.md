@@ -2,7 +2,7 @@
 
 **Description** : *Send one or more chosen peers, as requested by a keyboardButtonRequestPeer button*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.sendBotRequestedPeer#6c5cf2a7 flags:# peer:InputPeer msg_id:flags.0?int webapp_req_id:flags.1?string button_id:int requested_peers:Vector<InputPeer> = Updates;
@@ -43,9 +43,9 @@ messages.sendBotRequestedPeer#6c5cf2a7 flags:# peer:InputPeer msg_id:flags.0?int
 ```php
 $updates = $client->messages->sendBotRequestedPeer(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	msg_id : 60,
-	webapp_req_id : 'xa4eVMSWhDv2oYti',
-	button_id : 84,
+	msg_id : 8,
+	webapp_req_id : 'zyIZ24xvPTpnrRec',
+	button_id : 72,
 	requested_peers : array($client->get_input_peer(peer : '@LiveProtoChat')),
 );
 ```

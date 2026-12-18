@@ -2,7 +2,7 @@
 
 **Description** : *Chat invite*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatInviteAlready#5a686d7c chat:Chat = ChatInvite;

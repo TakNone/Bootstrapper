@@ -2,7 +2,7 @@
 
 **Description** : *Animated emojis stickerset*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputStickerSetAnimatedEmoji#28703c8 = InputStickerSet;

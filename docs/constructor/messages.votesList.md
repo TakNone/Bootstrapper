@@ -2,7 +2,7 @@
 
 **Description** : *How users voted in a poll*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.votesList#4899484e flags:# count:int votes:Vector<MessagePeerVote> chats:Vector<Chat> users:Vector<User> next_offset:flags.0?string = messages.VotesList;
@@ -33,32 +33,32 @@ messages.votesList#4899484e flags:# count:int votes:Vector<MessagePeerVote> chat
 
 ```php
 $messagesVotesList = $client->messages->votesList(
-	count : 65,
+	count : 14,
 	votes : array(
 		$client->messagePeerVote(
 			peer : $client->peerUser(
-				user_id : 3020819353500319735,
+				user_id : 4014995097624935998,
 			),
 			option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-			date : 16,
+			date : 20,
 		),
 		$client->messagePeerVoteInputOption(
 			peer : $client->peerUser(
-				user_id : 238376920022871902,
+				user_id : -8760318153219223817,
 			),
-			date : 58,
+			date : 57,
 		),
 		$client->messagePeerVoteMultiple(
 			peer : $client->peerUser(
-				user_id : 1876621387834559893,
+				user_id : 9012533158680698213,
 			),
 			options : array("\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f"),
-			date : 76,
+			date : 48,
 		),
 	),
 	chats : array(
 		$client->chatEmpty(
-			id : 4559413232912247447,
+			id : -3877222893256454852,
 		),
 		$client->chat(
 			creator : true,
@@ -67,12 +67,12 @@ $messagesVotesList = $client->messages->votesList(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : 2095494065664492556,
-			title : '3NvITnBCFMox9jzu',
+			id : 1087149949939627474,
+			title : 'GfntwSo34Av7gr8P',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 39,
-			date : 60,
-			version : 16,
+			participants_count : 7,
+			date : 55,
+			version : 98,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -119,12 +119,12 @@ $messagesVotesList = $client->messages->votesList(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 77,
+				until_date : 67,
 			),
 		),
 		$client->chatForbidden(
-			id : 7378498096645816172,
-			title : 'rGL4lV2MeZBUX8xS',
+			id : 7516728778754407189,
+			title : 'jH6uFkgJoxc4rL1V',
 		),
 		$client->channel(
 			creator : true,
@@ -157,17 +157,17 @@ $messagesVotesList = $client->messages->votesList(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : 8716467134138722737,
-			access_hash : -6522574466802871059,
-			title : 'kRdus1mV2HSUiAMO',
+			id : 6805755253318270470,
+			access_hash : 6197010652761876851,
+			title : 'K1XJYzF0GHBfaIdt',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 68,
+			date : 86,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'jDwLYm72F5XPsE4y',
-					reason : 'UZ0tHmJhdjwWlGXK',
-					text : 'TQOfmyaDUvwSbdo4',
+					platform : 'azpZYt4lOBycbjnh',
+					reason : 'i64vHRn7YIQqPUdC',
+					text : 'kjrsTlz6dFfcPLX1',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -215,7 +215,7 @@ $messagesVotesList = $client->messages->votesList(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 33,
+				until_date : 26,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -241,9 +241,9 @@ $messagesVotesList = $client->messages->votesList(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 89,
+				until_date : 32,
 			),
-			participants_count : 74,
+			participants_count : 95,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -255,49 +255,49 @@ $messagesVotesList = $client->messages->votesList(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 43,
+				max_id : 11,
 			),
 			color : $client->peerColor(
-				color : 19,
-				background_emoji_id : 1188862750604073912,
+				color : 71,
+				background_emoji_id : 2863097810045702721,
 			),
 			profile_color : $client->peerColor(
-				color : 8,
-				background_emoji_id : -5230424010756096957,
+				color : 34,
+				background_emoji_id : -3944972669868567367,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 54,
-			subscription_until_date : 16,
-			bot_verification_icon : -4106102216681811293,
-			send_paid_messages_stars : -1371183940814543755,
-			linked_monoforum_id : -592213688263527195,
-			linked_community_id : 4492715021576466745,
-			pinned_msg_id : 68,
+			level : 44,
+			subscription_until_date : 35,
+			bot_verification_icon : -8321566995241899467,
+			send_paid_messages_stars : -659958596948771,
+			linked_monoforum_id : -835827700790079608,
+			linked_community_id : -2183517096077071624,
+			pinned_msg_id : 78,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : -5016523027025779112,
-			access_hash : 4528438023289558394,
-			title : 'S8pel6THcB3nAY0y',
-			until_date : 46,
+			id : -6538316294128259751,
+			access_hash : 6924624494933867207,
+			title : 'Yup3HGfew1lBJZic',
+			until_date : 98,
 		),
 		$client->communityForbidden(
-			id : -420977304170939374,
-			access_hash : -3741297542542434284,
-			title : 'CsvWrMAd1FnpB7yh',
+			id : -2776396401845253860,
+			access_hash : 6975925080770206710,
+			title : 'SMOpvDXRoz02nx1L',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : -3706949323779327050,
-			access_hash : 4808473879409783429,
-			title : 'H0m8OeNConUGxsuk',
+			id : -7313389718970382870,
+			access_hash : 6620430639570129496,
+			title : 'u7H8QbUR2nsepvdN',
 			photo : $client->chatPhotoEmpty(),
-			date : 80,
+			date : 0,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -343,13 +343,13 @@ $messagesVotesList = $client->messages->votesList(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 54,
+				until_date : 59,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -3123736616226800572,
+			id : -2662677998882983809,
 		),
 		$client->user(
 			self : true,
@@ -383,24 +383,24 @@ $messagesVotesList = $client->messages->votesList(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 3054331535354762956,
-			access_hash : -2439848400574170699,
+			id : -2209929152494688985,
+			access_hash : -2986415917026861713,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 47,
+			bot_info_version : 90,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'f1rqDcRVZaQS2sTp',
-					reason : 'MfDcsNzB6oIgEV58',
-					text : 'IJUXzY1VP9sRpLoO',
+					platform : '3H0LTGcwjAuvfCRB',
+					reason : 'f6bKd7CyJWcsBLvU',
+					text : '7QnVstSjr5hClDxf',
 				),
 			),
-			bot_inline_placeholder : '5Xm7ns9MgCoNBiwW',
-			lang_code : 'aVBtTzWOXQKbMy6d',
+			bot_inline_placeholder : 'leKJIHiD8x4fXn3s',
+			lang_code : '4dmbNyJiHzkRW5nt',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -413,22 +413,22 @@ $messagesVotesList = $client->messages->votesList(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 96,
+				max_id : 59,
 			),
 			color : $client->peerColor(
-				color : 26,
-				background_emoji_id : -1239311589934227643,
+				color : 67,
+				background_emoji_id : -9211818112332392419,
 			),
 			profile_color : $client->peerColor(
-				color : 2,
-				background_emoji_id : 1457720319258436350,
+				color : 39,
+				background_emoji_id : 7815157940788817687,
 			),
-			bot_active_users : 64,
-			bot_verification_icon : 4680933655655064759,
-			send_paid_messages_stars : 6587256366046092254,
-			linked_community_id : 903817598533209392,
+			bot_active_users : 9,
+			bot_verification_icon : 3733098945579903388,
+			send_paid_messages_stars : 6686364521218039655,
+			linked_community_id : -5549904444968111674,
 		),
 	),
-	next_offset : 'HSZXaE43xKGeNO7F',
+	next_offset : 'tdWoR0IVzGOqcKkb',
 );
 ```

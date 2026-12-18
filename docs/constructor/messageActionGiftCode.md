@@ -2,7 +2,7 @@
 
 **Description** : *Contains a Telegram Premium giftcode link*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionGiftCode#31c48347 flags:# via_giveaway:flags.0?true unclaimed:flags.5?true boost_peer:flags.1?Peer days:int slug:string currency:flags.2?string amount:flags.2?long crypto_currency:flags.3?string crypto_amount:flags.3?long message:flags.4?TextWithEntities = MessageAction;
@@ -41,106 +41,106 @@ $messageAction = $client->messageActionGiftCode(
 	via_giveaway : true,
 	unclaimed : true,
 	boost_peer : $client->peerUser(
-		user_id : -3116015249079563960,
+		user_id : -6589835030260487837,
 	),
-	days : 23,
-	slug : 'HRhnUkAv2NgzB7c4',
-	currency : 'T2do7wu0ZMVapzeW',
-	amount : -872961741718461871,
-	crypto_currency : 'sTrH4v9dinCbaGBU',
-	crypto_amount : 6239680079330554758,
+	days : 74,
+	slug : 'B5zef21jWwDnqP74',
+	currency : 'Pc1ulnp9NQsa5HeE',
+	amount : 4468457088114155804,
+	crypto_currency : 'MfdA6WISegxw78qc',
+	crypto_amount : 2672015536798275586,
 	message : $client->textWithEntities(
-		text : 'xenDjtWqyuEo7IRA',
+		text : '87YHQrmxcSWg9nIP',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 36,
+				length : 81,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 96,
+				length : 73,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 73,
+				length : 76,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 22,
+				length : 4,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 15,
+				length : 95,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 18,
+				length : 97,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 39,
+				length : 10,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 80,
+				length : 91,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 17,
+				length : 89,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 43,
-				language : '1fVFtsU68eCIEoRy',
+				length : 46,
+				language : 'MtjQOrKuVxaCD6hp',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 31,
+				length : 21,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 76,
-				user_id : -7231631139589930215,
+				length : 60,
+				user_id : -2288684950702798873,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 33,
+				length : 51,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 78,
+				length : 43,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 32,
+				length : 2,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 10,
+				length : 93,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 62,
+				length : 2,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 12,
+				length : 83,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 70,
+				length : 4,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 41,
-				document_id : 914961064025784433,
+				length : 89,
+				document_id : -4800768183203117321,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 28,
+				length : 89,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -150,25 +150,25 @@ $messageAction = $client->messageActionGiftCode(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 36,
-				date : 15,
+				length : 33,
+				date : 19,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 27,
+				length : 6,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 24,
-				old_text : 'PclXSNFTn4q3DABf',
+				length : 61,
+				old_text : '3iqU2gItLPZjHKhk',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 51,
+				length : 24,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 10,
+				length : 56,
 			),
 		),
 	),

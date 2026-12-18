@@ -2,7 +2,7 @@
 
 **Description** : *Language pack updated*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateLangPack#56022f4d difference:LangPackDifference = Update;
@@ -29,25 +29,25 @@ updateLangPack#56022f4d difference:LangPackDifference = Update;
 ```php
 $update = $client->updateLangPack(
 	difference : $client->langPackDifference(
-		lang_code : 'U6lZEb4He7MtrQPC',
-		from_version : 10,
-		version : 62,
+		lang_code : 'ILOpnMRXUiGcS9Tb',
+		from_version : 13,
+		version : 5,
 		strings : array(
 			$client->langPackString(
-				key : 'buj1o7nORWrYEspL',
-				value : 'Agk623nYxf1NaTMP',
+				key : '0AKpaYFjVZM5t2yI',
+				value : '8B3YXGDWh2UKbrml',
 			),
 			$client->langPackStringPluralized(
-				key : 'hfKcwW5DLmZM1kxo',
-				zero_value : 'AFT5dbU1fzrL0R3x',
-				one_value : 'jrNmO6ISJ2VkFGni',
-				two_value : 'GQd57ntLxHPCi4pZ',
-				few_value : 'JGM5lnHqELkKjX4u',
-				many_value : 'cHQOwgGu8ysP2r1v',
-				other_value : '46jamtRIflzdwMYS',
+				key : '2PblI03eXOstpwxi',
+				zero_value : 'c5mWoOguyxhVnGIE',
+				one_value : 'C5kwLxHSvYZgMiEh',
+				two_value : 'knxrg8Uj2IcqwPEa',
+				few_value : 'noqAxEDQ65sSG8Lw',
+				many_value : 'G2boZhnpSzQKLXjy',
+				other_value : 'jC6I4fghP1KA3RXY',
 			),
 			$client->langPackStringDeleted(
-				key : 'hS5WXUYcfZM24nDH',
+				key : '0XxSYLuzI4b6UOnW',
 			),
 		),
 	),

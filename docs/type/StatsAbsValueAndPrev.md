@@ -2,7 +2,7 @@
 
 **Description** : *Channel statistics value pair*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 statsAbsValueAndPrev#cb43acde current:double previous:double = StatsAbsValueAndPrev;

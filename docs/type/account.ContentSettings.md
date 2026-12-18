@@ -2,7 +2,7 @@
 
 **Description** : *Sensitive content settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.contentSettings#57e28221 flags:# sensitive_enabled:flags.0?true sensitive_can_change:flags.1?true = account.ContentSettings;

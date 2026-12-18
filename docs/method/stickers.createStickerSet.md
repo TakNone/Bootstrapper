@@ -2,7 +2,7 @@
 
 **Description** : *Create a stickerset*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stickers.createStickerSet#9021ab67 flags:# masks:flags.0?true emojis:flags.5?true text_color:flags.6?true user_id:InputUser title:string short_name:string thumb:flags.2?InputDocument stickers:Vector<InputStickerSetItem> software:flags.3?string = messages.StickerSet;
@@ -67,22 +67,22 @@ $messagesStickerSet = $client->stickers->createStickerSet(
 	emojis : true,
 	text_color : true,
 	user_id : $client->get_input_user(user : '@TakNone'),
-	title : 'wedX3cYMOx5Khj8v',
-	short_name : 't21INwOPpslqGTDX',
+	title : 'QSMAroyDlYNKs3nE',
+	short_name : 'nrqslQA3uecJ7gx0',
 	thumb : $client->inputDocumentEmpty(),
 	stickers : array(
 		$client->inputStickerSetItem(
 			document : $client->inputDocumentEmpty(),
-			emoji : 'z2ZyDaXNvcOKmR9I',
+			emoji : 'HLBxcMACzsdV9m1k',
 			mask_coords : $client->maskCoords(
-				n : 79,
-				x : -1717067.2919921875,
-				y : -1921395.423828125,
-				zoom : 975589.9462890625,
+				n : 13,
+				x : -1917109.158203125,
+				y : -712331.3603515625,
+				zoom : -1952060.900390625,
 			),
-			keywords : 'gHwluN7G1st0J3Vz',
+			keywords : 'VpAU8kfMKRvzq7we',
 		),
 	),
-	software : 'CaAvQ6GE7JXY8S43',
+	software : 'Fc8G5a3EKRrpB1tL',
 );
 ```

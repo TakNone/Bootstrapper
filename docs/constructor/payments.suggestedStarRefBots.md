@@ -2,7 +2,7 @@
 
 **Description** : *A list of suggested mini apps with available affiliate programs*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.suggestedStarRefBots#b4d5d859 flags:# count:int suggested_bots:Vector<StarRefProgram> users:Vector<User> next_offset:flags.0?string = payments.SuggestedStarRefBots;
@@ -32,22 +32,22 @@ payments.suggestedStarRefBots#b4d5d859 flags:# count:int suggested_bots:Vector<S
 
 ```php
 $paymentsSuggestedStarRefBots = $client->payments->suggestedStarRefBots(
-	count : 14,
+	count : 67,
 	suggested_bots : array(
 		$client->starRefProgram(
-			bot_id : 390406771295254103,
-			commission_permille : 70,
-			duration_months : 25,
-			end_date : 47,
+			bot_id : 90626372350883100,
+			commission_permille : 49,
+			duration_months : 76,
+			end_date : 15,
 			daily_revenue_per_user : $client->starsAmount(
-				amount : 8452923337921161019,
-				nanos : 55,
+				amount : 7980914948121821699,
+				nanos : 30,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -8013648568055705446,
+			id : -4279290148292232825,
 		),
 		$client->user(
 			self : true,
@@ -81,24 +81,24 @@ $paymentsSuggestedStarRefBots = $client->payments->suggestedStarRefBots(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -2216030382930366157,
-			access_hash : -4789336755752614935,
+			id : 5786579442529738209,
+			access_hash : -5227570601684555955,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 56,
+			bot_info_version : 91,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'QgCaLPyqBDiVf9eW',
-					reason : 'vDqQ6R2uEFbUjzSH',
-					text : 'enFtw7f5HTDz8hiP',
+					platform : 'VDuEizMHxtd82hUc',
+					reason : 'I4VlfSTGmvJEDNzn',
+					text : 'dlYFiWf4yAIQ1ThO',
 				),
 			),
-			bot_inline_placeholder : 'NGMZoIx2bXTL0QKv',
-			lang_code : 'uTGinrNjVda6cwef',
+			bot_inline_placeholder : 'nVtqWZdpcluxRhHG',
+			lang_code : 'r8puxMBG4cawloNd',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -111,22 +111,22 @@ $paymentsSuggestedStarRefBots = $client->payments->suggestedStarRefBots(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 86,
+				max_id : 10,
 			),
 			color : $client->peerColor(
-				color : 68,
-				background_emoji_id : -9176517501354436938,
+				color : 26,
+				background_emoji_id : -3469545221701258529,
 			),
 			profile_color : $client->peerColor(
-				color : 59,
-				background_emoji_id : 2762470220877981501,
+				color : 25,
+				background_emoji_id : 5647993595935246979,
 			),
-			bot_active_users : 76,
-			bot_verification_icon : 7065323375081517687,
-			send_paid_messages_stars : 5571608455056116859,
-			linked_community_id : 6758294542639850264,
+			bot_active_users : 18,
+			bot_verification_icon : 8245725525608173025,
+			send_paid_messages_stars : -4709411193279497911,
+			linked_community_id : -1176240317641780450,
 		),
 	),
-	next_offset : '3Ed52GfFMRTJu8IC',
+	next_offset : '5YyoxIPHwbedRMsV',
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Look for updates of telegram&#039;s terms of service*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.getTermsOfServiceUpdate#2ca51fd1 = help.TermsOfServiceUpdate;

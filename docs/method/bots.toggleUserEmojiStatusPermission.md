@@ -2,7 +2,7 @@
 
 **Description** : *Allow or prevent a bot from changing our emoji status &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.toggleUserEmojiStatusPermission#6de6392 bot:InputUser enabled:Bool = Bool;

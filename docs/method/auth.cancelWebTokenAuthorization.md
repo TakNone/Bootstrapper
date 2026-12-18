@@ -1,6 +1,6 @@
 # auth.cancelWebTokenAuthorization
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.cancelWebTokenAuthorization#490dada1 web_auth_token:string = Bool;
@@ -26,6 +26,6 @@ auth.cancelWebTokenAuthorization#490dada1 web_auth_token:string = Bool;
 
 ```php
 $bool = $client->auth->cancelWebTokenAuthorization(
-	web_auth_token : 'grqTpkvW9Nz4x3u7',
+	web_auth_token : 'OAv6SLG7xhiXTd2y',
 );
 ```

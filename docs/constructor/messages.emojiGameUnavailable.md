@@ -2,7 +2,7 @@
 
 **Description** : *Dice game information*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.emojiGameUnavailable#59e65335 = messages.EmojiGameInfo;

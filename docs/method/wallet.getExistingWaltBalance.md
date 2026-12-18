@@ -1,6 +1,6 @@
 # wallet.getExistingWaltBalance
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.getExistingWaltBalance#691f4360 = wallet.ExistingBalance;

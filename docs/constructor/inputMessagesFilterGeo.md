@@ -2,7 +2,7 @@
 
 **Description** : *Return only messages containing geolocations*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessagesFilterGeo#e7026d0d = MessagesFilter;

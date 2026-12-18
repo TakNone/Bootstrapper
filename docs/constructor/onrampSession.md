@@ -1,6 +1,6 @@
 # onrampSession
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 onrampSession#d1e42e24 provider:string session_id:string url:string expires_date:int = OnrampSession;
@@ -29,9 +29,9 @@ onrampSession#d1e42e24 provider:string session_id:string url:string expires_date
 
 ```php
 $onrampSession = $client->onrampSession(
-	provider : 'LXS56lR2NsjzvGk4',
-	session_id : 'HnPK8Uhuw4IYdkxa',
+	provider : 'rbM6vLZgyqoPh13u',
+	session_id : 'fBAXotI97y1WqHek',
 	url : 'https://docs.liveproto.dev',
-	expires_date : 78,
+	expires_date : 66,
 );
 ```

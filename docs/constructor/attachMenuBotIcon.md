@@ -2,7 +2,7 @@
 
 **Description** : *Represents an attachment menu icon for bot mini apps &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 attachMenuBotIcon#b2a7386b flags:# name:string icon:Document colors:flags.0?Vector<AttachMenuBotIconColor> = AttachMenuBotIcon;
@@ -31,14 +31,14 @@ attachMenuBotIcon#b2a7386b flags:# name:string icon:Document colors:flags.0?Vect
 
 ```php
 $attachMenuBotIcon = $client->attachMenuBotIcon(
-	name : 'tDL7qkgGSwc8VOl0',
+	name : 'oZhfyB4svgqi2rLk',
 	icon : $client->documentEmpty(
-		id : -3667711746041441111,
+		id : -1126610985410031028,
 	),
 	colors : array(
 		$client->attachMenuBotIconColor(
-			name : 'aYCLJthAj8kVmEiN',
-			color : 35,
+			name : 'zGUlSbpPNBQRcwHI',
+			color : 70,
 		),
 	),
 );

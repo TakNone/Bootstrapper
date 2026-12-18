@@ -1,6 +1,6 @@
 # inlineButtonTypeUrlAuth
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineButtonTypeUrlAuth#bfd02da2 flags:# fwd_text:flags.0?string url:string button_id:int = InlineButtonType;
@@ -29,8 +29,8 @@ inlineButtonTypeUrlAuth#bfd02da2 flags:# fwd_text:flags.0?string url:string butt
 
 ```php
 $inlineButtonType = $client->inlineButtonTypeUrlAuth(
-	fwd_text : 'C1neEoFsIqZW69hU',
+	fwd_text : 'w8gCPaYSQLOczpAy',
 	url : 'https://docs.liveproto.dev',
-	button_id : 99,
+	button_id : 3,
 );
 ```

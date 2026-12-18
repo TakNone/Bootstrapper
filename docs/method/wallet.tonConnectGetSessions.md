@@ -1,6 +1,6 @@
 # wallet.tonConnectGetSessions
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectGetSessions#a7ffb56e = wallet.TonConnectSessions;

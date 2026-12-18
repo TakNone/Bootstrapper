@@ -2,7 +2,7 @@
 
 **Description** : *The specified bot commands will be valid only for chat administrators, in all groups and supergroups*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botCommandScopeChatAdmins#b9aa606a = BotCommandScope;

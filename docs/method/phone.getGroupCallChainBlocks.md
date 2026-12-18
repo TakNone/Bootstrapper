@@ -2,7 +2,7 @@
 
 **Description** : *Fetch blocks from a conference call subchain &raquo;; handle the returned updateGroupCallChainBlocks as specified here &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.getGroupCallChainBlocks#ee9f88a6 call:InputGroupCall sub_chain_id:int offset:int limit:int = Updates;
@@ -40,11 +40,11 @@ phone.getGroupCallChainBlocks#ee9f88a6 call:InputGroupCall sub_chain_id:int offs
 ```php
 $updates = $client->phone->getGroupCallChainBlocks(
 	call : $client->inputGroupCall(
-		id : -3337817927715613396,
-		access_hash : 1681597235741923011,
+		id : -8413339970497992808,
+		access_hash : 7995334436389727192,
 	),
-	sub_chain_id : 81,
+	sub_chain_id : 44,
 	offset : 0,
-	limit : 96,
+	limit : 76,
 );
 ```

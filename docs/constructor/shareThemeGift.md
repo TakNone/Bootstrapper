@@ -1,6 +1,6 @@
 # shareThemeGift
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 shareThemeGift#ebece66d stargift:StarGift = ShareTheme;
@@ -34,34 +34,35 @@ $shareTheme = $client->shareThemeGift(
 		limited_per_user : true,
 		peer_color_available : true,
 		auction : true,
-		id : 2448178646836877697,
+		new : true,
+		id : -8868001523099747368,
 		sticker : $client->documentEmpty(
-			id : 8913944161576858587,
+			id : 8787117048121005215,
 		),
-		stars : 9034089426341580254,
-		availability_remains : 68,
-		availability_total : 21,
-		availability_resale : 3431719883539493371,
-		convert_stars : 4541246152950530713,
-		first_sale_date : 2,
-		last_sale_date : 41,
-		upgrade_stars : -4166211109653980157,
-		resell_min_stars : -4595906953540129123,
-		title : 'IxHOknyJq0CDegLi',
+		stars : 740670428785695803,
+		availability_remains : 32,
+		availability_total : 10,
+		availability_resale : -513807653737363047,
+		convert_stars : -2584066699763977812,
+		first_sale_date : 100,
+		last_sale_date : 54,
+		upgrade_stars : 1754820192022162613,
+		resell_min_stars : -5309048204443492743,
+		title : '0AebyZQD6pJafwvc',
 		released_by : $client->peerUser(
-			user_id : -2412400510211830599,
+			user_id : -2041295797389747854,
 		),
-		per_user_total : 64,
-		per_user_remains : 73,
-		locked_until_date : 36,
-		auction_slug : 'pjtV4ueEhwAXsmCR',
-		gifts_per_round : 77,
-		auction_start_date : 72,
-		upgrade_variants : 66,
+		per_user_total : 49,
+		per_user_remains : 25,
+		locked_until_date : 50,
+		auction_slug : 'q4OVMn3S5IBeRgbU',
+		gifts_per_round : 74,
+		auction_start_date : 100,
+		upgrade_variants : 9,
 		background : $client->starGiftBackground(
-			center_color : 59,
-			edge_color : 49,
-			text_color : 39,
+			center_color : 7,
+			edge_color : 97,
+			text_color : 61,
 		),
 	),
 );

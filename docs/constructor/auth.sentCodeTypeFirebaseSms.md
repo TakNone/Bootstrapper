@@ -2,7 +2,7 @@
 
 **Description** : *An authentication code should be delivered via SMS after Firebase attestation, as described in the auth documentation &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.sentCodeTypeFirebaseSms#9fd736 flags:# nonce:flags.0?bytes play_integrity_project_id:flags.2?long play_integrity_nonce:flags.2?bytes receipt:flags.1?string push_timeout:flags.1?int length:int = auth.SentCodeType;
@@ -35,10 +35,10 @@ auth.sentCodeTypeFirebaseSms#9fd736 flags:# nonce:flags.0?bytes play_integrity_p
 ```php
 $authSentCodeType = $client->auth->sentCodeTypeFirebaseSms(
 	nonce : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	play_integrity_project_id : -7360636461654609056,
+	play_integrity_project_id : -371385515788025734,
 	play_integrity_nonce : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	receipt : 'n4tBKJ9NUcFYDWRb',
-	push_timeout : 83,
-	length : 81,
+	receipt : 'KPwZpMQD98izIOhY',
+	push_timeout : 55,
+	length : 19,
 );
 ```

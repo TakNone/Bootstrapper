@@ -2,7 +2,7 @@
 
 **Description** : *Dialog filter AKA folder*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 dialogFilter#aa472651 flags:# contacts:flags.0?true non_contacts:flags.1?true groups:flags.2?true broadcasts:flags.3?true bots:flags.4?true exclude_muted:flags.11?true exclude_read:flags.12?true exclude_archived:flags.13?true title_noanimate:flags.28?true id:int title:TextWithEntities emoticon:flags.25?string color:flags.27?int pinned_peers:Vector<InputPeer> include_peers:Vector<InputPeer> exclude_peers:Vector<InputPeer> = DialogFilter;
@@ -53,99 +53,99 @@ $dialogFilter = $client->dialogFilter(
 	exclude_read : true,
 	exclude_archived : true,
 	title_noanimate : true,
-	id : 15,
+	id : 65,
 	title : $client->textWithEntities(
-		text : 'cQkYyuh6U9D4rlPK',
+		text : 'cmMBD0oFGiKdrz6Q',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 53,
+				length : 20,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 89,
+				length : 82,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 22,
+				length : 86,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 70,
+				length : 1,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 54,
+				length : 37,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 95,
+				length : 46,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 7,
+				length : 0,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 29,
+				length : 60,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 19,
+				length : 87,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 87,
-				language : 'AITz4C0wdpnbHWEx',
+				length : 81,
+				language : 'fPeOW8ij1V5XDLhN',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 67,
+				length : 22,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 2,
-				user_id : -1408932140582201803,
+				length : 84,
+				user_id : 8416388294894259092,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 81,
+				length : 76,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 4,
+				length : 78,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 38,
+				length : 54,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 10,
+				length : 61,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 48,
+				length : 82,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 77,
+				length : 80,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 52,
+				length : 87,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 61,
-				document_id : -1535072941390794347,
+				length : 66,
+				document_id : 8398560400798601576,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 31,
+				length : 97,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -155,30 +155,30 @@ $dialogFilter = $client->dialogFilter(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 12,
-				date : 82,
+				length : 28,
+				date : 53,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 74,
+				length : 48,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 20,
-				old_text : 'RIo24nuryaJhGQkY',
+				length : 96,
+				old_text : '8hxpeM2oPkmLAfFK',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 55,
+				length : 45,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 59,
+				length : 14,
 			),
 		),
 	),
-	emoticon : 'XuPja9xezE0qrlRQ',
-	color : 87,
+	emoticon : 'I5cTho8wjviaQ1n2',
+	color : 9,
 	pinned_peers : array($client->get_input_peer(peer : '@LiveProtoChat')),
 	include_peers : array($client->get_input_peer(peer : '@LiveProtoChat')),
 	exclude_peers : array($client->get_input_peer(peer : '@LiveProtoChat')),

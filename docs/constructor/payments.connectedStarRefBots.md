@@ -2,7 +2,7 @@
 
 **Description** : *Active affiliations*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.connectedStarRefBots#98d5ea1d count:int connected_bots:Vector<ConnectedBotStarRef> users:Vector<User> = payments.ConnectedStarRefBots;
@@ -30,22 +30,22 @@ payments.connectedStarRefBots#98d5ea1d count:int connected_bots:Vector<Connected
 
 ```php
 $paymentsConnectedStarRefBots = $client->payments->connectedStarRefBots(
-	count : 65,
+	count : 77,
 	connected_bots : array(
 		$client->connectedBotStarRef(
 			revoked : true,
 			url : 'https://docs.liveproto.dev',
-			date : 59,
-			bot_id : 8641418569103134676,
-			commission_permille : 11,
-			duration_months : 3,
-			participants : 8667896812487577257,
-			revenue : -671007734651955628,
+			date : 13,
+			bot_id : 522260764102608381,
+			commission_permille : 34,
+			duration_months : 36,
+			participants : 8490316354146894699,
+			revenue : -7543570903900297360,
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -6395613317171977691,
+			id : 6355126635433045405,
 		),
 		$client->user(
 			self : true,
@@ -79,24 +79,24 @@ $paymentsConnectedStarRefBots = $client->payments->connectedStarRefBots(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -1509612473743001645,
-			access_hash : -1554368334949128669,
+			id : -7400990119790901955,
+			access_hash : 2834729942205509419,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 96,
+			bot_info_version : 49,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'oLG4KAs7yWFI3bg1',
-					reason : 'y8lvAngH6Rh4YCjw',
-					text : 'L2wEaqf4BiYcXSsj',
+					platform : 'NC145nRSeJOyvtBV',
+					reason : 'oyG67M1hXk4SpvEu',
+					text : 'kIV49ogviKcT37L6',
 				),
 			),
-			bot_inline_placeholder : '8WLq9ZiTyJQV6XEm',
-			lang_code : 'LMhOg1uE9q7GAWB5',
+			bot_inline_placeholder : 'IrftQcMsiTvyZFA6',
+			lang_code : 'EOnpKarqxFLy3M9P',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -109,20 +109,20 @@ $paymentsConnectedStarRefBots = $client->payments->connectedStarRefBots(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 56,
+				max_id : 46,
 			),
 			color : $client->peerColor(
-				color : 60,
-				background_emoji_id : 6982061931789857413,
+				color : 44,
+				background_emoji_id : -6788006307268550003,
 			),
 			profile_color : $client->peerColor(
-				color : 2,
-				background_emoji_id : 2828767958074163790,
+				color : 45,
+				background_emoji_id : -624012981021048908,
 			),
-			bot_active_users : 84,
-			bot_verification_icon : 8835814290013015765,
-			send_paid_messages_stars : 7788722030857087658,
-			linked_community_id : -3445980535102571945,
+			bot_active_users : 99,
+			bot_verification_icon : 1283998069909650019,
+			send_paid_messages_stars : 8899818350854939099,
+			linked_community_id : -3997393450133207554,
 		),
 	),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Order info provided by the user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 paymentRequestedInfo#909c3f94 flags:# name:flags.0?string phone:flags.1?string email:flags.2?string shipping_address:flags.3?PostAddress = PaymentRequestedInfo;
@@ -32,16 +32,16 @@ paymentRequestedInfo#909c3f94 flags:# name:flags.0?string phone:flags.1?string e
 
 ```php
 $paymentRequestedInfo = $client->paymentRequestedInfo(
-	name : 'eGLTjsYuoVzS97mX',
+	name : 'iyDgpx9coFbZOSKN',
 	phone : '+1234567890',
 	email : 'reply@liveproto.dev',
 	shipping_address : $client->postAddress(
-		street_line1 : 'trFQKj7sXMvO9hRP',
-		street_line2 : 'qF46ha1XLyEMDYdN',
-		city : 'tSGpMn2NRrqs7Zkv',
-		state : '9ZRYcsAIuzCMND5g',
-		country_iso2 : 'xs0D8cgVnv6JwINz',
-		post_code : '7Ltdjlb0OrRzwDFU',
+		street_line1 : '7XLGSsnm3uoWerEk',
+		street_line2 : 'ofWNGQJX3FURAKTn',
+		city : 'Nx57FHGBr1E9cfUq',
+		state : '6d85gWzY4cFJC2s1',
+		country_iso2 : '3pU5VMIjdfcN1i8q',
+		post_code : 'pJPjnrW2KLvESf7x',
 	),
 );
 ```

@@ -1,6 +1,6 @@
 # inputMediaWidget
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaWidget#44f6c04e flags:# allow_queries:flags.0?true shared_widget:flags.1?true width:int height:int html:string public_data:flags.2?string chat_data:flags.3?string = InputMedia;
@@ -35,10 +35,10 @@ inputMediaWidget#44f6c04e flags:# allow_queries:flags.0?true shared_widget:flags
 $inputMedia = $client->inputMediaWidget(
 	allow_queries : true,
 	shared_widget : true,
-	width : 75,
-	height : 97,
-	html : '1opQU2Rb4udcqjOK',
-	public_data : 'MaXuntyboml9UsI1',
-	chat_data : 'KEt5fsen9HGzgJhx',
+	width : 44,
+	height : 25,
+	html : 'kTMK6OyPHx2fJUG4',
+	public_data : '1MAlHEfkaGBx4PdZ',
+	chat_data : 'Lr6RwTt9nsAaOpl8',
 );
 ```

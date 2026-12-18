@@ -2,7 +2,7 @@
 
 **Description** : *JSON boolean value*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 jsonBool#c7345e6a value:Bool = JSONValue;

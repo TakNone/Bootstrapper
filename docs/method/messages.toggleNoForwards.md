@@ -2,7 +2,7 @@
 
 **Description** : *Enable or disable content protection on a channel, group or private chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.toggleNoForwards#b2081a35 flags:# peer:InputPeer enabled:Bool request_msg_id:flags.0?int = Updates;
@@ -43,7 +43,7 @@ messages.toggleNoForwards#b2081a35 flags:# peer:InputPeer enabled:Bool request_m
 ```php
 $updates = $client->messages->toggleNoForwards(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	enabled : true,
-	request_msg_id : 11,
+	enabled : false,
+	request_msg_id : 44,
 );
 ```

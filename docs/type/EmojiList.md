@@ -2,7 +2,7 @@
 
 **Description** : *Represents a list of custom emojis*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emojiListNotModified#481eadfa = EmojiList;

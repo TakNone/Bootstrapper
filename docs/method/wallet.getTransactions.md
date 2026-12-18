@@ -1,6 +1,6 @@
 # wallet.getTransactions
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.getTransactions#a8830a83 flags:# inbound:flags.0?true outbound:flags.1?true offset:string limit:int = wallet.Transactions;
@@ -32,7 +32,7 @@ wallet.getTransactions#a8830a83 flags:# inbound:flags.0?true outbound:flags.1?tr
 $walletTransactions = $client->wallet->getTransactions(
 	inbound : true,
 	outbound : true,
-	offset : 'qbXj09hrSiPHgYo1',
-	limit : 15,
+	offset : 'LVmt7kpsBYX6y53i',
+	limit : 89,
 );
 ```

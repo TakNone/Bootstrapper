@@ -2,7 +2,7 @@
 
 **Description** : *The full list of members of basic groups &raquo; is not available to you, because you were banned*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatParticipantsForbidden#8763d3e1 flags:# chat_id:long self_participant:flags.0?ChatParticipant = ChatParticipants;
@@ -30,12 +30,12 @@ chatParticipantsForbidden#8763d3e1 flags:# chat_id:long self_participant:flags.0
 
 ```php
 $chatParticipants = $client->chatParticipantsForbidden(
-	chat_id : -2674052609946431296,
+	chat_id : -2421764842484967305,
 	self_participant : $client->chatParticipant(
-		user_id : 552266004239154116,
-		inviter_id : 3756182320410496590,
-		date : 23,
-		rank : '4hZjnQ7uE2bm19AB',
+		user_id : -7026955428811772927,
+		inviter_id : -6510184229525323167,
+		date : 58,
+		rank : 'LsfqbUJetn8cMAEX',
 	),
 );
 ```

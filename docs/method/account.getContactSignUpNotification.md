@@ -2,7 +2,7 @@
 
 **Description** : *Whether the user will receive notifications when contacts sign up*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getContactSignUpNotification#9f07c728 = Bool;

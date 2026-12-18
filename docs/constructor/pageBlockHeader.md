@@ -2,7 +2,7 @@
 
 **Description** : *Page header*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageBlockHeader#bfd064ec text:RichText = PageBlock;

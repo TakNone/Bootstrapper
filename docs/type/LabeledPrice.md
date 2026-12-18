@@ -2,7 +2,7 @@
 
 **Description** : *Labeled pricetag*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 labeledPrice#cb296bf8 label:string amount:long = LabeledPrice;

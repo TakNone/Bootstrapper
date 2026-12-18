@@ -2,7 +2,7 @@
 
 **Description** : *A poll*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaPoll#883a4108 flags:# poll:Poll correct_answers:flags.0?Vector<int> attached_media:flags.3?InputMedia solution:flags.1?string solution_entities:flags.1?Vector<MessageEntity> solution_media:flags.2?InputMedia = InputMedia;
@@ -35,7 +35,7 @@ inputMediaPoll#883a4108 flags:# poll:Poll correct_answers:flags.0?Vector<int> at
 ```php
 $inputMedia = $client->inputMediaPoll(
 	poll : $client->poll(
-		id : -8608675632927128633,
+		id : 7566242691077293347,
 		closed : true,
 		public_voters : true,
 		multiple_choice : true,
@@ -47,7 +47,7 @@ $inputMedia = $client->inputMediaPoll(
 		creator : true,
 		subscribers_only : true,
 		question : $client->textWithEntities(
-			text : 'TOxNsuLVeflgmBo5',
+			text : 'mKPAFE3U4YZcItvM',
 			entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
@@ -55,89 +55,89 @@ $inputMedia = $client->inputMediaPoll(
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 45,
+					length : 0,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 29,
+					length : 99,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 82,
+					length : 58,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 96,
+					length : 73,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 83,
+					length : 47,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 83,
+					length : 7,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 17,
+					length : 93,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 23,
+					length : 8,
 				),
 				$client->messageEntityPre(
 					offset : 0,
-					length : 45,
-					language : 'OptlU7B0IVvgGQor',
+					length : 100,
+					language : 'D8V0P7rkvo4UWfNE',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
-					length : 100,
+					length : 92,
 					url : 'https://docs.liveproto.dev',
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
-					length : 44,
-					user_id : 5186778539411253335,
+					length : 1,
+					user_id : -8699349047151436122,
 				),
 				$client->inputMessageEntityMentionName(
 					offset : 0,
-					length : 70,
+					length : 4,
 					user_id : $client->get_input_user(user : '@TakNone'),
 				),
 				$client->messageEntityPhone(
 					offset : 0,
-					length : 97,
+					length : 70,
 				),
 				$client->messageEntityCashtag(
 					offset : 0,
-					length : 30,
+					length : 5,
 				),
 				$client->messageEntityUnderline(
 					offset : 0,
-					length : 29,
+					length : 97,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 13,
+					length : 99,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 59,
+					length : 93,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 9,
+					length : 48,
 				),
 				$client->messageEntityCustomEmoji(
 					offset : 0,
-					length : 89,
-					document_id : -4856159876981290133,
+					length : 97,
+					document_id : -3817746349569025975,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 78,
+					length : 71,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -147,32 +147,32 @@ $inputMedia = $client->inputMediaPoll(
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 43,
-					date : 46,
+					length : 98,
+					date : 50,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 58,
+					length : 86,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 72,
-					old_text : 'RfPKhmIr0VcoXi4j',
+					length : 34,
+					old_text : 'aqpxW0gAb1fQjh5o',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 81,
+					length : 17,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 21,
+					length : 12,
 				),
 			),
 		),
 		answers : array(
 			$client->pollAnswer(
 				text : $client->textWithEntities(
-					text : 'LyqKCB1OrGldZcom',
+					text : 'C2fK9XJzduVrh51F',
 					entities : array(
 						$client->messageEntityUnknown(...),
 						$client->messageEntityMention(...),
@@ -205,13 +205,13 @@ $inputMedia = $client->inputMediaPoll(
 				option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				media : $client->messageMediaEmpty(),
 				added_by : $client->peerUser(
-					user_id : -677074678985186653,
+					user_id : -5582981548697451969,
 				),
-				date : 35,
+				date : 93,
 			),
 			$client->inputPollAnswer(
 				text : $client->textWithEntities(
-					text : 'rHCd73QjFbxMfENO',
+					text : 'VmZfDpKzO8d5rs90',
 					entities : array(
 						$client->messageEntityUnknown(...),
 						$client->messageEntityMention(...),
@@ -244,38 +244,38 @@ $inputMedia = $client->inputMediaPoll(
 				media : $client->get_input_media_uploaded(path : 'file.mp4',file_type : Tak\Liveproto\Enums\FileType::DOCUMENT),
 			),
 		),
-		close_period : 27,
-		close_date : 80,
-		countries_iso2 : array('3c0ioCvmUhsYNSIu'),
+		close_period : 91,
+		close_date : 38,
+		countries_iso2 : array('QjU7wcKuaHJvVEi5'),
 		hash : 0,
 	),
-	correct_answers : array(33),
+	correct_answers : array(0),
 	attached_media : $client->get_input_media_uploaded(path : 'file.mp4',file_type : Tak\Liveproto\Enums\FileType::DOCUMENT),
-	solution : '6nfb5UezOYox07rk',
+	solution : 'MGQga1P9KqdN7cpe',
 	solution_entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 38,
+			length : 32,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 28,
+			length : 27,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 63,
+			length : 28,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 13,
+			length : 27,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 54,
+			length : 57,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 78,
+			length : 29,
 		),
 		$client->messageEntityBold(
 			offset : 0,
@@ -283,65 +283,65 @@ $inputMedia = $client->inputMediaPoll(
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 53,
+			length : 30,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 29,
+			length : 3,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 90,
-			language : 'AICtQjcJdUTwhnlo',
+			length : 44,
+			language : 'aHyk4sgENIFbfo37',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 42,
+			length : 46,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 25,
-			user_id : 443046706763231230,
+			length : 92,
+			user_id : -1594783586330881309,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 48,
+			length : 64,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 6,
+			length : 38,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 87,
+			length : 1,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 45,
+			length : 77,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 97,
+			length : 6,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 7,
+			length : 24,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 47,
+			length : 31,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 72,
-			document_id : -8583544382661307658,
+			length : 29,
+			document_id : 7864277014153141470,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 70,
+			length : 11,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -351,25 +351,25 @@ $inputMedia = $client->inputMediaPoll(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 23,
-			date : 52,
+			length : 61,
+			date : 100,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 46,
+			length : 86,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 3,
-			old_text : 'ugqyvAkrGo7PstX4',
+			length : 37,
+			old_text : '06D84IVQ2brPXKTR',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 62,
+			length : 33,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 6,
+			length : 27,
 		),
 	),
 	solution_media : $client->get_input_media_uploaded(path : 'file.mp4',file_type : Tak\Liveproto\Enums\FileType::DOCUMENT),

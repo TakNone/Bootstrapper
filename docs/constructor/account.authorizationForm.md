@@ -2,7 +2,7 @@
 
 **Description** : *Telegram Passport authorization form*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.authorizationForm#ad2e1cd8 flags:# required_types:Vector<SecureRequiredType> values:Vector<SecureValue> errors:Vector<SecureValueError> users:Vector<User> privacy_policy_url:flags.0?string = account.AuthorizationForm;
@@ -81,11 +81,11 @@ $accountAuthorizationForm = $client->account->authorizationForm(
 			translation : array(
 				$client->secureFileEmpty(),
 				$client->secureFile(
-					id : 1797388739691134613,
-					access_hash : -8568168045858439908,
-					size : -3241405472398783101,
-					dc_id : 8,
-					date : 44,
+					id : -7445770600480949283,
+					access_hash : -462837357313021617,
+					size : -14195943837301181,
+					dc_id : 35,
+					date : 71,
 					file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 					secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
@@ -93,11 +93,11 @@ $accountAuthorizationForm = $client->account->authorizationForm(
 			files : array(
 				$client->secureFileEmpty(),
 				$client->secureFile(
-					id : 4314445506523702818,
-					access_hash : -6289303510454083096,
-					size : 5237498773755809691,
-					dc_id : 53,
-					date : 27,
+					id : -4891629424852826390,
+					access_hash : -3970563439407413778,
+					size : -1576605623955825522,
+					dc_id : 30,
+					date : 46,
 					file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 					secret : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
@@ -112,53 +112,53 @@ $accountAuthorizationForm = $client->account->authorizationForm(
 		$client->secureValueErrorData(
 			type : $client->secureValueTypePersonalDetails(),
 			data_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-			field : 'dJFuDt19EW6yK4VG',
-			text : 'HRKk7ad6vDLYFUyV',
+			field : '0XNIvxeDuykiJapf',
+			text : 'TGXAwZi2h3gNuBC4',
 		),
 		$client->secureValueErrorFrontSide(
 			type : $client->secureValueTypePersonalDetails(),
 			file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-			text : 'PyvkTh5Qr9l4FWOA',
+			text : 'UKJHYQ5zBSjkydLi',
 		),
 		$client->secureValueErrorReverseSide(
 			type : $client->secureValueTypePersonalDetails(),
 			file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-			text : 'd16rYzOwkKILZcCu',
+			text : 'GD2PuvISgj761nXK',
 		),
 		$client->secureValueErrorSelfie(
 			type : $client->secureValueTypePersonalDetails(),
 			file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-			text : 'ahYPGJ4vMiDcbL1H',
+			text : 'e5iVwElkZgRsj3QM',
 		),
 		$client->secureValueErrorFile(
 			type : $client->secureValueTypePersonalDetails(),
 			file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-			text : 'PhUxDaQd1BXOrfSe',
+			text : 'v69h3FXfjPoIZWrG',
 		),
 		$client->secureValueErrorFiles(
 			type : $client->secureValueTypePersonalDetails(),
 			file_hash : array("\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f"),
-			text : 'ORSBAKNf3dvI0G2J',
+			text : '9qfAac7d4vwGYuLm',
 		),
 		$client->secureValueError(
 			type : $client->secureValueTypePersonalDetails(),
 			hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-			text : 'A5xe3usWJIXvVdoq',
+			text : 'BcOTKy1IVZS5Ual3',
 		),
 		$client->secureValueErrorTranslationFile(
 			type : $client->secureValueTypePersonalDetails(),
 			file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-			text : 'QpmDGINW5gaSvqLE',
+			text : 'xjgpiR4Gz7BX1WrP',
 		),
 		$client->secureValueErrorTranslationFiles(
 			type : $client->secureValueTypePersonalDetails(),
 			file_hash : array("\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f"),
-			text : 'zchrgMHKvaSsqPmL',
+			text : 'IQYUmNRxCTeKydan',
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -1729259468896924859,
+			id : 2195837409909388429,
 		),
 		$client->user(
 			self : true,
@@ -192,24 +192,24 @@ $accountAuthorizationForm = $client->account->authorizationForm(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 9017144671453717907,
-			access_hash : 8970914075104231637,
+			id : 5044677044638542887,
+			access_hash : 8982908850460242649,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 59,
+			bot_info_version : 48,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'kiCOGsYIDHxeN3V1',
-					reason : 'dDsWg61zIUJou3BN',
-					text : 'INwYv6U0CM7PJRu2',
+					platform : 'PguW7lKOLHRCS8FV',
+					reason : '7APqxKgGiVE5QcMl',
+					text : 'hoNq9m4RyO6CrjlE',
 				),
 			),
-			bot_inline_placeholder : 'c2UjR4MhwLn1oVbT',
-			lang_code : 'LUAXrflNOkmjy8MY',
+			bot_inline_placeholder : 'FAuY5N1lbTRewJjO',
+			lang_code : 'rQNEeKyqgwMRmVLB',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -225,17 +225,17 @@ $accountAuthorizationForm = $client->account->authorizationForm(
 				max_id : 46,
 			),
 			color : $client->peerColor(
-				color : 96,
-				background_emoji_id : -5518358861639087113,
+				color : 23,
+				background_emoji_id : 7040133644634333786,
 			),
 			profile_color : $client->peerColor(
-				color : 73,
-				background_emoji_id : -7105565761297573269,
+				color : 82,
+				background_emoji_id : 2371975887881647985,
 			),
-			bot_active_users : 50,
-			bot_verification_icon : 6922983081423573192,
-			send_paid_messages_stars : 5723733222204196334,
-			linked_community_id : 5143128831709482482,
+			bot_active_users : 56,
+			bot_verification_icon : -8470589811181277429,
+			send_paid_messages_stars : 1018140025706366167,
+			linked_community_id : 4161834279186674537,
 		),
 	),
 	privacy_policy_url : 'https://docs.liveproto.dev',

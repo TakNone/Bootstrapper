@@ -2,7 +2,7 @@
 
 **Description** : *Subtitle*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageBlockSubtitle#8ffa9a1f text:RichText = PageBlock;

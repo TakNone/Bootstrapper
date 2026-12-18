@@ -2,7 +2,7 @@
 
 **Description** : *Official clients only, invoke with Apple push verification*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 invokeWithApnsSecret#0dae54f8 {X:Type} nonce:string secret:string query:!X = X;
@@ -30,8 +30,8 @@ invokeWithApnsSecret#0dae54f8 {X:Type} nonce:string secret:string query:!X = X;
 
 ```php
 $x = $client->invokeWithApnsSecret(
-	nonce : 'dWh3M6fYyxouvVin',
-	secret : '9udtLCoElwJQINxU',
+	nonce : 'l1YN4uWtgqp2TKar',
+	secret : 'Rb3DQz6PweGgCs52',
 	query : $client->help->getConfig(raw : true),
 );
 ```

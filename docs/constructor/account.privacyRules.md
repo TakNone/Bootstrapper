@@ -2,7 +2,7 @@
 
 **Description** : *Privacy rules*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.privacyRules#50a04e45 rules:Vector<PrivacyRule> chats:Vector<Chat> users:Vector<User> = account.PrivacyRules;
@@ -34,18 +34,18 @@ $accountPrivacyRules = $client->account->privacyRules(
 		$client->privacyValueAllowContacts(),
 		$client->privacyValueAllowAll(),
 		$client->privacyValueAllowUsers(
-			users : array(-8323257312550773076),
+			users : array(-8642670852755100177),
 		),
 		$client->privacyValueDisallowContacts(),
 		$client->privacyValueDisallowAll(),
 		$client->privacyValueDisallowUsers(
-			users : array(5515050738212341819),
+			users : array(6792694144609865404),
 		),
 		$client->privacyValueAllowChatParticipants(
-			chats : array(-8001855574314663072),
+			chats : array(-8550128316015389896),
 		),
 		$client->privacyValueDisallowChatParticipants(
-			chats : array(5467040053804530177),
+			chats : array(9073116046068671514),
 		),
 		$client->privacyValueAllowCloseFriends(),
 		$client->privacyValueAllowPremium(),
@@ -54,7 +54,7 @@ $accountPrivacyRules = $client->account->privacyRules(
 	),
 	chats : array(
 		$client->chatEmpty(
-			id : -2176588405863699730,
+			id : -4499530877925323568,
 		),
 		$client->chat(
 			creator : true,
@@ -63,12 +63,12 @@ $accountPrivacyRules = $client->account->privacyRules(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : 321294379512652134,
-			title : 'mOa6Q9SZCcRAVWxD',
+			id : -4832375280832491503,
+			title : 'iCSbtAhM5YuPHJqr',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 22,
-			date : 79,
-			version : 14,
+			participants_count : 95,
+			date : 73,
+			version : 78,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -115,12 +115,12 @@ $accountPrivacyRules = $client->account->privacyRules(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 62,
+				until_date : 30,
 			),
 		),
 		$client->chatForbidden(
-			id : 3114870715950787395,
-			title : 'QTeKja2UmySBdOR8',
+			id : -145474075286256040,
+			title : 'aOhkWCpiP6bK0Zsv',
 		),
 		$client->channel(
 			creator : true,
@@ -153,17 +153,17 @@ $accountPrivacyRules = $client->account->privacyRules(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : -3713536735067231776,
-			access_hash : -3036932546170894683,
-			title : 'uoi2ySxwDeQNd3mj',
+			id : -5430462400511287457,
+			access_hash : 8652799032746554012,
+			title : 'YP4GfadV2eZWMxsz',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 6,
+			date : 28,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'n1HZiF6TJteq7XsP',
-					reason : 'YzGEBOb0Vs9agnyA',
-					text : 'zgNCV3YqdH8lGxwJ',
+					platform : 'raZ56yj9mep7TvCF',
+					reason : 'mSJGLtKzWXr3vTxD',
+					text : 'JnDIaHj5ruA3Z4fE',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -211,7 +211,7 @@ $accountPrivacyRules = $client->account->privacyRules(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 80,
+				until_date : 12,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -237,9 +237,9 @@ $accountPrivacyRules = $client->account->privacyRules(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 0,
+				until_date : 66,
 			),
-			participants_count : 11,
+			participants_count : 99,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -251,49 +251,49 @@ $accountPrivacyRules = $client->account->privacyRules(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 80,
+				max_id : 68,
 			),
 			color : $client->peerColor(
-				color : 22,
-				background_emoji_id : -2860870194247930888,
+				color : 65,
+				background_emoji_id : -3188693643072976825,
 			),
 			profile_color : $client->peerColor(
-				color : 96,
-				background_emoji_id : 2211666094792793083,
+				color : 78,
+				background_emoji_id : 7171521029828555906,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 62,
-			subscription_until_date : 48,
-			bot_verification_icon : -8111499296737599530,
-			send_paid_messages_stars : -8460911680256948789,
-			linked_monoforum_id : 5365758269559157115,
-			linked_community_id : -1655482910842761453,
-			pinned_msg_id : 55,
+			level : 75,
+			subscription_until_date : 7,
+			bot_verification_icon : 5271405937605928403,
+			send_paid_messages_stars : -4280437860057752769,
+			linked_monoforum_id : -4966310949252199290,
+			linked_community_id : -2738563021937510339,
+			pinned_msg_id : 40,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : 8476290799260522017,
-			access_hash : 7013679552711904499,
-			title : '4xm6cUrO8RBKSsXY',
-			until_date : 0,
+			id : -3302860227485254189,
+			access_hash : -8643167766105516072,
+			title : '2w5Lucsji9V7vEDx',
+			until_date : 17,
 		),
 		$client->communityForbidden(
-			id : -5271254988753433777,
-			access_hash : -813547567189364924,
-			title : 'f7FxPZHWKmGMc9nT',
+			id : 7162154334929720916,
+			access_hash : -1056367438386993289,
+			title : 'MyUqvRDBerpCTYLi',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : 6912015972235138089,
-			access_hash : -7280055901462296475,
-			title : 'AX5xwDLZH18rcQ9W',
+			id : 4291629916765468360,
+			access_hash : -3714212308359848325,
+			title : 'Aamy10MLdqxj5kNp',
 			photo : $client->chatPhotoEmpty(),
-			date : 68,
+			date : 79,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -339,13 +339,13 @@ $accountPrivacyRules = $client->account->privacyRules(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 47,
+				until_date : 14,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : 6474658540996626160,
+			id : 2747586306451863099,
 		),
 		$client->user(
 			self : true,
@@ -379,24 +379,24 @@ $accountPrivacyRules = $client->account->privacyRules(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -5523691143909370775,
-			access_hash : 1531828658065360327,
+			id : -1181711165578862188,
+			access_hash : -4293802601328076944,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 13,
+			bot_info_version : 7,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'AOupvRyVK4qNjQxL',
-					reason : 'MeD7hARujQXt3OaG',
-					text : 'FagnYK0AC7mt23jb',
+					platform : 'L7erUiBTD9jISnE4',
+					reason : 'sB3Mr0AfnXUaYPv4',
+					text : 'o48mKdFSe7wPNZlX',
 				),
 			),
-			bot_inline_placeholder : 'lWfJZS7aV8gI0nkv',
-			lang_code : '4EdD1Nc0WguosXjT',
+			bot_inline_placeholder : 'bsVX5mufvRyLjT0O',
+			lang_code : '0xtyC1e2SBDuzsj9',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -409,20 +409,20 @@ $accountPrivacyRules = $client->account->privacyRules(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 61,
+				max_id : 86,
 			),
 			color : $client->peerColor(
-				color : 39,
-				background_emoji_id : 2054141551852929236,
+				color : 53,
+				background_emoji_id : -6828932874846307978,
 			),
 			profile_color : $client->peerColor(
-				color : 52,
-				background_emoji_id : 7203118023348472171,
+				color : 2,
+				background_emoji_id : 5254267124714201502,
 			),
-			bot_active_users : 22,
-			bot_verification_icon : 4755717975825507164,
-			send_paid_messages_stars : -3407256710037892513,
-			linked_community_id : 2763172990455962279,
+			bot_active_users : 63,
+			bot_verification_icon : 6256803918726284369,
+			send_paid_messages_stars : 4337667455374192120,
+			linked_community_id : 2201501415041345012,
 		),
 	),
 );

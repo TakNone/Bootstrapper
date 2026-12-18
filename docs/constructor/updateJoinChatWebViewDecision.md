@@ -1,6 +1,6 @@
 # updateJoinChatWebViewDecision
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateJoinChatWebViewDecision#bdac7e70 peer:Peer query_id:long result:JoinChatBotResult = Update;
@@ -29,9 +29,9 @@ updateJoinChatWebViewDecision#bdac7e70 peer:Peer query_id:long result:JoinChatBo
 ```php
 $update = $client->updateJoinChatWebViewDecision(
 	peer : $client->peerUser(
-		user_id : 5458567129776507376,
+		user_id : 5645491032717626528,
 	),
-	query_id : -7363469282875897901,
+	query_id : -5309413363078622146,
 	result : $client->joinChatBotResultApproved(),
 );
 ```

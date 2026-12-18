@@ -2,7 +2,7 @@
 
 **Description** : *The result of an inline query that was chosen by a user and sent to their chat partner\. Please see our documentation on the feedback collecting for details on how to enable these updates for your bot*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotInlineSend#12f12a07 flags:# user_id:long query:string geo:flags.0?GeoPoint id:string msg_id:flags.1?InputBotInlineMessageID = Update;
@@ -33,14 +33,14 @@ updateBotInlineSend#12f12a07 flags:# user_id:long query:string geo:flags.0?GeoPo
 
 ```php
 $update = $client->updateBotInlineSend(
-	user_id : 9186144912062403544,
-	query : 'y25s4vdCI0WzBeZY',
+	user_id : 5576609545591006255,
+	query : '7Rr8zEXox4eOPp0Q',
 	geo : $client->geoPointEmpty(),
-	id : 'mr9OGXqVvx80UuIT',
+	id : 'uiPzjHsN6DtheK2R',
 	msg_id : $client->inputBotInlineMessageID(
-		dc_id : 52,
-		id : 4325687837753642121,
-		access_hash : 8234679217594988097,
+		dc_id : 29,
+		id : 7529071961161526803,
+		access_hash : -8420333413133393383,
 	),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Outgoing messages were read*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateReadHistoryOutbox#2f2f21bf peer:Peer max_id:int pts:int pts_count:int = Update;
@@ -32,10 +32,10 @@ updateReadHistoryOutbox#2f2f21bf peer:Peer max_id:int pts:int pts_count:int = Up
 ```php
 $update = $client->updateReadHistoryOutbox(
 	peer : $client->peerUser(
-		user_id : -6632783004735008015,
+		user_id : -3531123570525414555,
 	),
-	max_id : 17,
-	pts : 37,
-	pts_count : 7,
+	max_id : 24,
+	pts : 64,
+	pts_count : 46,
 );
 ```

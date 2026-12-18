@@ -2,7 +2,7 @@
 
 **Description** : *Top peers disabled*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.topPeersDisabled#b52c939d = contacts.TopPeers;

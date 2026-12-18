@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about one or more peers that the we \(the user\) shared with the bot after clicking on a keyboardButtonRequestPeer button \(service message sent by the user\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionRequestedPeer#31518e9b button_id:int peers:Vector<Peer> = MessageAction;
@@ -29,16 +29,16 @@ messageActionRequestedPeer#31518e9b button_id:int peers:Vector<Peer> = MessageAc
 
 ```php
 $messageAction = $client->messageActionRequestedPeer(
-	button_id : 72,
+	button_id : 6,
 	peers : array(
 		$client->peerUser(
-			user_id : 2134116243394496044,
+			user_id : -9030905204850218240,
 		),
 		$client->peerChat(
-			chat_id : -3393986745162900933,
+			chat_id : -6061881937967310222,
 		),
 		$client->peerChannel(
-			channel_id : -3420064433389845919,
+			channel_id : -4159851488815684224,
 		),
 	),
 );

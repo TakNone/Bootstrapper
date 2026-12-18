@@ -2,7 +2,7 @@
 
 **Description** : *Get localized name of the telegram support user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.getSupportName#d360e72c = help.SupportName;

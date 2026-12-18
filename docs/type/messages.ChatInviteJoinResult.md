@@ -1,6 +1,6 @@
 # messages.ChatInviteJoinResult
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.chatInviteJoinResultOk#445663a7 updates:Updates = messages.ChatInviteJoinResult;

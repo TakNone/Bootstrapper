@@ -2,7 +2,7 @@
 
 **Description** : *Receipt for payment made using Telegram Stars*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.paymentReceiptStars#dabbf83a flags:# date:int bot_id:long title:string description:string photo:flags.2?WebDocument invoice:Invoice currency:string total_amount:long transaction_id:string users:Vector<User> = payments.PaymentReceipt;
@@ -38,58 +38,58 @@ payments.paymentReceiptStars#dabbf83a flags:# date:int bot_id:long title:string 
 
 ```php
 $paymentsPaymentReceipt = $client->payments->paymentReceiptStars(
-	date : 57,
-	bot_id : 4295469300311042190,
-	title : 'LPHetb7kBnDThSJQ',
-	description : 'sj5mhPyAQrR9vUgY',
+	date : 29,
+	bot_id : 5100308595535151790,
+	title : 'ywfZohvPJRLmqrta',
+	description : 'GSNxUZd98fBXCu6m',
 	photo : $client->webDocument(
 		url : 'https://docs.liveproto.dev',
-		access_hash : 1944677673728359877,
-		size : 80,
-		mime_type : 'heYw2b5vdnEaQyVB',
+		access_hash : -321953448608607345,
+		size : 34,
+		mime_type : '2uM1jUR8l53Crdpb',
 		attributes : array(
 			$client->documentAttributeImageSize(
-				w : 1,
-				h : 74,
+				w : 2,
+				h : 88,
 			),
 			$client->documentAttributeAnimated(),
 			$client->documentAttributeSticker(
 				mask : true,
-				alt : 'gwxu8c3Y09bCB16h',
+				alt : 'l8fyBT94Jg5nI7NO',
 				stickerset : $client->inputStickerSetEmpty(),
 				mask_coords : $client->maskCoords(
-					n : 13,
-					x : 1598806.9130859375,
-					y : -676367.318359375,
-					zoom : -1043192.3271484375,
+					n : 83,
+					x : -798832.7509765625,
+					y : -207356.189453125,
+					zoom : -1175084.0771484375,
 				),
 			),
 			$client->documentAttributeVideo(
 				round_message : true,
 				supports_streaming : true,
 				nosound : true,
-				duration : -1651079.751953125,
-				w : 38,
-				h : 62,
-				preload_prefix_size : 59,
-				video_start_ts : 1068800.9931640625,
-				video_codec : 'D6S0CA17Hw2RquNV',
+				duration : -323643.3447265625,
+				w : 43,
+				h : 17,
+				preload_prefix_size : 78,
+				video_start_ts : 1185273.2138671875,
+				video_codec : 'Zw9l10rC8qUdOsDY',
 			),
 			$client->documentAttributeAudio(
 				voice : true,
-				duration : 17,
-				title : 'en5vZVFROxHWUCib',
-				performer : 'oVj7hva0eKGOQMxS',
+				duration : 31,
+				title : 'ySvVcglm4Q3KTzfp',
+				performer : 'Df1ZrGjCdkh05Yxp',
 				waveform : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 			$client->documentAttributeFilename(
-				file_name : 'UI6YZeTrDbygRH9j',
+				file_name : 'TRDtnIV4oUPB13pH',
 			),
 			$client->documentAttributeHasStickers(),
 			$client->documentAttributeCustomEmoji(
 				free : true,
 				text_color : true,
-				alt : '0x6GXAOihQMEfg3e',
+				alt : 'Yaqocs9fbzH6DN85',
 				stickerset : $client->inputStickerSetEmpty(),
 			),
 		),
@@ -104,24 +104,24 @@ $paymentsPaymentReceipt = $client->payments->paymentReceiptStars(
 		phone_to_provider : true,
 		email_to_provider : true,
 		recurring : true,
-		currency : 'tyvpYa2WgD4cC1Kd',
+		currency : 'IkZzKQTW0VD3jP1Y',
 		prices : array(
 			$client->labeledPrice(
-				label : 'clLxZOk3j9eN0rn2',
-				amount : -8095684343239405496,
+				label : '2dn3X7ZbBDsiakYt',
+				amount : 5721292679215919367,
 			),
 		),
-		max_tip_amount : -4491701154335025397,
-		suggested_tip_amounts : array(-6461542942404890745),
+		max_tip_amount : -3701255759421069971,
+		suggested_tip_amounts : array(-4042436699910628272),
 		terms_url : 'https://docs.liveproto.dev',
-		subscription_period : 78,
+		subscription_period : 12,
 	),
-	currency : 'TY6Cn8KP2Afm3U7y',
-	total_amount : 3281454967013960618,
-	transaction_id : 'tlDS49XTd7a5jzYn',
+	currency : 'L1Wifzex698h4j5C',
+	total_amount : -5037857805881368434,
+	transaction_id : 'WBokf89Oxd7T4DVJ',
 	users : array(
 		$client->userEmpty(
-			id : -2181085109160794345,
+			id : 9153482875535619893,
 		),
 		$client->user(
 			self : true,
@@ -155,24 +155,24 @@ $paymentsPaymentReceipt = $client->payments->paymentReceiptStars(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -7971058943625491944,
-			access_hash : -1404196418691502822,
+			id : -2815496916255827348,
+			access_hash : 2878066483964416326,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 99,
+			bot_info_version : 29,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'VFWSMiJzbYOHDNG1',
-					reason : 'F7VliSwrOzkR5yce',
-					text : 'ejupfmvw4ZW6I7Bz',
+					platform : '8ZzkQF2vBqUX6iow',
+					reason : 'cNQhvxHBSPfrZAR1',
+					text : 'QpastfBUZdbGOAHk',
 				),
 			),
-			bot_inline_placeholder : 'fICePU2waAXVSbDq',
-			lang_code : '8O2KRFWg1l3YuTaZ',
+			bot_inline_placeholder : 'aWcRAYU5mVCE6r2I',
+			lang_code : 'H6k4ElzF3VpWa2Di',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -185,20 +185,20 @@ $paymentsPaymentReceipt = $client->payments->paymentReceiptStars(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 17,
+				max_id : 23,
 			),
 			color : $client->peerColor(
-				color : 25,
-				background_emoji_id : 6795507967457831553,
+				color : 81,
+				background_emoji_id : 3700648894726187005,
 			),
 			profile_color : $client->peerColor(
-				color : 40,
-				background_emoji_id : -7352610508425734284,
+				color : 77,
+				background_emoji_id : -4394629513922849394,
 			),
-			bot_active_users : 86,
-			bot_verification_icon : 5514506532665142653,
-			send_paid_messages_stars : -260681264763519743,
-			linked_community_id : 8682721528266850706,
+			bot_active_users : 64,
+			bot_verification_icon : 8526975431943465746,
+			send_paid_messages_stars : -4969015878198917275,
+			linked_community_id : 7522919687525736263,
 		),
 	),
 );

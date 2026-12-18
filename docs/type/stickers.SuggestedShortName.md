@@ -2,7 +2,7 @@
 
 **Description** : *A suggested short name for the specified stickerpack*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stickers.suggestedShortName#85fea03f short_name:string = stickers.SuggestedShortName;

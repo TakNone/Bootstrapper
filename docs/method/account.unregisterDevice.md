@@ -2,7 +2,7 @@
 
 **Description** : *Deletes a device by its token, stops sending PUSH\-notifications to it*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.unregisterDevice#6a0d3206 token_type:int token:string other_uids:Vector<long> = Bool;
@@ -38,8 +38,8 @@ account.unregisterDevice#6a0d3206 token_type:int token:string other_uids:Vector<
 
 ```php
 $bool = $client->account->unregisterDevice(
-	token_type : 95,
-	token : 'qPTf8bVWs1ZaQj6y',
-	other_uids : array(7209445520989903440),
+	token_type : 70,
+	token : 'wUCHqlzrYTIxOgWb',
+	other_uids : array(-583760571345197501),
 );
 ```

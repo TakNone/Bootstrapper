@@ -2,7 +2,7 @@
 
 **Description** : *Admin log event*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEvent#1fad68cd id:long date:int user_id:long action:ChannelAdminLogEventAction = ChannelAdminLogEvent;
@@ -31,12 +31,12 @@ channelAdminLogEvent#1fad68cd id:long date:int user_id:long action:ChannelAdminL
 
 ```php
 $channelAdminLogEvent = $client->channelAdminLogEvent(
-	id : 1661429320090178459,
-	date : 83,
-	user_id : -2835639500160659327,
+	id : -2067979835352954659,
+	date : 86,
+	user_id : 4915577503955172489,
 	action : $client->channelAdminLogEventActionChangeTitle(
-		prev_value : 'x3ubQNWtRAy1oOai',
-		new_value : 'jZHSUK5vs9aIyBbA',
+		prev_value : 'WrRhNdm0X94gCopf',
+		new_value : 'BoqViTJeUIKSngH5',
 	),
 );
 ```

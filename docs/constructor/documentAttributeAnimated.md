@@ -2,7 +2,7 @@
 
 **Description** : *Defines an animated GIF*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 documentAttributeAnimated#11b58939 = DocumentAttribute;

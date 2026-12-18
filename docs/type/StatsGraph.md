@@ -2,7 +2,7 @@
 
 **Description** : *Channel statistics graph*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 statsGraphAsync#4a27eb2d token:string = StatsGraph;

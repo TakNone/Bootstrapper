@@ -2,7 +2,7 @@
 
 **Description** : *Info about one or more boosts applied by a specific user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 boost#4b3e14d6 flags:# gift:flags.1?true giveaway:flags.2?true unclaimed:flags.3?true id:string user_id:flags.0?long giveaway_msg_id:flags.2?int date:int expires:int used_gift_slug:flags.4?string multiplier:flags.5?int stars:flags.6?long = Boost;
@@ -42,13 +42,13 @@ $boost = $client->boost(
 	gift : true,
 	giveaway : true,
 	unclaimed : true,
-	id : 'tXihjONgBzZrxasc',
-	user_id : -6893040474542400952,
-	giveaway_msg_id : 25,
-	date : 81,
-	expires : 75,
-	used_gift_slug : 'ouxXCNam45Yd9zbQ',
-	multiplier : 54,
-	stars : 7900500694299956737,
+	id : 'ArDo4bmwlESZc3Y2',
+	user_id : -8481188014390924388,
+	giveaway_msg_id : 71,
+	date : 52,
+	expires : 62,
+	used_gift_slug : 'B3RJqNnImAfzsbOF',
+	multiplier : 45,
+	stars : 8813113810424171833,
 );
 ```

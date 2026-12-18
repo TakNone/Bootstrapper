@@ -2,7 +2,7 @@
 
 **Description** : *Human\-readable info about a passkey associated to an account, returned when creating a passkey &raquo; or listing passkeys &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 passkey#98613ebf flags:# id:string name:string date:int software_emoji_id:flags.0?long last_usage_date:flags.1?int = Passkey;
@@ -33,10 +33,10 @@ passkey#98613ebf flags:# id:string name:string date:int software_emoji_id:flags.
 
 ```php
 $passkey = $client->passkey(
-	id : 'YezXOA7tnigqb8lK',
-	name : 'xyu5Fh1Z8mQIwNsM',
-	date : 50,
-	software_emoji_id : -8183307825648684261,
-	last_usage_date : 40,
+	id : 'J7jRsVHhWf9imykF',
+	name : 'QxZNF2dl6jIibBsE',
+	date : 57,
+	software_emoji_id : 3004610570290388676,
+	last_usage_date : 82,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Dialogs haven&#039;t changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.dialogsNotModified#f0e3e596 count:int = messages.Dialogs;
@@ -28,6 +28,6 @@ messages.dialogsNotModified#f0e3e596 count:int = messages.Dialogs;
 
 ```php
 $messagesDialogs = $client->messages->dialogsNotModified(
-	count : 43,
+	count : 48,
 );
 ```

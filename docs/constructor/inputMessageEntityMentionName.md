@@ -2,7 +2,7 @@
 
 **Description** : *Message entity that can be used to create a user user mention: received mentions use the messageEntityMentionName constructor, instead*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessageEntityMentionName#208e68c9 offset:int length:int user_id:InputUser = MessageEntity;
@@ -31,7 +31,7 @@ inputMessageEntityMentionName#208e68c9 offset:int length:int user_id:InputUser =
 ```php
 $messageEntity = $client->inputMessageEntityMentionName(
 	offset : 0,
-	length : 64,
+	length : 22,
 	user_id : $client->get_input_user(user : '@TakNone'),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *View, forward counter \+ info about replies of a specific message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageViews#455b853d flags:# views:flags.0?int forwards:flags.1?int replies:flags.2?MessageReplies = MessageViews;
@@ -31,26 +31,26 @@ messageViews#455b853d flags:# views:flags.0?int forwards:flags.1?int replies:fla
 
 ```php
 $messageViews = $client->messageViews(
-	views : 85,
-	forwards : 82,
+	views : 44,
+	forwards : 50,
 	replies : $client->messageReplies(
 		comments : true,
-		replies : 6,
-		replies_pts : 91,
+		replies : 73,
+		replies_pts : 83,
 		recent_repliers : array(
 			$client->peerUser(
-				user_id : 6623550351660341468,
+				user_id : -3362320914888346633,
 			),
 			$client->peerChat(
-				chat_id : 7552012051621235006,
+				chat_id : -4798140344461028716,
 			),
 			$client->peerChannel(
-				channel_id : -1401312976116678011,
+				channel_id : 8816592582089027839,
 			),
 		),
-		channel_id : -6026868630235393702,
-		max_id : 14,
-		read_max_id : 53,
+		channel_id : 3429655273166363810,
+		max_id : 34,
+		read_max_id : 37,
 	),
 );
 ```

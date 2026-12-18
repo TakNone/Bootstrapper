@@ -2,7 +2,7 @@
 
 **Description** : *Add an answer option to an open\-answer poll &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.addPollAnswer#19bc4b6d peer:InputPeer msg_id:int answer:PollAnswer = Updates;
@@ -39,100 +39,100 @@ messages.addPollAnswer#19bc4b6d peer:InputPeer msg_id:int answer:PollAnswer = Up
 ```php
 $updates = $client->messages->addPollAnswer(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	msg_id : 47,
+	msg_id : 81,
 	answer : $client->pollAnswer(
 		text : $client->textWithEntities(
-			text : 'sHKOXqbtD1pB3oFP',
+			text : 'Jd9K7Lw521yNS6Rm',
 			entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
-					length : 57,
+					length : 29,
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 42,
+					length : 18,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 14,
+					length : 54,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 30,
+					length : 83,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 33,
+					length : 21,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 60,
+					length : 73,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 99,
+					length : 96,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 61,
+					length : 72,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 55,
+					length : 76,
 				),
 				$client->messageEntityPre(
 					offset : 0,
-					length : 99,
-					language : 'zRJqOKxMsVTfeanQ',
+					length : 48,
+					language : 'Tdcqix42G31I5oKA',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
-					length : 6,
+					length : 44,
 					url : 'https://docs.liveproto.dev',
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
-					length : 38,
-					user_id : 5606721742357674550,
+					length : 64,
+					user_id : -1821592798055729121,
 				),
 				$client->inputMessageEntityMentionName(
 					offset : 0,
-					length : 83,
+					length : 77,
 					user_id : $client->get_input_user(user : '@TakNone'),
 				),
 				$client->messageEntityPhone(
 					offset : 0,
-					length : 0,
+					length : 19,
 				),
 				$client->messageEntityCashtag(
 					offset : 0,
-					length : 89,
+					length : 50,
 				),
 				$client->messageEntityUnderline(
 					offset : 0,
-					length : 41,
+					length : 12,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 16,
+					length : 26,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 91,
+					length : 62,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 54,
+					length : 81,
 				),
 				$client->messageEntityCustomEmoji(
 					offset : 0,
-					length : 92,
-					document_id : -4980864691629363301,
+					length : 46,
+					document_id : 4610587615659814710,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 24,
+					length : 2,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -142,34 +142,34 @@ $updates = $client->messages->addPollAnswer(
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 42,
-					date : 44,
+					length : 40,
+					date : 4,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 91,
+					length : 16,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 38,
-					old_text : 'eJQYmhvjfakAqXdc',
+					length : 56,
+					old_text : 'sIE7Ut53VZSxy9DX',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 65,
+					length : 58,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 96,
+					length : 72,
 				),
 			),
 		),
 		option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		media : $client->messageMediaEmpty(),
 		added_by : $client->peerUser(
-			user_id : -4508691660091847903,
+			user_id : 5256119120979395096,
 		),
-		date : 4,
+		date : 7,
 	),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Translated localization string*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 langPackString#cad181f6 key:string value:string = LangPackString;
@@ -29,7 +29,7 @@ langPackString#cad181f6 key:string value:string = LangPackString;
 
 ```php
 $langPackString = $client->langPackString(
-	key : 'yoQTSlpza4GYBF3D',
-	value : 'l48nPsyzjVCY3Hpo',
+	key : 'ZP3wAHY8Xr7cgWJB',
+	value : 'UMzHtv7eQZ3JglT9',
 );
 ```

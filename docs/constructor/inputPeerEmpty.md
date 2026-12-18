@@ -2,7 +2,7 @@
 
 **Description** : *An empty constructor, no user or chat is defined*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPeerEmpty#7f3b18ea = InputPeer;

@@ -2,7 +2,7 @@
 
 **Description** : *Full list of blocked users*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.blocked#ade1591 blocked:Vector<PeerBlocked> chats:Vector<Chat> users:Vector<User> = contacts.Blocked;
@@ -33,14 +33,14 @@ $contactsBlocked = $client->contacts->blocked(
 	blocked : array(
 		$client->peerBlocked(
 			peer_id : $client->peerUser(
-				user_id : 4939238076174986614,
+				user_id : -576682708415787135,
 			),
-			date : 100,
+			date : 58,
 		),
 	),
 	chats : array(
 		$client->chatEmpty(
-			id : -8945086291909531257,
+			id : -1118998563952882237,
 		),
 		$client->chat(
 			creator : true,
@@ -49,12 +49,12 @@ $contactsBlocked = $client->contacts->blocked(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : 7658956566785057948,
-			title : 'GR6qWZz1Ict47nTy',
+			id : 948516936908967825,
+			title : 'vJ2ZmDzOVw0lbgBc',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 1,
-			date : 14,
-			version : 21,
+			participants_count : 66,
+			date : 34,
+			version : 4,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -101,12 +101,12 @@ $contactsBlocked = $client->contacts->blocked(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 100,
+				until_date : 59,
 			),
 		),
 		$client->chatForbidden(
-			id : -926163234757641310,
-			title : 'K0TgLO9CwHo14Xad',
+			id : -3987362225606117892,
+			title : '2wAEfTdPhCMFDjJO',
 		),
 		$client->channel(
 			creator : true,
@@ -139,17 +139,17 @@ $contactsBlocked = $client->contacts->blocked(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : 2321047800386891449,
-			access_hash : 388218942987413962,
-			title : 'qld0prQc18xjMtXa',
+			id : -8584532026015906909,
+			access_hash : 8765234790119170284,
+			title : '6l5utKSBk8JaGgMh',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 3,
+			date : 72,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'D58GXwWNyMlZ01IB',
-					reason : '1pOvFVdJChzqwuM6',
-					text : 'goNbrL7uI6qV2jyP',
+					platform : 'yAWhr8nFi5VJufxX',
+					reason : 'RTSytsxJrcw4Cjfg',
+					text : '2TCt9n3xAB7E0puq',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -197,7 +197,7 @@ $contactsBlocked = $client->contacts->blocked(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 18,
+				until_date : 85,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -223,7 +223,7 @@ $contactsBlocked = $client->contacts->blocked(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 19,
+				until_date : 70,
 			),
 			participants_count : 62,
 			usernames : array(
@@ -237,49 +237,49 @@ $contactsBlocked = $client->contacts->blocked(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 86,
+				max_id : 74,
 			),
 			color : $client->peerColor(
-				color : 29,
-				background_emoji_id : -3042594726602662987,
+				color : 21,
+				background_emoji_id : -434994241701259427,
 			),
 			profile_color : $client->peerColor(
-				color : 72,
-				background_emoji_id : -9094595066230409728,
+				color : 77,
+				background_emoji_id : 2980572450625834134,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 72,
-			subscription_until_date : 77,
-			bot_verification_icon : -3068183470592637208,
-			send_paid_messages_stars : -3214430162942017186,
-			linked_monoforum_id : 2768339675507397938,
-			linked_community_id : 5531121263797129398,
-			pinned_msg_id : 35,
+			level : 2,
+			subscription_until_date : 79,
+			bot_verification_icon : -3272638970319148381,
+			send_paid_messages_stars : -8919240754033048337,
+			linked_monoforum_id : 7778707577213899855,
+			linked_community_id : 9219606767303899583,
+			pinned_msg_id : 62,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : -5840089933529550042,
-			access_hash : -1451716394635047111,
-			title : 'sIohXJF8b7VpMkYr',
-			until_date : 4,
+			id : -4721779041224798113,
+			access_hash : 9194769668780426186,
+			title : 'Sms4xEWncp7RDPek',
+			until_date : 80,
 		),
 		$client->communityForbidden(
-			id : -9058467254298243820,
-			access_hash : 3370581506639784824,
-			title : 'K0amHEQyZnrRCO2f',
+			id : -2346343239181942510,
+			access_hash : 2095135839209214555,
+			title : 'ZcpV5xbedjkQ20Jn',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : 5942511252331283282,
-			access_hash : -6949199151144892592,
-			title : '5TPVDrLAIclw476i',
+			id : 3774229114827310452,
+			access_hash : 2559970614478383667,
+			title : '8bRCsFiwzNaVnrkq',
 			photo : $client->chatPhotoEmpty(),
-			date : 100,
+			date : 67,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -325,13 +325,13 @@ $contactsBlocked = $client->contacts->blocked(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 23,
+				until_date : 89,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : 5052157801084257085,
+			id : 8716131602349667706,
 		),
 		$client->user(
 			self : true,
@@ -365,24 +365,24 @@ $contactsBlocked = $client->contacts->blocked(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -2872923324680512707,
-			access_hash : 5629412269749885234,
+			id : 1314209738795744636,
+			access_hash : -1503526316119649662,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 6,
+			bot_info_version : 59,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'ZwehzDIPXWa38fBS',
-					reason : '5ai1dVCkfJMNl07e',
-					text : 'gLAOxkmnRt1jlUHD',
+					platform : '8dtHRjTCepG9WxEN',
+					reason : 'pfEvnex3P4s0XZDl',
+					text : 'v4GF68BHZwQO9e0V',
 				),
 			),
-			bot_inline_placeholder : 'u9LVyNGgHrkw7vTx',
-			lang_code : 'DSfd4bEF39vnr2Xj',
+			bot_inline_placeholder : '5qdynGNYtKjIgEuR',
+			lang_code : 'LHUhsuwMDrZmOdoG',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -395,20 +395,20 @@ $contactsBlocked = $client->contacts->blocked(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 20,
+				max_id : 46,
 			),
 			color : $client->peerColor(
-				color : 1,
-				background_emoji_id : 165605874210335685,
+				color : 76,
+				background_emoji_id : 3494870040673092165,
 			),
 			profile_color : $client->peerColor(
-				color : 60,
-				background_emoji_id : 5893568118984677658,
+				color : 74,
+				background_emoji_id : 8446904882210384953,
 			),
-			bot_active_users : 7,
-			bot_verification_icon : -6106206866389797478,
-			send_paid_messages_stars : -3861947661691437314,
-			linked_community_id : 2051643928808331970,
+			bot_active_users : 39,
+			bot_verification_icon : 1342698951706231071,
+			send_paid_messages_stars : 6434691837496135370,
+			linked_community_id : -3891481168908834733,
 		),
 	),
 );

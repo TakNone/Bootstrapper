@@ -2,7 +2,7 @@
 
 **Description** : *Get message reactions &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getMessagesReactions#8bba90e6 peer:InputPeer id:Vector<int> = Updates;
@@ -40,6 +40,6 @@ messages.getMessagesReactions#8bba90e6 peer:InputPeer id:Vector<int> = Updates;
 ```php
 $updates = $client->messages->getMessagesReactions(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	id : array(99),
+	id : array(58),
 );
 ```

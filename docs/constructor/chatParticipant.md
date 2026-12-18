@@ -2,7 +2,7 @@
 
 **Description** : *Basic group member \(not usable by supergroups\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatParticipant#38e79fde flags:# user_id:long inviter_id:long date:int rank:flags.0?string = ChatParticipant;
@@ -32,9 +32,9 @@ chatParticipant#38e79fde flags:# user_id:long inviter_id:long date:int rank:flag
 
 ```php
 $chatParticipant = $client->chatParticipant(
-	user_id : -841535374333781839,
-	inviter_id : 6332207007173754735,
-	date : 31,
-	rank : 'BJiIRWFgy4U5rsMZ',
+	user_id : 915398811735582256,
+	inviter_id : -6950530484607985557,
+	date : 68,
+	rank : '0wH2Nd8RkxpaJnBf',
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Stickers to show when receiving a gifted Telegram Premium subscription*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputStickerSetPremiumGifts#c88b3b02 = InputStickerSet;

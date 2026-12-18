@@ -2,7 +2,7 @@
 
 **Description** : *JSON array*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 jsonArray#f7444763 value:Vector<JSONValue> = JSONValue;
@@ -31,25 +31,25 @@ $jSONValue = $client->jsonArray(
 	value : array(
 		$client->jsonNull(),
 		$client->jsonBool(
-			value : false,
+			value : true,
 		),
 		$client->jsonNumber(
-			value : 1757098.7001953125,
+			value : -1993983.9033203125,
 		),
 		$client->jsonString(
-			value : 'JKT0jwuLdqOpZB5s',
+			value : 'AcFNo8BJCb4mkgP7',
 		),
 		$client->jsonArray(
 			value : array(
 				$client->jsonNull(),
 				$client->jsonBool(
-					value : true,
+					value : false,
 				),
 				$client->jsonNumber(
-					value : 1769857.5849609375,
+					value : 2041682.1298828125,
 				),
 				$client->jsonString(
-					value : 'tJehRiFn67TmXLvQ',
+					value : 'xI7pLB95EHeUnwm0',
 				),
 				$client->jsonArray(
 					value : array(
@@ -58,10 +58,10 @@ $jSONValue = $client->jsonArray(
 							value : false,
 						),
 						$client->jsonNumber(
-							value : -2054003.77734375,
+							value : -479149.8349609375,
 						),
 						$client->jsonString(
-							value : 'knvgAu85OQCLRGPM',
+							value : 'gCfmVSLJycxH5EvU',
 						),
 						$client->jsonArray(
 							value : array(
@@ -83,7 +83,7 @@ $jSONValue = $client->jsonArray(
 				$client->jsonObject(
 					value : array(
 						$client->jsonObjectValue(
-							key : 'GeUocl0ubFCqQBf5',
+							key : 'dnXSCF2qPhMR9pkI',
 							value : $client->jsonNull(...),
 						),
 					),
@@ -93,7 +93,7 @@ $jSONValue = $client->jsonArray(
 		$client->jsonObject(
 			value : array(
 				$client->jsonObjectValue(
-					key : 'vxR2cH948CJIYSkd',
+					key : '0ospEGjvCuw2ZnTY',
 					value : $client->jsonNull(),
 				),
 			),

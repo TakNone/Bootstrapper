@@ -2,7 +2,7 @@
 
 **Description** : *Channel participant*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelParticipant#1bd54456 flags:# user_id:long date:int subscription_until_date:flags.0?int rank:flags.2?string = ChannelParticipant;

@@ -2,7 +2,7 @@
 
 **Description** : *Logs out the user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.logOut#3e72ba19 = auth.LoggedOut;

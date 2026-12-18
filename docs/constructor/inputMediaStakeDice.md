@@ -2,7 +2,7 @@
 
 **Description** : *Dice game media*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaStakeDice#f3a9244a game_hash:string ton_amount:long client_seed:bytes = InputMedia;
@@ -30,8 +30,8 @@ inputMediaStakeDice#f3a9244a game_hash:string ton_amount:long client_seed:bytes 
 
 ```php
 $inputMedia = $client->inputMediaStakeDice(
-	game_hash : '0gsQclJh9Emyd6tD',
-	ton_amount : -1673590033696214443,
+	game_hash : 'aUpP29GYdz5E67cC',
+	ton_amount : 302721727410507300,
 	client_seed : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );
 ```

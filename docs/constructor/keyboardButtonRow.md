@@ -2,7 +2,7 @@
 
 **Description** : *Inline keyboard row*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 keyboardButtonRow#77608b83 buttons:Vector<KeyboardButton> = KeyboardButtonRow;
@@ -34,9 +34,9 @@ $keyboardButtonRow = $client->keyboardButtonRow(
 				bg_primary : true,
 				bg_danger : true,
 				bg_success : true,
-				icon : -4362673001463298160,
+				icon : 9059306858286021340,
 			),
-			text : 'LWMknrDsP9KHZN8R',
+			text : 'TNquBDsm0vocfXHt',
 			type : $client->buttonTypeDefault(),
 		),
 	),

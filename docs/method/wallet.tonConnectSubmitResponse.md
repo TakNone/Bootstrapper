@@ -1,6 +1,6 @@
 # wallet.tonConnectSubmitResponse
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectSubmitResponse#fac67d3c flags:# session_id:long msg_id:int body:bytes trace_id:flags.0?string = Bool;
@@ -30,9 +30,9 @@ wallet.tonConnectSubmitResponse#fac67d3c flags:# session_id:long msg_id:int body
 
 ```php
 $bool = $client->wallet->tonConnectSubmitResponse(
-	session_id : -8560296530167238351,
-	msg_id : 85,
+	session_id : 3859884309447213390,
+	msg_id : 62,
 	body : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	trace_id : 'byJk8XaPIwVecESo',
+	trace_id : 'DRdHCtQBJ72pemNK',
 );
 ```

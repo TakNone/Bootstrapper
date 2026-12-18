@@ -2,7 +2,7 @@
 
 **Description** : *An update is available for the application*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.appUpdate#ccbbce30 flags:# can_not_skip:flags.0?true id:int version:string text:string entities:Vector<MessageEntity> document:flags.1?Document url:flags.2?string sticker:flags.3?Document = help.AppUpdate;
@@ -37,21 +37,21 @@ help.appUpdate#ccbbce30 flags:# can_not_skip:flags.0?true id:int version:string 
 ```php
 $helpAppUpdate = $client->help->appUpdate(
 	can_not_skip : true,
-	id : 25,
-	version : 'VCMF7gjtu1KTr4i9',
-	text : 'FUaSyvzMeJ5xPBuA',
+	id : 60,
+	version : 'C6T57AiEMDr4fjB3',
+	text : '4iq209jVeWxQIoDL',
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 23,
+			length : 96,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 45,
+			length : 5,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 39,
+			length : 96,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
@@ -59,7 +59,7 @@ $helpAppUpdate = $client->help->appUpdate(
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 100,
+			length : 11,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
@@ -67,69 +67,69 @@ $helpAppUpdate = $client->help->appUpdate(
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 97,
+			length : 9,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 30,
+			length : 74,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 37,
+			length : 81,
 		),
 		$client->messageEntityPre(
 			offset : 0,
 			length : 95,
-			language : 'Nc3b0d1IzuxRtXFJ',
+			language : 'FJHhPpRS4Cm80o9L',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 82,
+			length : 96,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 64,
-			user_id : -114413885700437820,
+			length : 99,
+			user_id : -6241471491897972756,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 12,
+			length : 46,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 8,
+			length : 2,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 93,
+			length : 68,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 99,
+			length : 65,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 63,
+			length : 48,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 3,
+			length : 62,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 74,
+			length : 23,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 75,
-			document_id : 6169153457314352915,
+			length : 69,
+			document_id : 6893371601645121276,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 5,
+			length : 7,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -139,33 +139,33 @@ $helpAppUpdate = $client->help->appUpdate(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 23,
-			date : 15,
+			length : 85,
+			date : 28,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 51,
+			length : 9,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 81,
-			old_text : 'PWKqvd9jTLeYnz0S',
+			length : 37,
+			old_text : 'pvJQz4CLtX0OIc9H',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 83,
+			length : 20,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 84,
+			length : 88,
 		),
 	),
 	document : $client->documentEmpty(
-		id : 3469775683285354184,
+		id : -1227059761081366733,
 	),
 	url : 'https://docs.liveproto.dev',
 	sticker : $client->documentEmpty(
-		id : -8458095385521049249,
+		id : -7564334827377143266,
 	),
 );
 ```

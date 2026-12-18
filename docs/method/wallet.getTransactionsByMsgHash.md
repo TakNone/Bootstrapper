@@ -1,6 +1,6 @@
 # wallet.getTransactionsByMsgHash
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.getTransactionsByMsgHash#a6bb795d msg_hash:Vector<string> = wallet.Transactions;
@@ -26,6 +26,6 @@ wallet.getTransactionsByMsgHash#a6bb795d msg_hash:Vector<string> = wallet.Transa
 
 ```php
 $walletTransactions = $client->wallet->getTransactionsByMsgHash(
-	msg_hash : array('3gybnaRXN4QdOMj9'),
+	msg_hash : array('17Ehq8HQba5kdwO0'),
 );
 ```

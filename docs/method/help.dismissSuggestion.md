@@ -2,7 +2,7 @@
 
 **Description** : *Dismiss a suggestion, see here for more info &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.dismissSuggestion#f50dbaa1 peer:InputPeer suggestion:string = Bool;
@@ -30,6 +30,6 @@ help.dismissSuggestion#f50dbaa1 peer:InputPeer suggestion:string = Bool;
 ```php
 $bool = $client->help->dismissSuggestion(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	suggestion : 'PMVzXTHAR6Fg8eQa',
+	suggestion : 'LFAKr4tesC7cnVox',
 );
 ```

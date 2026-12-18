@@ -2,7 +2,7 @@
 
 **Description** : *Represents an in\-call message &raquo;, emoji reaction, paid live story comment or standalone paid live story donation*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 groupCallMessage#1a8afc7e flags:# from_admin:flags.1?true id:int from_id:Peer date:int message:TextWithEntities paid_message_stars:flags.0?long = GroupCallMessage;
@@ -35,103 +35,103 @@ groupCallMessage#1a8afc7e flags:# from_admin:flags.1?true id:int from_id:Peer da
 ```php
 $groupCallMessage = $client->groupCallMessage(
 	from_admin : true,
-	id : 12,
+	id : 14,
 	from_id : $client->peerUser(
-		user_id : 8705830948397478607,
+		user_id : 7839778433344164247,
 	),
-	date : 9,
+	date : 43,
 	message : $client->textWithEntities(
-		text : 'uPamTUAD6s0kiLj2',
+		text : 'Mym5G9pw42LQX8jO',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 2,
+				length : 73,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 98,
+				length : 34,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 6,
+				length : 17,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 17,
+				length : 86,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 1,
+				length : 98,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 19,
+				length : 2,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 52,
+				length : 80,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 67,
+				length : 48,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 74,
+				length : 22,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 31,
-				language : '2hseRwBHqoECjizv',
+				length : 42,
+				language : 'YysqzIdKfHpnEcDM',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 19,
+				length : 93,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 4,
-				user_id : 1859996443659245350,
+				length : 67,
+				user_id : -8612382565642437923,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 40,
+				length : 17,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 4,
+				length : 82,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 61,
+				length : 85,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 13,
+				length : 11,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 74,
+				length : 5,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 51,
+				length : 5,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 75,
+				length : 11,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 48,
-				document_id : -4896318833739142368,
+				length : 100,
+				document_id : 3147822493915161632,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 47,
+				length : 44,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -141,28 +141,28 @@ $groupCallMessage = $client->groupCallMessage(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 0,
-				date : 66,
+				length : 63,
+				date : 37,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 94,
+				length : 0,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 8,
-				old_text : '907ZFyivXotaJ5uz',
+				length : 40,
+				old_text : '87wHcU6OeXELkKTp',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 2,
+				length : 91,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 100,
+				length : 92,
 			),
 		),
 	),
-	paid_message_stars : -1555612139103804136,
+	paid_message_stars : 7139047345719319917,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Timezone information that may be used elsewhere in the API, such as to set Telegram Business opening hours &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.timezonesList#7b74ed71 timezones:Vector<Timezone> hash:int = help.TimezonesList;
@@ -31,9 +31,9 @@ help.timezonesList#7b74ed71 timezones:Vector<Timezone> hash:int = help.Timezones
 $helpTimezonesList = $client->help->timezonesList(
 	timezones : array(
 		$client->timezone(
-			id : 'bWM91QCuroTfPHNw',
-			name : '3xauBXFMCZOrnmkd',
-			utc_offset : 12,
+			id : 'QhWTV9wMDOlqu62N',
+			name : 'K76fuIqUVG8v4d9c',
+			utc_offset : 20,
 		),
 	),
 	hash : 0,

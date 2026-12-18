@@ -2,7 +2,7 @@
 
 **Description** : *JSON string*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 jsonString#b71e767a value:string = JSONValue;
@@ -28,6 +28,6 @@ jsonString#b71e767a value:string = JSONValue;
 
 ```php
 $jSONValue = $client->jsonString(
-	value : '36YleuJzUtmAG02v',
+	value : 'tcFYgvi5eHWqAPEx',
 );
 ```

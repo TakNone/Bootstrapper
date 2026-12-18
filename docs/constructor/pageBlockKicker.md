@@ -2,7 +2,7 @@
 
 **Description** : *Kicker*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageBlockKicker#1e148390 text:RichText = PageBlock;

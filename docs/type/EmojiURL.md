@@ -2,7 +2,7 @@
 
 **Description** : *Emoji URL*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emojiURL#a575739d url:string = EmojiURL;

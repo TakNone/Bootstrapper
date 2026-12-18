@@ -2,7 +2,7 @@
 
 **Description** : *A video chat/livestream was scheduled*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionGroupCallScheduled#b3a07661 call:InputGroupCall schedule_date:int = MessageAction;
@@ -30,9 +30,9 @@ messageActionGroupCallScheduled#b3a07661 call:InputGroupCall schedule_date:int =
 ```php
 $messageAction = $client->messageActionGroupCallScheduled(
 	call : $client->inputGroupCall(
-		id : -2116631529448244180,
-		access_hash : -4068235953877903138,
+		id : 6999874386227251565,
+		access_hash : -5599283432503162526,
 	),
-	schedule_date : 27,
+	schedule_date : 34,
 );
 ```

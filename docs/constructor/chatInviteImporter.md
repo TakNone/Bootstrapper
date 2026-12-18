@@ -2,7 +2,7 @@
 
 **Description** : *When and which user joined the chat using a chat invite*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatInviteImporter#8c5adfd9 flags:# requested:flags.0?true via_chatlist:flags.3?true user_id:long date:int about:flags.2?string approved_by:flags.1?long = ChatInviteImporter;
@@ -36,9 +36,9 @@ chatInviteImporter#8c5adfd9 flags:# requested:flags.0?true via_chatlist:flags.3?
 $chatInviteImporter = $client->chatInviteImporter(
 	requested : true,
 	via_chatlist : true,
-	user_id : -5193769191020952461,
-	date : 5,
-	about : '8cUqP5lS2yAB0sa9',
-	approved_by : 7101034715234933656,
+	user_id : -1372169346794215129,
+	date : 48,
+	about : 'IMNa4EclZFzQqpW2',
+	approved_by : -9111777282518572227,
 );
 ```

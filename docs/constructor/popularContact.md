@@ -2,7 +2,7 @@
 
 **Description** : *Popular contact*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 popularContact#5ce14175 client_id:long importers:int = PopularContact;
@@ -29,7 +29,7 @@ popularContact#5ce14175 client_id:long importers:int = PopularContact;
 
 ```php
 $popularContact = $client->popularContact(
-	client_id : -1286196346125442632,
-	importers : 46,
+	client_id : 3295494215156126721,
+	importers : 31,
 );
 ```

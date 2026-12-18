@@ -2,7 +2,7 @@
 
 **Description** : *Invite a set of users to a video chat/livestream &raquo;; cannot be used for live stories &raquo; or conference calls &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.inviteToGroupCall#7b393160 call:InputGroupCall users:Vector<InputUser> = Updates;
@@ -43,8 +43,8 @@ phone.inviteToGroupCall#7b393160 call:InputGroupCall users:Vector<InputUser> = U
 ```php
 $updates = $client->phone->inviteToGroupCall(
 	call : $client->inputGroupCall(
-		id : -1056748941560697001,
-		access_hash : 3113476995735996375,
+		id : -6582232362947907479,
+		access_hash : -5512356562305174669,
 	),
 	users : array($client->get_input_user(user : '@TakNone')),
 );

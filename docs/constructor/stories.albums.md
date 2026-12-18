@@ -2,7 +2,7 @@
 
 **Description** : *Story albums &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.albums#c3987a3a hash:long albums:Vector<StoryAlbum> = stories.Albums;
@@ -32,13 +32,13 @@ $storiesAlbums = $client->stories->albums(
 	hash : 0,
 	albums : array(
 		$client->storyAlbum(
-			album_id : 68,
-			title : 'wFm9Y1uQBCAZ08Sh',
+			album_id : 41,
+			title : 'G71mRuJwfXM2phxI',
 			icon_photo : $client->photoEmpty(
-				id : -6995456882996961802,
+				id : 6215510413643478563,
 			),
 			icon_video : $client->documentEmpty(
-				id : 3836422608760314506,
+				id : -3794575620174055296,
 			),
 		),
 	),

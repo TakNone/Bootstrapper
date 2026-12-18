@@ -2,7 +2,7 @@
 
 **Description** : *Returns the current user&#039;s contact list*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.getContacts#5dd69e12 hash:long = contacts.Contacts;

@@ -1,6 +1,6 @@
 # community
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 community#65efe954 flags:# creator:flags.0?true left:flags.2?true min:flags.12?true flags2:# collapsed_in_dialogs:flags2.20?true id:long access_hash:flags.13?long title:string photo:ChatPhoto date:int admin_rights:flags.14?ChatAdminRights default_banned_rights:flags.18?ChatBannedRights = Chat;
@@ -42,11 +42,11 @@ $chat = $client->community(
 	left : true,
 	min : true,
 	collapsed_in_dialogs : true,
-	id : -1297952594058595839,
-	access_hash : 5621445837425228778,
-	title : 'N9nSvGIWXYQzpbsJ',
+	id : -5941884515729359579,
+	access_hash : 654505812337829456,
+	title : '1b0ak9AY4sWoEr2G',
 	photo : $client->chatPhotoEmpty(),
-	date : 52,
+	date : 62,
 	admin_rights : $client->chatAdminRights(
 		change_info : true,
 		post_messages : true,
@@ -92,7 +92,7 @@ $chat = $client->community(
 		edit_rank : true,
 		send_reactions : true,
 		manage_linked_peers : true,
-		until_date : 22,
+		until_date : 0,
 	),
 );
 ```

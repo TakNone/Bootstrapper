@@ -2,7 +2,7 @@
 
 **Description** : *Internal use*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.editUserInfo#66b91b70 user_id:InputUser message:string entities:Vector<MessageEntity> = help.UserInfo;
@@ -40,97 +40,97 @@ help.editUserInfo#66b91b70 user_id:InputUser message:string entities:Vector<Mess
 ```php
 $helpUserInfo = $client->help->editUserInfo(
 	user_id : $client->get_input_user(user : '@TakNone'),
-	message : 'ioGyB7L4a5rYI8Oc',
+	message : 'xHqiJ1c9PAdumDVQ',
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 55,
+			length : 23,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 24,
+			length : 87,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 50,
+			length : 51,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 82,
+			length : 8,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 55,
+			length : 60,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 8,
+			length : 13,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 34,
+			length : 17,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 13,
+			length : 80,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 54,
+			length : 68,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 4,
-			language : 'u24xsfe7YjH8bvOI',
+			length : 60,
+			language : 'AdKDCfR6oOBV85Lz',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 95,
+			length : 18,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 65,
-			user_id : -8592725227413754642,
+			length : 45,
+			user_id : 5770532560279803998,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 22,
+			length : 10,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 47,
+			length : 66,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 29,
+			length : 36,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 60,
+			length : 79,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 61,
+			length : 80,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 3,
+			length : 21,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 10,
+			length : 55,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 48,
-			document_id : -7454106799913713376,
+			length : 19,
+			document_id : 9208382777208453036,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 25,
+			length : 12,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -140,25 +140,25 @@ $helpUserInfo = $client->help->editUserInfo(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 94,
-			date : 7,
+			length : 34,
+			date : 43,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 94,
+			length : 88,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 45,
-			old_text : '4VbYjSFzdli1ay5r',
+			length : 36,
+			old_text : 'nNPLm0Hz3fWMUow2',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 10,
+			length : 46,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 8,
+			length : 69,
 		),
 	),
 );

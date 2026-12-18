@@ -2,7 +2,7 @@
 
 **Description** : *Emoji keyword*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emojiKeyword#d5b3b9f9 keyword:string emoticons:Vector<string> = EmojiKeyword;
@@ -29,7 +29,7 @@ emojiKeyword#d5b3b9f9 keyword:string emoticons:Vector<string> = EmojiKeyword;
 
 ```php
 $emojiKeyword = $client->emojiKeyword(
-	keyword : 'TlLuUa4wMeKQjWJC',
-	emoticons : array('TuXgPctE7LQ4waDO'),
+	keyword : 'KrvqxQE9ykMfzUHs',
+	emoticons : array('HrJaQtyXhlSMNZ4d'),
 );
 ```

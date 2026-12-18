@@ -1,6 +1,6 @@
 # tonConnectRequest
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 tonConnectRequest#a15f8513 flags:# session_id:long msg_id:int body:bytes expires:int topic:flags.0?string trace_id:flags.1?string = TonConnectRequest;
@@ -32,11 +32,11 @@ tonConnectRequest#a15f8513 flags:# session_id:long msg_id:int body:bytes expires
 
 ```php
 $tonConnectRequest = $client->tonConnectRequest(
-	session_id : 4003425324295943904,
-	msg_id : 58,
+	session_id : 1951438637018224319,
+	msg_id : 50,
 	body : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	expires : 61,
-	topic : '8QkWLSzX9pZPCcsJ',
-	trace_id : 'ordk9VcsFBCufj2J',
+	expires : 69,
+	topic : '0M8TFzZSrCxPJHbj',
+	trace_id : 'RD9AEJLCxg84bO6e',
 );
 ```

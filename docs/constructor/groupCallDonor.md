@@ -2,7 +2,7 @@
 
 **Description** : *Describes a live story donor in the donation leaderboard &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 groupCallDonor#ee430c85 flags:# top:flags.0?true my:flags.1?true peer_id:flags.3?Peer stars:long = GroupCallDonor;
@@ -35,8 +35,8 @@ $groupCallDonor = $client->groupCallDonor(
 	top : true,
 	my : true,
 	peer_id : $client->peerUser(
-		user_id : 2049061208433354805,
+		user_id : -4383288555783700105,
 	),
-	stars : 7973185185391099651,
+	stars : -2588289942351051846,
 );
 ```

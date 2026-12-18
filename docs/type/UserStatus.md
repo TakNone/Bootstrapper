@@ -2,7 +2,7 @@
 
 **Description** : *User online status*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 userStatusEmpty#9d05049 = UserStatus;

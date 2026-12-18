@@ -2,7 +2,7 @@
 
 **Description** : *A phone call*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionPhoneCall#80e11a7f flags:# video:flags.2?true call_id:long reason:flags.0?PhoneCallDiscardReason duration:flags.1?int = MessageAction;
@@ -33,8 +33,8 @@ messageActionPhoneCall#80e11a7f flags:# video:flags.2?true call_id:long reason:f
 ```php
 $messageAction = $client->messageActionPhoneCall(
 	video : true,
-	call_id : -6167823537352239949,
+	call_id : 6958042236901688945,
 	reason : $client->phoneCallDiscardReasonMissed(),
-	duration : 52,
+	duration : 61,
 );
 ```

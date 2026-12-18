@@ -2,7 +2,7 @@
 
 **Description** : *Seta an encrypted file*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 encryptedFileEmpty#c21f497e = EncryptedFile;

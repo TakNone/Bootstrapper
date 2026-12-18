@@ -2,7 +2,7 @@
 
 **Description** : *A new quick reply shortcut &raquo; was created*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateNewQuickReply#f53da717 quick_reply:QuickReply = Update;
@@ -29,10 +29,10 @@ updateNewQuickReply#f53da717 quick_reply:QuickReply = Update;
 ```php
 $update = $client->updateNewQuickReply(
 	quick_reply : $client->quickReply(
-		shortcut_id : 78,
-		shortcut : 'zhQi9o1tKHLwlMx7',
-		top_message : 81,
-		count : 62,
+		shortcut_id : 55,
+		shortcut : 'uafeLrXRHkZSobzs',
+		top_message : 56,
+		count : 5,
 	),
 );
 ```

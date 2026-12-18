@@ -2,7 +2,7 @@
 
 **Description** : *Validates a username and checks availability*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.checkUsername#2714d86c username:string = Bool;

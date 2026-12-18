@@ -2,7 +2,7 @@
 
 **Description** : *A bot was stopped or re\-started*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotStopped#c4870a49 user_id:long date:int stopped:Bool qts:int = Update;
@@ -31,9 +31,9 @@ updateBotStopped#c4870a49 user_id:long date:int stopped:Bool qts:int = Update;
 
 ```php
 $update = $client->updateBotStopped(
-	user_id : -7310837123176773577,
-	date : 93,
+	user_id : 2523308026086744644,
+	date : 0,
 	stopped : true,
-	qts : 0,
+	qts : 55,
 );
 ```

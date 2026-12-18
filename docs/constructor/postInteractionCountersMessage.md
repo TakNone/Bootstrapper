@@ -2,7 +2,7 @@
 
 **Description** : *Interaction counters for a message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 postInteractionCountersMessage#e7058e7f msg_id:int views:int forwards:int reactions:int = PostInteractionCounters;
@@ -31,9 +31,9 @@ postInteractionCountersMessage#e7058e7f msg_id:int views:int forwards:int reacti
 
 ```php
 $postInteractionCounters = $client->postInteractionCountersMessage(
-	msg_id : 66,
-	views : 58,
-	forwards : 87,
-	reactions : 39,
+	msg_id : 84,
+	views : 51,
+	forwards : 24,
+	reactions : 92,
 );
 ```

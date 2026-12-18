@@ -2,7 +2,7 @@
 
 **Description** : *Address optionally associated to a geoPoint*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 geoPointAddress#de4c5d93 flags:# country_iso2:string state:flags.0?string city:flags.1?string street:flags.2?string = GeoPointAddress;
@@ -32,9 +32,9 @@ geoPointAddress#de4c5d93 flags:# country_iso2:string state:flags.0?string city:f
 
 ```php
 $geoPointAddress = $client->geoPointAddress(
-	country_iso2 : 'jOtRgv1FAfQmCDla',
-	state : 'qcleAH4jsgwNPF65',
-	city : 'MO89GQD6mJvREYgX',
-	street : '397ftOAPWjLnhZKS',
+	country_iso2 : 'DK0PnT57dMiWXSIt',
+	state : 'Tk87ZXCr4SoF3NOy',
+	city : 'ZW1LrstQJwghF5k8',
+	street : 'yYx3VqsKMlzgQXjR',
 );
 ```

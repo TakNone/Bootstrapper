@@ -2,7 +2,7 @@
 
 **Description** : *Map*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaGeoPoint#f9c44144 geo_point:InputGeoPoint = InputMedia;

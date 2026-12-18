@@ -2,7 +2,7 @@
 
 **Description** : *Webpage preview of a Telegram story*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 webPageAttributeStory#2e94c3e7 flags:# peer:Peer id:int story:flags.0?StoryItem = WebPageAttribute;
@@ -32,11 +32,11 @@ webPageAttributeStory#2e94c3e7 flags:# peer:Peer id:int story:flags.0?StoryItem 
 ```php
 $webPageAttribute = $client->webPageAttributeStory(
 	peer : $client->peerUser(
-		user_id : 4261433979800422582,
+		user_id : -7025819870733860076,
 	),
-	id : 67,
+	id : 79,
 	story : $client->storyItemDeleted(
-		id : 82,
+		id : 68,
 	),
 );
 ```

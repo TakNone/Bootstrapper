@@ -2,7 +2,7 @@
 
 **Description** : *Myself*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelParticipantSelf#a9478a1a flags:# via_request:flags.0?true user_id:long inviter_id:long date:int subscription_until_date:flags.1?int rank:flags.2?string = ChannelParticipant;
@@ -35,10 +35,10 @@ channelParticipantSelf#a9478a1a flags:# via_request:flags.0?true user_id:long in
 ```php
 $channelParticipant = $client->channelParticipantSelf(
 	via_request : true,
-	user_id : 2829644329592333360,
-	inviter_id : 8908126525460373598,
-	date : 29,
-	subscription_until_date : 52,
-	rank : 'iqMsLtHOSy6VgUIR',
+	user_id : -2420082777705788505,
+	inviter_id : -7344639173639208653,
+	date : 85,
+	subscription_until_date : 26,
+	rank : 'iW5lArkPgxn73mCF',
 );
 ```

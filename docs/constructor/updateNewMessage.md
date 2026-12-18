@@ -2,7 +2,7 @@
 
 **Description** : *New message in a private chat or in a basic group*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateNewMessage#1f2b0afd message:Message pts:int pts_count:int = Update;
@@ -31,12 +31,12 @@ updateNewMessage#1f2b0afd message:Message pts:int pts_count:int = Update;
 ```php
 $update = $client->updateNewMessage(
 	message : $client->messageEmpty(
-		id : 72,
+		id : 30,
 		peer_id : $client->peerUser(
-			user_id : 167663248825972073,
+			user_id : -2662594665015415712,
 		),
 	),
-	pts : 13,
-	pts_count : 57,
+	pts : 50,
+	pts_count : 82,
 );
 ```

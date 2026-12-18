@@ -2,7 +2,7 @@
 
 **Description** : *DEPRECATED: Get phone call configuration to be passed to the libtgvoip \(deprecated\) shared config*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.getCallConfig#55451fa9 = DataJSON;

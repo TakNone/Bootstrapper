@@ -1,6 +1,6 @@
 # updateDeleteEphemeralMessages
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateDeleteEphemeralMessages#56dbfcf8 peer:Peer ids:Vector<int> = Update;
@@ -28,8 +28,8 @@ updateDeleteEphemeralMessages#56dbfcf8 peer:Peer ids:Vector<int> = Update;
 ```php
 $update = $client->updateDeleteEphemeralMessages(
 	peer : $client->peerUser(
-		user_id : 3033790847424238638,
+		user_id : 5129435877114054714,
 	),
-	ids : array(91),
+	ids : array(17),
 );
 ```

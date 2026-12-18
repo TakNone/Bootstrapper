@@ -2,7 +2,7 @@
 
 **Description** : *The backdrop of a collectible gift &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftAttributeBackdrop#9f2504e4 name:string backdrop_id:int center_color:int edge_color:int pattern_color:int text_color:int rarity:StarGiftAttributeRarity = StarGiftAttribute;
@@ -34,14 +34,14 @@ starGiftAttributeBackdrop#9f2504e4 name:string backdrop_id:int center_color:int 
 
 ```php
 $starGiftAttribute = $client->starGiftAttributeBackdrop(
-	name : '351N97xysOcAUzWQ',
-	backdrop_id : 12,
-	center_color : 50,
-	edge_color : 60,
-	pattern_color : 24,
-	text_color : 34,
+	name : 'xc34eaRt1AluqTdJ',
+	backdrop_id : 40,
+	center_color : 96,
+	edge_color : 99,
+	pattern_color : 38,
+	text_color : 51,
 	rarity : $client->starGiftAttributeRarity(
-		permille : 32,
+		permille : 28,
 	),
 );
 ```

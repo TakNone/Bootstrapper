@@ -2,7 +2,7 @@
 
 **Description** : *Represents a channel post*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 mediaAreaChannelPost#770416af coordinates:MediaAreaCoordinates channel_id:long msg_id:int = MediaArea;
@@ -31,14 +31,14 @@ mediaAreaChannelPost#770416af coordinates:MediaAreaCoordinates channel_id:long m
 ```php
 $mediaArea = $client->mediaAreaChannelPost(
 	coordinates : $client->mediaAreaCoordinates(
-		x : -803167.2548828125,
-		y : -170066.5576171875,
-		w : -2002410.5810546875,
-		h : 1199538.025390625,
-		rotation : 1801036.556640625,
-		radius : 16367.7001953125,
+		x : 1069620.8935546875,
+		y : 1132942.390625,
+		w : -826860.6552734375,
+		h : 1220598.04296875,
+		rotation : 1529298.056640625,
+		radius : -1132955.345703125,
 	),
-	channel_id : -1013745821594615515,
-	msg_id : 60,
+	channel_id : 8664847554014957455,
+	msg_id : 48,
 );
 ```

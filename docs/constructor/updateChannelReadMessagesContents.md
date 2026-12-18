@@ -2,7 +2,7 @@
 
 **Description** : *The specified channel/supergroup messages were read \(emitted specifically for messages like voice messages or video, only once the media is watched and marked as read using channels\.readMessageContents\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateChannelReadMessagesContents#25f324f7 flags:# channel_id:long top_msg_id:flags.0?int saved_peer_id:flags.1?Peer messages:Vector<int> = Update;
@@ -32,11 +32,11 @@ updateChannelReadMessagesContents#25f324f7 flags:# channel_id:long top_msg_id:fl
 
 ```php
 $update = $client->updateChannelReadMessagesContents(
-	channel_id : 908692160607544467,
-	top_msg_id : 58,
+	channel_id : -5006770066145528573,
+	top_msg_id : 8,
 	saved_peer_id : $client->peerUser(
-		user_id : 4517207786956664165,
+		user_id : 4912307337407760640,
 	),
-	messages : array(61),
+	messages : array(22),
 );
 ```

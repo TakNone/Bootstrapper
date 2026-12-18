@@ -2,7 +2,7 @@
 
 **Description** : *A collectible gift purchase offer &raquo; was declined, or the offer expired, see here &raquo; for the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionStarGiftPurchaseOfferDeclined#73ada76b flags:# expired:flags.0?true gift:StarGift price:StarsAmount = MessageAction;
@@ -40,39 +40,40 @@ $messageAction = $client->messageActionStarGiftPurchaseOfferDeclined(
 		limited_per_user : true,
 		peer_color_available : true,
 		auction : true,
-		id : -6494457176140158917,
+		new : true,
+		id : 3447995184989629359,
 		sticker : $client->documentEmpty(
-			id : -8865867172551282807,
+			id : -8991137504849742584,
 		),
-		stars : -2731139547182345641,
-		availability_remains : 19,
-		availability_total : 56,
-		availability_resale : -7056929747394309697,
-		convert_stars : 7500945729300900297,
-		first_sale_date : 66,
-		last_sale_date : 89,
-		upgrade_stars : -7096535125454461299,
-		resell_min_stars : -5679097054639128094,
-		title : 'hcMmHNikA2GBEl7P',
+		stars : -805779845151488181,
+		availability_remains : 68,
+		availability_total : 58,
+		availability_resale : -6047303412317395898,
+		convert_stars : 1584802176374240740,
+		first_sale_date : 64,
+		last_sale_date : 43,
+		upgrade_stars : -5996273708263975992,
+		resell_min_stars : -5975476707998881849,
+		title : '4jKzYk3dy6bfXgah',
 		released_by : $client->peerUser(
-			user_id : -6122209526232187441,
+			user_id : 4564949136122591726,
 		),
-		per_user_total : 6,
-		per_user_remains : 52,
-		locked_until_date : 16,
-		auction_slug : 'JrRGW5cfDme4SjIY',
-		gifts_per_round : 12,
-		auction_start_date : 11,
-		upgrade_variants : 17,
+		per_user_total : 73,
+		per_user_remains : 1,
+		locked_until_date : 7,
+		auction_slug : 'kZrwU1cOp0Ftn5Pv',
+		gifts_per_round : 25,
+		auction_start_date : 99,
+		upgrade_variants : 33,
 		background : $client->starGiftBackground(
-			center_color : 98,
-			edge_color : 62,
-			text_color : 8,
+			center_color : 24,
+			edge_color : 56,
+			text_color : 29,
 		),
 	),
 	price : $client->starsAmount(
-		amount : -3603401909285788542,
-		nanos : 19,
+		amount : 6869885312673258581,
+		nanos : 81,
 	),
 );
 ```

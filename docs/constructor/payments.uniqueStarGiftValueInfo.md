@@ -2,7 +2,7 @@
 
 **Description** : *Information about the value of a collectible gift &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.uniqueStarGiftValueInfo#512fe446 flags:# last_sale_on_fragment:flags.1?true value_is_average:flags.6?true currency:string value:long initial_sale_date:int initial_sale_stars:long initial_sale_price:long last_sale_date:flags.0?int last_sale_price:flags.0?long floor_price:flags.2?long average_price:flags.3?long listed_count:flags.4?int fragment_listed_count:flags.5?int fragment_listed_url:flags.5?string = payments.UniqueStarGiftValueInfo;
@@ -44,17 +44,17 @@ payments.uniqueStarGiftValueInfo#512fe446 flags:# last_sale_on_fragment:flags.1?
 $paymentsUniqueStarGiftValueInfo = $client->payments->uniqueStarGiftValueInfo(
 	last_sale_on_fragment : true,
 	value_is_average : true,
-	currency : 'iPxkJ0w4VFDI7En6',
-	value : -7009768609177459780,
-	initial_sale_date : 52,
-	initial_sale_stars : 2458493880976734690,
-	initial_sale_price : -4609230155259471390,
-	last_sale_date : 99,
-	last_sale_price : -2811605730392788854,
-	floor_price : 3027877760353492466,
-	average_price : 5367943922316727932,
-	listed_count : 61,
-	fragment_listed_count : 3,
+	currency : 'hU5GzpdXK0nZr9iJ',
+	value : -5045037037990274776,
+	initial_sale_date : 6,
+	initial_sale_stars : 5940461765513729186,
+	initial_sale_price : -1620734286575687311,
+	last_sale_date : 45,
+	last_sale_price : 5126857989599571670,
+	floor_price : 1518951414886848573,
+	average_price : 4852727166497585715,
+	listed_count : 29,
+	fragment_listed_count : 5,
 	fragment_listed_url : 'https://docs.liveproto.dev',
 );
 ```

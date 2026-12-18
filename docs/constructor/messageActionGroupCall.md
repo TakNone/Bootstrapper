@@ -2,7 +2,7 @@
 
 **Description** : *A video chat/livestream was started or terminated*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionGroupCall#7a0d7f42 flags:# call:InputGroupCall duration:flags.0?int = MessageAction;
@@ -31,9 +31,9 @@ messageActionGroupCall#7a0d7f42 flags:# call:InputGroupCall duration:flags.0?int
 ```php
 $messageAction = $client->messageActionGroupCall(
 	call : $client->inputGroupCall(
-		id : -8456195545830742031,
-		access_hash : -2823584948919248170,
+		id : -2736635541751765385,
+		access_hash : -5383813199772915573,
 	),
-	duration : 82,
+	duration : 78,
 );
 ```

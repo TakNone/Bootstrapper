@@ -2,7 +2,7 @@
 
 **Description** : *Invoke with the given message range*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 invokeWithMessagesRange#365275f2 {X:Type} range:MessageRange query:!X = X;
@@ -30,8 +30,8 @@ invokeWithMessagesRange#365275f2 {X:Type} range:MessageRange query:!X = X;
 ```php
 $x = $client->invokeWithMessagesRange(
 	range : $client->messageRange(
-		min_id : 28,
-		max_id : 57,
+		min_id : 89,
+		max_id : 40,
 	),
 	query : $client->help->getConfig(raw : true),
 );

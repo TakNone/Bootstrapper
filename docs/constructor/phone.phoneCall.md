@@ -2,7 +2,7 @@
 
 **Description** : *A VoIP phone call*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.phoneCall#ec82e140 phone_call:PhoneCall users:Vector<User> = phone.PhoneCall;
@@ -30,11 +30,11 @@ phone.phoneCall#ec82e140 phone_call:PhoneCall users:Vector<User> = phone.PhoneCa
 ```php
 $phonePhoneCall = $client->phone->phoneCall(
 	phone_call : $client->phoneCallEmpty(
-		id : 970349794263603282,
+		id : 3576587850665918886,
 	),
 	users : array(
 		$client->userEmpty(
-			id : -6405859803226116871,
+			id : 3608347955782095409,
 		),
 		$client->user(
 			self : true,
@@ -68,24 +68,24 @@ $phonePhoneCall = $client->phone->phoneCall(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 1295932107489355177,
-			access_hash : -3655271152576395731,
+			id : 3740040776838626863,
+			access_hash : -7221282640929983319,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 71,
+			bot_info_version : 41,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'FkZs1gGnbH2Npz7v',
-					reason : 'NMOx8EcK197TJkma',
-					text : 'K7JeNSndolHbYTGD',
+					platform : 'JyRHfv0bzaEZh2k9',
+					reason : '9APmYHWa5kRjMe1r',
+					text : 'vFiSK6oUpc21Chz5',
 				),
 			),
-			bot_inline_placeholder : 'uB5b4Vphi3wEeL0v',
-			lang_code : 'grPyx7TNz8k10AjW',
+			bot_inline_placeholder : 'PviuDrxTMWEZHbjf',
+			lang_code : '7ZOmeustXIh4Dl1Q',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -98,20 +98,20 @@ $phonePhoneCall = $client->phone->phoneCall(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 45,
+				max_id : 13,
 			),
 			color : $client->peerColor(
-				color : 25,
-				background_emoji_id : 5981486775573295066,
+				color : 15,
+				background_emoji_id : -1128130377038494616,
 			),
 			profile_color : $client->peerColor(
-				color : 57,
-				background_emoji_id : 7681385109487098533,
+				color : 5,
+				background_emoji_id : 4429669448726883656,
 			),
-			bot_active_users : 44,
-			bot_verification_icon : -1569563373804182816,
-			send_paid_messages_stars : -593912934641181248,
-			linked_community_id : -5519119893741301143,
+			bot_active_users : 4,
+			bot_verification_icon : 3941072037302820002,
+			send_paid_messages_stars : 6357585274892227696,
+			linked_community_id : -4874626659866782214,
 		),
 	),
 );

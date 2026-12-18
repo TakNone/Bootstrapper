@@ -1,6 +1,6 @@
 # ephemeral.reportMessage
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 ephemeral.reportMessage#8704f2bf peer:InputPeer id:int option:bytes message:string = ReportResult;
@@ -32,6 +32,6 @@ $reportResult = $client->ephemeral->reportMessage(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 	id : 92,
 	option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	message : 'QZhaLY0l7IyigvKm',
+	message : '7kNvtK60BlmoJ1Iw',
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Represents an issue with the front side of a document\. The error is considered resolved when the file with the front side of the document changes*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureValueErrorFrontSide#be3dfa type:SecureValueType file_hash:bytes text:string = SecureValueError;
@@ -32,6 +32,6 @@ secureValueErrorFrontSide#be3dfa type:SecureValueType file_hash:bytes text:strin
 $secureValueError = $client->secureValueErrorFrontSide(
 	type : $client->secureValueTypePersonalDetails(),
 	file_hash : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	text : '3ETOIRVxeja6lq7z',
+	text : 'yg1jNvP0u3ifqhZR',
 );
 ```

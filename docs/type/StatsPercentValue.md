@@ -2,7 +2,7 @@
 
 **Description** : *Channel statistics percentage*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 statsPercentValue#cbce2fe0 part:double total:double = StatsPercentValue;

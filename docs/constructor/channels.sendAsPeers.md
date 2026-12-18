@@ -2,7 +2,7 @@
 
 **Description** : *A list of peers that can be used to send messages in a specific group*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.sendAsPeers#f496b0c6 peers:Vector<SendAsPeer> chats:Vector<Chat> users:Vector<User> = channels.SendAsPeers;
@@ -34,13 +34,13 @@ $channelsSendAsPeers = $client->channels->sendAsPeers(
 		$client->sendAsPeer(
 			premium_required : true,
 			peer : $client->peerUser(
-				user_id : 6920885524740441652,
+				user_id : 3118537960249130292,
 			),
 		),
 	),
 	chats : array(
 		$client->chatEmpty(
-			id : -6556897663917213169,
+			id : 7635198547318156617,
 		),
 		$client->chat(
 			creator : true,
@@ -49,12 +49,12 @@ $channelsSendAsPeers = $client->channels->sendAsPeers(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : -5010903552141590348,
-			title : 'Pmgp3EJ4Royal0O1',
+			id : 4930919156377239670,
+			title : 'v2uy9QcW3wnmqHAC',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 94,
-			date : 23,
-			version : 23,
+			participants_count : 62,
+			date : 92,
+			version : 6,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -101,12 +101,12 @@ $channelsSendAsPeers = $client->channels->sendAsPeers(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 54,
+				until_date : 94,
 			),
 		),
 		$client->chatForbidden(
-			id : 2399498439294034940,
-			title : 'YNLzOo7CVumnjtPW',
+			id : -3967156726340381556,
+			title : 'YcLn6qRo2k9euvgi',
 		),
 		$client->channel(
 			creator : true,
@@ -139,17 +139,17 @@ $channelsSendAsPeers = $client->channels->sendAsPeers(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : -4393893519154765739,
-			access_hash : 7875182090173986035,
-			title : 'xET2537MgmaNdIH4',
+			id : -966713043810644859,
+			access_hash : 3058327885302030420,
+			title : 'ZDmdv4jVQw7BecrN',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 62,
+			date : 24,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'vaGsKxHXnu1jldq7',
-					reason : 'sZ1vNqxcHh0U4ALO',
-					text : 'FyoJCj9eRpsO5LZA',
+					platform : 'EFsaOlctYfyrjWpG',
+					reason : 'DZhQeYTnapgHC23k',
+					text : 'RZDqL58f3jtPnhiM',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -197,7 +197,7 @@ $channelsSendAsPeers = $client->channels->sendAsPeers(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 63,
+				until_date : 29,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -223,9 +223,9 @@ $channelsSendAsPeers = $client->channels->sendAsPeers(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 43,
+				until_date : 72,
 			),
-			participants_count : 29,
+			participants_count : 93,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -237,49 +237,49 @@ $channelsSendAsPeers = $client->channels->sendAsPeers(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 90,
+				max_id : 16,
 			),
 			color : $client->peerColor(
-				color : 38,
-				background_emoji_id : 4577025398866374033,
+				color : 42,
+				background_emoji_id : 4285797138917357428,
 			),
 			profile_color : $client->peerColor(
-				color : 76,
-				background_emoji_id : -6266986350912766903,
+				color : 4,
+				background_emoji_id : -3543497736724576421,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 37,
-			subscription_until_date : 96,
-			bot_verification_icon : -3108535107892804773,
-			send_paid_messages_stars : 4322760813414768497,
-			linked_monoforum_id : 6403865816835349562,
-			linked_community_id : -5345791136528227039,
-			pinned_msg_id : 4,
+			level : 95,
+			subscription_until_date : 85,
+			bot_verification_icon : -4946073366042876199,
+			send_paid_messages_stars : 8288860460088740785,
+			linked_monoforum_id : 3443372861343193056,
+			linked_community_id : 7409501093794524902,
+			pinned_msg_id : 52,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : 1316144470614609049,
-			access_hash : -5311530648884062397,
-			title : 'dJwGvb59zt6HxTA0',
-			until_date : 4,
+			id : -8829591682710041384,
+			access_hash : 6653671873278158753,
+			title : 'w12ronuP7OKpWMkQ',
+			until_date : 83,
 		),
 		$client->communityForbidden(
-			id : -8809681848154546861,
-			access_hash : 3395480488526894112,
-			title : '8JLXto7sMev3plEj',
+			id : 8548210090841319763,
+			access_hash : -8312425820310176676,
+			title : 'QiZHgvuszY8SwBRb',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : 5237810043270835492,
-			access_hash : -4789271065270357654,
-			title : 's8i4DacdKkpw93fQ',
+			id : 4012385757149210622,
+			access_hash : 218551164064903017,
+			title : 'Ye53VsJX0k1u2WAj',
 			photo : $client->chatPhotoEmpty(),
-			date : 59,
+			date : 34,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -325,13 +325,13 @@ $channelsSendAsPeers = $client->channels->sendAsPeers(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 62,
+				until_date : 56,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -7652537670466401888,
+			id : 3407412673934430351,
 		),
 		$client->user(
 			self : true,
@@ -365,24 +365,24 @@ $channelsSendAsPeers = $client->channels->sendAsPeers(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -6634059039944643484,
-			access_hash : -3007410489047891593,
+			id : 2665343337393471616,
+			access_hash : -5238994902762862167,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 92,
+			bot_info_version : 80,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'dF9cLA4zXb0JKiqf',
-					reason : 'UwLyXuzNCSTst70o',
-					text : 'SzcZlaD9gCMQXEGp',
+					platform : 'OEgetbZUz13kXaJr',
+					reason : 'nrl3sjMeLzacC4o0',
+					text : '0AWwPpnmUfbgrNH5',
 				),
 			),
-			bot_inline_placeholder : 'HfNb8klyGXELMS4P',
-			lang_code : 'u2b9HAprINoq5DhU',
+			bot_inline_placeholder : '8SVNaI51WwmpkZXu',
+			lang_code : 'g0W3PtGsuh2ZHlxM',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -395,20 +395,20 @@ $channelsSendAsPeers = $client->channels->sendAsPeers(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 55,
+				max_id : 74,
 			),
 			color : $client->peerColor(
-				color : 34,
-				background_emoji_id : 7912901547843663100,
+				color : 70,
+				background_emoji_id : 734236831918463961,
 			),
 			profile_color : $client->peerColor(
-				color : 35,
-				background_emoji_id : -3163310573997735422,
+				color : 63,
+				background_emoji_id : 2808350148370403001,
 			),
-			bot_active_users : 79,
-			bot_verification_icon : 756351200210776820,
-			send_paid_messages_stars : 3386749210898733531,
-			linked_community_id : 796702217376074691,
+			bot_active_users : 44,
+			bot_verification_icon : -7190703242774264159,
+			send_paid_messages_stars : 2238294507636488476,
+			linked_community_id : -6378632110673443444,
 		),
 	),
 );

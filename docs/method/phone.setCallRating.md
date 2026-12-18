@@ -2,7 +2,7 @@
 
 **Description** : *Rate a call, returns info about the rating message sent to the official VoIP bot, see here &raquo; for more info on the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.setCallRating#59ead627 flags:# user_initiative:flags.0?true peer:InputPhoneCall rating:int comment:string = Updates;
@@ -42,10 +42,10 @@ phone.setCallRating#59ead627 flags:# user_initiative:flags.0?true peer:InputPhon
 $updates = $client->phone->setCallRating(
 	user_initiative : true,
 	peer : $client->inputPhoneCall(
-		id : -3461418407919414811,
-		access_hash : -2126777589109266211,
+		id : 1235159823143490457,
+		access_hash : -86575972856353882,
 	),
-	rating : 8,
-	comment : 'c0arqMB5puwdlDNn',
+	rating : 18,
+	comment : 'wQSjfa1rG4PTMU8E',
 );
 ```

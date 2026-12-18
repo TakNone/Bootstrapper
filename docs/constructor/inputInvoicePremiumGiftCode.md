@@ -2,7 +2,7 @@
 
 **Description** : *Used if the user wishes to start a channel/supergroup giveaway or send some giftcodes to members of a channel/supergroup, in exchange for boosts*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputInvoicePremiumGiftCode#98986c0d purpose:InputStorePaymentPurpose option:PremiumGiftCodeOption = InputInvoice;
@@ -34,12 +34,12 @@ $inputInvoice = $client->inputInvoicePremiumGiftCode(
 		upgrade : true,
 	),
 	option : $client->premiumGiftCodeOption(
-		users : 1,
-		months : 76,
-		store_product : '6jcfUExoulOWaJI1',
-		store_quantity : 71,
-		currency : '40bDQnwrlpVB2Sco',
-		amount : -2153953465270206858,
+		users : 61,
+		months : 51,
+		store_product : 'PNBpvyJkKZLifzaW',
+		store_quantity : 89,
+		currency : 'DlhFgSKxyjVC6eUQ',
+		amount : -4994201048748963352,
 	),
 );
 ```

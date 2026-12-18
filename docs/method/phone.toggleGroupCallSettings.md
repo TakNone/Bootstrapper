@@ -2,7 +2,7 @@
 
 **Description** : *Change group call settings\. Each setting supports different group call types, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.toggleGroupCallSettings#974392f2 flags:# reset_invite_hash:flags.1?true call:InputGroupCall join_muted:flags.0?Bool messages_enabled:flags.2?Bool send_paid_messages_stars:flags.3?long = Updates;
@@ -46,11 +46,11 @@ phone.toggleGroupCallSettings#974392f2 flags:# reset_invite_hash:flags.1?true ca
 $updates = $client->phone->toggleGroupCallSettings(
 	reset_invite_hash : true,
 	call : $client->inputGroupCall(
-		id : -5742855490205894825,
-		access_hash : -8452894331897843485,
+		id : 8091714753583795122,
+		access_hash : -7014622341863487206,
 	),
-	join_muted : true,
-	messages_enabled : false,
-	send_paid_messages_stars : -4875619873229158643,
+	join_muted : false,
+	messages_enabled : true,
+	send_paid_messages_stars : -902074074348681904,
 );
 ```

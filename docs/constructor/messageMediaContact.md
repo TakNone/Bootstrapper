@@ -2,7 +2,7 @@
 
 **Description** : *Attached contact*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaContact#70322949 phone_number:string first_name:string last_name:string vcard:string user_id:long = MessageMedia;
@@ -35,7 +35,7 @@ $messageMedia = $client->messageMediaContact(
 	phone_number : '+1234567890',
 	first_name : 'Tak',
 	last_name : 'None',
-	vcard : 'oSHrLQsDMv5Id6J8',
-	user_id : 4011067089925498535,
+	vcard : 'YyfXsRovUcngM5AT',
+	user_id : -5763688770721564268,
 );
 ```

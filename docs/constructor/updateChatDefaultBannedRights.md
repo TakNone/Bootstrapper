@@ -2,7 +2,7 @@
 
 **Description** : *Default banned rights in a basic group were updated*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateChatDefaultBannedRights#54c01850 peer:Peer default_banned_rights:ChatBannedRights version:int = Update;
@@ -31,7 +31,7 @@ updateChatDefaultBannedRights#54c01850 peer:Peer default_banned_rights:ChatBanne
 ```php
 $update = $client->updateChatDefaultBannedRights(
 	peer : $client->peerUser(
-		user_id : -4173253384678090811,
+		user_id : 8560656631707315157,
 	),
 	default_banned_rights : $client->chatBannedRights(
 		view_messages : true,
@@ -57,8 +57,8 @@ $update = $client->updateChatDefaultBannedRights(
 		edit_rank : true,
 		send_reactions : true,
 		manage_linked_peers : true,
-		until_date : 35,
+		until_date : 34,
 	),
-	version : 1,
+	version : 97,
 );
 ```

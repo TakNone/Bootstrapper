@@ -2,7 +2,7 @@
 
 **Description** : *A pending voice message transcription &raquo; initiated with messages\.transcribeAudio was updated*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateTranscribedAudio#84cd5a flags:# pending:flags.0?true peer:Peer msg_id:int transcription_id:long text:string = Update;
@@ -35,10 +35,10 @@ updateTranscribedAudio#84cd5a flags:# pending:flags.0?true peer:Peer msg_id:int 
 $update = $client->updateTranscribedAudio(
 	pending : true,
 	peer : $client->peerUser(
-		user_id : -4884167506134589761,
+		user_id : 6048429463477835657,
 	),
-	msg_id : 40,
-	transcription_id : -262222983207044332,
-	text : 'L0GiYw5BICaNOtge',
+	msg_id : 63,
+	transcription_id : 1687626409570291459,
+	text : 'Usz3MAtrWlhEuinL',
 );
 ```

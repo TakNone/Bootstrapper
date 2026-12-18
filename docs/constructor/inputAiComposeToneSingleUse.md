@@ -1,6 +1,6 @@
 # inputAiComposeToneSingleUse
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputAiComposeToneSingleUse#e0c35af custom_prompt:string = InputAiComposeTone;
@@ -26,6 +26,6 @@ inputAiComposeToneSingleUse#e0c35af custom_prompt:string = InputAiComposeTone;
 
 ```php
 $inputAiComposeTone = $client->inputAiComposeToneSingleUse(
-	custom_prompt : 'Lu60wpQAI3r2FsO7',
+	custom_prompt : 'q92GDxgBlmPKXzef',
 );
 ```

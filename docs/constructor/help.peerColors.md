@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about multiple color palettes &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.peerColors#f8ed08 hash:int colors:Vector<help.PeerColorOption> = help.PeerColors;
@@ -33,15 +33,15 @@ $helpPeerColors = $client->help->peerColors(
 	colors : array(
 		$client->help->peerColorOption(
 			hidden : true,
-			color_id : 81,
+			color_id : 84,
 			colors : $client->help->peerColorSet(
-				colors : array(41),
+				colors : array(4),
 			),
 			dark_colors : $client->help->peerColorSet(
-				colors : array(55),
+				colors : array(63),
 			),
-			channel_min_level : 19,
-			group_min_level : 92,
+			channel_min_level : 24,
+			group_min_level : 20,
 		),
 	),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Wallpaper*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputWallPaper#e630b979 id:long access_hash:long = InputWallPaper;
@@ -29,7 +29,7 @@ inputWallPaper#e630b979 id:long access_hash:long = InputWallPaper;
 
 ```php
 $inputWallPaper = $client->inputWallPaper(
-	id : 3793874077849061988,
-	access_hash : 6477333881873006703,
+	id : 6267255193006088505,
+	access_hash : -487606012564132411,
 );
 ```

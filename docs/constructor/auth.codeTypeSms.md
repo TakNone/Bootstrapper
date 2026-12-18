@@ -2,7 +2,7 @@
 
 **Description** : *The next time, the authentication code will be delivered via an immediately canceled incoming call*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.codeTypeSms#72a3158c = auth.CodeType;

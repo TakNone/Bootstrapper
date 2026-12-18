@@ -2,7 +2,7 @@
 
 **Description** : *PDF document image\. MIME type: application/pdf*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storage.filePdf#ae1e508d = storage.FileType;

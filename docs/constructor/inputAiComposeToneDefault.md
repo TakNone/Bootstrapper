@@ -2,7 +2,7 @@
 
 **Description** : *References a built\-in, default AI composer tone &raquo; by its string identifier*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputAiComposeToneDefault#1fe9a9bf tone:string = InputAiComposeTone;
@@ -28,6 +28,6 @@ inputAiComposeToneDefault#1fe9a9bf tone:string = InputAiComposeTone;
 
 ```php
 $inputAiComposeTone = $client->inputAiComposeToneDefault(
-	tone : 'ARFiWr9osLxPMGef',
+	tone : 'SjfdzoetDaQ3PpFn',
 );
 ```

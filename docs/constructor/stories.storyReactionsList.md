@@ -2,7 +2,7 @@
 
 **Description** : *List of peers that reacted to or intercated with a specific story*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.storyReactionsList#aa5f789c flags:# count:int reactions:Vector<StoryReaction> chats:Vector<Chat> users:Vector<User> next_offset:flags.0?string = stories.StoryReactionsList;
@@ -33,35 +33,35 @@ stories.storyReactionsList#aa5f789c flags:# count:int reactions:Vector<StoryReac
 
 ```php
 $storiesStoryReactionsList = $client->stories->storyReactionsList(
-	count : 43,
+	count : 60,
 	reactions : array(
 		$client->storyReaction(
 			peer_id : $client->peerUser(
-				user_id : 8244371367954614198,
+				user_id : 1103761290152816337,
 			),
-			date : 30,
+			date : 13,
 			reaction : $client->reactionEmpty(),
 		),
 		$client->storyReactionPublicForward(
 			message : $client->messageEmpty(
-				id : 34,
+				id : 23,
 				peer_id : $client->peerUser(
-					user_id : -6739134810370562463,
+					user_id : 7469478777852048975,
 				),
 			),
 		),
 		$client->storyReactionPublicRepost(
 			peer_id : $client->peerUser(
-				user_id : -2455702640259365542,
+				user_id : -7766429132145055573,
 			),
 			story : $client->storyItemDeleted(
-				id : 35,
+				id : 62,
 			),
 		),
 	),
 	chats : array(
 		$client->chatEmpty(
-			id : -8185824823384418743,
+			id : 5852888495284575810,
 		),
 		$client->chat(
 			creator : true,
@@ -70,12 +70,12 @@ $storiesStoryReactionsList = $client->stories->storyReactionsList(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : 1963393944306731988,
-			title : 'AqIytksOa6fEcejp',
+			id : -9208683048101509588,
+			title : '6XyztfjuVNPJMLUb',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 17,
-			date : 75,
-			version : 61,
+			participants_count : 98,
+			date : 84,
+			version : 75,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -122,12 +122,12 @@ $storiesStoryReactionsList = $client->stories->storyReactionsList(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 81,
+				until_date : 12,
 			),
 		),
 		$client->chatForbidden(
-			id : -2775091045284200972,
-			title : 'dhPM1HgJ78UQrtYR',
+			id : 641066907183799361,
+			title : 'S7Krtl1V5qie3p8M',
 		),
 		$client->channel(
 			creator : true,
@@ -160,17 +160,17 @@ $storiesStoryReactionsList = $client->stories->storyReactionsList(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : -5671655129854486379,
-			access_hash : -3620316408686546304,
-			title : 'B2DyOljXP30HJKMm',
+			id : -5459156600707426847,
+			access_hash : 3723691669848311011,
+			title : 'XDy2oWZdTLKJrz4u',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 83,
+			date : 46,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : '501RgZUnYACTKStb',
-					reason : '5PraNRFh3bD7x9S0',
-					text : 'vRnZbKYis5oq3BMF',
+					platform : 'QcYMHgLrwU9iRZPF',
+					reason : 'XSOa1EeMIN54rGly',
+					text : '43St8Dyr2kWR6K0n',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -218,7 +218,7 @@ $storiesStoryReactionsList = $client->stories->storyReactionsList(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 25,
+				until_date : 87,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -244,9 +244,9 @@ $storiesStoryReactionsList = $client->stories->storyReactionsList(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 34,
+				until_date : 63,
 			),
-			participants_count : 47,
+			participants_count : 43,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -258,49 +258,49 @@ $storiesStoryReactionsList = $client->stories->storyReactionsList(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 85,
+				max_id : 32,
 			),
 			color : $client->peerColor(
-				color : 49,
-				background_emoji_id : -6718147441533215257,
+				color : 35,
+				background_emoji_id : -9188872731721422059,
 			),
 			profile_color : $client->peerColor(
-				color : 88,
-				background_emoji_id : -6852508907756074740,
+				color : 57,
+				background_emoji_id : 4807023974739507360,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 85,
-			subscription_until_date : 10,
-			bot_verification_icon : -2284078519630547600,
-			send_paid_messages_stars : -3758793404427967683,
-			linked_monoforum_id : 3093931206155321156,
-			linked_community_id : -8652819526283992371,
-			pinned_msg_id : 84,
+			level : 18,
+			subscription_until_date : 47,
+			bot_verification_icon : -2111280639523060416,
+			send_paid_messages_stars : -9073378372344887272,
+			linked_monoforum_id : 5051471380567949357,
+			linked_community_id : -5630841217149947019,
+			pinned_msg_id : 57,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : -6418596092571169325,
-			access_hash : -2617013312975318244,
-			title : 'x0GdzJWP9ctsMKFS',
-			until_date : 88,
+			id : -7345818504100280110,
+			access_hash : -8864104636292029590,
+			title : 'lh74dxiE9PIjpGBg',
+			until_date : 5,
 		),
 		$client->communityForbidden(
-			id : 361509835030939734,
-			access_hash : -9136283030358714916,
-			title : 'CNoiZmreEPOQUJTI',
+			id : -5986203522545914793,
+			access_hash : -7545317091642034601,
+			title : 'mvub8QeMpTHU4KCj',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : 6029561556634462741,
-			access_hash : -1677839686174606886,
-			title : 'WOrVqdgKG4YL6avk',
+			id : -7325631815242483964,
+			access_hash : -3228650339924510412,
+			title : 'Oa7LEnQDZMpr6sHY',
 			photo : $client->chatPhotoEmpty(),
-			date : 88,
+			date : 48,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -346,13 +346,13 @@ $storiesStoryReactionsList = $client->stories->storyReactionsList(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 54,
+				until_date : 84,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -6441932053930198377,
+			id : -3915851070090157538,
 		),
 		$client->user(
 			self : true,
@@ -386,24 +386,24 @@ $storiesStoryReactionsList = $client->stories->storyReactionsList(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 2061147351614536510,
-			access_hash : -20386393125654945,
+			id : 2039394813796091460,
+			access_hash : -7495194856747510846,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 2,
+			bot_info_version : 70,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : '3VLqsRhmJ2cC1owb',
-					reason : 'G5P9ZMLcrenJgvIY',
-					text : 'DPKnL5vQTg6IJmtB',
+					platform : '2U1kRr586mcY9ZIf',
+					reason : '6HNUkPc3RfnvE8Vd',
+					text : 'KEXhDdw9bl1HaWqQ',
 				),
 			),
-			bot_inline_placeholder : 'IjAgn0dRWD74mK2a',
-			lang_code : 'iylQ8csYpA6mO1Jt',
+			bot_inline_placeholder : 'BiqQNce2J81ZFyfH',
+			lang_code : 'F4ITWplszJDaRkYC',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -416,22 +416,22 @@ $storiesStoryReactionsList = $client->stories->storyReactionsList(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 37,
+				max_id : 78,
 			),
 			color : $client->peerColor(
-				color : 84,
-				background_emoji_id : 3005345631634971021,
+				color : 91,
+				background_emoji_id : 3477375698778726798,
 			),
 			profile_color : $client->peerColor(
-				color : 66,
-				background_emoji_id : 6751327109039250629,
+				color : 44,
+				background_emoji_id : -4481827586922922483,
 			),
-			bot_active_users : 44,
-			bot_verification_icon : -2228972853600979719,
-			send_paid_messages_stars : -8134849267863153525,
-			linked_community_id : 4565824812263604817,
+			bot_active_users : 30,
+			bot_verification_icon : 9135248939837280928,
+			send_paid_messages_stars : -9022414889305525717,
+			linked_community_id : 8215127161863612700,
 		),
 	),
-	next_offset : 'c8HCdVEwqOQu6aKg',
+	next_offset : 'yzq9GZXWLKPTuCx3',
 );
 ```

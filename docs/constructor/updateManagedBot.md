@@ -2,7 +2,7 @@
 
 **Description** : *Manager bots only: a bot managed by the currently logged in bot was created or updated*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateManagedBot#4880ed9a user_id:long bot_id:long qts:int = Update;
@@ -30,8 +30,8 @@ updateManagedBot#4880ed9a user_id:long bot_id:long qts:int = Update;
 
 ```php
 $update = $client->updateManagedBot(
-	user_id : -2660910474432239734,
-	bot_id : 1254406644810904174,
-	qts : 0,
+	user_id : 6326601321326808583,
+	bot_id : -1605013029283401600,
+	qts : 37,
 );
 ```

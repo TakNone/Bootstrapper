@@ -2,7 +2,7 @@
 
 **Description** : *Transcribed text from a voice message &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.transcribedAudio#cfb9d957 flags:# pending:flags.0?true transcription_id:long text:string trial_remains_num:flags.1?int trial_remains_until_date:flags.1?int = messages.TranscribedAudio;
@@ -34,9 +34,9 @@ messages.transcribedAudio#cfb9d957 flags:# pending:flags.0?true transcription_id
 ```php
 $messagesTranscribedAudio = $client->messages->transcribedAudio(
 	pending : true,
-	transcription_id : -4769709323466729279,
-	text : 'qczo1nTQPidWbsLG',
-	trial_remains_num : 85,
-	trial_remains_until_date : 83,
+	transcription_id : -7986994450110845313,
+	text : 'MAseNHQB4gP0tjOI',
+	trial_remains_num : 71,
+	trial_remains_until_date : 31,
 );
 ```

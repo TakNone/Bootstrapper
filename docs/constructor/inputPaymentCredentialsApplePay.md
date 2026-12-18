@@ -2,7 +2,7 @@
 
 **Description** : *Apple pay payment credentials*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPaymentCredentialsApplePay#aa1c39f payment_data:DataJSON = InputPaymentCredentials;
@@ -29,7 +29,7 @@ inputPaymentCredentialsApplePay#aa1c39f payment_data:DataJSON = InputPaymentCred
 ```php
 $inputPaymentCredentials = $client->inputPaymentCredentialsApplePay(
 	payment_data : $client->dataJSON(
-		data : 'AIWbtNVyQBz0jGhD',
+		data : 'TMocgHERKb6J74IS',
 	),
 );
 ```

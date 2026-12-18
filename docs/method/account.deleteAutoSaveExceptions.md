@@ -2,7 +2,7 @@
 
 **Description** : *Clear all peer\-specific autosave settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.deleteAutoSaveExceptions#53bc0020 = Bool;

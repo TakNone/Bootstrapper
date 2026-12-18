@@ -2,7 +2,7 @@
 
 **Description** : *Stickers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.stickersNotModified#f1749a22 = messages.Stickers;

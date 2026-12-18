@@ -2,7 +2,7 @@
 
 **Description** : *Dice game information*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.emojiGameDiceInfo#44e56023 flags:# game_hash:string prev_stake:long current_streak:int params:Vector<int> plays_left:flags.0?int = messages.EmojiGameInfo;
@@ -33,10 +33,10 @@ messages.emojiGameDiceInfo#44e56023 flags:# game_hash:string prev_stake:long cur
 
 ```php
 $messagesEmojiGameInfo = $client->messages->emojiGameDiceInfo(
-	game_hash : 'g2A6HYQ73LRJcMxo',
-	prev_stake : 1495795103301617311,
-	current_streak : 20,
-	params : array(34),
-	plays_left : 0,
+	game_hash : 'TGRPYx7F3EH0nQ2d',
+	prev_stake : 2802251811392181628,
+	current_streak : 89,
+	params : array(93),
+	plays_left : 42,
 );
 ```

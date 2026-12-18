@@ -2,7 +2,7 @@
 
 **Description** : *Toggle contact sign up notifications*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.setContactSignUpNotification#cff43f61 silent:Bool = Bool;

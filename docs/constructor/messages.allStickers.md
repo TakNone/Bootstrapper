@@ -2,7 +2,7 @@
 
 **Description** : *Info about all installed stickers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.allStickers#cdbbcebb hash:long sets:Vector<StickerSet> = messages.AllStickers;
@@ -39,46 +39,46 @@ $messagesAllStickers = $client->messages->allStickers(
 			text_color : true,
 			channel_emoji_status : true,
 			creator : true,
-			installed_date : 91,
-			id : -7024693036988524062,
-			access_hash : -5635826041435277819,
-			title : 'bSCaH4mFTEXcqKgU',
-			short_name : 'WdNcBG7gJnHLq3YD',
+			installed_date : 96,
+			id : -5299054937283340389,
+			access_hash : -18325728998318562,
+			title : 'RMjkwpOoUEBIvy0x',
+			short_name : 'X37uZzId1wpMxsK5',
 			thumbs : array(
 				$client->photoSizeEmpty(
-					type : 'M6AwheoKCEdyQb9U',
+					type : 'bKeXto5hLCI2qJUn',
 				),
 				$client->photoSize(
-					type : 'lPTefS7Otk0NZwQ9',
-					w : 46,
-					h : 94,
-					size : 0,
+					type : 'rfQBcMkpXWZguqwA',
+					w : 88,
+					h : 32,
+					size : 81,
 				),
 				$client->photoCachedSize(
-					type : 'Yc81rtPOMq7FSQRx',
-					w : 18,
-					h : 75,
+					type : 'jaSRWuVEq2wCgFmx',
+					w : 84,
+					h : 0,
 					bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 				$client->photoStrippedSize(
-					type : 'XuwY4zEGSsVQ6t2U',
+					type : 'mZqrfk4nIoLBv5Ps',
 					bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 				$client->photoSizeProgressive(
-					type : 'msFxUJAwCVItf165',
-					w : 96,
-					h : 86,
-					sizes : array(8),
+					type : 'CchZ7HnwFor2yMGD',
+					w : 7,
+					h : 11,
+					sizes : array(78),
 				),
 				$client->photoPathSize(
-					type : 'SPaOpovEA0efCqHk',
+					type : 'Uz2HxT3B7qvZcX5F',
 					bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 			),
-			thumb_dc_id : 8,
-			thumb_version : 22,
-			thumb_document_id : -7926711721454518112,
-			count : 39,
+			thumb_dc_id : 70,
+			thumb_version : 86,
+			thumb_document_id : -9163683549411047879,
+			count : 28,
 			hash : 0,
 		),
 	),

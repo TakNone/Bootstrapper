@@ -2,7 +2,7 @@
 
 **Description** : *A new story was posted*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateStory#75b3b798 peer:Peer story:StoryItem = Update;
@@ -30,10 +30,10 @@ updateStory#75b3b798 peer:Peer story:StoryItem = Update;
 ```php
 $update = $client->updateStory(
 	peer : $client->peerUser(
-		user_id : -7972808015963728866,
+		user_id : -7355547581953357754,
 	),
 	story : $client->storyItemDeleted(
-		id : 45,
+		id : 100,
 	),
 );
 ```

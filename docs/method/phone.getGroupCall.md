@@ -2,7 +2,7 @@
 
 **Description** : *Get info about a group call and its participants*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.getGroupCall#41845db call:InputGroupCall limit:int = phone.GroupCall;
@@ -39,9 +39,9 @@ phone.getGroupCall#41845db call:InputGroupCall limit:int = phone.GroupCall;
 ```php
 $phoneGroupCall = $client->phone->getGroupCall(
 	call : $client->inputGroupCall(
-		id : -79812536675903712,
-		access_hash : 1450192175543465786,
+		id : -5973542342581172504,
+		access_hash : 4264968481663028637,
 	),
-	limit : 91,
+	limit : 65,
 );
 ```

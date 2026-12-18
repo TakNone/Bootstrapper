@@ -2,7 +2,7 @@
 
 **Description** : *The bot attachment menu entry is available in the chat with the bot that offers it*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 attachMenuPeerTypeSameBotPM#7d6be90e = AttachMenuPeerType;

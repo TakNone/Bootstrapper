@@ -2,7 +2,7 @@
 
 **Description** : *Someone has requested to join a chat or channel*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updatePendingJoinRequests#7063c3db peer:Peer requests_pending:int recent_requesters:Vector<long> = Update;
@@ -31,9 +31,9 @@ updatePendingJoinRequests#7063c3db peer:Peer requests_pending:int recent_request
 ```php
 $update = $client->updatePendingJoinRequests(
 	peer : $client->peerUser(
-		user_id : 1161110436846114186,
+		user_id : 8683664232951228402,
 	),
-	requests_pending : 99,
-	recent_requesters : array(-5816371558040540088),
+	requests_pending : 29,
+	recent_requesters : array(-6342232557539046708),
 );
 ```

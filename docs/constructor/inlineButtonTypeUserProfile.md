@@ -1,6 +1,6 @@
 # inlineButtonTypeUserProfile
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineButtonTypeUserProfile#3fa33fcf user_id:long = InlineButtonType;
@@ -26,6 +26,6 @@ inlineButtonTypeUserProfile#3fa33fcf user_id:long = InlineButtonType;
 
 ```php
 $inlineButtonType = $client->inlineButtonTypeUserProfile(
-	user_id : -672038259088301261,
+	user_id : -2933168214486950989,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 theme#a00e67d6 flags:# creator:flags.0?true default:flags.1?true for_chat:flags.5?true id:long access_hash:long slug:string title:string document:flags.2?Document settings:flags.3?Vector<ThemeSettings> emoticon:flags.6?string installs_count:flags.4?int = Theme;
@@ -42,46 +42,46 @@ $theme = $client->theme(
 	creator : true,
 	default : true,
 	for_chat : true,
-	id : -3192238479774242869,
-	access_hash : -8963085983414318303,
-	slug : 'oPfqNphYcgU8ulxH',
-	title : 'siDpzmwuKZdYMS4A',
+	id : 5623617304040641204,
+	access_hash : 940991704137749661,
+	slug : 'jMkApzalIOFqCwYD',
+	title : '5Wl2XUNOjzGHe6yK',
 	document : $client->documentEmpty(
-		id : -528906432948600927,
+		id : 3626204649098799381,
 	),
 	settings : array(
 		$client->themeSettings(
 			message_colors_animated : true,
 			base_theme : $client->baseThemeClassic(),
-			accent_color : 91,
-			outbox_accent_color : 60,
-			message_colors : array(5),
+			accent_color : 60,
+			outbox_accent_color : 55,
+			message_colors : array(21),
 			wallpaper : $client->wallPaper(
-				id : -7444788987803345870,
+				id : -6377832281854282201,
 				creator : true,
 				default : true,
 				pattern : true,
 				dark : true,
-				access_hash : -8508600381280563016,
-				slug : 'PkAFeXKGN5xoViuf',
+				access_hash : -2721501820407965692,
+				slug : '3IG0Xrqvbn24YLfm',
 				document : $client->documentEmpty(
-					id : 1658327199015337207,
+					id : 8159364137870849268,
 				),
 				settings : $client->wallPaperSettings(
 					blur : true,
 					motion : true,
-					background_color : 11,
-					second_background_color : 16,
-					third_background_color : 68,
-					fourth_background_color : 0,
-					intensity : 47,
-					rotation : 48,
-					emoticon : 'ygUODawQFcWE9hzX',
+					background_color : 32,
+					second_background_color : 75,
+					third_background_color : 30,
+					fourth_background_color : 95,
+					intensity : 26,
+					rotation : 32,
+					emoticon : 'liPYXC3ceArdTfOh',
 				),
 			),
 		),
 	),
-	emoticon : 'Id29xPtTcYXQeE7K',
-	installs_count : 71,
+	emoticon : 'R2Un6fbsTELzqG7o',
+	installs_count : 14,
 );
 ```

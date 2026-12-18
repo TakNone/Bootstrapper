@@ -2,7 +2,7 @@
 
 **Description** : *Return only messages containing contacts*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessagesFilterContacts#e062db83 = MessagesFilter;

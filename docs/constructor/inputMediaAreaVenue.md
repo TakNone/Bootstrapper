@@ -2,7 +2,7 @@
 
 **Description** : *Represents a location tag attached to a story, with additional venue information*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaAreaVenue#b282217f coordinates:MediaAreaCoordinates query_id:long result_id:string = MediaArea;
@@ -31,14 +31,14 @@ inputMediaAreaVenue#b282217f coordinates:MediaAreaCoordinates query_id:long resu
 ```php
 $mediaArea = $client->inputMediaAreaVenue(
 	coordinates : $client->mediaAreaCoordinates(
-		x : 264145.5146484375,
-		y : -408989.1787109375,
-		w : -985149.4931640625,
-		h : 109162.9609375,
-		rotation : 2043525.5068359375,
-		radius : 1044721.4189453125,
+		x : -800578.4052734375,
+		y : -28156.4833984375,
+		w : 1721486.912109375,
+		h : -1785895.4794921875,
+		rotation : 911142.052734375,
+		radius : 1822419.21484375,
 	),
-	query_id : 3095721972302636656,
-	result_id : 'la81w3fc2tGWSiET',
+	query_id : 6405114587490288342,
+	result_id : 'I9ofqJ5ZUSAiKN8D',
 );
 ```

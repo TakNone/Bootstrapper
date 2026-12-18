@@ -2,7 +2,7 @@
 
 **Description** : *Edit a chat folder deep link &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatlists.editExportedInvite#653db63d flags:# chatlist:InputChatlist slug:string title:flags.1?string peers:flags.2?Vector<InputPeer> = ExportedChatlistInvite;
@@ -46,10 +46,10 @@ chatlists.editExportedInvite#653db63d flags:# chatlist:InputChatlist slug:string
 ```php
 $exportedChatlistInvite = $client->chatlists->editExportedInvite(
 	chatlist : $client->inputChatlistDialogFilter(
-		filter_id : 51,
+		filter_id : 76,
 	),
-	slug : 'bWdP9mMV6pLc01Hj',
-	title : 'LSdpkfnzRuK1UbqG',
+	slug : 'anL15VbUsHuRNYMW',
+	title : 'XiwZcxaTIP9pehWM',
 	peers : array($client->get_input_peer(peer : '@LiveProtoChat')),
 );
 ```

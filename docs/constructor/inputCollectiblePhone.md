@@ -2,7 +2,7 @@
 
 **Description** : *Represents a phone number fragment collectible*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputCollectiblePhone#a2e214a4 phone:string = InputCollectible;

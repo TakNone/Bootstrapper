@@ -2,7 +2,7 @@
 
 **Description** : *Get a document by its SHA256 hash, mainly used for gifs*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getDocumentByHash#b1f2061f sha256:bytes size:long mime_type:string = Document;
@@ -39,7 +39,7 @@ messages.getDocumentByHash#b1f2061f sha256:bytes size:long mime_type:string = Do
 ```php
 $document = $client->messages->getDocumentByHash(
 	sha256 : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	size : -5708374610162419038,
-	mime_type : 'p7VTuXKaBtQxUhvL',
+	size : 2325818135753984498,
+	mime_type : 'Fu8mtZe6wqgO1Mjp',
 );
 ```

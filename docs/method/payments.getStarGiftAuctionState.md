@@ -2,7 +2,7 @@
 
 **Description** : *Returns info about a collectible gift auction &raquo;; also subscribes the user to auction updates, see here &raquo; for more info on the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getStarGiftAuctionState#5c9ff4d6 auction:InputStarGiftAuction version:int = payments.StarGiftAuctionState;
@@ -38,8 +38,8 @@ payments.getStarGiftAuctionState#5c9ff4d6 auction:InputStarGiftAuction version:i
 ```php
 $paymentsStarGiftAuctionState = $client->payments->getStarGiftAuctionState(
 	auction : $client->inputStarGiftAuction(
-		gift_id : -6601051744924125663,
+		gift_id : 346637565223026568,
 	),
-	version : 9,
+	version : 10,
 );
 ```

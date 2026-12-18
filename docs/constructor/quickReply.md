@@ -2,7 +2,7 @@
 
 **Description** : *A quick reply shortcut*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 quickReply#697102b shortcut_id:int shortcut:string top_message:int count:int = QuickReply;
@@ -31,9 +31,9 @@ quickReply#697102b shortcut_id:int shortcut:string top_message:int count:int = Q
 
 ```php
 $quickReply = $client->quickReply(
-	shortcut_id : 23,
-	shortcut : 'S72zlcNRqZgYHW4a',
+	shortcut_id : 49,
+	shortcut : 'sXzKbgCkiofcUu6H',
 	top_message : 72,
-	count : 27,
+	count : 88,
 );
 ```

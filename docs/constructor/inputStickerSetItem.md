@@ -2,7 +2,7 @@
 
 **Description** : *Sticker in a stickerset*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputStickerSetItem#32da9e9c flags:# document:InputDocument emoji:string mask_coords:flags.0?MaskCoords keywords:flags.1?string = InputStickerSetItem;
@@ -33,13 +33,13 @@ inputStickerSetItem#32da9e9c flags:# document:InputDocument emoji:string mask_co
 ```php
 $inputStickerSetItem = $client->inputStickerSetItem(
 	document : $client->inputDocumentEmpty(),
-	emoji : 'CFnc8Jqgk1fQB3ME',
+	emoji : 'azo6BJL2xMpXi7Id',
 	mask_coords : $client->maskCoords(
-		n : 56,
-		x : 1862718.1318359375,
-		y : 1598280.765625,
-		zoom : -60725.44140625,
+		n : 80,
+		x : -40097.068359375,
+		y : 2040894.140625,
+		zoom : 2013239.8330078125,
 	),
-	keywords : 'h0kCAY4vtWe7RZ82',
+	keywords : 'cQXhsTr7jCdE4F58',
 );
 ```

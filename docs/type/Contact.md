@@ -2,7 +2,7 @@
 
 **Description** : *A contact of the current user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contact#145ade0b user_id:long mutual:Bool = Contact;

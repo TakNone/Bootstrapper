@@ -2,7 +2,7 @@
 
 **Description** : *The user is preparing a message in a group; typing, recording, uploading, etc\. This update is valid for 6 seconds\. If no further updates of this kind are received after 6 seconds, it should be considered that the user stopped doing whatever they were doing*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateChatUserTyping#83487af0 chat_id:long from_id:Peer action:SendMessageAction = Update;
@@ -30,9 +30,9 @@ updateChatUserTyping#83487af0 chat_id:long from_id:Peer action:SendMessageAction
 
 ```php
 $update = $client->updateChatUserTyping(
-	chat_id : -8545278247610396948,
+	chat_id : -9179525620523460340,
 	from_id : $client->peerUser(
-		user_id : 5702649064027950485,
+		user_id : -3996979830318661797,
 	),
 	action : $client->sendMessageTypingAction(),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Changes username for the current user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.updateUsername#3e0bdd7c username:string = User;

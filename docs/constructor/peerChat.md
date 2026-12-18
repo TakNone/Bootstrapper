@@ -2,7 +2,7 @@
 
 **Description** : *Group*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 peerChat#36c6019a chat_id:long = Peer;
@@ -28,6 +28,6 @@ peerChat#36c6019a chat_id:long = Peer;
 
 ```php
 $peer = $client->peerChat(
-	chat_id : -1065082518173193402,
+	chat_id : -2478040725546028175,
 );
 ```

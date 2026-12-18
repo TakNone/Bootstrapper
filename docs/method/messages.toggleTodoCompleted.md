@@ -2,7 +2,7 @@
 
 **Description** : *Mark one or more items of a todo list &raquo; as completed or not completed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.toggleTodoCompleted#d3e03124 peer:InputPeer msg_id:int completed:Vector<int> incompleted:Vector<int> = Updates;
@@ -40,8 +40,8 @@ messages.toggleTodoCompleted#d3e03124 peer:InputPeer msg_id:int completed:Vector
 ```php
 $updates = $client->messages->toggleTodoCompleted(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	msg_id : 44,
-	completed : array(27),
-	incompleted : array(80),
+	msg_id : 56,
+	completed : array(26),
+	incompleted : array(42),
 );
 ```

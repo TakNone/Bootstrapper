@@ -2,7 +2,7 @@
 
 **Description** : *The pinned topics of a forum have changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updatePinnedForumTopics#def143d0 flags:# peer:Peer order:flags.0?Vector<int> = Update;
@@ -31,8 +31,8 @@ updatePinnedForumTopics#def143d0 flags:# peer:Peer order:flags.0?Vector<int> = U
 ```php
 $update = $client->updatePinnedForumTopics(
 	peer : $client->peerUser(
-		user_id : -939729057627704702,
+		user_id : 4215638212801196288,
 	),
-	order : array(79),
+	order : array(88),
 );
 ```

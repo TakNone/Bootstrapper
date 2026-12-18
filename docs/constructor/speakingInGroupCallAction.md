@@ -2,7 +2,7 @@
 
 **Description** : *User is currently speaking in the group call*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 speakingInGroupCallAction#d92c2285 = SendMessageAction;

@@ -2,7 +2,7 @@
 
 **Description** : *An e2e encrypted chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputEncryptedChat#f141b5e1 chat_id:int access_hash:long = InputEncryptedChat;

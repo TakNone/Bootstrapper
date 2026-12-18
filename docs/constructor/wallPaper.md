@@ -2,7 +2,7 @@
 
 **Description** : *Represents a wallpaper based on an image*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallPaper#a437c3ed id:long flags:# creator:flags.0?true default:flags.1?true pattern:flags.3?true dark:flags.4?true access_hash:long slug:string document:Document settings:flags.2?WallPaperSettings = WallPaper;
@@ -37,26 +37,26 @@ wallPaper#a437c3ed id:long flags:# creator:flags.0?true default:flags.1?true pat
 
 ```php
 $wallPaper = $client->wallPaper(
-	id : 827394393942367752,
+	id : 5664862526599087723,
 	creator : true,
 	default : true,
 	pattern : true,
 	dark : true,
-	access_hash : -420286912818968248,
-	slug : 'fdMcPHzXEeyalWUu',
+	access_hash : -6097698803849688006,
+	slug : 'uE4rC0FNtMkU3LnY',
 	document : $client->documentEmpty(
-		id : -933301078254543170,
+		id : -5035794175576536029,
 	),
 	settings : $client->wallPaperSettings(
 		blur : true,
 		motion : true,
-		background_color : 38,
-		second_background_color : 30,
-		third_background_color : 91,
-		fourth_background_color : 64,
-		intensity : 7,
-		rotation : 7,
-		emoticon : 'irK63TRpyoUzldCg',
+		background_color : 70,
+		second_background_color : 58,
+		third_background_color : 52,
+		fourth_background_color : 95,
+		intensity : 82,
+		rotation : 10,
+		emoticon : 'zKBM6hV80XkIEerH',
 	),
 );
 ```

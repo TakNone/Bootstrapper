@@ -2,7 +2,7 @@
 
 **Description** : *Indicates the price for a gift upgrade &raquo; starting from a specific point in time*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftUpgradePrice#99ea331d date:int upgrade_stars:long = StarGiftUpgradePrice;
@@ -29,7 +29,7 @@ starGiftUpgradePrice#99ea331d date:int upgrade_stars:long = StarGiftUpgradePrice
 
 ```php
 $starGiftUpgradePrice = $client->starGiftUpgradePrice(
-	date : 49,
-	upgrade_stars : -3989558722405038985,
+	date : 77,
+	upgrade_stars : -3538711584707576306,
 );
 ```

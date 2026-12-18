@@ -2,7 +2,7 @@
 
 **Description** : *Used in updates and in the channel log to indicate when a user is requesting to join or has joined a discussion group*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatInvitePublicJoinRequests#ed107ab7 = ExportedChatInvite;

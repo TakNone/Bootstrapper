@@ -2,7 +2,7 @@
 
 **Description** : *Story stealth mode status*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storiesStealthMode#712e27fd flags:# active_until_date:flags.0?int cooldown_until_date:flags.1?int = StoriesStealthMode;

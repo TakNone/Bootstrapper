@@ -2,7 +2,7 @@
 
 **Description** : *Coordinates and size of a clickable rectangular area on top of a story*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 mediaAreaCoordinates#cfc9e002 flags:# x:double y:double w:double h:double rotation:double radius:flags.0?double = MediaAreaCoordinates;
@@ -34,11 +34,11 @@ mediaAreaCoordinates#cfc9e002 flags:# x:double y:double w:double h:double rotati
 
 ```php
 $mediaAreaCoordinates = $client->mediaAreaCoordinates(
-	x : 1305285.7119140625,
-	y : -1841169.650390625,
-	w : 1904847.9853515625,
-	h : -605761.099609375,
-	rotation : 661436.6357421875,
-	radius : -788261.5625,
+	x : -1483232.4580078125,
+	y : -1383038.1689453125,
+	w : 452720.591796875,
+	h : -1707605.1201171875,
+	rotation : -1758334.615234375,
+	radius : 1891755.625,
 );
 ```

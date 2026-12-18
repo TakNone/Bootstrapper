@@ -2,7 +2,7 @@
 
 **Description** : *Channel participant*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.channelParticipant#dfb80317 participant:ChannelParticipant chats:Vector<Chat> users:Vector<User> = channels.ChannelParticipant;

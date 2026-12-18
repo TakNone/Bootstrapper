@@ -1,6 +1,6 @@
 # inlineButtonTypeSwitchInline
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineButtonTypeSwitchInline#93773ff5 flags:# same_peer:flags.0?true query:string peer_types:flags.1?Vector<InlineQueryPeerType> = InlineButtonType;
@@ -30,7 +30,7 @@ inlineButtonTypeSwitchInline#93773ff5 flags:# same_peer:flags.0?true query:strin
 ```php
 $inlineButtonType = $client->inlineButtonTypeSwitchInline(
 	same_peer : true,
-	query : 'Pexc5yYkhuLjvbSm',
+	query : 't8qiUSp0e37Wmsx9',
 	peer_types : array(
 		$client->inlineQueryPeerTypeSameBotPM(),
 		$client->inlineQueryPeerTypePM(),

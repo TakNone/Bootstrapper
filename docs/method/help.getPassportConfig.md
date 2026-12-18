@@ -2,7 +2,7 @@
 
 **Description** : *Get passport configuration*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.getPassportConfig#c661ad08 hash:int = help.PassportConfig;

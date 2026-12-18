@@ -2,7 +2,7 @@
 
 **Description** : *Clear recent stickers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.clearRecentStickers#8999602d flags:# attached:flags.0?true = Bool;

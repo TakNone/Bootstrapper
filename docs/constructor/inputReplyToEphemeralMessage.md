@@ -1,6 +1,6 @@
 # inputReplyToEphemeralMessage
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputReplyToEphemeralMessage#4119b95e id:int = InputReplyTo;
@@ -26,6 +26,6 @@ inputReplyToEphemeralMessage#4119b95e id:int = InputReplyTo;
 
 ```php
 $inputReplyTo = $client->inputReplyToEphemeralMessage(
-	id : 21,
+	id : 60,
 );
 ```

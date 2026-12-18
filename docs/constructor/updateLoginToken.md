@@ -2,7 +2,7 @@
 
 **Description** : *A login token \(for login via QR code\) was accepted*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateLoginToken#564fe691 = Update;

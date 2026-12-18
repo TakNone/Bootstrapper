@@ -2,7 +2,7 @@
 
 **Description** : *Defines a user for subsequent interaction*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputUserEmpty#b98886cf = InputUser;

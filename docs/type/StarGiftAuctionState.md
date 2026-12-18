@@ -2,7 +2,7 @@
 
 **Description** : *State of a collectible gift auction &raquo;: active/pending, finished, or unchanged with respect to a locally cached version*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftAuctionStateNotModified#fe333952 = StarGiftAuctionState;

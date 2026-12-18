@@ -1,6 +1,6 @@
 # wallet.CardSticker
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.cardSticker#f3010cba coordinates:MediaAreaCoordinates nft:wallet.NftItem = wallet.CardSticker;

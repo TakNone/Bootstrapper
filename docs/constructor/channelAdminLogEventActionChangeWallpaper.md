@@ -2,7 +2,7 @@
 
 **Description** : *The wallpaper was changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionChangeWallpaper#31bb5d52 prev_value:WallPaper new_value:WallPaper = ChannelAdminLogEventAction;
@@ -30,49 +30,49 @@ channelAdminLogEventActionChangeWallpaper#31bb5d52 prev_value:WallPaper new_valu
 ```php
 $channelAdminLogEventAction = $client->channelAdminLogEventActionChangeWallpaper(
 	prev_value : $client->wallPaper(
-		id : -8517146476209621480,
+		id : -3026747072670862900,
 		creator : true,
 		default : true,
 		pattern : true,
 		dark : true,
-		access_hash : 8572198635132219762,
-		slug : 'A9KfQnbOrhH04xXv',
+		access_hash : -6662932571230724388,
+		slug : 'uJQKigG2e0sT6MdU',
 		document : $client->documentEmpty(
-			id : 1623343718591437138,
+			id : 7233656493979580135,
 		),
 		settings : $client->wallPaperSettings(
 			blur : true,
 			motion : true,
-			background_color : 97,
-			second_background_color : 50,
-			third_background_color : 67,
-			fourth_background_color : 18,
-			intensity : 72,
-			rotation : 88,
-			emoticon : 'o7DxCBwh8n5G124A',
+			background_color : 45,
+			second_background_color : 78,
+			third_background_color : 46,
+			fourth_background_color : 10,
+			intensity : 67,
+			rotation : 25,
+			emoticon : 'WP5aoSwmB2cfH9b7',
 		),
 	),
 	new_value : $client->wallPaper(
-		id : -5269898544449378743,
+		id : 4758603917016245417,
 		creator : true,
 		default : true,
 		pattern : true,
 		dark : true,
-		access_hash : 7751081511713376936,
-		slug : 'Foy4Ge9UPHq6lpsr',
+		access_hash : 1732594473789405790,
+		slug : 'BvcUyDVmW65aJI92',
 		document : $client->documentEmpty(
-			id : -1732798331217794977,
+			id : -4718139397847448252,
 		),
 		settings : $client->wallPaperSettings(
 			blur : true,
 			motion : true,
-			background_color : 42,
-			second_background_color : 0,
-			third_background_color : 58,
-			fourth_background_color : 70,
-			intensity : 12,
-			rotation : 100,
-			emoticon : 'HINiFBpeK3dVucg9',
+			background_color : 12,
+			second_background_color : 88,
+			third_background_color : 26,
+			fourth_background_color : 85,
+			intensity : 22,
+			rotation : 1,
+			emoticon : 'KhEeJtyc9BjluPSZ',
 		),
 	),
 );

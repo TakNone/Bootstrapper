@@ -1,6 +1,6 @@
 # updateWalletTonConnectSession
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateWalletTonConnectSession#50a38e0e session:TonConnectSession = Update;
@@ -30,18 +30,18 @@ $update = $client->updateWalletTonConnectSession(
 		pending : true,
 		closing : true,
 		closed : true,
-		id : -4948042577303704248,
-		dapp_client_id : 'TgCMpNmvQt8YAHl7',
-		client_id : 'nuyxlM2pLP9ZDGO1',
+		id : -9157721535566524251,
+		dapp_client_id : 'PwW82aHUuzd9ob0t',
+		client_id : '9SiMBXdKOpfHNzvg',
 		nonce : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		manifest : $client->tonConnectManifest(
 			url : 'https://docs.liveproto.dev',
-			name : '0xIGCQpyLeAER7lT',
+			name : 'Y8WtzxfFbPGUm1eV',
 			icon : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : -5639514960175602748,
-				size : 81,
-				mime_type : '960BmzUycWfRdxFp',
+				access_hash : 3291872091956270619,
+				size : 69,
+				mime_type : 'dOxFWuAhyrGTSUBl',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -54,8 +54,8 @@ $update = $client->updateWalletTonConnectSession(
 				),
 			),
 		),
-		manifest_error : 10,
-		date : 66,
+		manifest_error : 3,
+		date : 67,
 	),
 );
 ```

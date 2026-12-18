@@ -2,7 +2,7 @@
 
 **Description** : *A message was added to the schedule queue of a chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateNewScheduledMessage#39a51dfb message:Message = Update;
@@ -29,9 +29,9 @@ updateNewScheduledMessage#39a51dfb message:Message = Update;
 ```php
 $update = $client->updateNewScheduledMessage(
 	message : $client->messageEmpty(
-		id : 78,
+		id : 73,
 		peer_id : $client->peerUser(
-			user_id : -2255436899721715108,
+			user_id : 2959206426318045941,
 		),
 	),
 );

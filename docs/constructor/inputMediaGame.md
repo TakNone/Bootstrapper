@@ -2,7 +2,7 @@
 
 **Description** : *A game*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaGame#d33f43f3 id:InputGame = InputMedia;
@@ -29,8 +29,8 @@ inputMediaGame#d33f43f3 id:InputGame = InputMedia;
 ```php
 $inputMedia = $client->inputMediaGame(
 	id : $client->inputGameID(
-		id : -1195002466605791205,
-		access_hash : 5392140427765275736,
+		id : -449430774682053060,
+		access_hash : 3836490388066519392,
 	),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Encrypted chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 encryptedChat#61f0d4c7 id:int access_hash:long date:int admin_id:long participant_id:long g_a_or_b:bytes key_fingerprint:long = EncryptedChat;
@@ -34,12 +34,12 @@ encryptedChat#61f0d4c7 id:int access_hash:long date:int admin_id:long participan
 
 ```php
 $encryptedChat = $client->encryptedChat(
-	id : 98,
-	access_hash : 9005601041612088653,
-	date : 58,
-	admin_id : 1207733532226909283,
-	participant_id : 218156304018773289,
+	id : 68,
+	access_hash : 535728274635758281,
+	date : 9,
+	admin_id : -2009409771720960526,
+	participant_id : -2156563229238427199,
 	g_a_or_b : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	key_fingerprint : -5409943006491887658,
+	key_fingerprint : -2224137030664003393,
 );
 ```

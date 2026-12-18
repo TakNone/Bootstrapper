@@ -2,7 +2,7 @@
 
 **Description** : *Report reason*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputReportReasonSpam#58dbcab8 = ReportReason;

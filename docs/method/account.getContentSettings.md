@@ -2,7 +2,7 @@
 
 **Description** : *Get sensitive content settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getContentSettings#8b9b4dae = account.ContentSettings;

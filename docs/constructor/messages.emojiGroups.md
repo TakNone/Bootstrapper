@@ -2,7 +2,7 @@
 
 **Description** : *Represents a list of emoji categories*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.emojiGroups#881fb94b hash:int groups:Vector<EmojiGroup> = messages.EmojiGroups;
@@ -32,18 +32,18 @@ $messagesEmojiGroups = $client->messages->emojiGroups(
 	hash : 0,
 	groups : array(
 		$client->emojiGroup(
-			title : 'Bzks2M70OGNYaxm4',
-			icon_emoji_id : 2504695898537685248,
-			emoticons : array('gKSzW0rQ3HskBMbl'),
+			title : 'Boh5QUmPGrt2wOKL',
+			icon_emoji_id : 3901636738919347455,
+			emoticons : array('OE9ivUnJLy1Nuh0k'),
 		),
 		$client->emojiGroupGreeting(
-			title : 'EtUYfpjeXGLrq6VN',
-			icon_emoji_id : 3073067936333790289,
-			emoticons : array('gsV4oOTW9qNjMBtY'),
+			title : 'PKJnqC1I5wDtiAQF',
+			icon_emoji_id : 59952256543931688,
+			emoticons : array('23uYyrKWax5SEX9L'),
 		),
 		$client->emojiGroupPremium(
-			title : '7FixlOvnMSCVEabc',
-			icon_emoji_id : 6608811999781089917,
+			title : 'QwdRHYpNJz6fGhPZ',
+			icon_emoji_id : 7238453101838826981,
 		),
 	),
 );

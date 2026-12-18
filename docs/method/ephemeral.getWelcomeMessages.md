@@ -1,6 +1,6 @@
 # ephemeral.getWelcomeMessages
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 ephemeral.getWelcomeMessages#db9ac18d peer:InputPeer hash:long = ephemeral.WelcomeMessages;

@@ -2,7 +2,7 @@
 
 **Description** : *Separately prepay for the upgrade of a gift &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputInvoiceStarGiftPrepaidUpgrade#9a0b48b8 peer:InputPeer hash:string = InputInvoice;
@@ -30,6 +30,6 @@ inputInvoiceStarGiftPrepaidUpgrade#9a0b48b8 peer:InputPeer hash:string = InputIn
 ```php
 $inputInvoice = $client->inputInvoiceStarGiftPrepaidUpgrade(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	hash : 'LzCkJWFfpB68di79',
+	hash : 'vk78TIQSY2LfJahp',
 );
 ```

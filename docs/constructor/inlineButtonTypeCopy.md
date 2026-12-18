@@ -1,6 +1,6 @@
 # inlineButtonTypeCopy
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineButtonTypeCopy#b41d3272 copy_text:string = InlineButtonType;
@@ -26,6 +26,6 @@ inlineButtonTypeCopy#b41d3272 copy_text:string = InlineButtonType;
 
 ```php
 $inlineButtonType = $client->inlineButtonTypeCopy(
-	copy_text : '0PcW2I9rgX5doVye',
+	copy_text : 'Z2emC0yPx317t5fH',
 );
 ```

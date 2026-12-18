@@ -2,7 +2,7 @@
 
 **Description** : *Represents a Fragment collectible &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputCollectibleUsername#e39460a9 username:string = InputCollectible;

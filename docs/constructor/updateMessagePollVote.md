@@ -2,7 +2,7 @@
 
 **Description** : *A specific peer has voted in a poll \(this update can only be received by a bot\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateMessagePollVote#7699f014 poll_id:long peer:Peer options:Vector<bytes> positions:Vector<int> qts:int = Update;
@@ -32,12 +32,12 @@ updateMessagePollVote#7699f014 poll_id:long peer:Peer options:Vector<bytes> posi
 
 ```php
 $update = $client->updateMessagePollVote(
-	poll_id : -4041473780193454092,
+	poll_id : -6631530961131763727,
 	peer : $client->peerUser(
-		user_id : 2972386230393780843,
+		user_id : -35132386582162031,
 	),
 	options : array("\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f"),
-	positions : array(62),
-	qts : 5,
+	positions : array(15),
+	qts : 21,
 );
 ```

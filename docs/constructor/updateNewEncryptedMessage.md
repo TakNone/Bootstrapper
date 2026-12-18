@@ -2,7 +2,7 @@
 
 **Description** : *New encrypted message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateNewEncryptedMessage#12bcbd9a message:EncryptedMessage qts:int = Update;
@@ -30,9 +30,9 @@ updateNewEncryptedMessage#12bcbd9a message:EncryptedMessage qts:int = Update;
 ```php
 $update = $client->updateNewEncryptedMessage(
 	message : $client->encryptedMessage(
-		random_id : 4504951615667441674,
-		chat_id : 82,
-		date : 0,
+		random_id : 3382756189360146858,
+		chat_id : 37,
+		date : 53,
 		bytes : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		file : $client->encryptedFileEmpty(),
 	),

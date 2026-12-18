@@ -2,7 +2,7 @@
 
 **Description** : *The email was verified correctly*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.emailVerified#2b96cd1b email:string = account.EmailVerified;

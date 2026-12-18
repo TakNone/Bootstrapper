@@ -1,6 +1,6 @@
 # updateTranscribedAudioFile
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateTranscribedAudioFile#734c2e7b flags:# pending:flags.0?true transcription_id:long text:string = Update;
@@ -30,7 +30,7 @@ updateTranscribedAudioFile#734c2e7b flags:# pending:flags.0?true transcription_i
 ```php
 $update = $client->updateTranscribedAudioFile(
 	pending : true,
-	transcription_id : 3290659680306290466,
-	text : 'sHMryXKh2iB7oRZW',
+	transcription_id : -1438366470600301309,
+	text : 'RaXwDn4kKQjVgU3W',
 );
 ```

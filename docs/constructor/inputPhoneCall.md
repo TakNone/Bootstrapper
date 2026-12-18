@@ -2,7 +2,7 @@
 
 **Description** : *Identifies a phone call*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPhoneCall#1e36fded id:long access_hash:long = InputPhoneCall;
@@ -29,7 +29,7 @@ inputPhoneCall#1e36fded id:long access_hash:long = InputPhoneCall;
 
 ```php
 $inputPhoneCall = $client->inputPhoneCall(
-	id : -6374862387836743672,
-	access_hash : 1372567097528137899,
+	id : 4099082177237697442,
+	access_hash : -4663932235749103288,
 );
 ```

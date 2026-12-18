@@ -2,7 +2,7 @@
 
 **Description** : *Some featured stickers were marked as read*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateReadFeaturedStickers#571d2742 = Update;

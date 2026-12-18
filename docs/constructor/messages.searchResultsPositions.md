@@ -2,7 +2,7 @@
 
 **Description** : *Information about sparse positions of messages*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.searchResultsPositions#53b22baf count:int positions:Vector<SearchResultsPosition> = messages.SearchResultsPositions;
@@ -29,11 +29,11 @@ messages.searchResultsPositions#53b22baf count:int positions:Vector<SearchResult
 
 ```php
 $messagesSearchResultsPositions = $client->messages->searchResultsPositions(
-	count : 15,
+	count : 38,
 	positions : array(
 		$client->searchResultPosition(
-			msg_id : 9,
-			date : 100,
+			msg_id : 66,
+			date : 17,
 			offset : 0,
 		),
 	),

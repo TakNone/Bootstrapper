@@ -2,7 +2,7 @@
 
 **Description** : *Most frequently visited channels*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 topPeerCategoryChannels#161d9628 = TopPeerCategory;

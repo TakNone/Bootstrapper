@@ -2,7 +2,7 @@
 
 **Description** : *A URL that can be used to import the exported NFT on Fragment*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.starGiftWithdrawalUrl#84aa3a9c url:string = payments.StarGiftWithdrawalUrl;

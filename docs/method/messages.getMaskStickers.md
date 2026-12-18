@@ -2,7 +2,7 @@
 
 **Description** : *Get installed mask stickers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getMaskStickers#640f82b8 hash:long = messages.AllStickers;

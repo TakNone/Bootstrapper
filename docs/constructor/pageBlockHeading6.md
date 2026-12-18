@@ -1,6 +1,6 @@
 # pageBlockHeading6
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageBlockHeading6#682a41a9 text:RichText = PageBlock;

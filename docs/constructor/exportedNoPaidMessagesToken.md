@@ -1,6 +1,6 @@
 # exportedNoPaidMessagesToken
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 exportedNoPaidMessagesToken#695dd042 flags:# token:string url:string expires:flags.0?int = ExportedNoPaidMessagesToken;
@@ -29,8 +29,8 @@ exportedNoPaidMessagesToken#695dd042 flags:# token:string url:string expires:fla
 
 ```php
 $exportedNoPaidMessagesToken = $client->exportedNoPaidMessagesToken(
-	token : 'oVzJqmsRipbTDkPE',
+	token : 'UGQ2SLjcf3bMIxK0',
 	url : 'https://docs.liveproto.dev',
-	expires : 20,
+	expires : 89,
 );
 ```

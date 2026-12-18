@@ -3,7 +3,7 @@
 **Description** : *Generate a login token, for login via QR code\.
 The generated login token should be encoded using base64url, then shown as a tg://login?token=base64encodedtoken deep link &raquo; in the QR code*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.exportLoginToken#b7e085fe api_id:int api_hash:string except_ids:Vector<long> = auth.LoginToken;
@@ -41,8 +41,8 @@ auth.exportLoginToken#b7e085fe api_id:int api_hash:string except_ids:Vector<long
 
 ```php
 $authLoginToken = $client->auth->exportLoginToken(
-	api_id : 92,
-	api_hash : '6sCT0xuKFiX2fSel',
-	except_ids : array(-8069319394143445767),
+	api_id : 54,
+	api_hash : 'Cnp9NqWxOVvsibwj',
+	except_ids : array(31904899498223545),
 );
 ```

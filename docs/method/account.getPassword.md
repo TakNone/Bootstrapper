@@ -2,7 +2,7 @@
 
 **Description** : *Obtain configuration for two\-factor authorization with password*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getPassword#548a30f5 = account.Password;

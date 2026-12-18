@@ -2,7 +2,7 @@
 
 **Description** : *Clients should update folder info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateDialogFilters#3504914f = Update;

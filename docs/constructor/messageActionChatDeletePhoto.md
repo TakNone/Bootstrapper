@@ -2,7 +2,7 @@
 
 **Description** : *Group profile photo removed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionChatDeletePhoto#95e3fbef = MessageAction;

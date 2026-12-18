@@ -2,7 +2,7 @@
 
 **Description** : *Filter for messages containing photos or videos*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessagesFilterPhotoVideo#56e9f0e4 = MessagesFilter;

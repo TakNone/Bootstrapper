@@ -2,7 +2,7 @@
 
 **Description** : *React to message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.sendReaction#d30d78d4 flags:# big:flags.1?true add_to_recent:flags.2?true peer:InputPeer msg_id:int reaction:flags.0?Vector<Reaction> = Updates;
@@ -57,14 +57,14 @@ $updates = $client->messages->sendReaction(
 	big : true,
 	add_to_recent : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	msg_id : 32,
+	msg_id : 25,
 	reaction : array(
 		$client->reactionEmpty(),
 		$client->reactionEmoji(
-			emoticon : 'f5lg0mexq3n8V6Qa',
+			emoticon : 'I7eLsjnmHdufX10R',
 		),
 		$client->reactionCustomEmoji(
-			document_id : -1134242268469231637,
+			document_id : -6267432130604560040,
 		),
 		$client->reactionPaid(),
 	),

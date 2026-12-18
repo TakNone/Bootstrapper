@@ -2,7 +2,7 @@
 
 **Description** : *HTTP link and embed info of channel message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 exportedMessageLink#5dab1af4 link:string html:string = ExportedMessageLink;

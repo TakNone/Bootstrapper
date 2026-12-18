@@ -2,7 +2,7 @@
 
 **Description** : *Create a supergroup/channel*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.createChannel#91006707 flags:# broadcast:flags.0?true megagroup:flags.1?true for_import:flags.3?true forum:flags.5?true title:string about:string geo_point:flags.2?InputGeoPoint address:flags.2?string ttl_period:flags.4?int = Updates;
@@ -56,10 +56,10 @@ $updates = $client->channels->createChannel(
 	megagroup : true,
 	for_import : true,
 	forum : true,
-	title : 'm60PQnJOzpjLdEaD',
-	about : 'xF9eKad7RWOYNQyC',
+	title : '0U7PAOgHZdqfvMyp',
+	about : 'rf9yj0KPsXSUQLzH',
 	geo_point : $client->inputGeoPointEmpty(),
-	address : 'yGSus2zr9IiEow0f',
-	ttl_period : 18,
+	address : 'H2r57LkCex9cX1OF',
+	ttl_period : 10,
 );
 ```

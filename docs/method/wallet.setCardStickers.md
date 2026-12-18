@@ -1,6 +1,6 @@
 # wallet.setCardStickers
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.setCardStickers#68509ac flags:# stickers:Vector<InputWalletCardSticker> bg_nft_address:flags.0?string = wallet.Card;
@@ -31,16 +31,16 @@ $walletCard = $client->wallet->setCardStickers(
 	stickers : array(
 		$client->inputWalletCardSticker(
 			coordinates : $client->mediaAreaCoordinates(
-				x : -46603.7333984375,
-				y : 703358.875,
-				w : -1498011.814453125,
-				h : -1064304.5576171875,
-				rotation : 1154160.673828125,
-				radius : -1875929.8310546875,
+				x : -1370729.5966796875,
+				y : -915195.34765625,
+				w : 132533.919921875,
+				h : 365122.7041015625,
+				rotation : 629550.361328125,
+				radius : 1541053.623046875,
 			),
-			nft_address : '6PbTUK4Ity5nXFwv',
+			nft_address : 'Jmi03OfunVh7MrXg',
 		),
 	),
-	bg_nft_address : 'vR2FeD3dETOmVkMi',
+	bg_nft_address : 'BI5o8irejQxCYltG',
 );
 ```

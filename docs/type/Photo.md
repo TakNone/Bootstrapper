@@ -2,7 +2,7 @@
 
 **Description** : *Object describes a photo*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 photoEmpty#2331b22d id:long = Photo;

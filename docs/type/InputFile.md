@@ -2,7 +2,7 @@
 
 **Description** : *Defines a file uploaded by the client*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputFile#f52ff27f id:long parts:int name:string md5_checksum:string = InputFile;

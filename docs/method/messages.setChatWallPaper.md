@@ -2,7 +2,7 @@
 
 **Description** : *Set a custom wallpaper &raquo; in a specific private chat with another user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.setChatWallPaper#8ffacae1 flags:# for_both:flags.3?true revert:flags.4?true peer:InputPeer wallpaper:flags.0?InputWallPaper settings:flags.2?WallPaperSettings id:flags.1?int = Updates;
@@ -48,20 +48,20 @@ $updates = $client->messages->setChatWallPaper(
 	revert : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 	wallpaper : $client->inputWallPaper(
-		id : -2527540695944826766,
-		access_hash : 2909321701885112774,
+		id : -7976599278140829248,
+		access_hash : -7609994095750867019,
 	),
 	settings : $client->wallPaperSettings(
 		blur : true,
 		motion : true,
-		background_color : 72,
-		second_background_color : 99,
-		third_background_color : 70,
-		fourth_background_color : 47,
-		intensity : 38,
-		rotation : 26,
-		emoticon : 'Oxh63BrQqsU10HTM',
+		background_color : 59,
+		second_background_color : 33,
+		third_background_color : 88,
+		fourth_background_color : 68,
+		intensity : 6,
+		rotation : 22,
+		emoticon : 'jGp9VkOcioUqzy1N',
 	),
-	id : 3,
+	id : 91,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Info about a fragment collectible*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 fragment.collectibleInfo#6ebdff91 purchase_date:int currency:string amount:long crypto_currency:string crypto_amount:long url:string = fragment.CollectibleInfo;
@@ -33,11 +33,11 @@ fragment.collectibleInfo#6ebdff91 purchase_date:int currency:string amount:long 
 
 ```php
 $fragmentCollectibleInfo = $client->fragment->collectibleInfo(
-	purchase_date : 73,
-	currency : 'YdP2MoXajlBz15ER',
-	amount : 222568909355583436,
-	crypto_currency : '6kwex4YAQ2BosC5d',
-	crypto_amount : 1594164177029604917,
+	purchase_date : 79,
+	currency : 'dH8WNpS1P0OQtsnT',
+	amount : -299458306372854884,
+	crypto_currency : 'ZgXNVTOyv6xYDiIC',
+	crypto_amount : 7967932948782842826,
 	url : 'https://docs.liveproto.dev',
 );
 ```

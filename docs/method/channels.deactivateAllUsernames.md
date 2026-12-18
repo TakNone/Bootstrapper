@@ -2,7 +2,7 @@
 
 **Description** : *Disable all purchased usernames of a supergroup or channel*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.deactivateAllUsernames#a245dd3 channel:InputChannel = Bool;

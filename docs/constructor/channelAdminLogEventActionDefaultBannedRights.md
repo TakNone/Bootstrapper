@@ -2,7 +2,7 @@
 
 **Description** : *The default banned rights were modified*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionDefaultBannedRights#2df5fc0a prev_banned_rights:ChatBannedRights new_banned_rights:ChatBannedRights = ChannelAdminLogEventAction;
@@ -53,7 +53,7 @@ $channelAdminLogEventAction = $client->channelAdminLogEventActionDefaultBannedRi
 		edit_rank : true,
 		send_reactions : true,
 		manage_linked_peers : true,
-		until_date : 45,
+		until_date : 23,
 	),
 	new_banned_rights : $client->chatBannedRights(
 		view_messages : true,
@@ -79,7 +79,7 @@ $channelAdminLogEventAction = $client->channelAdminLogEventActionDefaultBannedRi
 		edit_rank : true,
 		send_reactions : true,
 		manage_linked_peers : true,
-		until_date : 51,
+		until_date : 40,
 	),
 );
 ```

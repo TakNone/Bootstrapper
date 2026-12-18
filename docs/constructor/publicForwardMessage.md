@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about a forward of a story as a message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 publicForwardMessage#1f2bf4a message:Message = PublicForward;
@@ -29,9 +29,9 @@ publicForwardMessage#1f2bf4a message:Message = PublicForward;
 ```php
 $publicForward = $client->publicForwardMessage(
 	message : $client->messageEmpty(
-		id : 48,
+		id : 53,
 		peer_id : $client->peerUser(
-			user_id : 7441651439394586498,
+			user_id : -6554754956318085706,
 		),
 	),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Protocol info for the VoIP library, see here &raquo; for details on how to populate it*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phoneCallProtocol#fc878fc8 flags:# udp_p2p:flags.0?true udp_reflector:flags.1?true min_layer:int max_layer:int library_versions:Vector<string> = PhoneCallProtocol;
@@ -35,8 +35,8 @@ phoneCallProtocol#fc878fc8 flags:# udp_p2p:flags.0?true udp_reflector:flags.1?tr
 $phoneCallProtocol = $client->phoneCallProtocol(
 	udp_p2p : true,
 	udp_reflector : true,
-	min_layer : 35,
-	max_layer : 31,
-	library_versions : array('aDZyVl3WewzmB5QA'),
+	min_layer : 7,
+	max_layer : 94,
+	library_versions : array('NofTeJD1uqM9XHLI'),
 );
 ```

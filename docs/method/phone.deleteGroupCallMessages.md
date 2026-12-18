@@ -2,7 +2,7 @@
 
 **Description** : *Delete specific messages from the in\-call message overlay &raquo; of a video chat/livestream or live story, including in RTMP mode*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.deleteGroupCallMessages#f64f54f7 flags:# report_spam:flags.0?true call:InputGroupCall messages:Vector<int> = Updates;
@@ -41,9 +41,9 @@ phone.deleteGroupCallMessages#f64f54f7 flags:# report_spam:flags.0?true call:Inp
 $updates = $client->phone->deleteGroupCallMessages(
 	report_spam : true,
 	call : $client->inputGroupCall(
-		id : 3615618791592285840,
-		access_hash : -4801667068457738034,
+		id : -290339480549103197,
+		access_hash : 7846410095934613296,
 	),
-	messages : array(33),
+	messages : array(56),
 );
 ```

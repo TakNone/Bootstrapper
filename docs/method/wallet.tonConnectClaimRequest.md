@@ -1,6 +1,6 @@
 # wallet.tonConnectClaimRequest
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectClaimRequest#66b57b41 flags:# declined:flags.1?true session_id:long msg_id:int app_request_id:string challenge_answer:flags.0?bytes = Bool;
@@ -32,9 +32,9 @@ wallet.tonConnectClaimRequest#66b57b41 flags:# declined:flags.1?true session_id:
 ```php
 $bool = $client->wallet->tonConnectClaimRequest(
 	declined : true,
-	session_id : -305056363746749796,
-	msg_id : 16,
-	app_request_id : '1rWL3SsfVwBb2mdP',
+	session_id : -1871854831158866203,
+	msg_id : 13,
+	app_request_id : 'rI852SMlq3vDdROW',
 	challenge_answer : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );
 ```

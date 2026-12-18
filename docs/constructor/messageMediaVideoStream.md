@@ -2,7 +2,7 @@
 
 **Description** : *Identifies the active group call associated with a live story &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaVideoStream#ca5cab89 flags:# rtmp_stream:flags.0?true call:InputGroupCall = MessageMedia;
@@ -32,8 +32,8 @@ messageMediaVideoStream#ca5cab89 flags:# rtmp_stream:flags.0?true call:InputGrou
 $messageMedia = $client->messageMediaVideoStream(
 	rtmp_stream : true,
 	call : $client->inputGroupCall(
-		id : 380344184183266118,
-		access_hash : 953372186468392205,
+		id : -2068204872733398954,
+		access_hash : 493604196780797150,
 	),
 );
 ```

@@ -1,6 +1,6 @@
 # wallet.Card
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.card#8ed043b1 flags:# stickers:flags.0?Vector<wallet.CardSticker> bg_nft_item:flags.1?wallet.NftItem address:string balance:long = wallet.Card;

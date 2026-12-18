@@ -2,7 +2,7 @@
 
 **Description** : *Defines the width and height of an image uploaded as document*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 documentAttributeImageSize#6c37c15c w:int h:int = DocumentAttribute;
@@ -29,7 +29,7 @@ documentAttributeImageSize#6c37c15c w:int h:int = DocumentAttribute;
 
 ```php
 $documentAttribute = $client->documentAttributeImageSize(
-	w : 58,
-	h : 0,
+	w : 68,
+	h : 87,
 );
 ```

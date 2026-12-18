@@ -2,7 +2,7 @@
 
 **Description** : *Nearest data center, according to geo\-ip*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 nearestDc#8e1a1775 country:string this_dc:int nearest_dc:int = NearestDc;
@@ -30,8 +30,8 @@ nearestDc#8e1a1775 country:string this_dc:int nearest_dc:int = NearestDc;
 
 ```php
 $nearestDc = $client->nearestDc(
-	country : 'tK5svlBNirIdWE0b',
-	this_dc : 73,
-	nearest_dc : 7,
+	country : '46aCmtznpAZYx7BG',
+	this_dc : 59,
+	nearest_dc : 89,
 );
 ```

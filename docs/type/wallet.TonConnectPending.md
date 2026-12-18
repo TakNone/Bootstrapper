@@ -1,6 +1,6 @@
 # wallet.TonConnectPending
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectPending#85c0f124 session:TonConnectSession requests:Vector<TonConnectRequest> = wallet.TonConnectPending;

@@ -2,7 +2,7 @@
 
 **Description** : *Credential used to register a passkey &raquo; or to log in with one*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPasskeyCredentialPublicKey#3c27b78f id:string raw_id:string response:InputPasskeyResponse = InputPasskeyCredential;

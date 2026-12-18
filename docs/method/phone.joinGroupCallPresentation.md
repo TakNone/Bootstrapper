@@ -2,7 +2,7 @@
 
 **Description** : *Start screen sharing in a non\-RTMP video chat/livestream or conference\. Presentations are not supported in live stories or RTMP\-mode video chats/livestreams, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.joinGroupCallPresentation#cbea6bc4 call:InputGroupCall params:DataJSON = Updates;
@@ -39,11 +39,11 @@ phone.joinGroupCallPresentation#cbea6bc4 call:InputGroupCall params:DataJSON = U
 ```php
 $updates = $client->phone->joinGroupCallPresentation(
 	call : $client->inputGroupCall(
-		id : 8421621642159868514,
-		access_hash : -2411054720172362922,
+		id : -8374925485615862878,
+		access_hash : 1111711620097413162,
 	),
 	params : $client->dataJSON(
-		data : 'VYb3Qsrk7JTUtvPj',
+		data : 'G6E9X5QrCilT4Rfo',
 	),
 );
 ```

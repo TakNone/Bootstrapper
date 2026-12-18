@@ -2,7 +2,7 @@
 
 **Description** : *Channel notification settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 notifyBroadcasts#d612e8ef = NotifyPeer;

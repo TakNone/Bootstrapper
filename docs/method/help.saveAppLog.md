@@ -2,7 +2,7 @@
 
 **Description** : *Saves logs of application on the server*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.saveAppLog#6f02f748 events:Vector<InputAppEvent> = Bool;
@@ -30,9 +30,9 @@ help.saveAppLog#6f02f748 events:Vector<InputAppEvent> = Bool;
 $bool = $client->help->saveAppLog(
 	events : array(
 		$client->inputAppEvent(
-			time : -1487565.841796875,
-			type : 'SaWHC4tknv8db1YG',
-			peer : 3403558131714323725,
+			time : -800609.7548828125,
+			type : '6NdQyXuERWpk3UPK',
+			peer : 7301595989792274792,
 			data : $client->jsonNull(),
 		),
 	),

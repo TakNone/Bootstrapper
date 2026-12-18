@@ -2,7 +2,7 @@
 
 **Description** : *How a peer voted in a poll*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messagePeerVote#b6cc2d5c peer:Peer option:bytes date:int = MessagePeerVote;
@@ -31,9 +31,9 @@ messagePeerVote#b6cc2d5c peer:Peer option:bytes date:int = MessagePeerVote;
 ```php
 $messagePeerVote = $client->messagePeerVote(
 	peer : $client->peerUser(
-		user_id : -3941018034408534844,
+		user_id : -3404431166199279924,
 	),
 	option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	date : 93,
+	date : 65,
 );
 ```

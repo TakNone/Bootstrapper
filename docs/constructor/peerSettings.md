@@ -2,10 +2,10 @@
 
 **Description** : *List of actions that are possible when interacting with this user, to be shown as suggested actions in the chat action bar &raquo;, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
-peerSettings#f47741f7 flags:# report_spam:flags.0?true add_contact:flags.1?true block_contact:flags.2?true share_contact:flags.3?true need_contacts_exception:flags.4?true report_geo:flags.5?true autoarchived:flags.7?true invite_members:flags.8?true request_chat_broadcast:flags.10?true business_bot_paused:flags.11?true business_bot_can_reply:flags.12?true geo_distance:flags.6?int request_chat_title:flags.9?string request_chat_date:flags.9?int business_bot_id:flags.13?long business_bot_manage_url:flags.13?string charge_paid_message_stars:flags.14?long registration_month:flags.15?string phone_country:flags.16?string name_change_date:flags.17?int photo_change_date:flags.18?int = PeerSettings;
+peerSettings#2441c84b flags:# report_spam:flags.0?true add_contact:flags.1?true block_contact:flags.2?true share_contact:flags.3?true need_contacts_exception:flags.4?true report_geo:flags.5?true autoarchived:flags.7?true invite_members:flags.8?true request_chat_broadcast:flags.10?true business_bot_paused:flags.11?true business_bot_can_reply:flags.12?true spam:flags.21?true geo_distance:flags.6?int request_chat_title:flags.9?string request_chat_date:flags.9?int business_bot_id:flags.13?long business_bot_manage_url:flags.13?string charge_paid_message_stars:flags.14?long registration_month:flags.15?string phone_country:flags.16?string name_change_date:flags.17?int photo_change_date:flags.18?int bot_inviter_id:flags.19?long bot_owner_id:flags.20?long = PeerSettings;
 ```
 
 ---
@@ -26,6 +26,7 @@ peerSettings#f47741f7 flags:# report_spam:flags.0?true add_contact:flags.1?true 
 | **request_chat_broadcast** | [`flags.10?true`](type/true) | This flag is set if request_chat_title and request_chat_date fields are set and the join request » is related to a channel (otherwise if only the request fields are set, the join request » is related to a chat) |
 | **business_bot_paused** | [`flags.11?true`](type/true) | This flag is set if both business_bot_id and business_bot_manage_url are set and all connected business bots » were paused in this chat using account.toggleConnectedBotPaused » |
 | **business_bot_can_reply** | [`flags.12?true`](type/true) | This flag is set if both business_bot_id and business_bot_manage_url are set and connected business bots » can reply to messages in this chat, as specified by the settings during initial configuration |
+| **spam** | [`flags.21?true`](type/true) | NOTHING |
 | **geo_distance** | [`flags.6?int`](type/int) | Distance in meters between us and this peer |
 | **request_chat_title** | [`flags.9?string`](type/string) | If set, this is a private chat with an administrator of a chat or channel to which the user sent a join request, and this field contains the chat/channel's title |
 | **request_chat_date** | [`flags.9?int`](type/int) | If set, this is a private chat with an administrator of a chat or channel to which the user sent a join request, and this field contains the timestamp when the join request » was sent |
@@ -36,6 +37,8 @@ peerSettings#f47741f7 flags:# report_spam:flags.0?true add_contact:flags.1?true 
 | **phone_country** | [`flags.16?string`](type/string) | The country code of the user's phone number |
 | **name_change_date** | [`flags.17?int`](type/int) | When was the user's name last changed |
 | **photo_change_date** | [`flags.18?int`](type/int) | When was the user's photo last changed |
+| **bot_inviter_id** | [`flags.19?long`](type/long) | NOTHING |
+| **bot_owner_id** | [`flags.20?long`](type/long) | NOTHING |
 
 ---
 
@@ -60,15 +63,18 @@ $peerSettings = $client->peerSettings(
 	request_chat_broadcast : true,
 	business_bot_paused : true,
 	business_bot_can_reply : true,
-	geo_distance : 94,
-	request_chat_title : 'FWPJ9osyAKvQc751',
-	request_chat_date : 46,
-	business_bot_id : 3428971615071117281,
+	spam : true,
+	geo_distance : 83,
+	request_chat_title : 'iDGTmujPeCRBYMNk',
+	request_chat_date : 88,
+	business_bot_id : -9149978794043159095,
 	business_bot_manage_url : 'https://docs.liveproto.dev',
-	charge_paid_message_stars : 1950520795717392763,
-	registration_month : '6wjaOQd7xp9qE02C',
+	charge_paid_message_stars : -7216745479252426158,
+	registration_month : 'zkNyfJ0voQi71gus',
 	phone_country : '+1234567890',
-	name_change_date : 87,
-	photo_change_date : 95,
+	name_change_date : 36,
+	photo_change_date : 99,
+	bot_inviter_id : -482498504120179719,
+	bot_owner_id : -2005650318699152280,
 );
 ```

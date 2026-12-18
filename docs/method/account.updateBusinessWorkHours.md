@@ -3,7 +3,7 @@
 **Description** : *Specify a set of Telegram Business opening hours\.
 This info will be contained in userFull\.business\_work\_hours*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.updateBusinessWorkHours#4b00e066 flags:# business_work_hours:flags.0?BusinessWorkHours = Bool;
@@ -42,11 +42,11 @@ account.updateBusinessWorkHours#4b00e066 flags:# business_work_hours:flags.0?Bus
 $bool = $client->account->updateBusinessWorkHours(
 	business_work_hours : $client->businessWorkHours(
 		open_now : true,
-		timezone_id : 's5VrFAbJEc4dxnUH',
+		timezone_id : 'GzXH1u3IAaPO0KMj',
 		weekly_open : array(
 			$client->businessWeeklyOpen(
-				start_minute : 60,
-				end_minute : 51,
+				start_minute : 27,
+				end_minute : 58,
 			),
 		),
 	),

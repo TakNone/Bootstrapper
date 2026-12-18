@@ -2,7 +2,7 @@
 
 **Description** : *Contains updates to auction state related to the current user, see here &raquo; for more info on how to enable these updates*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateStarGiftAuctionUserState#dc58f31e gift_id:long user_state:StarGiftAuctionUserState = Update;
@@ -29,16 +29,16 @@ updateStarGiftAuctionUserState#dc58f31e gift_id:long user_state:StarGiftAuctionU
 
 ```php
 $update = $client->updateStarGiftAuctionUserState(
-	gift_id : -2545108222708615716,
+	gift_id : 1429946018462988315,
 	user_state : $client->starGiftAuctionUserState(
 		returned : true,
-		bid_amount : -597947994840181184,
-		bid_date : 79,
-		min_bid_amount : 7705283227332272448,
+		bid_amount : -299236952237661534,
+		bid_date : 85,
+		min_bid_amount : -6709461104523268112,
 		bid_peer : $client->peerUser(
-			user_id : 1802914594517176171,
+			user_id : 1290017226974955273,
 		),
-		acquired_count : 41,
+		acquired_count : 31,
 	),
 );
 ```

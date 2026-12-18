@@ -2,7 +2,7 @@
 
 **Description** : *The participant list of a group call has changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateGroupCallParticipants#f2ebdb4e call:InputGroupCall participants:Vector<GroupCallParticipant> version:int = Update;
@@ -31,8 +31,8 @@ updateGroupCallParticipants#f2ebdb4e call:InputGroupCall participants:Vector<Gro
 ```php
 $update = $client->updateGroupCallParticipants(
 	call : $client->inputGroupCall(
-		id : 4482009000294702694,
-		access_hash : 1554258479493157105,
+		id : -1074187360367565584,
+		access_hash : 5826369327981537375,
 	),
 	participants : array(
 		$client->groupCallParticipant(
@@ -47,39 +47,39 @@ $update = $client->updateGroupCallParticipants(
 			self : true,
 			video_joined : true,
 			peer : $client->peerUser(
-				user_id : 2263793429746321102,
+				user_id : 370110543343023322,
 			),
-			date : 89,
-			active_date : 9,
-			source : 81,
-			volume : 61,
-			about : 'mlnE0ROPVpogyLju',
-			raise_hand_rating : 655712062975862100,
+			date : 77,
+			active_date : 7,
+			source : 20,
+			volume : 96,
+			about : '6yAJZmfaGYSdceF9',
+			raise_hand_rating : -8292039884887756990,
 			video : $client->groupCallParticipantVideo(
 				paused : true,
-				endpoint : 'dLczrGeNB3vKpZMi',
+				endpoint : 'kr3LNYyBScHjU5Xn',
 				source_groups : array(
 					$client->groupCallParticipantVideoSourceGroup(
-						semantics : '7gDY2Ale1GLIXiZq',
-						sources : array(48),
+						semantics : 'amgd7JNtn3CMQElU',
+						sources : array(32),
 					),
 				),
-				audio_source : 29,
+				audio_source : 96,
 			),
 			presentation : $client->groupCallParticipantVideo(
 				paused : true,
-				endpoint : 'X7jMUedCHSTBnWcR',
+				endpoint : 'BQcpm6zWVr7UqaFs',
 				source_groups : array(
 					$client->groupCallParticipantVideoSourceGroup(
-						semantics : 'AZBDbcg1y7NpkWo0',
-						sources : array(43),
+						semantics : 'E9fCTYLgPxNH285I',
+						sources : array(32),
 					),
 				),
-				audio_source : 81,
+				audio_source : 85,
 			),
-			paid_stars_total : 7089594708170966134,
+			paid_stars_total : 8225618996066964433,
 		),
 	),
-	version : 60,
+	version : 92,
 );
 ```

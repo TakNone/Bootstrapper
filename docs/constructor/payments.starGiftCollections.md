@@ -2,7 +2,7 @@
 
 **Description** : *Represents a list of star gift collections &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.starGiftCollections#8a2932f3 collections:Vector<StarGiftCollection> = payments.StarGiftCollections;
@@ -30,12 +30,12 @@ payments.starGiftCollections#8a2932f3 collections:Vector<StarGiftCollection> = p
 $paymentsStarGiftCollections = $client->payments->starGiftCollections(
 	collections : array(
 		$client->starGiftCollection(
-			collection_id : 10,
-			title : 'HXEjdsm7oVNZvD5w',
+			collection_id : 26,
+			title : 'zrCKmnxpWdZhkAIa',
 			icon : $client->documentEmpty(
-				id : 5858712016142685508,
+				id : 2543843196283014458,
 			),
-			gifts_count : 33,
+			gifts_count : 91,
 			hash : 0,
 		),
 	),

@@ -2,7 +2,7 @@
 
 **Description** : *Get configuration for CDN file downloads*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.getCdnConfig#52029342 = CdnConfig;

@@ -2,7 +2,7 @@
 
 **Description** : *Create a new custom AI composer tone &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 aicompose.createTone#4aa83913 flags:# display_author:flags.0?true emoji_id:long title:string prompt:string = AiComposeTone;
@@ -41,8 +41,8 @@ aicompose.createTone#4aa83913 flags:# display_author:flags.0?true emoji_id:long 
 ```php
 $aiComposeTone = $client->aicompose->createTone(
 	display_author : true,
-	emoji_id : 7250010928558711019,
-	title : 'TRHYAvkn9p8gKOZ7',
-	prompt : 'psTeADa3CEK2RJLm',
+	emoji_id : -5427384513427992331,
+	title : 'XyT51HFknl6dLmWJ',
+	prompt : 'cvo4GeYWaACbr7Oi',
 );
 ```

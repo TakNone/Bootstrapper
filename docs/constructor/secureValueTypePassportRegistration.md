@@ -2,7 +2,7 @@
 
 **Description** : *Internal registration passport*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureValueTypePassportRegistration#99e3806a = SecureValueType;

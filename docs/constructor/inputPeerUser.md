@@ -2,7 +2,7 @@
 
 **Description** : *Defines a user for further interaction*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPeerUser#dde8a54c user_id:long access_hash:long = InputPeer;
@@ -29,7 +29,7 @@ inputPeerUser#dde8a54c user_id:long access_hash:long = InputPeer;
 
 ```php
 $inputPeer = $client->inputPeerUser(
-	user_id : 1834267268025681614,
-	access_hash : 3048890399242745531,
+	user_id : -5986684359716276925,
+	access_hash : -3108923644891404947,
 );
 ```

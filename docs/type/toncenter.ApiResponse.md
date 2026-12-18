@@ -1,6 +1,6 @@
 # toncenter.ApiResponse
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 toncenter.apiResponse#ac8dfe19 response:DataJSON = toncenter.ApiResponse;

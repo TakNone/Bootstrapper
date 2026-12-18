@@ -2,7 +2,7 @@
 
 **Description** : *Contains the default background palette of a gift type &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftBackground#aff56398 center_color:int edge_color:int text_color:int = StarGiftBackground;

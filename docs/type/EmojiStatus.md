@@ -2,7 +2,7 @@
 
 **Description** : *Emoji status*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emojiStatusEmpty#2de11aae = EmojiStatus;

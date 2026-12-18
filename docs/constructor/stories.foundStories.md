@@ -2,7 +2,7 @@
 
 **Description** : *Stories found using global story search &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.foundStories#e2de7737 flags:# count:int stories:Vector<FoundStory> next_offset:flags.0?string chats:Vector<Chat> users:Vector<User> = stories.FoundStories;
@@ -33,21 +33,21 @@ stories.foundStories#e2de7737 flags:# count:int stories:Vector<FoundStory> next_
 
 ```php
 $storiesFoundStories = $client->stories->foundStories(
-	count : 35,
+	count : 11,
 	stories : array(
 		$client->foundStory(
 			peer : $client->peerUser(
-				user_id : 4037620959336197553,
+				user_id : 1892393365972836296,
 			),
 			story : $client->storyItemDeleted(
-				id : 19,
+				id : 63,
 			),
 		),
 	),
-	next_offset : 'LN8Hxt2jEKYUJmol',
+	next_offset : 'x6c9fyVK0zhSRlTD',
 	chats : array(
 		$client->chatEmpty(
-			id : -56999127296571055,
+			id : -8378214531676841560,
 		),
 		$client->chat(
 			creator : true,
@@ -56,12 +56,12 @@ $storiesFoundStories = $client->stories->foundStories(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : -1686958757881921171,
-			title : 'mjHtAlEyU8FJufhq',
+			id : 4254276222921413240,
+			title : 'vhAtjQi5gO0cszkp',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 46,
-			date : 11,
-			version : 56,
+			participants_count : 82,
+			date : 85,
+			version : 15,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -108,12 +108,12 @@ $storiesFoundStories = $client->stories->foundStories(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 6,
+				until_date : 17,
 			),
 		),
 		$client->chatForbidden(
-			id : -353704950382066073,
-			title : 'L8Aqs56IlTYyfuNn',
+			id : -3474097753620327062,
+			title : 'HVzcpRBOGI5hmSxd',
 		),
 		$client->channel(
 			creator : true,
@@ -146,17 +146,17 @@ $storiesFoundStories = $client->stories->foundStories(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : -7731216507202951778,
-			access_hash : 4335759625628312685,
-			title : 'IWUd469L1DclXHEq',
+			id : -982098157195511588,
+			access_hash : 6711170397664215866,
+			title : 'lgGn0y1UwEomrSXa',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 57,
+			date : 88,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'tuzc3bPAOlCrZL2a',
-					reason : 'KH6UjaE7ZN4qSeuc',
-					text : 'jzV5wmGCTpb7P9ni',
+					platform : '4xGR9uEFNWOe0ArP',
+					reason : 'mOkXKQduo4TZAHw0',
+					text : 'EoS189nRxYVGjBNh',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -204,7 +204,7 @@ $storiesFoundStories = $client->stories->foundStories(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 51,
+				until_date : 7,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -230,9 +230,9 @@ $storiesFoundStories = $client->stories->foundStories(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 14,
+				until_date : 30,
 			),
-			participants_count : 83,
+			participants_count : 26,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -244,49 +244,49 @@ $storiesFoundStories = $client->stories->foundStories(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 64,
+				max_id : 10,
 			),
 			color : $client->peerColor(
-				color : 76,
-				background_emoji_id : 474842653708593747,
+				color : 2,
+				background_emoji_id : -1051568039187989742,
 			),
 			profile_color : $client->peerColor(
-				color : 63,
-				background_emoji_id : 798018240485590619,
+				color : 19,
+				background_emoji_id : -7837779494137009628,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 84,
-			subscription_until_date : 68,
-			bot_verification_icon : -2610225103196133393,
-			send_paid_messages_stars : 2575568393881699010,
-			linked_monoforum_id : -6555474684362312972,
-			linked_community_id : -7609248693655681616,
-			pinned_msg_id : 26,
+			level : 9,
+			subscription_until_date : 19,
+			bot_verification_icon : -1824694870445979405,
+			send_paid_messages_stars : -661461886016331235,
+			linked_monoforum_id : -864897798100753991,
+			linked_community_id : 3129699224885210600,
+			pinned_msg_id : 13,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : 4665522452390114549,
-			access_hash : 972610259613979999,
-			title : 'bL8GCp9JiW3oUqvf',
-			until_date : 41,
+			id : -6771859707528455276,
+			access_hash : -6158802632119039242,
+			title : 'ihzEtm8ZFLIQ3pxO',
+			until_date : 30,
 		),
 		$client->communityForbidden(
-			id : -7625591691180994710,
-			access_hash : -2491502700351414594,
-			title : 'qeKLs36p2oS8wDH4',
+			id : -8070978598345800977,
+			access_hash : -4789484227714809687,
+			title : 'tVW36FfrUB7DaMSz',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : 2516457946332913011,
-			access_hash : 6193987041436569473,
-			title : 'O4IKhfjieXBwoAak',
+			id : -6104746669108162321,
+			access_hash : -5211231790349664164,
+			title : 'l38LWoVNs4m9fJOw',
 			photo : $client->chatPhotoEmpty(),
-			date : 3,
+			date : 92,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -332,13 +332,13 @@ $storiesFoundStories = $client->stories->foundStories(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 80,
+				until_date : 58,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -3807714975705900095,
+			id : -9140327219216438614,
 		),
 		$client->user(
 			self : true,
@@ -372,24 +372,24 @@ $storiesFoundStories = $client->stories->foundStories(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 9145596460914190726,
-			access_hash : 7536206045977499470,
+			id : 2646333163111625766,
+			access_hash : 2251818634983223102,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 66,
+			bot_info_version : 93,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'UDLjuGi7AYnvJmlX',
-					reason : 'QWcajhv3nmtzo4CJ',
-					text : 'i1YGLDXI7H6hFqOK',
+					platform : 'cjFvXGUakspZ1qD2',
+					reason : '2xtyZnVuNF04rmCz',
+					text : 'gdwHFykI4zEQjnJl',
 				),
 			),
-			bot_inline_placeholder : '2Ys3n8rLyDxZMXiJ',
-			lang_code : 'xuEOUJdYT37nLiVq',
+			bot_inline_placeholder : 'pyjJkR5zFGoe0x49',
+			lang_code : '7o3fKMnedj2VphJ9',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -402,20 +402,20 @@ $storiesFoundStories = $client->stories->foundStories(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 63,
+				max_id : 33,
 			),
 			color : $client->peerColor(
-				color : 66,
-				background_emoji_id : -6676458655375687478,
+				color : 26,
+				background_emoji_id : -8533781906135691359,
 			),
 			profile_color : $client->peerColor(
-				color : 42,
-				background_emoji_id : 3238988837201478772,
+				color : 29,
+				background_emoji_id : -4491873824394048376,
 			),
-			bot_active_users : 60,
-			bot_verification_icon : -96512309046419695,
-			send_paid_messages_stars : -5319152493443018619,
-			linked_community_id : -1815277608852957590,
+			bot_active_users : 28,
+			bot_verification_icon : -2251740185120632434,
+			send_paid_messages_stars : 6416750734001795685,
+			linked_community_id : 4164495070493115470,
 		),
 	),
 );

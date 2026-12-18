@@ -2,7 +2,7 @@
 
 **Description** : *Info about a video stream*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 groupCallParticipantVideo#67753ac8 flags:# paused:flags.0?true endpoint:string source_groups:Vector<GroupCallParticipantVideoSourceGroup> audio_source:flags.1?int = GroupCallParticipantVideo;
@@ -33,13 +33,13 @@ groupCallParticipantVideo#67753ac8 flags:# paused:flags.0?true endpoint:string s
 ```php
 $groupCallParticipantVideo = $client->groupCallParticipantVideo(
 	paused : true,
-	endpoint : '4RMD3N8IuP0gGZft',
+	endpoint : 'HmkLoPNWrecZU69w',
 	source_groups : array(
 		$client->groupCallParticipantVideoSourceGroup(
-			semantics : '6oSEWUgiBqCZXGHO',
-			sources : array(57),
+			semantics : 'nGy4k5AitujPwQMF',
+			sources : array(84),
 		),
 	),
-	audio_source : 48,
+	audio_source : 62,
 );
 ```

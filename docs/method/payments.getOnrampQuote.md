@@ -1,6 +1,6 @@
 # payments.getOnrampQuote
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getOnrampQuote#e06645fa flags:# provider:string crypto_currency:string base_currency:string base_amount:flags.0?string crypto_amount:flags.1?string payment_method:flags.2?string = OnrampQuote;
@@ -32,11 +32,11 @@ payments.getOnrampQuote#e06645fa flags:# provider:string crypto_currency:string 
 
 ```php
 $onrampQuote = $client->payments->getOnrampQuote(
-	provider : 'JwamknONFsblYo8C',
-	crypto_currency : '9rYydAfwRUSBJbt1',
-	base_currency : '8BUAaLfONIZiKCwq',
-	base_amount : 'H58LnRUSPdqT3wFA',
-	crypto_amount : 'AZRfGi41d2CYamrP',
-	payment_method : 'MsKk927SeHT4NWO3',
+	provider : 'p53vA4mtRKyiO7uH',
+	crypto_currency : 'Qmn2yUYwA3WobM8S',
+	base_currency : 'TtarmV3LZsQzhE0X',
+	base_amount : '2kTsQXujr7t1On5y',
+	crypto_amount : 'rv73xVuDIHBMZO2s',
+	payment_method : 'i9OzlXAWvkSMdoL7',
 );
 ```

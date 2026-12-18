@@ -2,7 +2,7 @@
 
 **Description** : *Send a custom request from a mini bot app, triggered by a web\_app\_invoke\_custom\_method event &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.invokeWebViewCustomMethod#87fc5e7 bot:InputUser custom_method:string params:DataJSON = DataJSON;
@@ -41,9 +41,9 @@ bots.invokeWebViewCustomMethod#87fc5e7 bot:InputUser custom_method:string params
 ```php
 $dataJSON = $client->bots->invokeWebViewCustomMethod(
 	bot : $client->get_input_user(user : '@TakNone'),
-	custom_method : 'nX4rku3EOctQ5j9h',
+	custom_method : 'TmAvrQObfY24XJVW',
 	params : $client->dataJSON(
-		data : 'jIEdoxzmt0UGnu2s',
+		data : 'v9glG47yUptWCYOb',
 	),
 );
 ```

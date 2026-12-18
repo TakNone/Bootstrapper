@@ -2,7 +2,7 @@
 
 **Description** : *Shipping option*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 shippingOption#b6213cdf id:string title:string prices:Vector<LabeledPrice> = ShippingOption;
@@ -30,12 +30,12 @@ shippingOption#b6213cdf id:string title:string prices:Vector<LabeledPrice> = Shi
 
 ```php
 $shippingOption = $client->shippingOption(
-	id : 'qbzXL2PrhQEKfxCS',
-	title : 'dQf0rFuHUkeCapiE',
+	id : 'GV61YWLRzw29xHoM',
+	title : 'AmWerg0F5kRpVBJs',
 	prices : array(
 		$client->labeledPrice(
-			label : 'tUf6DLKh3TYd4A2m',
-			amount : -458503149739936898,
+			label : '4VzsXHqbiIad67l3',
+			amount : -5699192680877152133,
 		),
 	),
 );

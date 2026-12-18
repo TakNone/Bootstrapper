@@ -1,6 +1,6 @@
 # updateWalletTonConnectPendingDisconnect
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateWalletTonConnectPendingDisconnect#d1ee8199 session_ids:Vector<long> = Update;
@@ -26,6 +26,6 @@ updateWalletTonConnectPendingDisconnect#d1ee8199 session_ids:Vector<long> = Upda
 
 ```php
 $update = $client->updateWalletTonConnectPendingDisconnect(
-	session_ids : array(-8410350649096326472),
+	session_ids : array(-4658281126451600707),
 );
 ```

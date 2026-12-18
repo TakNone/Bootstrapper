@@ -2,7 +2,7 @@
 
 **Description** : *A game*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputBotInlineMessageGame#4b425864 flags:# reply_markup:flags.2?ReplyMarkup = InputBotInlineMessage;

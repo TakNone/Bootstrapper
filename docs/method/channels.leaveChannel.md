@@ -2,7 +2,7 @@
 
 **Description** : *Leave a channel/supergroup*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.leaveChannel#f836aa95 channel:InputChannel = Updates;

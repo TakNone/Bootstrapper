@@ -2,7 +2,7 @@
 
 **Description** : *Send an in\-call message to all participants of a video chat/livestream or live story, including in RTMP mode, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.sendGroupCallMessage#b1d11410 flags:# call:InputGroupCall random_id:long message:TextWithEntities allow_paid_stars:flags.0?long send_as:flags.1?InputPeer = Updates;
@@ -43,102 +43,102 @@ phone.sendGroupCallMessage#b1d11410 flags:# call:InputGroupCall random_id:long m
 ```php
 $updates = $client->phone->sendGroupCallMessage(
 	call : $client->inputGroupCall(
-		id : -6492391942926048384,
-		access_hash : 6484914164451591578,
+		id : -2046644554275443251,
+		access_hash : 6498158180054815633,
 	),
-	random_id : 5016689602410658003,
+	random_id : 260141020524918466,
 	message : $client->textWithEntities(
-		text : 'nXxb7olJyEOgcsSu',
+		text : '7qYayJWHowgkneGL',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 46,
+				length : 43,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 67,
+				length : 30,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 43,
+				length : 65,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 0,
+				length : 100,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 51,
+				length : 45,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 33,
+				length : 74,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 55,
+				length : 79,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 76,
+				length : 19,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 45,
+				length : 71,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 44,
-				language : '7gyTRhsXK02c8xpm',
+				length : 39,
+				language : 'WO2oyYK6JaIiEmhr',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 92,
+				length : 38,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 59,
-				user_id : -1954461904701775474,
+				length : 31,
+				user_id : 2795818263338020575,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 6,
+				length : 8,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 70,
+				length : 67,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 74,
+				length : 86,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 84,
+				length : 13,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 94,
+				length : 65,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 34,
+				length : 78,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 92,
+				length : 48,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 35,
-				document_id : -2901017914107269587,
+				length : 14,
+				document_id : 7105841595665196974,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 58,
+				length : 53,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -148,29 +148,29 @@ $updates = $client->phone->sendGroupCallMessage(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 90,
-				date : 45,
+				length : 96,
+				date : 84,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 57,
+				length : 49,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 59,
-				old_text : '7BfLhQq60FIV1WXx',
+				length : 80,
+				old_text : 'aB1W2oVCrYxF6RDt',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 57,
+				length : 21,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 15,
+				length : 18,
 			),
 		),
 	),
-	allow_paid_stars : -8780544398813217066,
+	allow_paid_stars : -887702229737148982,
 	send_as : $client->get_input_peer(peer : '@LiveProtoChat'),
 );
 ```

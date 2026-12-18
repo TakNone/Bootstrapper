@@ -1,6 +1,6 @@
 # communities.togglePeerLinkRequestApproval
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 communities.togglePeerLinkRequestApproval#8c8219a8 flags:# reject:flags.0?true community:InputChannel peer:InputPeer = Bool;

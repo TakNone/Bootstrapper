@@ -2,7 +2,7 @@
 
 **Description** : *Fetch info about specific gifts owned by a peer we control*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getSavedStarGift#b455a106 stargift:Vector<InputSavedStarGift> = payments.SavedStarGifts;
@@ -40,14 +40,14 @@ payments.getSavedStarGift#b455a106 stargift:Vector<InputSavedStarGift> = payment
 $paymentsSavedStarGifts = $client->payments->getSavedStarGift(
 	stargift : array(
 		$client->inputSavedStarGiftUser(
-			msg_id : 85,
+			msg_id : 93,
 		),
 		$client->inputSavedStarGiftChat(
 			peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-			saved_id : 4034646824082508294,
+			saved_id : 40376968154232453,
 		),
 		$client->inputSavedStarGiftSlug(
-			slug : '7Cvyrt5WqV8nRJPT',
+			slug : 'Uhu2JgFpALKC6R51',
 		),
 	),
 );

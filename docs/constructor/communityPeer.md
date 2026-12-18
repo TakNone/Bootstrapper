@@ -1,6 +1,6 @@
 # communityPeer
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 communityPeer#76141ebd flags:# can_view_history:flags.2?true visible:flags.0?Bool peer:Peer = CommunityPeer;
@@ -32,7 +32,7 @@ $communityPeer = $client->communityPeer(
 	can_view_history : true,
 	visible : true,
 	peer : $client->peerUser(
-		user_id : 3042528451601805341,
+		user_id : -6956264140780434048,
 	),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Used to gift Telegram Premium subscriptions only to some specific subscribers of a channel/supergroup or to some of our contacts, see here &raquo; for more info on giveaways and gifts*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputStorePaymentPremiumGiftCode#fb790393 flags:# users:Vector<InputUser> boost_peer:flags.0?InputPeer currency:string amount:long message:flags.1?TextWithEntities = InputStorePaymentPurpose;
@@ -35,100 +35,100 @@ inputStorePaymentPremiumGiftCode#fb790393 flags:# users:Vector<InputUser> boost_
 $inputStorePaymentPurpose = $client->inputStorePaymentPremiumGiftCode(
 	users : array($client->get_input_user(user : '@TakNone')),
 	boost_peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	currency : 'nwSeAaFv4WBJTcPX',
-	amount : -1406252050166074680,
+	currency : 'AMpCfFTmetH0Ex8v',
+	amount : -3717336456863370894,
 	message : $client->textWithEntities(
-		text : 'aS4cvqyeJo0mTB6d',
+		text : 'vD05bcSOukLzdEry',
 		entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 99,
+				length : 97,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 100,
+				length : 74,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 44,
+				length : 89,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 6,
+				length : 58,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 80,
+				length : 20,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 36,
+				length : 2,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 61,
+				length : 42,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 23,
+				length : 71,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 88,
+				length : 14,
 			),
 			$client->messageEntityPre(
 				offset : 0,
 				length : 84,
-				language : '0pniKOs864JcAyXa',
+				language : 'JtNPlVurKHdeIk97',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 34,
+				length : 84,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 46,
-				user_id : -1814853922246010482,
+				length : 61,
+				user_id : -796881798290502971,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 43,
+				length : 89,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 69,
+				length : 4,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 67,
+				length : 62,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 81,
+				length : 56,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 24,
+				length : 48,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 44,
+				length : 93,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 34,
+				length : 44,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 8,
-				document_id : -7793989549483700181,
+				length : 74,
+				document_id : -9112075056430230660,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 8,
+				length : 55,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -138,25 +138,25 @@ $inputStorePaymentPurpose = $client->inputStorePaymentPremiumGiftCode(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 95,
-				date : 80,
+				length : 48,
+				date : 15,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 53,
+				length : 41,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 87,
-				old_text : 'zbcfGqmJejhMLKgR',
+				length : 2,
+				old_text : 'Ro7MFTuDOwjabmB2',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 52,
+				length : 22,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 85,
+				length : 17,
 			),
 		),
 	),

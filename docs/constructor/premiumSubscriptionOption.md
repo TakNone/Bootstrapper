@@ -2,7 +2,7 @@
 
 **Description** : *Describes a Telegram Premium subscription option*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 premiumSubscriptionOption#5f2d1df2 flags:# current:flags.1?true can_purchase_upgrade:flags.2?true transaction:flags.3?string months:int currency:string amount:long bot_url:string store_product:flags.0?string = PremiumSubscriptionOption;
@@ -38,11 +38,11 @@ premiumSubscriptionOption#5f2d1df2 flags:# current:flags.1?true can_purchase_upg
 $premiumSubscriptionOption = $client->premiumSubscriptionOption(
 	current : true,
 	can_purchase_upgrade : true,
-	transaction : 'uUplwsLVD7zXhMRf',
-	months : 9,
-	currency : 'YTwIfeLNa6ZPkUS7',
-	amount : -4977360213080391581,
+	transaction : '0UICQEAJ46YrlLvt',
+	months : 44,
+	currency : 's8yYxmUFA91RIolC',
+	amount : 1996539419329244319,
 	bot_url : 'https://docs.liveproto.dev',
-	store_product : 'blt8pgy5FDMNBsfA',
+	store_product : 'gKXnjNWLxm6v5Mzu',
 );
 ```

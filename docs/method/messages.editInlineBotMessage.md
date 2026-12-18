@@ -2,7 +2,7 @@
 
 **Description** : *Edit an inline bot message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.editInlineBotMessage#a423bb51 flags:# no_webpage:flags.1?true invert_media:flags.16?true id:InputBotInlineMessageID message:flags.11?string media:flags.14?InputMedia reply_markup:flags.2?ReplyMarkup entities:flags.3?Vector<MessageEntity> rich_message:flags.23?InputRichMessage = Bool;
@@ -50,11 +50,11 @@ $bool = $client->messages->editInlineBotMessage(
 	no_webpage : true,
 	invert_media : true,
 	id : $client->inputBotInlineMessageID(
-		dc_id : 7,
-		id : 5110333292024375400,
-		access_hash : -5013850208955794634,
+		dc_id : 51,
+		id : 8603767346046053475,
+		access_hash : -2815580555108564308,
 	),
-	message : '29O184An5DXvMyUH',
+	message : 'aMf7NH4U0KCdRhSu',
 	media : $client->get_input_media_uploaded(path : 'file.mp4',file_type : Tak\Liveproto\Enums\FileType::DOCUMENT),
 	reply_markup : $client->replyKeyboardHide(
 		selective : true,
@@ -62,31 +62,31 @@ $bool = $client->messages->editInlineBotMessage(
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 42,
+			length : 74,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 10,
+			length : 68,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 70,
+			length : 18,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 89,
+			length : 95,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 99,
+			length : 98,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 87,
+			length : 72,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 75,
+			length : 46,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
@@ -94,61 +94,61 @@ $bool = $client->messages->editInlineBotMessage(
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 67,
+			length : 27,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 47,
-			language : 'DOBH9srUuThlwCAW',
+			length : 73,
+			language : 'rO3tTMCUpdDkPZGW',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 32,
+			length : 100,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 53,
-			user_id : -1488629516511430784,
+			length : 46,
+			user_id : -7358616081459796125,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 72,
+			length : 17,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 56,
+			length : 50,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 1,
+			length : 32,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 67,
+			length : 41,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 11,
+			length : 83,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 70,
+			length : 73,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 7,
+			length : 61,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 55,
-			document_id : -6077215455527084251,
+			length : 54,
+			document_id : 1364554931352740661,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 86,
+			length : 35,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -158,25 +158,25 @@ $bool = $client->messages->editInlineBotMessage(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 37,
-			date : 11,
+			length : 47,
+			date : 28,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 92,
+			length : 50,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 65,
-			old_text : 'xwqH6UzbeRIAj8Nk',
+			length : 19,
+			old_text : 'o3BysXmgCwxQT4It',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 42,
+			length : 84,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 56,
+			length : 44,
 		),
 	),
 	rich_message : $client->inputRichMessage(
@@ -192,7 +192,7 @@ $bool = $client->messages->editInlineBotMessage(
 			),
 			$client->pageBlockAuthorDate(
 				author : $client->textEmpty(),
-				published_date : 88,
+				published_date : 2,
 			),
 			$client->pageBlockHeader(
 				text : $client->textEmpty(),
@@ -205,14 +205,14 @@ $bool = $client->messages->editInlineBotMessage(
 			),
 			$client->pageBlockPreformatted(
 				text : $client->textEmpty(),
-				language : 'P6dXEqVoDrKR7pGU',
+				language : '1UpVlwTcxSyFL8K2',
 			),
 			$client->pageBlockFooter(
 				text : $client->textEmpty(),
 			),
 			$client->pageBlockDivider(),
 			$client->pageBlockAnchor(
-				name : 'XS0RepOMAcWuDPF9',
+				name : '8NrzKVSvQEH93FOW',
 			),
 			$client->pageBlockList(
 				items : array(
@@ -281,19 +281,19 @@ $bool = $client->messages->editInlineBotMessage(
 			),
 			$client->pageBlockPhoto(
 				spoiler : true,
-				photo_id : 3984125000146561787,
+				photo_id : -6827393335072587721,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
 				),
 				url : 'https://docs.liveproto.dev',
-				webpage_id : 7214208875448926303,
+				webpage_id : -6676216170962121837,
 			),
 			$client->pageBlockVideo(
 				autoplay : true,
 				loop : true,
 				spoiler : true,
-				video_id : -8137436446063138323,
+				video_id : -5044295301838986843,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -306,10 +306,10 @@ $bool = $client->messages->editInlineBotMessage(
 				full_width : true,
 				allow_scrolling : true,
 				url : 'https://docs.liveproto.dev',
-				html : 'EKPOkMZsIAznFyQc',
-				poster_photo_id : -5108917393479140508,
-				w : 58,
-				h : 33,
+				html : 'By6YpT2IKlhkeoVS',
+				poster_photo_id : 795747290471159627,
+				w : 11,
+				h : 87,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -317,10 +317,10 @@ $bool = $client->messages->editInlineBotMessage(
 			),
 			$client->pageBlockEmbedPost(
 				url : 'https://docs.liveproto.dev',
-				webpage_id : 7557841340231115703,
-				author_photo_id : -1739832506421549336,
-				author : '539ObVNIlLExnsH4',
-				date : 44,
+				webpage_id : 6580213106145778338,
+				author_photo_id : -4312191286645407927,
+				author : 'vA51MO4b26wUoT3p',
+				date : 43,
 				blocks : array(
 					$client->pageBlockUnsupported(),
 					$client->pageBlockTitle(
@@ -331,7 +331,7 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 27,
+						published_date : 58,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -344,14 +344,14 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'HQoNRqdi5ujWOGmU',
+						language : 'Wyjv16Jg5XHsMZ2i',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'DALSiat7yv6Hd84q',
+						name : 'LOcb10Il9gXudDt7',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -370,16 +370,16 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -1276739643896843089,
+						photo_id : 9110559340110018771,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 8575523980904201281,
+						webpage_id : -8910302501980730634,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 63227495829007117,
+						video_id : -4671967550090110046,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -389,18 +389,18 @@ $bool = $client->messages->editInlineBotMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'Qaybx2GdeOoW9Fpz',
-						poster_photo_id : -4063251574051930396,
-						w : 89,
-						h : 79,
+						html : 'fglLr9MDyEqbuJCI',
+						poster_photo_id : -1968388172311771401,
+						w : 31,
+						h : 25,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -3367111718933027035,
-						author_photo_id : 4792365039782110059,
-						author : 'y2Owu0vzUkqA9ZDm',
-						date : 22,
+						webpage_id : -1707200839906042232,
+						author_photo_id : 1418449855805461962,
+						author : '41TjFaWSLdAlG0uN',
+						date : 85,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -542,7 +542,7 @@ $bool = $client->messages->editInlineBotMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : -5721424522257319684,
+						audio_id : 353185217449112038,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -563,8 +563,8 @@ $bool = $client->messages->editInlineBotMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 47,
-						type : 'nqz8DAbf4TvpmxWk',
+						start : 37,
+						type : 'w3hU7b0mn1zrdfZT',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -621,9 +621,9 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 34,
-						w : 58,
-						h : 26,
+						zoom : 100,
+						w : 10,
+						h : 30,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -645,19 +645,20 @@ $bool = $client->messages->editInlineBotMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'WgK5Em43PtcLvruX',
+						source : 'JcWMvTeGPDsQmCuf',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 29,
-						w : 15,
-						h : 72,
+						zoom : 76,
+						w : 13,
+						h : 39,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -712,7 +713,7 @@ $bool = $client->messages->editInlineBotMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : -657178326634329115,
+						document_id : -1315836482978035719,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -732,7 +733,7 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 0,
+						published_date : 86,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -745,14 +746,14 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : '2PVRHTOWlxAG9fc8',
+						language : 'LWTVSsyCczfA75HU',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'euhdYm2N5Lvf8o7T',
+						name : '67ZfuzQ2VKENeUBW',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -771,16 +772,16 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -253292849205481365,
+						photo_id : 8809740431069475549,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -9156018129637392968,
+						webpage_id : 1262718910644899065,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : -5705697540818180587,
+						video_id : -8638528675933447158,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -790,18 +791,18 @@ $bool = $client->messages->editInlineBotMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'kTvb7RaHm8uSencp',
-						poster_photo_id : -9055967907603792817,
-						w : 3,
-						h : 74,
+						html : 'evSzIjaPi32RUhKp',
+						poster_photo_id : 436805652739096268,
+						w : 52,
+						h : 3,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -7831792850057399520,
-						author_photo_id : -4024186335216704406,
-						author : 'jB3XnTgSUrVkhv8f',
-						date : 68,
+						webpage_id : 8587076167117488024,
+						author_photo_id : 6054797221682869451,
+						author : 'IWm75UStvYVaHuO8',
+						date : 61,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -943,7 +944,7 @@ $bool = $client->messages->editInlineBotMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : 7326829661911733810,
+						audio_id : -6569689029602664579,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -964,8 +965,8 @@ $bool = $client->messages->editInlineBotMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 62,
-						type : 'hTvH3LscBRQgUdGe',
+						start : 82,
+						type : 'kSQnJHg9NRBmwCoE',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -1022,8 +1023,8 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 2,
-						w : 22,
+						zoom : 51,
+						w : 64,
 						h : 1,
 						caption : $client->pageCaption(...),
 					),
@@ -1046,19 +1047,20 @@ $bool = $client->messages->editInlineBotMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'kQtUnG1Vz8p6EWl9',
+						source : 'mLVw6o8ROcY7F0bS',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 90,
-						w : 30,
-						h : 63,
+						zoom : 98,
+						w : 28,
+						h : 8,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1113,7 +1115,7 @@ $bool = $client->messages->editInlineBotMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : -4019695568245842565,
+						document_id : -5947192065322284306,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -1133,7 +1135,7 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 76,
+						published_date : 64,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -1146,14 +1148,14 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'Rmgio1p54sNtT9cW',
+						language : 'pRJ1YjC6SEhVMvoe',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'ZtWwEClfok75Tnam',
+						name : 'TWIvrtyhfpZ3qPoG',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -1172,16 +1174,16 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : 7556454851626465226,
+						photo_id : -3212818923276343150,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 5676201625190570550,
+						webpage_id : 1229798383845058646,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : -5998741717307092600,
+						video_id : 4189345063498548277,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -1191,18 +1193,18 @@ $bool = $client->messages->editInlineBotMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'VWvlaitAS1zmbCwZ',
-						poster_photo_id : -333426755191578452,
-						w : 10,
-						h : 75,
+						html : 'yRnzKkxG5YMPXs9Z',
+						poster_photo_id : 1829243271287973615,
+						w : 72,
+						h : 81,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 8686705102476855525,
-						author_photo_id : 1096697806104397858,
-						author : 'BLxA8X9erzEt60Oy',
-						date : 59,
+						webpage_id : -3540994583816748415,
+						author_photo_id : 1032517879353395867,
+						author : 'sr46qvYPOo5aGDzS',
+						date : 46,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1344,7 +1346,7 @@ $bool = $client->messages->editInlineBotMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : -4990854813329510491,
+						audio_id : -2798783201333739979,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -1365,8 +1367,8 @@ $bool = $client->messages->editInlineBotMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 72,
-						type : 'Sx0QfRbHcNnuijMT',
+						start : 60,
+						type : 'A54lKgNtrzko97LH',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -1423,9 +1425,9 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 26,
-						w : 8,
-						h : 5,
+						zoom : 23,
+						w : 86,
+						h : 87,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -1447,19 +1449,20 @@ $bool = $client->messages->editInlineBotMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'AFtQ8IOsMoiNf7r6',
+						source : 'NuGCPhZ940HxM58e',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 21,
-						w : 3,
-						h : 8,
+						zoom : 92,
+						w : 80,
+						h : 76,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1514,7 +1517,7 @@ $bool = $client->messages->editInlineBotMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 4666672529930422269,
+						document_id : -8937730320463151633,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -1525,11 +1528,11 @@ $bool = $client->messages->editInlineBotMessage(
 			),
 			$client->pageBlockChannel(
 				channel : $client->chatEmpty(
-					id : -1195604616642812681,
+					id : -4746714230357040840,
 				),
 			),
 			$client->pageBlockAudio(
-				audio_id : 2984117587678660821,
+				audio_id : 5498117617503372251,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -1557,15 +1560,15 @@ $bool = $client->messages->editInlineBotMessage(
 					$client->pageListOrderedItemText(
 						checkbox : true,
 						checked : true,
-						num : 'FZybSo7YMTwHzJkx',
+						num : 'Us2Njw6TFuozXAiM',
 						text : $client->textEmpty(...),
-						value : 46,
-						type : 'd0WZhGz8Ry9qsrK5',
+						value : 64,
+						type : 'UZdiS59h2nFWmX4l',
 					),
 					$client->pageListOrderedItemBlocks(
 						checkbox : true,
 						checked : true,
-						num : 'fsAPSQqbEeHm6JYG',
+						num : 'igtL24vUXCowjM0V',
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1609,12 +1612,12 @@ $bool = $client->messages->editInlineBotMessage(
 							$client->pageBlockButtonRow(...),
 							$client->pageBlockDocument(...),
 						),
-						value : 54,
-						type : 'ATGPX7wO1kcqoFxI',
+						value : 22,
+						type : 'DmF0pZsVj1uPH7I4',
 					),
 				),
-				start : 74,
-				type : '0pICaBKidr1zHVbf',
+				start : 6,
+				type : 'k6FU28Eq3TJCZXsc',
 			),
 			$client->pageBlockDetails(
 				open : true,
@@ -1628,7 +1631,7 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 13,
+						published_date : 83,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -1641,14 +1644,14 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'jE1BIUCoe6LS48qM',
+						language : 'Y5segKRnIlpZFU3b',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'aG1dUkf8zCXWESrL',
+						name : 't1cxAsrZFXHeaJoM',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -1667,16 +1670,16 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -8654333553679264506,
+						photo_id : 6506243665230629495,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -8829907085191635688,
+						webpage_id : -5222149476160616754,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 3650112397572168035,
+						video_id : -3115556557839380729,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -1686,18 +1689,18 @@ $bool = $client->messages->editInlineBotMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : '3VmbaZ2qPvO8WsCw',
-						poster_photo_id : -6751224802533336873,
-						w : 85,
-						h : 20,
+						html : 'klBz01qtAf8p7nmy',
+						poster_photo_id : 2314407099728984611,
+						w : 56,
+						h : 0,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -8061915694804368509,
-						author_photo_id : -3208581614812694668,
-						author : 'f7NqQEM8DJoWApem',
-						date : 0,
+						webpage_id : 1354679014457230527,
+						author_photo_id : 4034583820885753732,
+						author : 'cVem3JYRSQW09N8f',
+						date : 28,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1839,7 +1842,7 @@ $bool = $client->messages->editInlineBotMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : -6722539578458504116,
+						audio_id : 641802357091115574,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -1860,8 +1863,8 @@ $bool = $client->messages->editInlineBotMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 64,
-						type : 'podmjOuM6J5fYIxt',
+						start : 69,
+						type : 'ywtMR1YAlW0CO2ck',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -1918,9 +1921,9 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 17,
-						w : 10,
-						h : 70,
+						zoom : 38,
+						w : 9,
+						h : 90,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -1942,19 +1945,20 @@ $bool = $client->messages->editInlineBotMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'bgh1GcSqjUrABl4D',
+						source : '89qljm7uf2prBeGA',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 5,
-						w : 10,
-						h : 50,
+						zoom : 95,
+						w : 86,
+						h : 73,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2009,7 +2013,7 @@ $bool = $client->messages->editInlineBotMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 3469462157533570876,
+						document_id : 9156871018193372050,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -2020,20 +2024,20 @@ $bool = $client->messages->editInlineBotMessage(
 				articles : array(
 					$client->pageRelatedArticle(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -7572843464401651559,
-						title : '1FMiRtXQgYsLxpOP',
-						description : '8aU4sBeP61HnSlOd',
-						photo_id : -8060377108553612873,
-						author : 'syetfzQZqbY8mXiV',
-						published_date : 17,
+						webpage_id : -3404276179055325277,
+						title : '46RCyE90AJYuHaZt',
+						description : 'kUfrhRM3Ym1sA2dC',
+						photo_id : -3587293892815520821,
+						author : 'aAFgndfTI16ZDEHs',
+						published_date : 55,
 					),
 				),
 			),
 			$client->pageBlockMap(
 				geo : $client->geoPointEmpty(),
-				zoom : 85,
-				w : 33,
-				h : 6,
+				zoom : 47,
+				w : 96,
+				h : 81,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -2058,22 +2062,23 @@ $bool = $client->messages->editInlineBotMessage(
 				text : $client->textEmpty(),
 			),
 			$client->pageBlockMath(
-				source : 'g4yPUXJYBKu3SNjo',
+				source : 'bFqudOmrjpRGxLSn',
 			),
 			$client->pageBlockThinking(
 				text : $client->textEmpty(),
 			),
 			$client->inputPageBlockMap(
 				geo : $client->inputGeoPointEmpty(),
-				zoom : 12,
-				w : 56,
-				h : 82,
+				zoom : 0,
+				w : 77,
+				h : 68,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
 				),
 			),
 			$client->pageBlockBlockquoteBlocks(
+				collapsed : true,
 				blocks : array(
 					$client->pageBlockUnsupported(),
 					$client->pageBlockTitle(
@@ -2084,7 +2089,7 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 57,
+						published_date : 96,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -2097,14 +2102,14 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'NguBvXV73YsKGfoQ',
+						language : 'Rv8pghLAC0TBHSIZ',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'TKq4Gemi6jOrogUW',
+						name : 'T4k9yUtWvuN57BzX',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -2123,16 +2128,16 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : 6169324588732533657,
+						photo_id : 3342372408464248217,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 2154336309312933537,
+						webpage_id : 2974086204933662350,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : -5931368069468315094,
+						video_id : 3208956889873559422,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -2142,18 +2147,18 @@ $bool = $client->messages->editInlineBotMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'NHxJVzjgS6MEs0dX',
-						poster_photo_id : 7865886435684172829,
-						w : 55,
-						h : 45,
+						html : 'eRwx9kuqzKOU4CDW',
+						poster_photo_id : 3621061382910977818,
+						w : 3,
+						h : 17,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 1896136466954237991,
-						author_photo_id : -1728192607498128637,
-						author : 'k6z54eEwZKYspRbl',
-						date : 74,
+						webpage_id : -5289437691068055322,
+						author_photo_id : -3444420344427817664,
+						author : 'jaecXuz2qGlkvgsV',
+						date : 82,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2295,7 +2300,7 @@ $bool = $client->messages->editInlineBotMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : 4148704701325856250,
+						audio_id : -2127517934724924335,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -2316,8 +2321,8 @@ $bool = $client->messages->editInlineBotMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 49,
-						type : 'JHFhqgk3CeXIBZtr',
+						start : 50,
+						type : 'isLjhU86dSvWmVG2',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -2374,9 +2379,9 @@ $bool = $client->messages->editInlineBotMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 79,
-						w : 49,
-						h : 75,
+						zoom : 63,
+						w : 80,
+						h : 89,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -2398,19 +2403,20 @@ $bool = $client->messages->editInlineBotMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'aUWsJ61AnKLgGmq5',
+						source : 'a4Vr3emhUFDwy9JP',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 21,
-						w : 23,
-						h : 63,
+						zoom : 86,
+						w : 29,
+						h : 6,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2465,7 +2471,7 @@ $bool = $client->messages->editInlineBotMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 7811347635891114075,
+						document_id : 4015537518257680537,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -2484,7 +2490,7 @@ $bool = $client->messages->editInlineBotMessage(
 				),
 			),
 			$client->pageBlockDocument(
-				document_id : -8922062881694395698,
+				document_id : -1364798948682622470,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -2494,16 +2500,16 @@ $bool = $client->messages->editInlineBotMessage(
 		photos : array(
 			$client->inputPhotoEmpty(),
 			$client->inputPhoto(
-				id : -1830090343649691311,
-				access_hash : -5108403344501844541,
+				id : 4328440388154342362,
+				access_hash : -3661968407065394337,
 				file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 		),
 		documents : array(
 			$client->inputDocumentEmpty(),
 			$client->inputDocument(
-				id : -5062392381208853584,
-				access_hash : 8524642759302557755,
+				id : 3166098358853308638,
+				access_hash : -5459432806996799954,
 				file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 		),

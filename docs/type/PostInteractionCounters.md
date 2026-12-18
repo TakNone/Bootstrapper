@@ -2,7 +2,7 @@
 
 **Description** : *Interaction counters*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 postInteractionCountersMessage#e7058e7f msg_id:int views:int forwards:int reactions:int = PostInteractionCounters;

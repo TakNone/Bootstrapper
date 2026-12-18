@@ -2,7 +2,7 @@
 
 **Description** : *User has clicked on an animated emoji triggering a reaction, click here for more info &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 sendMessageEmojiInteraction#25972bcb emoticon:string msg_id:int interaction:DataJSON = SendMessageAction;
@@ -30,10 +30,10 @@ sendMessageEmojiInteraction#25972bcb emoticon:string msg_id:int interaction:Data
 
 ```php
 $sendMessageAction = $client->sendMessageEmojiInteraction(
-	emoticon : 'LXqOcUv09AWJfw3Q',
+	emoticon : 'HnZqQtNjebJrAEcY',
 	msg_id : 19,
 	interaction : $client->dataJSON(
-		data : 'iwkRxMlg0ObuQZ9A',
+		data : 'PvYTgCBetdoK4ihr',
 	),
 );
 ```

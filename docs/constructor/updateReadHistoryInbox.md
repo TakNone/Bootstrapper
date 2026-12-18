@@ -2,7 +2,7 @@
 
 **Description** : *Incoming messages were read*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateReadHistoryInbox#9e84bc99 flags:# folder_id:flags.0?int peer:Peer top_msg_id:flags.1?int max_id:int still_unread_count:int pts:int pts_count:int = Update;
@@ -35,14 +35,14 @@ updateReadHistoryInbox#9e84bc99 flags:# folder_id:flags.0?int peer:Peer top_msg_
 
 ```php
 $update = $client->updateReadHistoryInbox(
-	folder_id : 77,
+	folder_id : 0,
 	peer : $client->peerUser(
-		user_id : -4111894359163619137,
+		user_id : -6615836295071439782,
 	),
-	top_msg_id : 47,
-	max_id : 63,
-	still_unread_count : 58,
-	pts : 22,
-	pts_count : 19,
+	top_msg_id : 10,
+	max_id : 58,
+	still_unread_count : 61,
+	pts : 51,
+	pts_count : 45,
 );
 ```

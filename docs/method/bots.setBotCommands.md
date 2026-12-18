@@ -2,7 +2,7 @@
 
 **Description** : *Set bot command list*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.setBotCommands#517165a scope:BotCommandScope lang_code:string commands:Vector<BotCommand> = Bool;
@@ -44,12 +44,12 @@ bots.setBotCommands#517165a scope:BotCommandScope lang_code:string commands:Vect
 ```php
 $bool = $client->bots->setBotCommands(
 	scope : $client->botCommandScopeDefault(),
-	lang_code : 'sObvkPrUWIqRGwlX',
+	lang_code : '80x2EfVho15BSeUt',
 	commands : array(
 		$client->botCommand(
 			ephemeral : true,
-			command : 'LzZ23UYRfpFN6OID',
-			description : 'd5ZJVGHuxkjoTA0X',
+			command : 'FB1OGI2dMC8rj3X7',
+			description : 'cplhzoxG9iZLA76E',
 		),
 	),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Represents a sent inline message from the perspective of a bot*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputBotInlineMessageID64#b6d915d7 dc_id:int owner_id:long id:int access_hash:long = InputBotInlineMessageID;
@@ -31,9 +31,9 @@ inputBotInlineMessageID64#b6d915d7 dc_id:int owner_id:long id:int access_hash:lo
 
 ```php
 $inputBotInlineMessageID = $client->inputBotInlineMessageID64(
-	dc_id : 81,
-	owner_id : 414799511328463523,
-	id : 79,
-	access_hash : 8894316334257685361,
+	dc_id : 12,
+	owner_id : -6546972508180887998,
+	id : 55,
+	access_hash : 4400306023509493093,
 );
 ```

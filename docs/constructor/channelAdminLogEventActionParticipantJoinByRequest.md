@@ -2,7 +2,7 @@
 
 **Description** : *A new member was accepted to the chat by an admin*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionParticipantJoinByRequest#afb6144a invite:ExportedChatInvite approved_by:long = ChannelAdminLogEventAction;
@@ -33,21 +33,21 @@ $channelAdminLogEventAction = $client->channelAdminLogEventActionParticipantJoin
 		revoked : true,
 		permanent : true,
 		request_needed : true,
-		link : 'cBEWwtAZ2SlD0Rex',
-		admin_id : -8714274686010188375,
-		date : 21,
-		start_date : 99,
-		expire_date : 83,
-		usage_limit : 60,
-		usage : 94,
-		requested : 59,
-		subscription_expired : 59,
-		title : '34jM2gCvHJNOUfGW',
+		link : 'EB5vAMD6uY1xTZg8',
+		admin_id : -3693092056725614670,
+		date : 92,
+		start_date : 9,
+		expire_date : 55,
+		usage_limit : 56,
+		usage : 70,
+		requested : 100,
+		subscription_expired : 41,
+		title : '4VT1uUXg9aZBnhE3',
 		subscription_pricing : $client->starsSubscriptionPricing(
-			period : 6,
-			amount : 5495072856362372570,
+			period : 60,
+			amount : -1009794424102583940,
 		),
 	),
-	approved_by : 2153136242887703179,
+	approved_by : -1761622353277277404,
 );
 ```

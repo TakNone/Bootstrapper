@@ -2,7 +2,7 @@
 
 **Description** : *Modify the admin rights of a user in a supergroup/channel*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.editAdmin#9a98ad68 flags:# channel:InputChannel user_id:InputUser admin_rights:ChatAdminRights rank:flags.0?string = Updates;
@@ -88,6 +88,6 @@ $updates = $client->channels->editAdmin(
 		manage_linked_peers : true,
 		manage_welcome_messages : true,
 	),
-	rank : 'SsmQAB52Zybv784V',
+	rank : 'LjoZui6XEdWkVRqS',
 );
 ```

@@ -1,6 +1,6 @@
 # wallet.proofChallenge
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.proofChallenge#99e41707 payload:string expires:int domain:string = wallet.ProofChallenge;
@@ -28,8 +28,8 @@ wallet.proofChallenge#99e41707 payload:string expires:int domain:string = wallet
 
 ```php
 $walletProofChallenge = $client->wallet->proofChallenge(
-	payload : 'nWsM1xizPQ7u0DJV',
-	expires : 72,
-	domain : 'v3NY0ZMsuztfidy7',
+	payload : 'CxJpHNcvyaAVPRro',
+	expires : 61,
+	domain : 'RVSe6nkGIN13Tu25',
 );
 ```

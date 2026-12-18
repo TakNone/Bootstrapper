@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about the original poster of a reposted story*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storyFwdHeader#b826e150 flags:# modified:flags.3?true from:flags.0?Peer from_name:flags.1?string story_id:flags.2?int = StoryFwdHeader;
@@ -34,9 +34,9 @@ storyFwdHeader#b826e150 flags:# modified:flags.3?true from:flags.0?Peer from_nam
 $storyFwdHeader = $client->storyFwdHeader(
 	modified : true,
 	from : $client->peerUser(
-		user_id : -7608134430526073478,
+		user_id : -3610998132505472132,
 	),
-	from_name : 'DBPRgvfzhMoeSapt',
-	story_id : 6,
+	from_name : 'YVBaTj8OzAUurHMS',
+	story_id : 29,
 );
 ```

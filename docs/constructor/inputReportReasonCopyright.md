@@ -2,7 +2,7 @@
 
 **Description** : *Report for copyrighted content*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputReportReasonCopyright#9b89f93a = ReportReason;

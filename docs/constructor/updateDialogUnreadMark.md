@@ -2,7 +2,7 @@
 
 **Description** : *The manual unread mark of a chat was changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateDialogUnreadMark#b658f23e flags:# unread:flags.0?true peer:DialogPeer saved_peer_id:flags.1?Peer = Update;
@@ -34,11 +34,11 @@ $update = $client->updateDialogUnreadMark(
 	unread : true,
 	peer : $client->dialogPeer(
 		peer : $client->peerUser(
-			user_id : -7518036079692852334,
+			user_id : -1616473892010755350,
 		),
 	),
 	saved_peer_id : $client->peerUser(
-		user_id : 4502755536385762263,
+		user_id : -1417175933994829223,
 	),
 );
 ```

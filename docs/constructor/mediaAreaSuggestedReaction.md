@@ -2,7 +2,7 @@
 
 **Description** : *Represents a reaction bubble*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 mediaAreaSuggestedReaction#14455871 flags:# dark:flags.0?true flipped:flags.1?true coordinates:MediaAreaCoordinates reaction:Reaction = MediaArea;
@@ -35,12 +35,12 @@ $mediaArea = $client->mediaAreaSuggestedReaction(
 	dark : true,
 	flipped : true,
 	coordinates : $client->mediaAreaCoordinates(
-		x : 647328.466796875,
-		y : 696604.85546875,
-		w : 1196485.2138671875,
-		h : -1399914.5986328125,
-		rotation : -2008991.7490234375,
-		radius : -790226.14453125,
+		x : -1077738.9990234375,
+		y : -1163503.552734375,
+		w : -1021097.9501953125,
+		h : -1863564.5849609375,
+		rotation : 171164.0537109375,
+		radius : 1517502.8642578125,
 	),
 	reaction : $client->reactionEmpty(),
 );

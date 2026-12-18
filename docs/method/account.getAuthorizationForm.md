@@ -2,7 +2,7 @@
 
 **Description** : *Returns a Telegram Passport authorization form for sharing data with a service*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getAuthorizationForm#a929597a bot_id:long scope:string public_key:string = account.AuthorizationForm;
@@ -39,8 +39,8 @@ account.getAuthorizationForm#a929597a bot_id:long scope:string public_key:string
 
 ```php
 $accountAuthorizationForm = $client->account->getAuthorizationForm(
-	bot_id : -5348186979681490628,
-	scope : 'C83KlobxesQBnDkq',
-	public_key : 'Rv2t7PhE9fZsuALV',
+	bot_id : 4774725384026031565,
+	scope : 'qLztYfpSoFQIP2bj',
+	public_key : 'joMufXtmVZRwEp7H',
 );
 ```

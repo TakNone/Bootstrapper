@@ -2,7 +2,7 @@
 
 **Description** : *A preview of the possible attributes \(chosen randomly\) a gift &raquo; can receive after upgrading it to a collectible gift &raquo;, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.starGiftUpgradePreview#3de1dfed sample_attributes:Vector<StarGiftAttribute> prices:Vector<StarGiftUpgradePrice> next_prices:Vector<StarGiftUpgradePrice> = payments.StarGiftUpgradePreview;
@@ -33,134 +33,134 @@ $paymentsStarGiftUpgradePreview = $client->payments->starGiftUpgradePreview(
 	sample_attributes : array(
 		$client->starGiftAttributeModel(
 			crafted : true,
-			name : 'qlAzwpPDhtbSVfJN',
+			name : 'pK7zVh9gZoJnR1yb',
 			document : $client->documentEmpty(
-				id : -1610583841914157266,
+				id : -6512045759105537247,
 			),
 			rarity : $client->starGiftAttributeRarity(
-				permille : 41,
+				permille : 52,
 			),
 		),
 		$client->starGiftAttributePattern(
-			name : 'kKiAnPEqLZwWxs5Y',
+			name : 'YiEnxbkumJTor3F7',
 			document : $client->documentEmpty(
-				id : 2410444663905554917,
+				id : -3935515570899339365,
 			),
 			rarity : $client->starGiftAttributeRarity(
-				permille : 57,
+				permille : 75,
 			),
 		),
 		$client->starGiftAttributeBackdrop(
-			name : 'eRmMhILnkJQl39vb',
-			backdrop_id : 46,
-			center_color : 37,
-			edge_color : 76,
-			pattern_color : 14,
-			text_color : 51,
+			name : 'Yp6rxmz0a5T1Mqhk',
+			backdrop_id : 36,
+			center_color : 87,
+			edge_color : 40,
+			pattern_color : 34,
+			text_color : 55,
 			rarity : $client->starGiftAttributeRarity(
-				permille : 62,
+				permille : 33,
 			),
 		),
 		$client->starGiftAttributeOriginalDetails(
 			sender_id : $client->peerUser(
-				user_id : -8895779372993200345,
+				user_id : 6578777705533813056,
 			),
 			recipient_id : $client->peerUser(
-				user_id : -7532336654795893802,
+				user_id : -2663933032813177618,
 			),
-			date : 6,
+			date : 1,
 			message : $client->textWithEntities(
-				text : 'hN0y1Kn3uUYBOqGA',
+				text : 'wt2bEeX47gUGhNPW',
 				entities : array(
 					$client->messageEntityUnknown(
 						offset : 0,
-						length : 78,
+						length : 5,
 					),
 					$client->messageEntityMention(
 						offset : 0,
-						length : 2,
+						length : 96,
 					),
 					$client->messageEntityHashtag(
 						offset : 0,
-						length : 97,
+						length : 50,
 					),
 					$client->messageEntityBotCommand(
 						offset : 0,
-						length : 40,
+						length : 9,
 					),
 					$client->messageEntityUrl(
 						offset : 0,
-						length : 57,
+						length : 10,
 					),
 					$client->messageEntityEmail(
 						offset : 0,
-						length : 68,
+						length : 67,
 					),
 					$client->messageEntityBold(
 						offset : 0,
-						length : 51,
+						length : 88,
 					),
 					$client->messageEntityItalic(
 						offset : 0,
-						length : 3,
+						length : 42,
 					),
 					$client->messageEntityCode(
 						offset : 0,
-						length : 9,
+						length : 88,
 					),
 					$client->messageEntityPre(
 						offset : 0,
-						length : 44,
-						language : 'QfOKhkZ43DLcAIey',
+						length : 86,
+						language : 'ZFnTCEOLDV3NU4vh',
 					),
 					$client->messageEntityTextUrl(
 						offset : 0,
-						length : 95,
+						length : 81,
 						url : 'https://docs.liveproto.dev',
 					),
 					$client->messageEntityMentionName(
 						offset : 0,
-						length : 95,
-						user_id : 3185613953473084111,
+						length : 1,
+						user_id : -2641018657442390057,
 					),
 					$client->inputMessageEntityMentionName(
 						offset : 0,
-						length : 58,
+						length : 36,
 						user_id : $client->get_input_user(user : '@TakNone'),
 					),
 					$client->messageEntityPhone(
 						offset : 0,
-						length : 77,
+						length : 88,
 					),
 					$client->messageEntityCashtag(
 						offset : 0,
-						length : 17,
+						length : 65,
 					),
 					$client->messageEntityUnderline(
 						offset : 0,
-						length : 1,
+						length : 2,
 					),
 					$client->messageEntityStrike(
 						offset : 0,
-						length : 53,
+						length : 30,
 					),
 					$client->messageEntityBankCard(
 						offset : 0,
-						length : 11,
+						length : 38,
 					),
 					$client->messageEntitySpoiler(
 						offset : 0,
-						length : 69,
+						length : 75,
 					),
 					$client->messageEntityCustomEmoji(
 						offset : 0,
-						length : 90,
-						document_id : 4239393068024320036,
+						length : 54,
+						document_id : -5015010215341912804,
 					),
 					$client->messageEntityBlockquote(
 						collapsed : true,
 						offset : 0,
-						length : 99,
+						length : 36,
 					),
 					$client->messageEntityFormattedDate(
 						relative : true,
@@ -170,25 +170,25 @@ $paymentsStarGiftUpgradePreview = $client->payments->starGiftUpgradePreview(
 						long_date : true,
 						day_of_week : true,
 						offset : 0,
-						length : 44,
-						date : 60,
+						length : 87,
+						date : 32,
 					),
 					$client->messageEntityDiffInsert(
 						offset : 0,
-						length : 92,
+						length : 45,
 					),
 					$client->messageEntityDiffReplace(
 						offset : 0,
-						length : 99,
-						old_text : 'QHXhkzidUcy46O0J',
+						length : 94,
+						old_text : 'NZ2BubFkt3cX61w9',
 					),
 					$client->messageEntityDiffDelete(
 						offset : 0,
-						length : 90,
+						length : 95,
 					),
 					$client->messageEntityTonAddress(
 						offset : 0,
-						length : 69,
+						length : 34,
 					),
 				),
 			),
@@ -196,14 +196,14 @@ $paymentsStarGiftUpgradePreview = $client->payments->starGiftUpgradePreview(
 	),
 	prices : array(
 		$client->starGiftUpgradePrice(
-			date : 73,
-			upgrade_stars : 3219991246537622393,
+			date : 35,
+			upgrade_stars : 7418770689944192086,
 		),
 	),
 	next_prices : array(
 		$client->starGiftUpgradePrice(
-			date : 48,
-			upgrade_stars : -4202399115224229429,
+			date : 95,
+			upgrade_stars : -8440296223461191913,
 		),
 	),
 );

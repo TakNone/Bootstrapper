@@ -2,7 +2,7 @@
 
 **Description** : *Contains a live story&#039;s total donations and top donors, see paid live story donations &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.groupCallStars#9d1dbd26 total_stars:long top_donors:Vector<GroupCallDonor> chats:Vector<Chat> users:Vector<User> = phone.GroupCallStars;
@@ -31,20 +31,20 @@ phone.groupCallStars#9d1dbd26 total_stars:long top_donors:Vector<GroupCallDonor>
 
 ```php
 $phoneGroupCallStars = $client->phone->groupCallStars(
-	total_stars : -7367675887462331770,
+	total_stars : 3148901004243067806,
 	top_donors : array(
 		$client->groupCallDonor(
 			top : true,
 			my : true,
 			peer_id : $client->peerUser(
-				user_id : 1720901509137682618,
+				user_id : -2803887489569747824,
 			),
-			stars : -5552298611037679283,
+			stars : 107091776496567073,
 		),
 	),
 	chats : array(
 		$client->chatEmpty(
-			id : -8165724289344961314,
+			id : 8420351744476294501,
 		),
 		$client->chat(
 			creator : true,
@@ -53,12 +53,12 @@ $phoneGroupCallStars = $client->phone->groupCallStars(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : 236604600155192681,
-			title : 'rJ0m59x2ILWyjNse',
+			id : 5293328898776108001,
+			title : 'HfNxpwrPg6MmRzok',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 63,
-			date : 10,
-			version : 20,
+			participants_count : 96,
+			date : 5,
+			version : 82,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -105,12 +105,12 @@ $phoneGroupCallStars = $client->phone->groupCallStars(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 45,
+				until_date : 5,
 			),
 		),
 		$client->chatForbidden(
-			id : -5087369893181868779,
-			title : 'Yh9lUqRJzs3X6EQP',
+			id : -4321022875595126106,
+			title : 'z86ZP5rWMu02B1lq',
 		),
 		$client->channel(
 			creator : true,
@@ -143,17 +143,17 @@ $phoneGroupCallStars = $client->phone->groupCallStars(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : -3905833583275419253,
-			access_hash : -4960719202247936954,
-			title : 'C5AWQNPeB3m9I0TG',
+			id : 1649559311145715187,
+			access_hash : -8050443793940140461,
+			title : 'kTidP0MQ7vN4ICtw',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 20,
+			date : 52,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'DozsIvd5He0c2ASt',
-					reason : 'tgW51JXxMDYrOEdZ',
-					text : 'TJB27rEzqiARP9wD',
+					platform : 'G7QlFc9art3x2YjA',
+					reason : 'pWDPCy7owqFkaUOn',
+					text : 'Zuv5N2t8BmxQobJD',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -201,7 +201,7 @@ $phoneGroupCallStars = $client->phone->groupCallStars(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 13,
+				until_date : 8,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -227,9 +227,9 @@ $phoneGroupCallStars = $client->phone->groupCallStars(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 28,
+				until_date : 57,
 			),
-			participants_count : 48,
+			participants_count : 39,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -241,49 +241,49 @@ $phoneGroupCallStars = $client->phone->groupCallStars(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 91,
+				max_id : 96,
 			),
 			color : $client->peerColor(
-				color : 49,
-				background_emoji_id : -8010228470323358834,
+				color : 53,
+				background_emoji_id : 4837800189122450482,
 			),
 			profile_color : $client->peerColor(
-				color : 17,
-				background_emoji_id : 1032332701446592320,
+				color : 11,
+				background_emoji_id : 8283423365178871315,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 15,
-			subscription_until_date : 100,
-			bot_verification_icon : -2364732976892874178,
-			send_paid_messages_stars : -2100326666124468656,
-			linked_monoforum_id : 1645270356397669356,
-			linked_community_id : -3367427651397645189,
-			pinned_msg_id : 3,
+			level : 47,
+			subscription_until_date : 10,
+			bot_verification_icon : -2688169056931011987,
+			send_paid_messages_stars : -1306606640186325765,
+			linked_monoforum_id : -2440007037228629107,
+			linked_community_id : 346625019797050255,
+			pinned_msg_id : 39,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : 1905414465514069610,
-			access_hash : -7379519498925960220,
-			title : 'CiEXNOagRvqDojS7',
-			until_date : 50,
+			id : 5318467519185223252,
+			access_hash : -5162061011507001446,
+			title : 'A6Jme3fi1KkEtbPT',
+			until_date : 33,
 		),
 		$client->communityForbidden(
-			id : -1760649010190418131,
-			access_hash : -3880607051218949436,
-			title : '58vdTBUVilPmcfLr',
+			id : -2267482611202216796,
+			access_hash : 3548506429268484851,
+			title : 'hjxrwbW3DX1qi60E',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : 614001510893671262,
-			access_hash : -5299806519841537567,
-			title : '0VzCTxd63qJrfuyL',
+			id : -3885534663186738516,
+			access_hash : -8767440420108622283,
+			title : 'ofi20ZIuPwvMmGxc',
 			photo : $client->chatPhotoEmpty(),
-			date : 88,
+			date : 80,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -329,13 +329,13 @@ $phoneGroupCallStars = $client->phone->groupCallStars(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 28,
+				until_date : 91,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : -2804908410139475037,
+			id : 1097278638534417895,
 		),
 		$client->user(
 			self : true,
@@ -369,24 +369,24 @@ $phoneGroupCallStars = $client->phone->groupCallStars(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -5258367953891599901,
-			access_hash : -6026243930460423642,
+			id : -4963288174028491591,
+			access_hash : -3831010029102048474,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 76,
+			bot_info_version : 48,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'x0A6ryu7e4nYWasZ',
-					reason : 'HJhVUwf6bF3aOlIY',
-					text : 'obHnWC2XvL3aF6UN',
+					platform : '24UBatmvRb8xXkpL',
+					reason : 'qwJ0ksLToREuvcNB',
+					text : 'iU6etkRXTqoz3sw7',
 				),
 			),
-			bot_inline_placeholder : 'LForRMtEp3CmUdQJ',
-			lang_code : 'oDiputeH3xTBI1bS',
+			bot_inline_placeholder : '64hoZCGBDdnVqYAa',
+			lang_code : '0y3Dku58NFSMo1GO',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -399,20 +399,20 @@ $phoneGroupCallStars = $client->phone->groupCallStars(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 19,
+				max_id : 72,
 			),
 			color : $client->peerColor(
-				color : 68,
-				background_emoji_id : 1431044180441566968,
+				color : 89,
+				background_emoji_id : -6299142371584374815,
 			),
 			profile_color : $client->peerColor(
-				color : 66,
-				background_emoji_id : -5320390145102694817,
+				color : 100,
+				background_emoji_id : 8555862631770956464,
 			),
-			bot_active_users : 37,
-			bot_verification_icon : -1562852854072818478,
-			send_paid_messages_stars : -5186965588797006300,
-			linked_community_id : 1066293494536229942,
+			bot_active_users : 29,
+			bot_verification_icon : 8093426723032911792,
+			send_paid_messages_stars : 7177609539964728823,
+			linked_community_id : -6539453001869490174,
 		),
 	),
 );

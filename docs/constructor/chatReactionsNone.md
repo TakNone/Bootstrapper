@@ -2,7 +2,7 @@
 
 **Description** : *No reactions are allowed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatReactionsNone#eafc32bc = ChatReactions;

@@ -2,7 +2,7 @@
 
 **Description** : *Get channel/supergroup messages*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.getMessages#ad8c9a23 channel:InputChannel id:Vector<InputMessage> = messages.Messages;
@@ -46,15 +46,15 @@ $messagesMessages = $client->channels->getMessages(
 	channel : $client->get_input_channel(channel : '@LiveProto'),
 	id : array(
 		$client->inputMessageID(
-			id : 12,
+			id : 70,
 		),
 		$client->inputMessageReplyTo(
-			id : 43,
+			id : 22,
 		),
 		$client->inputMessagePinned(),
 		$client->inputMessageCallbackQuery(
-			id : 67,
-			query_id : -954152316451502953,
+			id : 23,
+			query_id : 4917601399840161950,
 		),
 	),
 );

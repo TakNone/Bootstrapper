@@ -2,7 +2,7 @@
 
 **Description** : *Basic group admin \(not usable by supergroups\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatParticipantAdmin#360d5d2 flags:# user_id:long inviter_id:long date:int rank:flags.0?string = ChatParticipant;
@@ -32,9 +32,9 @@ chatParticipantAdmin#360d5d2 flags:# user_id:long inviter_id:long date:int rank:
 
 ```php
 $chatParticipant = $client->chatParticipantAdmin(
-	user_id : 7925869715743395587,
-	inviter_id : 77721600611888026,
-	date : 49,
-	rank : 'wHBhXEfSsvdD5YoP',
+	user_id : 2559885266124731729,
+	inviter_id : -2733702001978882056,
+	date : 83,
+	rank : 'Kf5MZrOwRt8Eleqc',
 );
 ```

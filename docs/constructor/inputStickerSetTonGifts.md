@@ -2,7 +2,7 @@
 
 **Description** : *TON gifts stickerset*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputStickerSetTonGifts#1cf671a0 = InputStickerSet;

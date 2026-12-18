@@ -1,6 +1,6 @@
 # toncenter.performApiRequest
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 toncenter.performApiRequest#8d7bdd61 flags:# post:flags.0?true endpoint:string query:flags.1?string payload:flags.2?string = toncenter.ApiResponse;
@@ -31,8 +31,8 @@ toncenter.performApiRequest#8d7bdd61 flags:# post:flags.0?true endpoint:string q
 ```php
 $toncenterApiResponse = $client->toncenter->performApiRequest(
 	post : true,
-	endpoint : 'KpnNdyUah6wYtq0V',
-	query : 'jGzyq9khS3OPU84W',
-	payload : 'KfkqLicyW0SprGRC',
+	endpoint : 'gsq1YV7IHS69DtAR',
+	query : 'Sa59QGbe6kZzqcPt',
+	payload : 'ALGr8zkJSD9H2Mxo',
 );
 ```

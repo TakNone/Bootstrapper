@@ -2,7 +2,7 @@
 
 **Description** : *The recent sticker list was updated*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateRecentStickers#9a422c20 = Update;

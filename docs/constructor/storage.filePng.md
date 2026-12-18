@@ -2,7 +2,7 @@
 
 **Description** : *PNG image\. MIME type: image/png*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storage.filePng#a4f63c0 = storage.FileType;

@@ -2,7 +2,7 @@
 
 **Description** : *Webpage attributes*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 webPageAttributeTheme#54b56617 flags:# documents:flags.0?Vector<Document> settings:flags.1?ThemeSettings = WebPageAttribute;

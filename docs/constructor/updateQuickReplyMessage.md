@@ -2,7 +2,7 @@
 
 **Description** : *A new message was added to a quick reply shortcut &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateQuickReplyMessage#3e050d0f message:Message = Update;
@@ -29,9 +29,9 @@ updateQuickReplyMessage#3e050d0f message:Message = Update;
 ```php
 $update = $client->updateQuickReplyMessage(
 	message : $client->messageEmpty(
-		id : 90,
+		id : 68,
 		peer_id : $client->peerUser(
-			user_id : 1462485117182516001,
+			user_id : 904235701433779112,
 		),
 	),
 );

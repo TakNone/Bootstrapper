@@ -2,7 +2,7 @@
 
 **Description** : *Interaction counters for a story*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 postInteractionCountersStory#8a480e27 story_id:int views:int forwards:int reactions:int = PostInteractionCounters;
@@ -31,9 +31,9 @@ postInteractionCountersStory#8a480e27 story_id:int views:int forwards:int reacti
 
 ```php
 $postInteractionCounters = $client->postInteractionCountersStory(
-	story_id : 37,
-	views : 92,
-	forwards : 5,
-	reactions : 5,
+	story_id : 100,
+	views : 10,
+	forwards : 18,
+	reactions : 46,
 );
 ```

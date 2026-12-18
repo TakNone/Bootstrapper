@@ -2,7 +2,7 @@
 
 **Description** : *Invite a user to a conference call*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.inviteConferenceCallParticipant#bcf22685 flags:# video:flags.0?true call:InputGroupCall user_id:InputUser = Updates;
@@ -41,8 +41,8 @@ phone.inviteConferenceCallParticipant#bcf22685 flags:# video:flags.0?true call:I
 $updates = $client->phone->inviteConferenceCallParticipant(
 	video : true,
 	call : $client->inputGroupCall(
-		id : 2127779660587263346,
-		access_hash : 164916313552509988,
+		id : 2990036413517861137,
+		access_hash : -5354653800698859824,
 	),
 	user_id : $client->get_input_user(user : '@TakNone'),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Set global privacy settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.setGlobalPrivacySettings#1edaaac2 settings:GlobalPrivacySettings = GlobalPrivacySettings;
@@ -46,7 +46,7 @@ $globalPrivacySettings = $client->account->setGlobalPrivacySettings(
 		hide_read_marks : true,
 		new_noncontact_peers_require_premium : true,
 		display_gifts_button : true,
-		noncontact_peers_paid_stars : -2387925835674640118,
+		noncontact_peers_paid_stars : -646743350023781742,
 		disallowed_gifts : $client->disallowedGiftsSettings(
 			disallow_unlimited_stargifts : true,
 			disallow_limited_stargifts : true,

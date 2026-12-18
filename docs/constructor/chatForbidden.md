@@ -2,7 +2,7 @@
 
 **Description** : *A group to which the user has no access\. E\.g\., because the user was kicked from the group*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatForbidden#6592a1a7 id:long title:string = Chat;
@@ -29,7 +29,7 @@ chatForbidden#6592a1a7 id:long title:string = Chat;
 
 ```php
 $chat = $client->chatForbidden(
-	id : 7555343450559966036,
-	title : 'KHW8QYA4a6bieJgr',
+	id : -9213856300394660812,
+	title : 'U8zM67eCDjJs2yad',
 );
 ```

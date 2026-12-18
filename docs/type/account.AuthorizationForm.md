@@ -2,7 +2,7 @@
 
 **Description** : *Authorization form*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.authorizationForm#ad2e1cd8 flags:# required_types:Vector<SecureRequiredType> values:Vector<SecureValue> errors:Vector<SecureValueError> users:Vector<User> privacy_policy_url:flags.0?string = account.AuthorizationForm;

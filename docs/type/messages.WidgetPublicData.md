@@ -1,6 +1,6 @@
 # messages.WidgetPublicData
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.widgetPublicDataNotModified#b9196e57 period:int = messages.WidgetPublicData;

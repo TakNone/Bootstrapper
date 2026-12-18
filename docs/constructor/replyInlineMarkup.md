@@ -2,7 +2,7 @@
 
 **Description** : *Represents an inline keyboard*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 replyInlineMarkup#b2b15770 flags:# force_reply:flags.5?true rows:Vector<KeyboardInlineButtonRow> = ReplyMarkup;
@@ -39,9 +39,9 @@ $replyMarkup = $client->replyInlineMarkup(
 						bg_primary : true,
 						bg_danger : true,
 						bg_success : true,
-						icon : -978026429350906446,
+						icon : 7719229299329630519,
 					),
-					text : '3TWMfHyOhncr9zsV',
+					text : 'I0hVR8tD3TAfN5Bo',
 					type : $client->inlineButtonTypeUrl(
 						url : 'https://docs.liveproto.dev',
 					),

@@ -2,7 +2,7 @@
 
 **Description** : *Rename a story albums &raquo;, or add, delete or reorder stories in it*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.updateAlbum#5e5259b6 flags:# peer:InputPeer album_id:int title:flags.0?string delete_stories:flags.1?Vector<int> add_stories:flags.2?Vector<int> order:flags.3?Vector<int> = StoryAlbum;
@@ -43,10 +43,10 @@ stories.updateAlbum#5e5259b6 flags:# peer:InputPeer album_id:int title:flags.0?s
 ```php
 $storyAlbum = $client->stories->updateAlbum(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	album_id : 50,
-	title : '3AqdCfv0n7lD65uw',
-	delete_stories : array(63),
-	add_stories : array(85),
-	order : array(58),
+	album_id : 29,
+	title : '1vEbP2NKknM8JSB4',
+	delete_stories : array(57),
+	add_stories : array(45),
+	order : array(98),
 );
 ```

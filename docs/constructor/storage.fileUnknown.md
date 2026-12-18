@@ -2,7 +2,7 @@
 
 **Description** : *Unknown type*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storage.fileUnknown#aa963b05 = storage.FileType;

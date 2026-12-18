@@ -2,7 +2,7 @@
 
 **Description** : *Page caption*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageCaption#6f747657 text:RichText credit:RichText = PageCaption;

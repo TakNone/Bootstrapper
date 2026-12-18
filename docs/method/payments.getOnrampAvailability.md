@@ -1,6 +1,6 @@
 # payments.getOnrampAvailability
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getOnrampAvailability#2ec29951 flags:# provider:string crypto_currency:string base_currency:flags.0?string = OnrampAvailability;
@@ -29,8 +29,8 @@ payments.getOnrampAvailability#2ec29951 flags:# provider:string crypto_currency:
 
 ```php
 $onrampAvailability = $client->payments->getOnrampAvailability(
-	provider : 'N9SsYCcgbjuzxdm4',
-	crypto_currency : 'mp6g39yA0Pelkczf',
-	base_currency : 'Tdn28sIH4q6cMvQO',
+	provider : 'C6sYm0VxpXw8BbLS',
+	crypto_currency : 'QR2Sbt8dHeyhANkj',
+	base_currency : '0Jgo98mRCVYycTBl',
 );
 ```

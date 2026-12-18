@@ -2,7 +2,7 @@
 
 **Description** : *High scores \(in games\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.highScores#9a3bfd99 scores:Vector<HighScore> users:Vector<User> = messages.HighScores;

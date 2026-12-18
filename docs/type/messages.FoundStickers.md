@@ -2,7 +2,7 @@
 
 **Description** : *Found stickers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.foundStickersNotModified#6010c534 flags:# next_offset:flags.0?int = messages.FoundStickers;

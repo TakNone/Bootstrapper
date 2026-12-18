@@ -2,7 +2,7 @@
 
 **Description** : *A paragraph*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pageBlockParagraph#467a0766 text:RichText = PageBlock;

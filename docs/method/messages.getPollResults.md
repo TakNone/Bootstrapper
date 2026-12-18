@@ -2,7 +2,7 @@
 
 **Description** : *Get poll results*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getPollResults#eda3e33b peer:InputPeer msg_id:int poll_hash:long = Updates;
@@ -40,7 +40,7 @@ messages.getPollResults#eda3e33b peer:InputPeer msg_id:int poll_hash:long = Upda
 ```php
 $updates = $client->messages->getPollResults(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	msg_id : 98,
-	poll_hash : -3244434240418498969,
+	msg_id : 61,
+	poll_hash : 961213439509209803,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Replace a sticker in a stickerset &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stickers.replaceSticker#4696459a sticker:InputDocument new_sticker:InputStickerSetItem = messages.StickerSet;
@@ -40,14 +40,14 @@ $messagesStickerSet = $client->stickers->replaceSticker(
 	sticker : $client->inputDocumentEmpty(),
 	new_sticker : $client->inputStickerSetItem(
 		document : $client->inputDocumentEmpty(),
-		emoji : 'CjzOQlXNbE4vtxW3',
+		emoji : 'podaHS4M1z9Im3gL',
 		mask_coords : $client->maskCoords(
-			n : 16,
-			x : 2065789.1435546875,
-			y : -1592619.291015625,
-			zoom : -471206.1435546875,
+			n : 93,
+			x : 688714.501953125,
+			y : 9765.154296875,
+			zoom : -505250.07421875,
 		),
-		keywords : 'p74GnZvuU1idFyR8',
+		keywords : 'BbTokWK0y3eJjPHA',
 	),
 );
 ```

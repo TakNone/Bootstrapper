@@ -2,7 +2,7 @@
 
 **Description** : *Install a theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.installTheme#c727bb3b flags:# dark:flags.0?true theme:flags.1?InputTheme format:flags.2?string base_theme:flags.3?BaseTheme = Bool;
@@ -34,10 +34,10 @@ account.installTheme#c727bb3b flags:# dark:flags.0?true theme:flags.1?InputTheme
 $bool = $client->account->installTheme(
 	dark : true,
 	theme : $client->inputTheme(
-		id : -8603015102515197166,
-		access_hash : 773669315563862165,
+		id : -345083138628359026,
+		access_hash : 5069411950660511103,
 	),
-	format : '2MDQ8LjqEuTZasG6',
+	format : 'HrXx5UhmtLuFl2Kd',
 	base_theme : $client->baseThemeClassic(),
 );
 ```

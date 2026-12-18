@@ -2,7 +2,7 @@
 
 **Description** : *This object contains information about an incoming pre\-checkout query*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotPrecheckoutQuery#8caa9a96 flags:# query_id:long user_id:long payload:bytes info:flags.0?PaymentRequestedInfo shipping_option_id:flags.1?string currency:string total_amount:long = Update;
@@ -35,24 +35,24 @@ updateBotPrecheckoutQuery#8caa9a96 flags:# query_id:long user_id:long payload:by
 
 ```php
 $update = $client->updateBotPrecheckoutQuery(
-	query_id : -4230052870657173136,
-	user_id : -1605055531334426895,
+	query_id : 6298583645396338642,
+	user_id : 2522928715756946049,
 	payload : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	info : $client->paymentRequestedInfo(
-		name : 'AYMXngb5sqd60e8l',
+		name : 'HGFKxNdmgCOD4wjt',
 		phone : '+1234567890',
 		email : 'reply@liveproto.dev',
 		shipping_address : $client->postAddress(
-			street_line1 : 'gJbvOcDqhYUf7H3l',
-			street_line2 : 'L1Tmus5xhRM9DijG',
-			city : 'BHpYEIjMSqDAVr8Q',
-			state : 'wEFhmTqruReoVgYt',
-			country_iso2 : 'YtQBvWGdMqaV6XHk',
-			post_code : 'hLOXVrJjzHmEl1Ws',
+			street_line1 : '8fXOUQ1VFABuNj5k',
+			street_line2 : 'OwAKkT4ZQnSHyEf6',
+			city : 'CkLOijU0Ss6BEG1D',
+			state : '27gMzb9uYQXwj4tW',
+			country_iso2 : 'EhcedLlTYQ10OH3u',
+			post_code : 'pXVwij4Cz8FGeH7J',
 		),
 	),
-	shipping_option_id : 'PTiYc3CrXOmQS6ER',
-	currency : 'dpa2QPxC80vXEJDO',
-	total_amount : 2923098675179659063,
+	shipping_option_id : 'cd5VKI4pqWPyeos6',
+	currency : 'sG7xaguSweVMNiQI',
+	total_amount : -1078982453283866018,
 );
 ```

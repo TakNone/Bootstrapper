@@ -2,7 +2,7 @@
 
 **Description** : *Wallpaper*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputWallPaper#e630b979 id:long access_hash:long = InputWallPaper;

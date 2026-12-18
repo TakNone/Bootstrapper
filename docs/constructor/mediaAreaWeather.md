@@ -2,7 +2,7 @@
 
 **Description** : *Represents a weather widget &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 mediaAreaWeather#49a6549c coordinates:MediaAreaCoordinates emoji:string temperature_c:double color:int = MediaArea;
@@ -32,15 +32,15 @@ mediaAreaWeather#49a6549c coordinates:MediaAreaCoordinates emoji:string temperat
 ```php
 $mediaArea = $client->mediaAreaWeather(
 	coordinates : $client->mediaAreaCoordinates(
-		x : 1751283.65625,
-		y : 437951.1923828125,
-		w : -286785.0234375,
-		h : -352032.9404296875,
-		rotation : 1364655.916015625,
-		radius : -20925.5498046875,
+		x : 1628230.7216796875,
+		y : 943908.3017578125,
+		w : -685300.154296875,
+		h : 706739.2392578125,
+		rotation : 1395840.5751953125,
+		radius : 612104.4541015625,
 	),
-	emoji : 'qewLoF2TfsjDJrMk',
-	temperature_c : 1725275.09765625,
-	color : 4,
+	emoji : 'w84VQYb0B3zLGtri',
+	temperature_c : 1731535.541015625,
+	color : 18,
 );
 ```

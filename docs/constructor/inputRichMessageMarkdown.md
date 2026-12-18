@@ -1,6 +1,6 @@
 # inputRichMessageMarkdown
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputRichMessageMarkdown#4b572c flags:# rtl:flags.0?true noautolink:flags.1?true markdown:string files:flags.2?Vector<InputRichFile> = InputRichMessage;
@@ -32,14 +32,14 @@ inputRichMessageMarkdown#4b572c flags:# rtl:flags.0?true noautolink:flags.1?true
 $inputRichMessage = $client->inputRichMessageMarkdown(
 	rtl : true,
 	noautolink : true,
-	markdown : 'NO2SRlaMe3zYwmEb',
+	markdown : 'YahIzG8KcdNkXQFe',
 	files : array(
 		$client->inputRichFilePhoto(
-			id : 'zvc6uTpnN7W103XV',
+			id : 'uoctEOBfvUqzTKgk',
 			photo : $client->inputPhotoEmpty(),
 		),
 		$client->inputRichFileDocument(
-			id : 'WUfTtS0XJqpINDnO',
+			id : 'APq82FDXgNSxTLrU',
 			document : $client->inputDocumentEmpty(),
 		),
 	),

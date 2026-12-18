@@ -2,7 +2,7 @@
 
 **Description** : *Get new updates*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updates.getDifference#19c2f763 flags:# pts:int pts_limit:flags.1?int pts_total_limit:flags.0?int date:int qts:int qts_limit:flags.2?int = updates.Difference;
@@ -53,11 +53,11 @@ updates.getDifference#19c2f763 flags:# pts:int pts_limit:flags.1?int pts_total_l
 
 ```php
 $updatesDifference = $client->updates->getDifference(
-	pts : 5,
-	pts_limit : 43,
-	pts_total_limit : 74,
-	date : 58,
-	qts : 18,
-	qts_limit : 98,
+	pts : 45,
+	pts_limit : 33,
+	pts_total_limit : 19,
+	date : 94,
+	qts : 53,
+	qts_limit : 3,
 );
 ```

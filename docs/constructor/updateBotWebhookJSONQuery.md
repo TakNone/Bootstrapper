@@ -2,7 +2,7 @@
 
 **Description** : *A new incoming query; for bots only*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotWebhookJSONQuery#9b9240a6 query_id:long data:DataJSON timeout:int = Update;
@@ -30,10 +30,10 @@ updateBotWebhookJSONQuery#9b9240a6 query_id:long data:DataJSON timeout:int = Upd
 
 ```php
 $update = $client->updateBotWebhookJSONQuery(
-	query_id : 7972227769697000639,
+	query_id : 3128606248979037924,
 	data : $client->dataJSON(
-		data : 'IrgGTMl43yhcoxRf',
+		data : 'VE3LfHZKxt8GdTUQ',
 	),
-	timeout : 40,
+	timeout : 79,
 );
 ```

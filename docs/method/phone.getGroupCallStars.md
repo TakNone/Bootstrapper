@@ -2,7 +2,7 @@
 
 **Description** : *Fetch a live story&#039;s total donations and top donors, see paid live story donations &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.getGroupCallStars#6f636302 call:InputGroupCall = phone.GroupCallStars;
@@ -37,8 +37,8 @@ phone.getGroupCallStars#6f636302 call:InputGroupCall = phone.GroupCallStars;
 ```php
 $phoneGroupCallStars = $client->phone->getGroupCallStars(
 	call : $client->inputGroupCall(
-		id : -6149043819444220522,
-		access_hash : 856077990784309259,
+		id : 6953356884699699390,
+		access_hash : 6819365624078776706,
 	),
 );
 ```

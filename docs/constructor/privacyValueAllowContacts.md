@@ -2,7 +2,7 @@
 
 **Description** : *Allow all contacts*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyValueAllowContacts#fffe1bac = PrivacyRule;

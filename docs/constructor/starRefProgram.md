@@ -2,7 +2,7 @@
 
 **Description** : *Info about an affiliate program offered by a bot*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starRefProgram#dd0c66f2 flags:# bot_id:long commission_permille:int duration_months:flags.0?int end_date:flags.1?int daily_revenue_per_user:flags.2?StarsAmount = StarRefProgram;
@@ -33,13 +33,13 @@ starRefProgram#dd0c66f2 flags:# bot_id:long commission_permille:int duration_mon
 
 ```php
 $starRefProgram = $client->starRefProgram(
-	bot_id : 7565904905123888642,
-	commission_permille : 50,
-	duration_months : 46,
-	end_date : 55,
+	bot_id : 7420232042579492541,
+	commission_permille : 74,
+	duration_months : 11,
+	end_date : 7,
 	daily_revenue_per_user : $client->starsAmount(
-		amount : -4992602205693871757,
-		nanos : 10,
+		amount : -315205562908219059,
+		nanos : 13,
 	),
 );
 ```

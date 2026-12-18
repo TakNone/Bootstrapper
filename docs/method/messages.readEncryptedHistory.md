@@ -2,7 +2,7 @@
 
 **Description** : *Marks message history within a secret chat as read*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.readEncryptedHistory#7f4b690a peer:InputEncryptedChat max_date:int = Bool;
@@ -41,8 +41,8 @@ messages.readEncryptedHistory#7f4b690a peer:InputEncryptedChat max_date:int = Bo
 $bool = $client->messages->readEncryptedHistory(
 	peer : $client->inputEncryptedChat(
 		chat_id : 32,
-		access_hash : 4728681427478881000,
+		access_hash : -5332518964778238149,
 	),
-	max_date : 25,
+	max_date : 2,
 );
 ```

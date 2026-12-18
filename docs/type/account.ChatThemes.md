@@ -2,7 +2,7 @@
 
 **Description** : *Available chat themes*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.chatThemesNotModified#e011e1c4 = account.ChatThemes;

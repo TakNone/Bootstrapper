@@ -2,7 +2,7 @@
 
 **Description** : *Peer\-specific autosave settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 autoSaveException#81602d47 peer:Peer settings:AutoSaveSettings = AutoSaveException;

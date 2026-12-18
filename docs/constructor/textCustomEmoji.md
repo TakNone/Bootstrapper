@@ -1,6 +1,6 @@
 # textCustomEmoji
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textCustomEmoji#a26156c0 document_id:long alt:string = RichText;
@@ -27,7 +27,7 @@ textCustomEmoji#a26156c0 document_id:long alt:string = RichText;
 
 ```php
 $richText = $client->textCustomEmoji(
-	document_id : -436338774328560761,
-	alt : 'ayDSiGjsRvJ2uXN9',
+	document_id : -6533877303360751695,
+	alt : 'YfjA9NEMuJbTmgoI',
 );
 ```

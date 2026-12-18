@@ -2,7 +2,7 @@
 
 **Description** : *Globally search for stories using a hashtag or a location media area, see here &raquo; for more info on the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.searchPosts#d1810907 flags:# hashtag:flags.0?string area:flags.1?MediaArea peer:flags.2?InputPeer offset:string limit:int = stories.FoundStories;
@@ -41,25 +41,25 @@ stories.searchPosts#d1810907 flags:# hashtag:flags.0?string area:flags.1?MediaAr
 
 ```php
 $storiesFoundStories = $client->stories->searchPosts(
-	hashtag : 'N5Vm9U0MzE6lAaIp',
+	hashtag : 'yjhOor2ZVF931p0n',
 	area : $client->mediaAreaVenue(
 		coordinates : $client->mediaAreaCoordinates(
-			x : -917568.5771484375,
-			y : 2042452.96875,
-			w : 907891.2314453125,
-			h : -1724043.0771484375,
-			rotation : 1851316.8798828125,
-			radius : -101249.54296875,
+			x : -1486578.1533203125,
+			y : -354282.32421875,
+			w : -1148834.9736328125,
+			h : 391188.78125,
+			rotation : 1589780.7158203125,
+			radius : 1005597.9560546875,
 		),
 		geo : $client->geoPointEmpty(),
-		title : 'HSvkuQIJidLxzy0w',
-		address : 'yCToijRshM9tWQa6',
-		provider : 'yW9g1vetc27C8IJT',
-		venue_id : 'JA3lWEiatGkQ9Myr',
-		venue_type : 'N6kSFbvXWKgMrYEH',
+		title : 'YhyjkLFc2rEmlbAi',
+		address : '9xFbhfEo3CVNZYTG',
+		provider : 'NbnzoxdXDI1kyuPE',
+		venue_id : 'J1Oji8UzbaWAxhXn',
+		venue_type : 'lKehXADYSVpg89cj',
 	),
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	offset : 'myjcru7Mw1lGiEU3',
-	limit : 92,
+	offset : 'DBs27qCVYzyfMrbv',
+	limit : 18,
 );
 ```

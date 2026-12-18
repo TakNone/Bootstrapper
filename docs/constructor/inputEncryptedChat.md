@@ -2,7 +2,7 @@
 
 **Description** : *An e2e encrypted chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputEncryptedChat#f141b5e1 chat_id:int access_hash:long = InputEncryptedChat;
@@ -29,7 +29,7 @@ inputEncryptedChat#f141b5e1 chat_id:int access_hash:long = InputEncryptedChat;
 
 ```php
 $inputEncryptedChat = $client->inputEncryptedChat(
-	chat_id : 28,
-	access_hash : 2540511428058914819,
+	chat_id : 78,
+	access_hash : -7201026209836944191,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about a suggested post &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 suggestedPost#e8e37e5 flags:# accepted:flags.1?true rejected:flags.2?true price:flags.3?StarsAmount schedule_date:flags.0?int = SuggestedPost;
@@ -35,9 +35,9 @@ $suggestedPost = $client->suggestedPost(
 	accepted : true,
 	rejected : true,
 	price : $client->starsAmount(
-		amount : -5889427553597736196,
-		nanos : 13,
+		amount : 8497067893878564506,
+		nanos : 90,
 	),
-	schedule_date : 22,
+	schedule_date : 42,
 );
 ```

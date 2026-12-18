@@ -2,7 +2,7 @@
 
 **Description** : *You were gifted some Grams*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionGiftTon#a8a3c699 flags:# currency:string amount:long crypto_currency:string crypto_amount:long transaction_id:flags.0?string = MessageAction;
@@ -33,10 +33,10 @@ messageActionGiftTon#a8a3c699 flags:# currency:string amount:long crypto_currenc
 
 ```php
 $messageAction = $client->messageActionGiftTon(
-	currency : 'SX5wc8Vhq3fobvkW',
-	amount : -5364881519539080474,
-	crypto_currency : 'LKsnyS9O7Xvz1iTV',
-	crypto_amount : 8071572219800738191,
-	transaction_id : 'V1UzOPBeSYyEqIHr',
+	currency : '2LtY9PxQzpgG46Kn',
+	amount : -1257180473939041018,
+	crypto_currency : 'fdJg6v1hWoEzXaRt',
+	crypto_amount : -3669835140177871965,
+	transaction_id : 'BaUDIVw3RmdfXSbp',
 );
 ```

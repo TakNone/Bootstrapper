@@ -1,6 +1,6 @@
 # messages.editWidgetData
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.editWidgetData#eac343c0 flags:# widget_id:long public_data:string cache_time:flags.0?int = Bool;
@@ -29,8 +29,8 @@ messages.editWidgetData#eac343c0 flags:# widget_id:long public_data:string cache
 
 ```php
 $bool = $client->messages->editWidgetData(
-	widget_id : 4706632897692876243,
-	public_data : 'YRZc8Ae9FQHt1Nvk',
-	cache_time : 80,
+	widget_id : 299745074229162282,
+	public_data : 'g2OxhYGWrALbDUJ5',
+	cache_time : 19,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Report a peer for violation of telegram&#039;s Terms of Service*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.reportPeer#c5ba3d86 peer:InputPeer reason:ReportReason message:string = Bool;
@@ -41,6 +41,6 @@ account.reportPeer#c5ba3d86 peer:InputPeer reason:ReportReason message:string = 
 $bool = $client->account->reportPeer(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 	reason : $client->inputReportReasonSpam(),
-	message : 'mz3kVoqaXKItTEA9',
+	message : 'eomfCV27TNEUqAdP',
 );
 ```

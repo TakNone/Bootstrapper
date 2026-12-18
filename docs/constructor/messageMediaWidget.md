@@ -1,6 +1,6 @@
 # messageMediaWidget
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaWidget#2238f214 flags:# is_copy:flags.0?true can_query:flags.1?true background_query:flags.2?true width:int height:int payload:bytes public_data:flags.3?string public_data_hash:flags.3?long chat_data:flags.4?string widget_id:flags.5?long = MessageMedia;
@@ -39,12 +39,12 @@ $messageMedia = $client->messageMediaWidget(
 	is_copy : true,
 	can_query : true,
 	background_query : true,
-	width : 14,
-	height : 59,
+	width : 2,
+	height : 55,
 	payload : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	public_data : 'OfgHaMPJC239snNl',
-	public_data_hash : -5831591196202752235,
-	chat_data : '6IXxQ9G31uWlRNLH',
-	widget_id : 6159057169110638344,
+	public_data : 'iE7HxIdBCSfqmupQ',
+	public_data_hash : -7567110489646711867,
+	chat_data : '8nFeADTuY7V2ckoG',
+	widget_id : 7520150999042155368,
 );
 ```

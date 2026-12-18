@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about an ongoing giveaway*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.giveawayInfo#4367daa0 flags:# participating:flags.0?true preparing_results:flags.3?true start_date:int joined_too_early_date:flags.1?int admin_disallowed_chat_id:flags.2?long disallowed_country:flags.4?string = payments.GiveawayInfo;
@@ -36,9 +36,9 @@ payments.giveawayInfo#4367daa0 flags:# participating:flags.0?true preparing_resu
 $paymentsGiveawayInfo = $client->payments->giveawayInfo(
 	participating : true,
 	preparing_results : true,
-	start_date : 2,
-	joined_too_early_date : 76,
-	admin_disallowed_chat_id : -528923841408197211,
-	disallowed_country : 'pYGZdDwkf30gIAWN',
+	start_date : 77,
+	joined_too_early_date : 100,
+	admin_disallowed_chat_id : -4541360249297021410,
+	disallowed_country : '6ZFuaOiPDA2Wk0eJ',
 );
 ```

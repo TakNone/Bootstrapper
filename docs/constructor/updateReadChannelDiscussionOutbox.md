@@ -2,7 +2,7 @@
 
 **Description** : *Outgoing comments in a discussion thread were marked as read*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateReadChannelDiscussionOutbox#695c9e7c channel_id:long top_msg_id:int read_max_id:int = Update;
@@ -30,8 +30,8 @@ updateReadChannelDiscussionOutbox#695c9e7c channel_id:long top_msg_id:int read_m
 
 ```php
 $update = $client->updateReadChannelDiscussionOutbox(
-	channel_id : 2563336105476854455,
-	top_msg_id : 70,
-	read_max_id : 86,
+	channel_id : 1647989513315650560,
+	top_msg_id : 90,
+	read_max_id : 68,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *An instant view webpage preview was generated*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateWebPage#7f891213 webpage:WebPage pts:int pts_count:int = Update;
@@ -31,10 +31,10 @@ updateWebPage#7f891213 webpage:WebPage pts:int pts_count:int = Update;
 ```php
 $update = $client->updateWebPage(
 	webpage : $client->webPageEmpty(
-		id : -7466963703962771851,
+		id : -2859129557717164285,
 		url : 'https://docs.liveproto.dev',
 	),
-	pts : 61,
-	pts_count : 87,
+	pts : 83,
+	pts_count : 57,
 );
 ```

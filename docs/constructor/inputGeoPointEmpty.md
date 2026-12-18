@@ -2,7 +2,7 @@
 
 **Description** : *Empty GeoPoint constructor*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputGeoPointEmpty#e4c123d6 = InputGeoPoint;

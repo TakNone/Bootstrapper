@@ -2,7 +2,7 @@
 
 **Description** : *A language pack string which has different forms based on the number of some object it mentions\. See https://www\.unicode\.org/cldr/charts/latest/supplemental/language\_plural\_rules\.html for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 langPackStringPluralized#6c47ac9f flags:# key:string zero_value:flags.0?string one_value:flags.1?string two_value:flags.2?string few_value:flags.3?string many_value:flags.4?string other_value:string = LangPackString;
@@ -35,12 +35,12 @@ langPackStringPluralized#6c47ac9f flags:# key:string zero_value:flags.0?string o
 
 ```php
 $langPackString = $client->langPackStringPluralized(
-	key : 'TCJm6Uwf9Fr4kgYE',
-	zero_value : '59BAfmjrJQ3SXqVK',
-	one_value : '5b6dJgejSmnMqD28',
-	two_value : 'mwibFeoXdkN7rcOV',
-	few_value : '8YJHxSu7RfFz40pN',
-	many_value : 'rkAEJqQCO5gWSwls',
-	other_value : 't9qUYDK0ZCX7v42R',
+	key : 'O2RyYHSL4JBGojte',
+	zero_value : 'wm7y4MtiEfKk09eh',
+	one_value : 'E4ORrif8Xm25zvUL',
+	two_value : '17IDNiuMoxrBHQAj',
+	few_value : 'dRT1xzDG8faIunk4',
+	many_value : 'JhmOX1NVG4iKuI0U',
+	other_value : 'teijvdmMIQnox8Ru',
 );
 ```

@@ -3,7 +3,7 @@
 **Description** : *Complete the history import process, importing all messages into the chat\.
 To be called only after initializing the import with messages\.initHistoryImport and uploading all files using messages\.uploadImportedMedia*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.startHistoryImport#b43df344 peer:InputPeer import_id:long = Bool;
@@ -41,6 +41,6 @@ messages.startHistoryImport#b43df344 peer:InputPeer import_id:long = Bool;
 ```php
 $bool = $client->messages->startHistoryImport(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	import_id : -2985362602983772986,
+	import_id : 7957197799708329043,
 );
 ```

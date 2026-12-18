@@ -2,7 +2,7 @@
 
 **Description** : *Return only messages containing gifs*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessagesFilterGif#ffc86587 = MessagesFilter;

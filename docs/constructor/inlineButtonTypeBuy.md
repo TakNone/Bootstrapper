@@ -1,6 +1,6 @@
 # inlineButtonTypeBuy
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineButtonTypeBuy#48bad7a5 = InlineButtonType;

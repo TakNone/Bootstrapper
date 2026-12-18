@@ -1,6 +1,6 @@
 # WalletOwnershipProof
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 walletOwnershipProof#60bccb0d timestamp:int signature:bytes = WalletOwnershipProof;

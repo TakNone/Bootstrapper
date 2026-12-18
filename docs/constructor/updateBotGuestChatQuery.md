@@ -2,7 +2,7 @@
 
 **Description** : *Sent to guest bots &raquo; when a user invokes the bot as a guest in a chat\. The bot should reply by invoking messages\.setBotGuestChatResult, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotGuestChatQuery#cdd4093d flags:# query_id:long message:Message reference_messages:flags.0?Vector<Message> qts:int = Update;
@@ -32,18 +32,18 @@ updateBotGuestChatQuery#cdd4093d flags:# query_id:long message:Message reference
 
 ```php
 $update = $client->updateBotGuestChatQuery(
-	query_id : 7564307751917241945,
+	query_id : 8673280261493086930,
 	message : $client->messageEmpty(
-		id : 88,
+		id : 62,
 		peer_id : $client->peerUser(
-			user_id : 9107866542685809349,
+			user_id : -7539223839185653772,
 		),
 	),
 	reference_messages : array(
 		$client->messageEmpty(
-			id : 6,
+			id : 64,
 			peer_id : $client->peerUser(
-				user_id : 7450044478159779256,
+				user_id : 2405605710551342531,
 			),
 		),
 		$client->message(
@@ -62,161 +62,161 @@ $update = $client->updateBotGuestChatQuery(
 			video_processing_pending : true,
 			paid_suggested_post_stars : true,
 			paid_suggested_post_ton : true,
-			id : 23,
+			id : 38,
 			from_id : $client->peerUser(
-				user_id : 2410559251736604804,
+				user_id : 243632680845185354,
 			),
-			from_boosts_applied : 57,
-			from_rank : 'yXndGIsYzZheROq3',
+			from_boosts_applied : 29,
+			from_rank : 'rnB8Ao1gwPiSqjb0',
 			peer_id : $client->peerUser(
-				user_id : -2553900912263420231,
+				user_id : -7910961550214667934,
 			),
 			saved_peer_id : $client->peerUser(
-				user_id : -553842022090674366,
+				user_id : -922481367287669898,
 			),
 			fwd_from : $client->messageFwdHeader(
 				imported : true,
 				saved_out : true,
 				from_id : $client->peerUser(
-					user_id : 48772065100803591,
+					user_id : 7610093420131594919,
 				),
-				from_name : 'UtPx72CEziYA0FMj',
-				date : 50,
-				channel_post : 20,
-				post_author : '1owIHaYKA3RtchLV',
+				from_name : 'Zu2XBMjOcl35h4fr',
+				date : 86,
+				channel_post : 55,
+				post_author : 'gsfCXkYyLnWTvitm',
 				saved_from_peer : $client->peerUser(
-					user_id : 1171657659632233490,
+					user_id : -4164560804596563740,
 				),
-				saved_from_msg_id : 65,
+				saved_from_msg_id : 52,
 				saved_from_id : $client->peerUser(
-					user_id : -6352282391933357059,
+					user_id : 352029952089523353,
 				),
-				saved_from_name : 'RIODdGhZ0HytXUfi',
-				saved_date : 15,
-				psa_type : 'H6tjiL4pMecvVs2o',
+				saved_from_name : 'QpASac7XgowIE8F1',
+				saved_date : 2,
+				psa_type : 'XmjuZs2EUKInvOMJ',
 			),
-			via_bot_id : 558114224293621304,
-			via_business_bot_id : 7354567414142813262,
+			via_bot_id : 830963459817929421,
+			via_business_bot_id : 8587522885121619216,
 			guestchat_via_from : $client->peerUser(
-				user_id : 637943900552768078,
+				user_id : 3850700710852473731,
 			),
 			reply_to : $client->messageReplyHeader(
 				reply_to_scheduled : true,
 				forum_topic : true,
 				quote : true,
 				reply_to_ephemeral : true,
-				reply_to_msg_id : 35,
+				reply_to_msg_id : 13,
 				reply_to_peer_id : $client->peerUser(
-					user_id : -7040964252526896724,
+					user_id : -3646135586121696007,
 				),
 				reply_from : $client->messageFwdHeader(
 					imported : true,
 					saved_out : true,
 					from_id : $client->peerUser(...),
-					from_name : 'j54NJSqUA2QcraOs',
-					date : 46,
-					channel_post : 91,
-					post_author : 'zKZ1RBcjaNhUeGEx',
+					from_name : 'BPSspR1wqcmMtl5x',
+					date : 90,
+					channel_post : 56,
+					post_author : 'vs95XGgZhm7FAjrI',
 					saved_from_peer : $client->peerUser(...),
-					saved_from_msg_id : 32,
+					saved_from_msg_id : 0,
 					saved_from_id : $client->peerUser(...),
-					saved_from_name : 'zlCBv74wKHdGSNx2',
-					saved_date : 65,
-					psa_type : 'FU0ExvVSkRwMuIr5',
+					saved_from_name : 'usTaGpgcFfIvYrxJ',
+					saved_date : 48,
+					psa_type : 'xS6G0Nwe1h4Vb2QW',
 				),
 				reply_media : $client->messageMediaEmpty(),
-				reply_to_top_id : 70,
-				quote_text : '7XOtLW5nb4jvYEek',
+				reply_to_top_id : 52,
+				quote_text : 'ILtazyRHEsBDcZrk',
 				quote_entities : array(
 					$client->messageEntityUnknown(
 						offset : 0,
-						length : 17,
+						length : 22,
 					),
 					$client->messageEntityMention(
 						offset : 0,
-						length : 5,
+						length : 17,
 					),
 					$client->messageEntityHashtag(
 						offset : 0,
-						length : 96,
+						length : 48,
 					),
 					$client->messageEntityBotCommand(
 						offset : 0,
-						length : 95,
+						length : 41,
 					),
 					$client->messageEntityUrl(
 						offset : 0,
-						length : 57,
+						length : 40,
 					),
 					$client->messageEntityEmail(
 						offset : 0,
-						length : 48,
+						length : 85,
 					),
 					$client->messageEntityBold(
 						offset : 0,
-						length : 40,
+						length : 15,
 					),
 					$client->messageEntityItalic(
 						offset : 0,
-						length : 89,
+						length : 83,
 					),
 					$client->messageEntityCode(
 						offset : 0,
-						length : 98,
+						length : 74,
 					),
 					$client->messageEntityPre(
 						offset : 0,
-						length : 81,
-						language : '61YbFeoB0GLPrSMT',
+						length : 21,
+						language : 'zKVDb2ogY7PCM3Xn',
 					),
 					$client->messageEntityTextUrl(
 						offset : 0,
-						length : 31,
+						length : 39,
 						url : 'https://docs.liveproto.dev',
 					),
 					$client->messageEntityMentionName(
 						offset : 0,
-						length : 15,
-						user_id : 8163590031572373833,
+						length : 8,
+						user_id : -4582911999323840185,
 					),
 					$client->inputMessageEntityMentionName(
 						offset : 0,
-						length : 71,
+						length : 66,
 						user_id : $client->get_input_user(user : '@TakNone'),
 					),
 					$client->messageEntityPhone(
 						offset : 0,
-						length : 2,
+						length : 5,
 					),
 					$client->messageEntityCashtag(
 						offset : 0,
-						length : 90,
+						length : 38,
 					),
 					$client->messageEntityUnderline(
 						offset : 0,
-						length : 39,
+						length : 28,
 					),
 					$client->messageEntityStrike(
 						offset : 0,
-						length : 69,
+						length : 68,
 					),
 					$client->messageEntityBankCard(
 						offset : 0,
-						length : 33,
+						length : 74,
 					),
 					$client->messageEntitySpoiler(
 						offset : 0,
-						length : 42,
+						length : 5,
 					),
 					$client->messageEntityCustomEmoji(
 						offset : 0,
-						length : 40,
-						document_id : 5003090941621763538,
+						length : 53,
+						document_id : 5983775710786721625,
 					),
 					$client->messageEntityBlockquote(
 						collapsed : true,
 						offset : 0,
-						length : 26,
+						length : 47,
 					),
 					$client->messageEntityFormattedDate(
 						relative : true,
@@ -226,34 +226,34 @@ $update = $client->updateBotGuestChatQuery(
 						long_date : true,
 						day_of_week : true,
 						offset : 0,
-						length : 88,
-						date : 76,
+						length : 40,
+						date : 15,
 					),
 					$client->messageEntityDiffInsert(
 						offset : 0,
-						length : 52,
+						length : 53,
 					),
 					$client->messageEntityDiffReplace(
 						offset : 0,
-						length : 24,
-						old_text : 'YajPpWOwnLGQmz2g',
+						length : 41,
+						old_text : 'qBojfnabdhpA0Ulk',
 					),
 					$client->messageEntityDiffDelete(
 						offset : 0,
-						length : 1,
+						length : 98,
 					),
 					$client->messageEntityTonAddress(
 						offset : 0,
-						length : 67,
+						length : 92,
 					),
 				),
-				quote_offset : 91,
-				todo_item_id : 27,
+				quote_offset : 95,
+				todo_item_id : 13,
 				poll_option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				quote_rich : array(
 					$client->textEmpty(),
 					$client->textPlain(
-						text : 'LWDVrm9ckEp6Ue8O',
+						text : 'zeYDcUyNnRTIAfSE',
 					),
 					$client->textBold(
 						text : $client->textEmpty(...),
@@ -273,7 +273,7 @@ $update = $client->updateBotGuestChatQuery(
 					$client->textUrl(
 						text : $client->textEmpty(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 8432673062189403901,
+						webpage_id : -8999693099609480834,
 					),
 					$client->textEmail(
 						text : $client->textEmpty(...),
@@ -329,20 +329,20 @@ $update = $client->updateBotGuestChatQuery(
 						phone : '+1234567890',
 					),
 					$client->textImage(
-						document_id : 1839937204223520031,
-						w : 55,
-						h : 52,
+						document_id : -6526496662869851899,
+						w : 73,
+						h : 97,
 					),
 					$client->textAnchor(
 						text : $client->textEmpty(...),
-						name : '58IlUL1QxmvfM30b',
+						name : 'WHbfBOqAhS3gGTwi',
 					),
 					$client->textMath(
-						source : 'JeWATNfzawk2K5nS',
+						source : '89Rn5TujY374Lvqx',
 					),
 					$client->textCustomEmoji(
-						document_id : -8243580805037882875,
-						alt : 'DrTF0PsaBXnLeOV8',
+						document_id : -3656038634402150393,
+						alt : 'YdngwaN7Zu0Dzmj4',
 					),
 					$client->textSpoiler(
 						text : $client->textEmpty(...),
@@ -373,7 +373,7 @@ $update = $client->updateBotGuestChatQuery(
 					),
 					$client->textMentionName(
 						text : $client->textEmpty(...),
-						user_id : -6371380875847212133,
+						user_id : 743505134245549376,
 					),
 					$client->textDate(
 						relative : true,
@@ -383,7 +383,7 @@ $update = $client->updateBotGuestChatQuery(
 						long_date : true,
 						day_of_week : true,
 						text : $client->textEmpty(...),
-						date : 17,
+						date : 5,
 					),
 					$client->textDiff(
 						text : $client->textEmpty(...),
@@ -399,8 +399,8 @@ $update = $client->updateBotGuestChatQuery(
 					),
 				),
 			),
-			date : 32,
-			message : 'raCXnh4TxyjlKk8i',
+			date : 20,
+			message : 'iCsmtRp5NuUXJbvK',
 			media : $client->messageMediaEmpty(),
 			reply_markup : $client->replyKeyboardHide(
 				selective : true,
@@ -408,93 +408,93 @@ $update = $client->updateBotGuestChatQuery(
 			entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
-					length : 26,
+					length : 50,
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 62,
+					length : 61,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 13,
+					length : 5,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 17,
+					length : 19,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 96,
+					length : 70,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 20,
+					length : 84,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 85,
+					length : 81,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 26,
+					length : 25,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 27,
+					length : 91,
 				),
 				$client->messageEntityPre(
 					offset : 0,
-					length : 64,
-					language : 'bjzpH8lgfvmxPe5k',
+					length : 10,
+					language : 'Lin4Y1fT0sdrWyJm',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
-					length : 32,
+					length : 92,
 					url : 'https://docs.liveproto.dev',
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
-					length : 23,
-					user_id : -4719918954006210659,
+					length : 15,
+					user_id : -2894405091011271651,
 				),
 				$client->inputMessageEntityMentionName(
 					offset : 0,
-					length : 74,
+					length : 83,
 					user_id : $client->get_input_user(user : '@TakNone'),
 				),
 				$client->messageEntityPhone(
 					offset : 0,
-					length : 92,
+					length : 71,
 				),
 				$client->messageEntityCashtag(
 					offset : 0,
-					length : 13,
+					length : 49,
 				),
 				$client->messageEntityUnderline(
 					offset : 0,
-					length : 94,
+					length : 51,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 60,
+					length : 71,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 52,
+					length : 94,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 56,
+					length : 0,
 				),
 				$client->messageEntityCustomEmoji(
 					offset : 0,
-					length : 80,
-					document_id : 837490773907696039,
+					length : 39,
+					document_id : -5281968335635480508,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 50,
+					length : 64,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -504,60 +504,60 @@ $update = $client->updateBotGuestChatQuery(
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 42,
-					date : 60,
+					length : 80,
+					date : 65,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 92,
+					length : 14,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 82,
-					old_text : 'yN5O2fZuE4bWxRSA',
+					length : 40,
+					old_text : 'gqI9BSHb2yMDt6ld',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 97,
+					length : 26,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 68,
+					length : 13,
 				),
 			),
-			views : 62,
-			forwards : 31,
+			views : 67,
+			forwards : 17,
 			replies : $client->messageReplies(
 				comments : true,
-				replies : 91,
-				replies_pts : 39,
+				replies : 75,
+				replies_pts : 22,
 				recent_repliers : array(
 					$client->peerUser(
-						user_id : -2292388271588250327,
+						user_id : 5238571772815876817,
 					),
 					$client->peerChat(
-						chat_id : 1464320388015730987,
+						chat_id : -7636401063918636846,
 					),
 					$client->peerChannel(
-						channel_id : -4375623689976305473,
+						channel_id : 4424265742722205515,
 					),
 				),
-				channel_id : -7102518402882688170,
-				max_id : 87,
-				read_max_id : 70,
+				channel_id : 241680164653811391,
+				max_id : 92,
+				read_max_id : 43,
 			),
-			edit_date : 57,
-			post_author : '4jdgn6Eb7htl08KS',
-			grouped_id : -2351956426094423583,
+			edit_date : 72,
+			post_author : 'UdXZCRsjuSYimT9O',
+			grouped_id : 4214121625200144944,
 			reactions : $client->messageReactions(
 				min : true,
 				can_see_list : true,
 				reactions_as_tags : true,
 				results : array(
 					$client->reactionCount(
-						chosen_order : 4,
+						chosen_order : 34,
 						reaction : $client->reactionEmpty(...),
-						count : 37,
+						count : 13,
 					),
 				),
 				recent_reactions : array(
@@ -566,7 +566,7 @@ $update = $client->updateBotGuestChatQuery(
 						unread : true,
 						my : true,
 						peer_id : $client->peerUser(...),
-						date : 31,
+						date : 90,
 						reaction : $client->reactionEmpty(...),
 					),
 				),
@@ -576,25 +576,25 @@ $update = $client->updateBotGuestChatQuery(
 						my : true,
 						anonymous : true,
 						peer_id : $client->peerUser(...),
-						count : 62,
+						count : 94,
 					),
 				),
 			),
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'jCMaBAV3F1O4kbdv',
-					reason : 'ZwrRhjAVofCDBleH',
-					text : 'NhzqX3GSTKgbx0dp',
+					platform : '7WfQn0qUdmTBxO54',
+					reason : 'DETnbt8jXBx4wF7W',
+					text : 'so2x17I4hAUpSLKX',
 				),
 			),
-			ttl_period : 46,
-			quick_reply_shortcut_id : 4,
-			effect : -793040066425756106,
+			ttl_period : 13,
+			quick_reply_shortcut_id : 11,
+			effect : 975521505286420595,
 			factcheck : $client->factCheck(
 				need_check : true,
-				country : 'jxdypKm3G4hs8FBi',
+				country : '2LTSaEhjvAIw1mgQ',
 				text : $client->textWithEntities(
-					text : 'WKZ3hbwEj74dMk6y',
+					text : 'WUlxIN8rT9RejfBM',
 					entities : array(
 						$client->messageEntityUnknown(...),
 						$client->messageEntityMention(...),
@@ -626,19 +626,19 @@ $update = $client->updateBotGuestChatQuery(
 				),
 				hash : 0,
 			),
-			report_delivery_until_date : 60,
-			paid_message_stars : -6183523699588773608,
+			report_delivery_until_date : 89,
+			paid_message_stars : 432062048947823273,
 			suggested_post : $client->suggestedPost(
 				accepted : true,
 				rejected : true,
 				price : $client->starsAmount(
-					amount : 7953190540628462773,
-					nanos : 12,
+					amount : -965264465695052226,
+					nanos : 78,
 				),
-				schedule_date : 24,
+				schedule_date : 94,
 			),
-			schedule_repeat_period : 39,
-			summary_from_language : 'j6KVY3LlDrHuJdPp',
+			schedule_repeat_period : 93,
+			summary_from_language : 'UJNMQDaw8g3qjK1B',
 			rich_message : $client->richMessage(
 				rtl : true,
 				part : true,
@@ -652,7 +652,7 @@ $update = $client->updateBotGuestChatQuery(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 87,
+						published_date : 98,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -665,14 +665,14 @@ $update = $client->updateBotGuestChatQuery(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : '0R7nid53fLyaIpkA',
+						language : 'sedAlPKbm5NG1yOj',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'iwdmM1b9ejrvJHkn',
+						name : 'EXjDVvG6gha0df2n',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -691,16 +691,16 @@ $update = $client->updateBotGuestChatQuery(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : 6930405940628451749,
+						photo_id : -4614978347418943234,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -6992362259727073030,
+						webpage_id : -9159694875471319565,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 8065737318007522371,
+						video_id : 4329498683403451862,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -710,18 +710,18 @@ $update = $client->updateBotGuestChatQuery(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'd7OiqvXK5gw0xe6V',
-						poster_photo_id : 1480040096829104552,
-						w : 52,
-						h : 85,
+						html : 'I1cxVMiH85O0wjAl',
+						poster_photo_id : -1770758614802181805,
+						w : 14,
+						h : 84,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 7455845814021968262,
-						author_photo_id : -2674440169143790493,
-						author : 'HbSf2QiUuEw3yq69',
-						date : 95,
+						webpage_id : -7211996795882428421,
+						author_photo_id : 5920476466338775220,
+						author : 'oCG9SJH01I7YtkzD',
+						date : 69,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -863,7 +863,7 @@ $update = $client->updateBotGuestChatQuery(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : -6928460863611704941,
+						audio_id : 8594331126595214108,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -884,8 +884,8 @@ $update = $client->updateBotGuestChatQuery(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 13,
-						type : 'zOGN6xfBJdKigsLC',
+						start : 94,
+						type : 'FS6BHMxOrNPg3f0E',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -942,9 +942,9 @@ $update = $client->updateBotGuestChatQuery(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 24,
-						w : 29,
-						h : 26,
+						zoom : 41,
+						w : 18,
+						h : 61,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -966,19 +966,20 @@ $update = $client->updateBotGuestChatQuery(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'DvrlR0U8fTz5B1kS',
+						source : 'tReCd5Wu6nklTOsY',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 88,
-						w : 35,
-						h : 39,
+						zoom : 75,
+						w : 84,
+						h : 80,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1033,20 +1034,20 @@ $update = $client->updateBotGuestChatQuery(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 7884082769477802943,
+						document_id : 994433142404840018,
 						caption : $client->pageCaption(...),
 					),
 				),
 				photos : array(
 					$client->photoEmpty(
-						id : 124201862457316242,
+						id : -3408123489485610923,
 					),
 					$client->photo(
 						has_stickers : true,
-						id : -13104424053149274,
-						access_hash : 5509896758190710021,
+						id : 51190023703514870,
+						access_hash : 4350389937588491009,
 						file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-						date : 6,
+						date : 84,
 						sizes : array(
 							$client->photoSizeEmpty(...),
 							$client->photoSize(...),
@@ -1060,20 +1061,20 @@ $update = $client->updateBotGuestChatQuery(
 							$client->videoSizeEmojiMarkup(...),
 							$client->videoSizeStickerMarkup(...),
 						),
-						dc_id : 86,
+						dc_id : 64,
 					),
 				),
 				documents : array(
 					$client->documentEmpty(
-						id : 5078309248201553185,
+						id : -4638652800392771118,
 					),
 					$client->document(
-						id : 5234998306573013008,
-						access_hash : -5420370720003558680,
+						id : -8736682964975559915,
+						access_hash : -1062342177060439834,
 						file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-						date : 66,
-						mime_type : 'JcZ4h01R2WpLAxr5',
-						size : -2194604221118460599,
+						date : 10,
+						mime_type : 'pUas1vChA5SQZ9cM',
+						size : 4565713170683983476,
 						thumbs : array(
 							$client->photoSizeEmpty(...),
 							$client->photoSize(...),
@@ -1087,7 +1088,7 @@ $update = $client->updateBotGuestChatQuery(
 							$client->videoSizeEmojiMarkup(...),
 							$client->videoSizeStickerMarkup(...),
 						),
-						dc_id : 26,
+						dc_id : 41,
 						attributes : array(
 							$client->documentAttributeImageSize(...),
 							$client->documentAttributeAnimated(...),
@@ -1110,133 +1111,133 @@ $update = $client->updateBotGuestChatQuery(
 			silent : true,
 			post : true,
 			legacy : true,
-			id : 54,
+			id : 21,
 			from_id : $client->peerUser(
-				user_id : -2835569279777918930,
+				user_id : -3054567445607964311,
 			),
 			peer_id : $client->peerUser(
-				user_id : -1823727177286775813,
+				user_id : 7433711708271351662,
 			),
 			saved_peer_id : $client->peerUser(
-				user_id : -7365360068863738576,
+				user_id : -8235726873103162654,
 			),
 			reply_to : $client->messageReplyHeader(
 				reply_to_scheduled : true,
 				forum_topic : true,
 				quote : true,
 				reply_to_ephemeral : true,
-				reply_to_msg_id : 36,
+				reply_to_msg_id : 97,
 				reply_to_peer_id : $client->peerUser(
-					user_id : -9054825076370275558,
+					user_id : -2895002371806633915,
 				),
 				reply_from : $client->messageFwdHeader(
 					imported : true,
 					saved_out : true,
 					from_id : $client->peerUser(...),
-					from_name : '40nJU3C5E2QLpPX7',
-					date : 19,
-					channel_post : 37,
-					post_author : 'Ufh74EM0QSL9x1aR',
+					from_name : 'yfCcBJ4jq5UIgNud',
+					date : 62,
+					channel_post : 8,
+					post_author : 'Qeba8ozUt9qTIiEl',
 					saved_from_peer : $client->peerUser(...),
-					saved_from_msg_id : 58,
+					saved_from_msg_id : 93,
 					saved_from_id : $client->peerUser(...),
-					saved_from_name : 'Cv8qKcB1Gly3HXNV',
-					saved_date : 21,
-					psa_type : '0xfLq53r6cmXTAKi',
+					saved_from_name : 'hrTKxpSEPiRdwIN3',
+					saved_date : 53,
+					psa_type : 'MqGFoCL4NmBvHaUX',
 				),
 				reply_media : $client->messageMediaEmpty(),
-				reply_to_top_id : 46,
-				quote_text : 'YFzEaiMoPCrjpUh1',
+				reply_to_top_id : 19,
+				quote_text : '98HbqOTpe7CLAWmK',
 				quote_entities : array(
 					$client->messageEntityUnknown(
 						offset : 0,
-						length : 74,
+						length : 0,
 					),
 					$client->messageEntityMention(
 						offset : 0,
-						length : 67,
+						length : 23,
 					),
 					$client->messageEntityHashtag(
 						offset : 0,
-						length : 30,
+						length : 80,
 					),
 					$client->messageEntityBotCommand(
 						offset : 0,
-						length : 56,
+						length : 71,
 					),
 					$client->messageEntityUrl(
 						offset : 0,
-						length : 44,
+						length : 20,
 					),
 					$client->messageEntityEmail(
 						offset : 0,
-						length : 84,
+						length : 4,
 					),
 					$client->messageEntityBold(
 						offset : 0,
-						length : 16,
+						length : 74,
 					),
 					$client->messageEntityItalic(
 						offset : 0,
-						length : 87,
+						length : 38,
 					),
 					$client->messageEntityCode(
 						offset : 0,
-						length : 21,
+						length : 81,
 					),
 					$client->messageEntityPre(
 						offset : 0,
-						length : 78,
-						language : 'rpgPDi6oj7f5vUcO',
+						length : 59,
+						language : 'a2pxi4glZfwNCbGU',
 					),
 					$client->messageEntityTextUrl(
 						offset : 0,
-						length : 2,
+						length : 61,
 						url : 'https://docs.liveproto.dev',
 					),
 					$client->messageEntityMentionName(
 						offset : 0,
-						length : 40,
-						user_id : 7448985652856018186,
+						length : 94,
+						user_id : 1525770361092064525,
 					),
 					$client->inputMessageEntityMentionName(
 						offset : 0,
-						length : 97,
+						length : 52,
 						user_id : $client->get_input_user(user : '@TakNone'),
 					),
 					$client->messageEntityPhone(
 						offset : 0,
-						length : 40,
+						length : 94,
 					),
 					$client->messageEntityCashtag(
 						offset : 0,
-						length : 99,
+						length : 61,
 					),
 					$client->messageEntityUnderline(
 						offset : 0,
-						length : 47,
+						length : 37,
 					),
 					$client->messageEntityStrike(
 						offset : 0,
-						length : 29,
+						length : 93,
 					),
 					$client->messageEntityBankCard(
 						offset : 0,
-						length : 24,
+						length : 29,
 					),
 					$client->messageEntitySpoiler(
 						offset : 0,
-						length : 33,
+						length : 75,
 					),
 					$client->messageEntityCustomEmoji(
 						offset : 0,
-						length : 60,
-						document_id : 1821112445099961235,
+						length : 44,
+						document_id : 6704271597158410601,
 					),
 					$client->messageEntityBlockquote(
 						collapsed : true,
 						offset : 0,
-						length : 8,
+						length : 81,
 					),
 					$client->messageEntityFormattedDate(
 						relative : true,
@@ -1246,34 +1247,34 @@ $update = $client->updateBotGuestChatQuery(
 						long_date : true,
 						day_of_week : true,
 						offset : 0,
-						length : 85,
-						date : 33,
+						length : 32,
+						date : 60,
 					),
 					$client->messageEntityDiffInsert(
 						offset : 0,
-						length : 13,
+						length : 4,
 					),
 					$client->messageEntityDiffReplace(
 						offset : 0,
-						length : 59,
-						old_text : 'gVlSmA25drH1uLek',
+						length : 66,
+						old_text : 'IJbeG1WZxrlc6akB',
 					),
 					$client->messageEntityDiffDelete(
 						offset : 0,
-						length : 65,
+						length : 2,
 					),
 					$client->messageEntityTonAddress(
 						offset : 0,
-						length : 3,
+						length : 87,
 					),
 				),
-				quote_offset : 21,
-				todo_item_id : 77,
+				quote_offset : 65,
+				todo_item_id : 81,
 				poll_option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				quote_rich : array(
 					$client->textEmpty(),
 					$client->textPlain(
-						text : 'ixAaIjPTWe2cN3EH',
+						text : 'NtTn3Ymyb572xoCW',
 					),
 					$client->textBold(
 						text : $client->textEmpty(...),
@@ -1293,7 +1294,7 @@ $update = $client->updateBotGuestChatQuery(
 					$client->textUrl(
 						text : $client->textEmpty(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 3483048355748591648,
+						webpage_id : -634090837712227268,
 					),
 					$client->textEmail(
 						text : $client->textEmpty(...),
@@ -1349,20 +1350,20 @@ $update = $client->updateBotGuestChatQuery(
 						phone : '+1234567890',
 					),
 					$client->textImage(
-						document_id : -211813382637265629,
-						w : 26,
-						h : 92,
+						document_id : -7936143582866584447,
+						w : 64,
+						h : 37,
 					),
 					$client->textAnchor(
 						text : $client->textEmpty(...),
-						name : 'WA0uRKvp3I9jOozH',
+						name : 'mw3uhDIJTUyQtZGN',
 					),
 					$client->textMath(
-						source : 'RUqW7JQSsL9fiduO',
+						source : 'ijZp3HsJ2leWD0yF',
 					),
 					$client->textCustomEmoji(
-						document_id : -6587021620150487963,
-						alt : '2rMV50GWB7wyFzZt',
+						document_id : 96525624324535585,
+						alt : 'z9SdmO8Kiv1lNn2t',
 					),
 					$client->textSpoiler(
 						text : $client->textEmpty(...),
@@ -1393,7 +1394,7 @@ $update = $client->updateBotGuestChatQuery(
 					),
 					$client->textMentionName(
 						text : $client->textEmpty(...),
-						user_id : -5018527107991650733,
+						user_id : -7314561631087102357,
 					),
 					$client->textDate(
 						relative : true,
@@ -1403,7 +1404,7 @@ $update = $client->updateBotGuestChatQuery(
 						long_date : true,
 						day_of_week : true,
 						text : $client->textEmpty(...),
-						date : 11,
+						date : 71,
 					),
 					$client->textDiff(
 						text : $client->textEmpty(...),
@@ -1419,7 +1420,7 @@ $update = $client->updateBotGuestChatQuery(
 					),
 				),
 			),
-			date : 99,
+			date : 46,
 			action : $client->messageActionEmpty(),
 			reactions : $client->messageReactions(
 				min : true,
@@ -1427,9 +1428,9 @@ $update = $client->updateBotGuestChatQuery(
 				reactions_as_tags : true,
 				results : array(
 					$client->reactionCount(
-						chosen_order : 69,
+						chosen_order : 21,
 						reaction : $client->reactionEmpty(...),
-						count : 52,
+						count : 29,
 					),
 				),
 				recent_reactions : array(
@@ -1438,7 +1439,7 @@ $update = $client->updateBotGuestChatQuery(
 						unread : true,
 						my : true,
 						peer_id : $client->peerUser(...),
-						date : 17,
+						date : 52,
 						reaction : $client->reactionEmpty(...),
 					),
 				),
@@ -1448,13 +1449,13 @@ $update = $client->updateBotGuestChatQuery(
 						my : true,
 						anonymous : true,
 						peer_id : $client->peerUser(...),
-						count : 12,
+						count : 53,
 					),
 				),
 			),
-			ttl_period : 25,
+			ttl_period : 83,
 		),
 	),
-	qts : 8,
+	qts : 24,
 );
 ```

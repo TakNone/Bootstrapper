@@ -2,7 +2,7 @@
 
 **Description** : *Create a star gift collection &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.createStarGiftCollection#1f4a0e87 peer:InputPeer title:string stargift:Vector<InputSavedStarGift> = StarGiftCollection;
@@ -39,17 +39,17 @@ payments.createStarGiftCollection#1f4a0e87 peer:InputPeer title:string stargift:
 ```php
 $starGiftCollection = $client->payments->createStarGiftCollection(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	title : 'OIvVSg6FBEZJcesj',
+	title : 'BtW6jhVZdfmN7xp2',
 	stargift : array(
 		$client->inputSavedStarGiftUser(
-			msg_id : 2,
+			msg_id : 68,
 		),
 		$client->inputSavedStarGiftChat(
 			peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-			saved_id : 9029638385069735085,
+			saved_id : -8707597289558664564,
 		),
 		$client->inputSavedStarGiftSlug(
-			slug : 'dJDu7nPG8leqNjrz',
+			slug : 'cg5s6KqDI3foYxvV',
 		),
 	),
 );

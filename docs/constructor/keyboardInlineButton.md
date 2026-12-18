@@ -1,6 +1,6 @@
 # keyboardInlineButton
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 keyboardInlineButton#11c1a322 flags:# style:flags.10?KeyboardButtonStyle text:string type:InlineButtonType = KeyboardInlineButton;
@@ -33,9 +33,9 @@ $keyboardInlineButton = $client->keyboardInlineButton(
 		bg_primary : true,
 		bg_danger : true,
 		bg_success : true,
-		icon : 2007642805608240434,
+		icon : -775645829154416611,
 	),
-	text : 'rMRlvNf5t7L3HP8F',
+	text : '1yQcMplurm0sS3CZ',
 	type : $client->inlineButtonTypeUrl(
 		url : 'https://docs.liveproto.dev',
 	),

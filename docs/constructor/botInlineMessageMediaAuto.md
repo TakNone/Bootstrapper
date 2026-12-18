@@ -2,7 +2,7 @@
 
 **Description** : *Send whatever media is attached to the botInlineMediaResult*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botInlineMessageMediaAuto#764cf810 flags:# invert_media:flags.3?true message:string entities:flags.1?Vector<MessageEntity> reply_markup:flags.2?ReplyMarkup = BotInlineMessage;
@@ -33,97 +33,97 @@ botInlineMessageMediaAuto#764cf810 flags:# invert_media:flags.3?true message:str
 ```php
 $botInlineMessage = $client->botInlineMessageMediaAuto(
 	invert_media : true,
-	message : 'Tlb9Xgy7zVBuHmtj',
+	message : 'r1exKPowhWlLa2TG',
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 85,
+			length : 77,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 59,
+			length : 30,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 71,
+			length : 15,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 52,
+			length : 14,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 7,
+			length : 65,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 64,
+			length : 92,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 13,
+			length : 52,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 32,
+			length : 13,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 11,
+			length : 30,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 89,
-			language : 'BklMxPgSNEo3aZKb',
+			length : 87,
+			language : 'pSCmxkZMavu92T8z',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 34,
+			length : 85,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
 			length : 9,
-			user_id : 2592060871124963317,
+			user_id : 5786260544992068620,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 71,
+			length : 92,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 39,
+			length : 74,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 44,
+			length : 8,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 97,
+			length : 9,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 81,
+			length : 24,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 71,
+			length : 5,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 9,
+			length : 68,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 69,
-			document_id : -4564111086399005047,
+			length : 33,
+			document_id : 7241914786980766371,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 97,
+			length : 38,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -133,25 +133,25 @@ $botInlineMessage = $client->botInlineMessageMediaAuto(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 65,
-			date : 27,
+			length : 93,
+			date : 22,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 74,
+			length : 48,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 98,
-			old_text : '2HKunwYTP36vWVxm',
+			length : 79,
+			old_text : 'bBc51rSzD9nyOCQs',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 94,
+			length : 9,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 56,
+			length : 64,
 		),
 	),
 	reply_markup : $client->replyKeyboardHide(

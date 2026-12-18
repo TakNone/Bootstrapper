@@ -2,7 +2,7 @@
 
 **Description** : *References a custom AI composer tone &raquo; by its ID and access hash*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputAiComposeToneID#773c080 id:long access_hash:long = InputAiComposeTone;
@@ -29,7 +29,7 @@ inputAiComposeToneID#773c080 id:long access_hash:long = InputAiComposeTone;
 
 ```php
 $inputAiComposeTone = $client->inputAiComposeToneID(
-	id : 3208656140723216379,
-	access_hash : 7622681447240682218,
+	id : 902653615631818155,
+	access_hash : -3188841827696547527,
 );
 ```

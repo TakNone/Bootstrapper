@@ -2,7 +2,7 @@
 
 **Description** : *Sends a custom request; for bots only*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.sendCustomRequest#aa2769ed custom_method:string params:DataJSON = DataJSON;
@@ -39,9 +39,9 @@ bots.sendCustomRequest#aa2769ed custom_method:string params:DataJSON = DataJSON;
 
 ```php
 $dataJSON = $client->bots->sendCustomRequest(
-	custom_method : 'ym8XP54RrxjwK9nS',
+	custom_method : 'vzcOeXqAaDrMm5yJ',
 	params : $client->dataJSON(
-		data : 'cao2ebYA8stxLwdT',
+		data : '904iaWmb2yXY8Ave',
 	),
 );
 ```

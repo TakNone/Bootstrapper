@@ -1,6 +1,6 @@
 # inputRichFilePhoto
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputRichFilePhoto#9b00622b id:string photo:InputPhoto = InputRichFile;
@@ -27,7 +27,7 @@ inputRichFilePhoto#9b00622b id:string photo:InputPhoto = InputRichFile;
 
 ```php
 $inputRichFile = $client->inputRichFilePhoto(
-	id : '9dJnZNkLpoYW1IxT',
+	id : 'sp98HkrjAyLbWq4V',
 	photo : $client->inputPhotoEmpty(),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Invalidate the specified login codes, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.invalidateSignInCodes#ca8ae8ba codes:Vector<string> = Bool;
@@ -28,6 +28,6 @@ account.invalidateSignInCodes#ca8ae8ba codes:Vector<string> = Bool;
 
 ```php
 $bool = $client->account->invalidateSignInCodes(
-	codes : array('bHklgOJMh1U3Pr0n'),
+	codes : array('REO7ldgLDJG94HKp'),
 );
 ```

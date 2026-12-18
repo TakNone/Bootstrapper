@@ -2,7 +2,7 @@
 
 **Description** : *List of currently active gift auctions &raquo; where the user has placed a bid, or an indication that the locally cached list hasn&#039;t changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.starGiftActiveAuctionsNotModified#db33dad0 = payments.StarGiftActiveAuctions;

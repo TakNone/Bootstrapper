@@ -2,7 +2,7 @@
 
 **Description** : *Change the chat theme of a certain chat, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.setChatTheme#81202c9 peer:InputPeer theme:InputChatTheme = Updates;

@@ -1,6 +1,6 @@
 # messages.ComposedRichMessageWithAI
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.composedRichMessageWithAI#4c4537c8 result:RichMessage = messages.ComposedRichMessageWithAI;

@@ -2,7 +2,7 @@
 
 **Description** : *An incoming inline query*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotInlineQuery#496f379c flags:# query_id:long user_id:long query:string geo:flags.0?GeoPoint peer_type:flags.1?InlineQueryPeerType offset:string = Update;
@@ -34,11 +34,11 @@ updateBotInlineQuery#496f379c flags:# query_id:long user_id:long query:string ge
 
 ```php
 $update = $client->updateBotInlineQuery(
-	query_id : 713526194575155213,
-	user_id : -6068498368177837015,
-	query : 'JFBTXM85hbljLSgI',
+	query_id : 389199499187297952,
+	user_id : -138843864090015306,
+	query : 'VAmconFk1jH24I9G',
 	geo : $client->geoPointEmpty(),
 	peer_type : $client->inlineQueryPeerTypeSameBotPM(),
-	offset : 'RFA2MBSpn13I9Lxv',
+	offset : '6XN7W5SiPaTlJZuH',
 );
 ```

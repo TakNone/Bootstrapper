@@ -2,7 +2,7 @@
 
 **Description** : *Get messages containing polls with unread votes &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.getUnreadPollVotes#43286cf2 flags:# peer:InputPeer top_msg_id:flags.0?int offset_id:int add_offset:int limit:int max_id:int min_id:int = messages.Messages;
@@ -44,11 +44,11 @@ messages.getUnreadPollVotes#43286cf2 flags:# peer:InputPeer top_msg_id:flags.0?i
 ```php
 $messagesMessages = $client->messages->getUnreadPollVotes(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	top_msg_id : 6,
+	top_msg_id : 83,
 	offset_id : 0,
-	add_offset : 38,
-	limit : 31,
-	max_id : 99,
-	min_id : 37,
+	add_offset : 98,
+	limit : 26,
+	max_id : 95,
+	min_id : 22,
 );
 ```

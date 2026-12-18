@@ -2,7 +2,7 @@
 
 **Description** : *Get info about a channel/supergroup participant*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.getParticipant#a0ab6cc6 channel:InputChannel participant:InputPeer = channels.ChannelParticipant;

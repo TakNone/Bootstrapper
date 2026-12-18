@@ -1,6 +1,6 @@
 # updateWalletGaslessInfo
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateWalletGaslessInfo#a8ae1cac flags:# available:flags.0?true left:int reset_at:int min_amount:long relayer_address:string = Update;
@@ -32,9 +32,9 @@ updateWalletGaslessInfo#a8ae1cac flags:# available:flags.0?true left:int reset_a
 ```php
 $update = $client->updateWalletGaslessInfo(
 	available : true,
-	left : 79,
-	reset_at : 95,
-	min_amount : 1161725705364553282,
-	relayer_address : '9fmyAuazX0Ro2qDw',
+	left : 99,
+	reset_at : 3,
+	min_amount : 8255424590908131343,
+	relayer_address : 'vZlFhO728ybaC3RU',
 );
 ```

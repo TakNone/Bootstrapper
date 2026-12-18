@@ -2,7 +2,7 @@
 
 **Description** : *Changes to emoji keywords*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emojiKeywordsDifference#5cc761bd lang_code:string from_version:int version:int keywords:Vector<EmojiKeyword> = EmojiKeywordsDifference;
@@ -31,17 +31,17 @@ emojiKeywordsDifference#5cc761bd lang_code:string from_version:int version:int k
 
 ```php
 $emojiKeywordsDifference = $client->emojiKeywordsDifference(
-	lang_code : 'i9EO8rtLVKjZoCaY',
-	from_version : 20,
-	version : 93,
+	lang_code : 'evkfxz8nJQjNOMCT',
+	from_version : 4,
+	version : 53,
 	keywords : array(
 		$client->emojiKeyword(
-			keyword : 'TmafFQMY2AP0Ug7s',
-			emoticons : array('MbLt2HkRc5s74TyG'),
+			keyword : 'gCdcO4JWeIAEV2bw',
+			emoticons : array('PyrJsFa69eziShYq'),
 		),
 		$client->emojiKeywordDeleted(
-			keyword : 'WtCI3lLhRcTbHouG',
-			emoticons : array('1X0dhlnikOKTcDNM'),
+			keyword : 'v8rN5dEokye79Vp3',
+			emoticons : array('TO5yMLEqI1K8kutj'),
 		),
 	),
 );

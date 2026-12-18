@@ -2,7 +2,7 @@
 
 **Description** : *A chat invite was deleted*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionExportedInviteDelete#5a50fca4 invite:ExportedChatInvite = ChannelAdminLogEventAction;
@@ -32,19 +32,19 @@ $channelAdminLogEventAction = $client->channelAdminLogEventActionExportedInviteD
 		revoked : true,
 		permanent : true,
 		request_needed : true,
-		link : 'f1RP2bJVmiX6u5Bw',
-		admin_id : 5857010643423385781,
-		date : 61,
-		start_date : 96,
-		expire_date : 90,
-		usage_limit : 78,
-		usage : 60,
-		requested : 91,
-		subscription_expired : 95,
-		title : 'tFNxXH3vT2ACo6m5',
+		link : 'dr2SeYO9w6NtXsFJ',
+		admin_id : -1503571173789192118,
+		date : 18,
+		start_date : 11,
+		expire_date : 81,
+		usage_limit : 38,
+		usage : 13,
+		requested : 39,
+		subscription_expired : 54,
+		title : 'ptRQelonEdqbiLAG',
 		subscription_pricing : $client->starsSubscriptionPricing(
-			period : 49,
-			amount : 2532698685931409521,
+			period : 27,
+			amount : -440934569049139259,
 		),
 	),
 );

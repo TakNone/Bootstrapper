@@ -2,7 +2,7 @@
 
 **Description** : *Summarize the contents of a message with AI, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.summarizeText#abbbd346 flags:# peer:InputPeer id:int to_lang:flags.0?string tone:flags.2?string = TextWithEntities;
@@ -43,8 +43,8 @@ messages.summarizeText#abbbd346 flags:# peer:InputPeer id:int to_lang:flags.0?st
 ```php
 $textWithEntities = $client->messages->summarizeText(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	id : 2,
-	to_lang : '2NlStwxhnv8digKy',
-	tone : 'R5IFmZOVzuK0jb3l',
+	id : 99,
+	to_lang : 'tpvPaDTIHCNmhSzB',
+	tone : 'KuU4tyeQTBFRM5i1',
 );
 ```

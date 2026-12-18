@@ -2,7 +2,7 @@
 
 **Description** : *Theme settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputThemeSettings#8fde504f flags:# message_colors_animated:flags.2?true base_theme:BaseTheme accent_color:int outbox_accent_color:flags.3?int message_colors:flags.0?Vector<int> wallpaper:flags.1?InputWallPaper wallpaper_settings:flags.1?WallPaperSettings = InputThemeSettings;
@@ -37,23 +37,23 @@ inputThemeSettings#8fde504f flags:# message_colors_animated:flags.2?true base_th
 $inputThemeSettings = $client->inputThemeSettings(
 	message_colors_animated : true,
 	base_theme : $client->baseThemeClassic(),
-	accent_color : 73,
-	outbox_accent_color : 57,
-	message_colors : array(40),
+	accent_color : 52,
+	outbox_accent_color : 50,
+	message_colors : array(21),
 	wallpaper : $client->inputWallPaper(
-		id : -3603691294087506314,
-		access_hash : 5892731656457091869,
+		id : -8449996855246837856,
+		access_hash : -4119443193961377176,
 	),
 	wallpaper_settings : $client->wallPaperSettings(
 		blur : true,
 		motion : true,
-		background_color : 36,
-		second_background_color : 36,
-		third_background_color : 54,
-		fourth_background_color : 79,
-		intensity : 31,
-		rotation : 51,
-		emoticon : 'm5EVSzLltNBcsgPv',
+		background_color : 91,
+		second_background_color : 83,
+		third_background_color : 11,
+		fourth_background_color : 62,
+		intensity : 46,
+		rotation : 46,
+		emoticon : 'MRVyNrdnLlXWFPbh',
 	),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Reaction and view counters for a list of stories*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.storyViews#de9eed1d views:Vector<StoryViews> users:Vector<User> = stories.StoryViews;
@@ -32,22 +32,22 @@ $storiesStoryViews = $client->stories->storyViews(
 	views : array(
 		$client->storyViews(
 			has_viewers : true,
-			views_count : 59,
-			forwards_count : 68,
+			views_count : 46,
+			forwards_count : 36,
 			reactions : array(
 				$client->reactionCount(
-					chosen_order : 53,
+					chosen_order : 62,
 					reaction : $client->reactionEmpty(),
-					count : 48,
+					count : 44,
 				),
 			),
-			reactions_count : 78,
-			recent_viewers : array(-4364337632163777327),
+			reactions_count : 72,
+			recent_viewers : array(-4305611221224136057),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : 88107914133819834,
+			id : -6494722753041155505,
 		),
 		$client->user(
 			self : true,
@@ -81,24 +81,24 @@ $storiesStoryViews = $client->stories->storyViews(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : 1366642848655315236,
-			access_hash : 3348921476751220985,
+			id : -2591705027906305601,
+			access_hash : -1844633673842873664,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 78,
+			bot_info_version : 83,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'FhofYr71lesb3c64',
-					reason : 'Cpy58RKOEQHbYdhq',
-					text : 'wXRbdKZfNGIol20B',
+					platform : '85hjue2RlS3F74mn',
+					reason : 'o7sjYZ3CQ21qPAn0',
+					text : 'VwjgS7uTHznMA9se',
 				),
 			),
-			bot_inline_placeholder : 'Fl1rteRuysfboWI5',
-			lang_code : 'TXLJghd8qf01PYon',
+			bot_inline_placeholder : 'FN7H61cv0LMwaKZe',
+			lang_code : 'gkPuSR3XsWjmFtH4',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -111,20 +111,20 @@ $storiesStoryViews = $client->stories->storyViews(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 34,
+				max_id : 25,
 			),
 			color : $client->peerColor(
-				color : 27,
-				background_emoji_id : -422776615983965006,
+				color : 20,
+				background_emoji_id : 5473501837599556477,
 			),
 			profile_color : $client->peerColor(
-				color : 46,
-				background_emoji_id : 3771717083458044650,
+				color : 18,
+				background_emoji_id : -4338209713354148359,
 			),
-			bot_active_users : 33,
-			bot_verification_icon : -1412156180597354564,
-			send_paid_messages_stars : -7650274930774684673,
-			linked_community_id : -6470626549138158615,
+			bot_active_users : 68,
+			bot_verification_icon : -4744100522702233085,
+			send_paid_messages_stars : -7246290189229920295,
+			linked_community_id : 4513084502372798503,
 		),
 	),
 );

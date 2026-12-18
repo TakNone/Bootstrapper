@@ -2,7 +2,7 @@
 
 **Description** : *Keywords for a certain sticker*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stickerKeyword#fcfeb29c document_id:long keyword:Vector<string> = StickerKeyword;
@@ -29,7 +29,7 @@ stickerKeyword#fcfeb29c document_id:long keyword:Vector<string> = StickerKeyword
 
 ```php
 $stickerKeyword = $client->stickerKeyword(
-	document_id : -2081879945063790405,
-	keyword : array('haKzTPVQgRFXtDxu'),
+	document_id : -977271929374496269,
+	keyword : array('Xjf5WZaLSiHcAydr'),
 );
 ```

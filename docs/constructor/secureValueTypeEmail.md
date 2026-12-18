@@ -2,7 +2,7 @@
 
 **Description** : *Email*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureValueTypeEmail#8e3ca7ee = SecureValueType;

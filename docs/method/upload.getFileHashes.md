@@ -2,7 +2,7 @@
 
 **Description** : *Get SHA256 hashes for verifying downloaded files*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 upload.getFileHashes#9156982a location:InputFileLocation offset:long = Vector<FileHash>;
@@ -38,9 +38,9 @@ upload.getFileHashes#9156982a location:InputFileLocation offset:long = Vector<Fi
 ```php
 $fileHash = $client->upload->getFileHashes(
 	location : $client->inputFileLocation(
-		volume_id : 7352451231023722323,
-		local_id : 77,
-		secret : 6881820178356029802,
+		volume_id : 8557368670470609367,
+		local_id : 79,
+		secret : -3072964585711454816,
 		file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	),
 	offset : 0,

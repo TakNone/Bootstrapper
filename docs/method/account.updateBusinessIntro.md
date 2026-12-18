@@ -2,7 +2,7 @@
 
 **Description** : *Set or remove the Telegram Business introduction &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.updateBusinessIntro#a614d034 flags:# intro:flags.0?InputBusinessIntro = Bool;
@@ -30,8 +30,8 @@ account.updateBusinessIntro#a614d034 flags:# intro:flags.0?InputBusinessIntro = 
 ```php
 $bool = $client->account->updateBusinessIntro(
 	intro : $client->inputBusinessIntro(
-		title : 'Rm25YUZDcoQu78g1',
-		description : '2RuKrFNB3svwghxf',
+		title : 'u65KT9UPokJjL2tp',
+		description : 'qaBPrhY2z9IcQGDF',
 		sticker : $client->inputDocumentEmpty(),
 	),
 );

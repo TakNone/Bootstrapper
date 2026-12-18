@@ -2,7 +2,7 @@
 
 **Description** : *Check whether we can post stories as the specified peer*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.canSendStory#30eb63f0 peer:InputPeer = stories.CanSendStoryCount;

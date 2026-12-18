@@ -2,7 +2,7 @@
 
 **Description** : *Represents a tab of a profile page &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 profileTabPosts#b98cd696 = ProfileTab;

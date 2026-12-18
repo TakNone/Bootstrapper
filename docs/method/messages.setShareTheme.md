@@ -1,6 +1,6 @@
 # messages.setShareTheme
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.setShareTheme#698a9b1a peer:InputPeer theme:ShareTheme = Bool;

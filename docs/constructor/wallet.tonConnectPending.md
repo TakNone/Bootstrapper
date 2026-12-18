@@ -1,6 +1,6 @@
 # wallet.tonConnectPending
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectPending#85c0f124 session:TonConnectSession requests:Vector<TonConnectRequest> = wallet.TonConnectPending;
@@ -31,18 +31,18 @@ $walletTonConnectPending = $client->wallet->tonConnectPending(
 		pending : true,
 		closing : true,
 		closed : true,
-		id : -4238853018865276451,
-		dapp_client_id : '1Nu6ejPqr8lJziaY',
-		client_id : 'dI7huiRYnV6FfDsx',
+		id : 2702876950553264408,
+		dapp_client_id : 'qwPOv41auA5i27kX',
+		client_id : 'VNqwHj0gkX2RhLQv',
 		nonce : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		manifest : $client->tonConnectManifest(
 			url : 'https://docs.liveproto.dev',
-			name : '0x3khZFEzLd2ocjW',
+			name : 'Lk4tZxhG01A7MW85',
 			icon : $client->webDocument(
 				url : 'https://docs.liveproto.dev',
-				access_hash : 6818558708491229838,
-				size : 48,
-				mime_type : 'PgsJC3TYKmOtoGNS',
+				access_hash : 6339538743435180198,
+				size : 87,
+				mime_type : 'YQvLVZ4Rw93OuWpr',
 				attributes : array(
 					$client->documentAttributeImageSize(...),
 					$client->documentAttributeAnimated(...),
@@ -55,17 +55,17 @@ $walletTonConnectPending = $client->wallet->tonConnectPending(
 				),
 			),
 		),
-		manifest_error : 24,
-		date : 84,
+		manifest_error : 99,
+		date : 25,
 	),
 	requests : array(
 		$client->tonConnectRequest(
-			session_id : 5791985927033837796,
-			msg_id : 12,
+			session_id : 2567668878959307710,
+			msg_id : 48,
 			body : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-			expires : 34,
-			topic : 'vHLaxS0RWzCyKb4N',
-			trace_id : '7nzvZasiIKuXQT5c',
+			expires : 61,
+			topic : 'tWnEJIAuYjo3wNqc',
+			trace_id : 'N3HXY9bIJOFxdWre',
 		),
 	),
 );

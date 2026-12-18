@@ -2,7 +2,7 @@
 
 **Description** : *Configuring parameters did not change*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.dhConfigNotModified#c0e24635 random:bytes = messages.DhConfig;

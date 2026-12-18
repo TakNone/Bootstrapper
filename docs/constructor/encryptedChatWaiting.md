@@ -2,7 +2,7 @@
 
 **Description** : *Chat waiting for approval of second participant*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 encryptedChatWaiting#66b25953 id:int access_hash:long date:int admin_id:long participant_id:long = EncryptedChat;
@@ -32,10 +32,10 @@ encryptedChatWaiting#66b25953 id:int access_hash:long date:int admin_id:long par
 
 ```php
 $encryptedChat = $client->encryptedChatWaiting(
-	id : 41,
-	access_hash : -7697459265341376646,
-	date : 66,
-	admin_id : 5861060512629547080,
-	participant_id : -471195242445175988,
+	id : 83,
+	access_hash : 1400406608501796759,
+	date : 55,
+	admin_id : 375500585768827308,
+	participant_id : 8061729885578971110,
 );
 ```

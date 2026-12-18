@@ -2,7 +2,7 @@
 
 **Description** : *Position on a photo where a mask should be placed when attaching stickers to media &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 maskCoords#aed6dbb2 n:int x:double y:double zoom:double = MaskCoords;
@@ -31,9 +31,9 @@ maskCoords#aed6dbb2 n:int x:double y:double zoom:double = MaskCoords;
 
 ```php
 $maskCoords = $client->maskCoords(
-	n : 57,
-	x : 1202587.9189453125,
-	y : -347334.6875,
-	zoom : 1128033.7216796875,
+	n : 48,
+	x : -683813.1962890625,
+	y : -1091940.80078125,
+	zoom : 158252.37890625,
 );
 ```

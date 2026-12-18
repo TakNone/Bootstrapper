@@ -2,7 +2,7 @@
 
 **Description** : *Abort a pending 2FA password reset, see here for more info &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.declinePasswordReset#4c9409f6 = Bool;

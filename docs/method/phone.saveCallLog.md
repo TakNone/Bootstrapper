@@ -2,7 +2,7 @@
 
 **Description** : *Deprecated: send libtgvoip phone call debug information*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 phone.saveCallLog#41248786 peer:InputPhoneCall file:InputFile = Bool;
@@ -38,8 +38,8 @@ phone.saveCallLog#41248786 peer:InputPhoneCall file:InputFile = Bool;
 ```php
 $bool = $client->phone->saveCallLog(
 	peer : $client->inputPhoneCall(
-		id : 899175745797256177,
-		access_hash : -6704629745645981339,
+		id : 4070947619634160439,
+		access_hash : -5881979135076809784,
 	),
 	file : $client->upload_file(path : 'file.png'),
 );

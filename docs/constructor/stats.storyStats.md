@@ -2,7 +2,7 @@
 
 **Description** : *Contains statistics about a story*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stats.storyStats#50cd067c views_graph:StatsGraph reactions_by_emotion_graph:StatsGraph = stats.StoryStats;
@@ -30,10 +30,10 @@ stats.storyStats#50cd067c views_graph:StatsGraph reactions_by_emotion_graph:Stat
 ```php
 $statsStoryStats = $client->stats->storyStats(
 	views_graph : $client->statsGraphAsync(
-		token : 'ItZrkbUfDNQaOe0T',
+		token : 'BzDYA8XULClPtNqx',
 	),
 	reactions_by_emotion_graph : $client->statsGraphAsync(
-		token : 'bmlvN01cFp9t6dLV',
+		token : 'LAcm567OtoBQdVKX',
 	),
 );
 ```

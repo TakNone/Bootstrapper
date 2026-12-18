@@ -2,7 +2,7 @@
 
 **Description** : *Bots only: a user has changed their reactions on a message with public reactions*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotMessageReaction#ac21d3ce peer:Peer msg_id:int date:int actor:Peer old_reactions:Vector<Reaction> new_reactions:Vector<Reaction> qts:int = Update;
@@ -35,33 +35,33 @@ updateBotMessageReaction#ac21d3ce peer:Peer msg_id:int date:int actor:Peer old_r
 ```php
 $update = $client->updateBotMessageReaction(
 	peer : $client->peerUser(
-		user_id : 8283880440464686486,
+		user_id : 9043289086442020250,
 	),
-	msg_id : 28,
-	date : 50,
+	msg_id : 13,
+	date : 55,
 	actor : $client->peerUser(
-		user_id : 8556246671873570535,
+		user_id : -2919295645039134748,
 	),
 	old_reactions : array(
 		$client->reactionEmpty(),
 		$client->reactionEmoji(
-			emoticon : '6vDhm0H4apNUiISC',
+			emoticon : '0seqgUctohPvr54S',
 		),
 		$client->reactionCustomEmoji(
-			document_id : 3798295104827184064,
+			document_id : 663632211996138092,
 		),
 		$client->reactionPaid(),
 	),
 	new_reactions : array(
 		$client->reactionEmpty(),
 		$client->reactionEmoji(
-			emoticon : 'YWazRgvtFd1KI3cu',
+			emoticon : 'XnN6hz9dsvw0YlK8',
 		),
 		$client->reactionCustomEmoji(
-			document_id : 1746612112641949772,
+			document_id : -3820624174260108600,
 		),
 		$client->reactionPaid(),
 	),
-	qts : 11,
+	qts : 48,
 );
 ```

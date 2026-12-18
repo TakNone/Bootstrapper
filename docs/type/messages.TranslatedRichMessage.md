@@ -1,6 +1,6 @@
 # messages.TranslatedRichMessage
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.translatedRichMessage#4203998f result:Vector<RichMessage> = messages.TranslatedRichMessage;

@@ -2,7 +2,7 @@
 
 **Description** : *Specifies a chat theme &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputChatThemeEmpty#83268483 = InputChatTheme;

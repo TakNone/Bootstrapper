@@ -2,7 +2,7 @@
 
 **Description** : *The list of favorited stickers was changed, the client should call messages\.getFavedStickers to refetch the new list*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateFavedStickers#e511996d = Update;

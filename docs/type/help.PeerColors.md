@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about multiple color palettes &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.peerColorsNotModified#2ba1f5ce = help.PeerColors;

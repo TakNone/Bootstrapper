@@ -2,7 +2,7 @@
 
 **Description** : *Invoice*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaInvoice#f6a548d3 flags:# shipping_address_requested:flags.1?true test:flags.3?true title:string description:string photo:flags.0?WebDocument receipt_msg_id:flags.2?int currency:string total_amount:long start_param:string extended_media:flags.4?MessageExtendedMedia = MessageMedia;
@@ -40,71 +40,71 @@ messageMediaInvoice#f6a548d3 flags:# shipping_address_requested:flags.1?true tes
 $messageMedia = $client->messageMediaInvoice(
 	shipping_address_requested : true,
 	test : true,
-	title : 'NUVsJio6ItWS0CkQ',
-	description : 'GdjmahL1A3BT4Yus',
+	title : 'dUWVfbA15IovM2tj',
+	description : 'c7KAiZyJwgY81PHB',
 	photo : $client->webDocument(
 		url : 'https://docs.liveproto.dev',
-		access_hash : -4710512864433815133,
-		size : 95,
-		mime_type : '59fFSoZLONwM3Ri7',
+		access_hash : 3703700017862410577,
+		size : 85,
+		mime_type : 'xBSrd3RiyJK9VuWl',
 		attributes : array(
 			$client->documentAttributeImageSize(
-				w : 24,
-				h : 69,
+				w : 3,
+				h : 75,
 			),
 			$client->documentAttributeAnimated(),
 			$client->documentAttributeSticker(
 				mask : true,
-				alt : 'eo3UtIMCBm8Vw25Q',
+				alt : 'DzWfnyis0HpbK35X',
 				stickerset : $client->inputStickerSetEmpty(),
 				mask_coords : $client->maskCoords(
-					n : 30,
-					x : -1284497.30859375,
-					y : 1629062.333984375,
-					zoom : 958623.8798828125,
+					n : 28,
+					x : 95451.4736328125,
+					y : -573022.458984375,
+					zoom : -1765781.9794921875,
 				),
 			),
 			$client->documentAttributeVideo(
 				round_message : true,
 				supports_streaming : true,
 				nosound : true,
-				duration : -165372.89453125,
-				w : 66,
-				h : 35,
-				preload_prefix_size : 0,
-				video_start_ts : -669698.5537109375,
-				video_codec : 'Ab1J9lrGdWT7PEV4',
+				duration : 308409.205078125,
+				w : 34,
+				h : 67,
+				preload_prefix_size : 18,
+				video_start_ts : 1918527.458984375,
+				video_codec : '5k4V27u08sJhH1oO',
 			),
 			$client->documentAttributeAudio(
 				voice : true,
-				duration : 31,
-				title : '0SMcamuI2RQeWLTZ',
-				performer : 'ZKfLSHAte2RclMYD',
+				duration : 55,
+				title : 'MUiq9pBumYI8ho54',
+				performer : 'BoTraxg14fLsqwMi',
 				waveform : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 			$client->documentAttributeFilename(
-				file_name : 'LoahyfYtmJMiFrbD',
+				file_name : 'uM4znceApGh6Qd2W',
 			),
 			$client->documentAttributeHasStickers(),
 			$client->documentAttributeCustomEmoji(
 				free : true,
 				text_color : true,
-				alt : 'dP9yXYmStBfO10MQ',
+				alt : 'ECjmD3Suv7apK52d',
 				stickerset : $client->inputStickerSetEmpty(),
 			),
 		),
 	),
-	receipt_msg_id : 22,
-	currency : 'z9MeNUownKpdYVxX',
-	total_amount : 3300097470025531020,
-	start_param : 'T5AxKNJEH9G4jRP8',
+	receipt_msg_id : 2,
+	currency : 'MmhY7o2SWi9tCzAu',
+	total_amount : -5187090137236409775,
+	start_param : 'crp1YhCqUWlKIJMG',
 	extended_media : $client->messageExtendedMediaPreview(
-		w : 79,
-		h : 93,
+		w : 38,
+		h : 19,
 		thumb : $client->photoSizeEmpty(
-			type : '08baETdycIBUgovH',
+			type : 'KolrnyCJSET2BQMu',
 		),
-		video_duration : 29,
+		video_duration : 23,
 	),
 );
 ```

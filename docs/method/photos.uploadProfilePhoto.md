@@ -2,7 +2,7 @@
 
 **Description** : *Updates current user profile photo*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 photos.uploadProfilePhoto#388a3b5 flags:# fallback:flags.3?true bot:flags.5?InputUser file:flags.0?InputFile video:flags.1?InputFile video_start_ts:flags.2?double video_emoji_markup:flags.4?VideoSize = photos.Photo;
@@ -57,13 +57,13 @@ $photosPhoto = $client->photos->uploadProfilePhoto(
 	bot : $client->get_input_user(user : '@TakNone'),
 	file : $client->upload_file(path : 'file.png'),
 	video : $client->upload_file(path : 'file.png'),
-	video_start_ts : 2042594.9912109375,
+	video_start_ts : -1331657.482421875,
 	video_emoji_markup : $client->videoSize(
-		type : '3vDpeKYXId1yT9EB',
-		w : 59,
-		h : 48,
-		size : 19,
-		video_start_ts : 2054219.8544921875,
+		type : 'eRlCrgf4HoFQUWbp',
+		w : 94,
+		h : 19,
+		size : 29,
+		video_start_ts : -1817272.15625,
 	),
 );
 ```

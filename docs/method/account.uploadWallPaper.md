@@ -2,7 +2,7 @@
 
 **Description** : *Create and upload a new wallpaper*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.uploadWallPaper#e39a8f03 flags:# for_chat:flags.0?true file:InputFile mime_type:string settings:WallPaperSettings = WallPaper;
@@ -43,17 +43,17 @@ account.uploadWallPaper#e39a8f03 flags:# for_chat:flags.0?true file:InputFile mi
 $wallPaper = $client->account->uploadWallPaper(
 	for_chat : true,
 	file : $client->upload_file(path : 'file.png'),
-	mime_type : 'HplryBDI8oQ4fbJe',
+	mime_type : 'vpA2ErWQGmFuHfKC',
 	settings : $client->wallPaperSettings(
 		blur : true,
 		motion : true,
-		background_color : 99,
-		second_background_color : 49,
-		third_background_color : 89,
-		fourth_background_color : 32,
-		intensity : 9,
-		rotation : 74,
-		emoticon : 'j5lhSZTLWftFmr9e',
+		background_color : 23,
+		second_background_color : 82,
+		third_background_color : 68,
+		fourth_background_color : 38,
+		intensity : 66,
+		rotation : 79,
+		emoticon : 'LzJhvrIXZAegKjdW',
 	),
 );
 ```

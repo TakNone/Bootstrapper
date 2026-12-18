@@ -2,7 +2,7 @@
 
 **Description** : *Open a bot mini app, sending over user information after user confirmation*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.requestWebView#269dc2c1 flags:# from_bot_menu:flags.4?true silent:flags.5?true compact:flags.7?true fullscreen:flags.8?true peer:InputPeer bot:InputUser url:flags.1?string start_param:flags.3?string theme_params:flags.2?DataJSON platform:string reply_to:flags.0?InputReplyTo send_as:flags.13?InputPeer = WebViewResult;
@@ -65,106 +65,106 @@ $webViewResult = $client->messages->requestWebView(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 	bot : $client->get_input_user(user : '@TakNone'),
 	url : 'https://docs.liveproto.dev',
-	start_param : '1C8FLUzq4gGc3IVN',
+	start_param : 'LRCOQ4JyVpNb6kUl',
 	theme_params : $client->dataJSON(
-		data : 'tO1VoYAbShZQJLef',
+		data : 'QzjB2tgudPWiqvUG',
 	),
-	platform : '6VQMqr2ivPoE3fjg',
+	platform : 'jFfQZcLaJV7uAMWy',
 	reply_to : $client->inputReplyToMessage(
-		reply_to_msg_id : 32,
-		top_msg_id : 78,
+		reply_to_msg_id : 7,
+		top_msg_id : 48,
 		reply_to_peer_id : $client->get_input_peer(peer : '@LiveProtoChat'),
-		quote_text : 'iywI365nqzgORVLZ',
+		quote_text : 'B8FJS3lkA4oETMyU',
 		quote_entities : array(
 			$client->messageEntityUnknown(
 				offset : 0,
-				length : 85,
+				length : 78,
 			),
 			$client->messageEntityMention(
 				offset : 0,
-				length : 60,
+				length : 16,
 			),
 			$client->messageEntityHashtag(
 				offset : 0,
-				length : 80,
+				length : 98,
 			),
 			$client->messageEntityBotCommand(
 				offset : 0,
-				length : 70,
+				length : 40,
 			),
 			$client->messageEntityUrl(
 				offset : 0,
-				length : 48,
+				length : 40,
 			),
 			$client->messageEntityEmail(
 				offset : 0,
-				length : 47,
+				length : 43,
 			),
 			$client->messageEntityBold(
 				offset : 0,
-				length : 0,
+				length : 58,
 			),
 			$client->messageEntityItalic(
 				offset : 0,
-				length : 2,
+				length : 87,
 			),
 			$client->messageEntityCode(
 				offset : 0,
-				length : 93,
+				length : 7,
 			),
 			$client->messageEntityPre(
 				offset : 0,
-				length : 71,
-				language : 'txGVsWX5RcqJ0rDF',
+				length : 28,
+				language : '74L6wkPy3saz5VqR',
 			),
 			$client->messageEntityTextUrl(
 				offset : 0,
-				length : 72,
+				length : 41,
 				url : 'https://docs.liveproto.dev',
 			),
 			$client->messageEntityMentionName(
 				offset : 0,
-				length : 58,
-				user_id : -3968070764818012341,
+				length : 57,
+				user_id : 3373081238978913768,
 			),
 			$client->inputMessageEntityMentionName(
 				offset : 0,
-				length : 96,
+				length : 30,
 				user_id : $client->get_input_user(user : '@TakNone'),
 			),
 			$client->messageEntityPhone(
 				offset : 0,
-				length : 71,
+				length : 31,
 			),
 			$client->messageEntityCashtag(
 				offset : 0,
-				length : 76,
+				length : 47,
 			),
 			$client->messageEntityUnderline(
 				offset : 0,
-				length : 72,
+				length : 2,
 			),
 			$client->messageEntityStrike(
 				offset : 0,
-				length : 23,
+				length : 76,
 			),
 			$client->messageEntityBankCard(
 				offset : 0,
-				length : 80,
+				length : 78,
 			),
 			$client->messageEntitySpoiler(
 				offset : 0,
-				length : 28,
+				length : 33,
 			),
 			$client->messageEntityCustomEmoji(
 				offset : 0,
-				length : 18,
-				document_id : -2101065975380221819,
+				length : 1,
+				document_id : -7956065432423572890,
 			),
 			$client->messageEntityBlockquote(
 				collapsed : true,
 				offset : 0,
-				length : 79,
+				length : 47,
 			),
 			$client->messageEntityFormattedDate(
 				relative : true,
@@ -174,35 +174,35 @@ $webViewResult = $client->messages->requestWebView(
 				long_date : true,
 				day_of_week : true,
 				offset : 0,
-				length : 76,
-				date : 49,
+				length : 40,
+				date : 94,
 			),
 			$client->messageEntityDiffInsert(
 				offset : 0,
-				length : 6,
+				length : 85,
 			),
 			$client->messageEntityDiffReplace(
 				offset : 0,
-				length : 86,
-				old_text : 'W2Tdw34Xs8U6NcRf',
+				length : 12,
+				old_text : 'vaFn4IK2xNkqEALj',
 			),
 			$client->messageEntityDiffDelete(
 				offset : 0,
-				length : 7,
+				length : 9,
 			),
 			$client->messageEntityTonAddress(
 				offset : 0,
-				length : 42,
+				length : 68,
 			),
 		),
-		quote_offset : 98,
+		quote_offset : 32,
 		monoforum_peer_id : $client->get_input_peer(peer : '@LiveProtoChat'),
-		todo_item_id : 78,
+		todo_item_id : 45,
 		poll_option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		quote_rich : array(
 			$client->textEmpty(),
 			$client->textPlain(
-				text : 'EPAeqZGc5pYUi4g6',
+				text : '5gxvbosuQTMhSfZL',
 			),
 			$client->textBold(
 				text : $client->textEmpty(),
@@ -222,7 +222,7 @@ $webViewResult = $client->messages->requestWebView(
 			$client->textUrl(
 				text : $client->textEmpty(),
 				url : 'https://docs.liveproto.dev',
-				webpage_id : 8260939438894876936,
+				webpage_id : -7376405516487181922,
 			),
 			$client->textEmail(
 				text : $client->textEmpty(),
@@ -232,7 +232,7 @@ $webViewResult = $client->messages->requestWebView(
 				texts : array(
 					$client->textEmpty(),
 					$client->textPlain(
-						text : 'oy3cIEvH0zUlFRdO',
+						text : 'J47isFxWVBE3I2CD',
 					),
 					$client->textBold(
 						text : $client->textEmpty(...),
@@ -252,7 +252,7 @@ $webViewResult = $client->messages->requestWebView(
 					$client->textUrl(
 						text : $client->textEmpty(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 8962412197568194839,
+						webpage_id : -3703896089928552130,
 					),
 					$client->textEmail(
 						text : $client->textEmpty(...),
@@ -308,20 +308,20 @@ $webViewResult = $client->messages->requestWebView(
 						phone : '+1234567890',
 					),
 					$client->textImage(
-						document_id : 2286249370695424174,
-						w : 66,
-						h : 76,
+						document_id : -283621105013668312,
+						w : 74,
+						h : 38,
 					),
 					$client->textAnchor(
 						text : $client->textEmpty(...),
-						name : 'huLNrwFCKSOX7qTE',
+						name : 'uMjQgzlLRkEPdYAs',
 					),
 					$client->textMath(
-						source : 'XHOJAuj98mht1EVN',
+						source : '3RSeC5sgzhdrBOaw',
 					),
 					$client->textCustomEmoji(
-						document_id : 2901107090376939693,
-						alt : 'pojv0c62YK5P8JLt',
+						document_id : 751234728055212483,
+						alt : 'hIimV7onKpyFAuRH',
 					),
 					$client->textSpoiler(
 						text : $client->textEmpty(...),
@@ -352,7 +352,7 @@ $webViewResult = $client->messages->requestWebView(
 					),
 					$client->textMentionName(
 						text : $client->textEmpty(...),
-						user_id : -3818097403877050641,
+						user_id : 1302372601994557271,
 					),
 					$client->textDate(
 						relative : true,
@@ -362,7 +362,7 @@ $webViewResult = $client->messages->requestWebView(
 						long_date : true,
 						day_of_week : true,
 						text : $client->textEmpty(...),
-						date : 19,
+						date : 96,
 					),
 					$client->textDiff(
 						text : $client->textEmpty(...),
@@ -392,20 +392,20 @@ $webViewResult = $client->messages->requestWebView(
 				phone : '+1234567890',
 			),
 			$client->textImage(
-				document_id : 4006829745036214496,
-				w : 10,
-				h : 11,
+				document_id : 8571764341739511868,
+				w : 49,
+				h : 59,
 			),
 			$client->textAnchor(
 				text : $client->textEmpty(),
-				name : 'OQIenAJVDtM2r315',
+				name : 'xIrZGD9Av8jqtfsC',
 			),
 			$client->textMath(
-				source : 'lMWmyQT7s0Rr6u4L',
+				source : 'Td0gMDjCQchknImf',
 			),
 			$client->textCustomEmoji(
-				document_id : 2187393214890676448,
-				alt : '5Qyq8xpTfwoLIDeK',
+				document_id : -1479537119449762265,
+				alt : '6Bax8VKDduOiQ3r5',
 			),
 			$client->textSpoiler(
 				text : $client->textEmpty(),
@@ -436,7 +436,7 @@ $webViewResult = $client->messages->requestWebView(
 			),
 			$client->textMentionName(
 				text : $client->textEmpty(),
-				user_id : -3287811872682655765,
+				user_id : 560413698274827345,
 			),
 			$client->textDate(
 				relative : true,
@@ -446,7 +446,7 @@ $webViewResult = $client->messages->requestWebView(
 				long_date : true,
 				day_of_week : true,
 				text : $client->textEmpty(),
-				date : 43,
+				date : 74,
 			),
 			$client->textDiff(
 				text : $client->textEmpty(),

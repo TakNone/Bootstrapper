@@ -2,7 +2,7 @@
 
 **Description** : *Represents a monoforum topic &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 monoForumDialog#64407ea7 flags:# unread_mark:flags.3?true nopaid_messages_exception:flags.4?true peer:Peer top_message:int read_inbox_max_id:int read_outbox_max_id:int unread_count:int unread_reactions_count:int draft:flags.1?DraftMessage = SavedDialog;
@@ -40,15 +40,23 @@ $savedDialog = $client->monoForumDialog(
 	unread_mark : true,
 	nopaid_messages_exception : true,
 	peer : $client->peerUser(
-		user_id : 4982785217828068818,
+		user_id : -5897201805806420983,
 	),
-	top_message : 42,
-	read_inbox_max_id : 39,
-	read_outbox_max_id : 68,
-	unread_count : 100,
-	unread_reactions_count : 9,
+	top_message : 57,
+	read_inbox_max_id : 11,
+	read_outbox_max_id : 17,
+	unread_count : 18,
+	unread_reactions_count : 12,
 	draft : $client->draftMessageEmpty(
-		date : 82,
+		date : 66,
+		ai_style : $client->inputAiComposeStyle(
+			emojify : true,
+			proofread : true,
+			tone : $client->inputAiComposeToneDefault(
+				tone : 'yCneEAFu5gwBWVlH',
+			),
+			to_lang : 'gu7EKfrFNjwplOJ6',
+		),
 	),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Contains info about a color palette &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.peerColorOption#adec6ebe flags:# hidden:flags.0?true color_id:int colors:flags.1?help.PeerColorSet dark_colors:flags.2?help.PeerColorSet channel_min_level:flags.3?int group_min_level:flags.4?int = help.PeerColorOption;
@@ -35,14 +35,14 @@ help.peerColorOption#adec6ebe flags:# hidden:flags.0?true color_id:int colors:fl
 ```php
 $helpPeerColorOption = $client->help->peerColorOption(
 	hidden : true,
-	color_id : 85,
+	color_id : 34,
 	colors : $client->help->peerColorSet(
-		colors : array(26),
+		colors : array(100),
 	),
 	dark_colors : $client->help->peerColorSet(
-		colors : array(39),
+		colors : array(46),
 	),
-	channel_min_level : 48,
-	group_min_level : 22,
+	channel_min_level : 40,
+	group_min_level : 5,
 );
 ```

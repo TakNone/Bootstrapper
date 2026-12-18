@@ -1,6 +1,6 @@
 # wallet.enableBackup
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.enableBackup#4500c525 flags:# parts:Vector<bytes> new_public_key:flags.1?bytes proof:flags.2?WalletOwnershipProof = WalletState;
@@ -32,7 +32,7 @@ $walletState = $client->wallet->enableBackup(
 	parts : array("\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f"),
 	new_public_key : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	proof : $client->walletOwnershipProof(
-		timestamp : 64,
+		timestamp : 61,
 		signature : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	),
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Paid media, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaPaidMedia#a8852491 stars_amount:long extended_media:Vector<MessageExtendedMedia> = MessageMedia;
@@ -29,15 +29,15 @@ messageMediaPaidMedia#a8852491 stars_amount:long extended_media:Vector<MessageEx
 
 ```php
 $messageMedia = $client->messageMediaPaidMedia(
-	stars_amount : 4576366139885486457,
+	stars_amount : 5419225451599312904,
 	extended_media : array(
 		$client->messageExtendedMediaPreview(
-			w : 15,
-			h : 4,
+			w : 6,
+			h : 37,
 			thumb : $client->photoSizeEmpty(
-				type : '7XTjm9rpOZ0dyeUu',
+				type : 'IhfvCrTX4s9kOlgj',
 			),
-			video_duration : 30,
+			video_duration : 82,
 		),
 		$client->messageExtendedMedia(
 			media : $client->messageMediaEmpty(),

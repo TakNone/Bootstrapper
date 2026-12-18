@@ -2,7 +2,7 @@
 
 **Description** : *Type of verification code that will be sent next if you call the resendCode method*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.codeTypeSms#72a3158c = auth.CodeType;

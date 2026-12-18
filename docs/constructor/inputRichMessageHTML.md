@@ -1,6 +1,6 @@
 # inputRichMessageHTML
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputRichMessageHTML#dacb836a flags:# rtl:flags.0?true noautolink:flags.1?true html:string files:flags.2?Vector<InputRichFile> = InputRichMessage;
@@ -32,14 +32,14 @@ inputRichMessageHTML#dacb836a flags:# rtl:flags.0?true noautolink:flags.1?true h
 $inputRichMessage = $client->inputRichMessageHTML(
 	rtl : true,
 	noautolink : true,
-	html : 'K8N9ZfeECYldOzc6',
+	html : 'Pn2uVJQXzCKfpRw5',
 	files : array(
 		$client->inputRichFilePhoto(
-			id : 'cWAxVfKuvs9RXDkl',
+			id : 'AaHdL7ig3Dvs5Kcn',
 			photo : $client->inputPhotoEmpty(),
 		),
 		$client->inputRichFileDocument(
-			id : 'CVPwS8ZaOszft40v',
+			id : 'tDS3RVYO9iaTMAwq',
 			document : $client->inputDocumentEmpty(),
 		),
 	),

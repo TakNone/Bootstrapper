@@ -2,7 +2,7 @@
 
 **Description** : *Bot owners only, fetch main mini app preview information, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.getPreviewInfo#423ab3ad bot:InputUser lang_code:string = bots.PreviewInfo;
@@ -38,6 +38,6 @@ bots.getPreviewInfo#423ab3ad bot:InputUser lang_code:string = bots.PreviewInfo;
 ```php
 $botsPreviewInfo = $client->bots->getPreviewInfo(
 	bot : $client->get_input_user(user : '@TakNone'),
-	lang_code : 'QhPmn3A5y2wF7OSg',
+	lang_code : 'd6XPGMp7RJut4h3o',
 );
 ```

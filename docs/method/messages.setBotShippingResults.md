@@ -2,7 +2,7 @@
 
 **Description** : *If you sent an invoice requesting a shipping address and the parameter is\_flexible was specified, the bot will receive an updateBotShippingQuery update\. Use this method to reply to shipping queries*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.setBotShippingResults#e5f672fa flags:# query_id:long error:flags.0?string shipping_options:flags.1?Vector<ShippingOption> = Bool;
@@ -40,16 +40,16 @@ messages.setBotShippingResults#e5f672fa flags:# query_id:long error:flags.0?stri
 
 ```php
 $bool = $client->messages->setBotShippingResults(
-	query_id : -8452900326937484626,
-	error : '0ClRVOjkuztfxoWc',
+	query_id : -3447553392751051298,
+	error : 'nKMm7PLeCBF3ySdg',
 	shipping_options : array(
 		$client->shippingOption(
-			id : 'wSiQPcKVXehH291B',
-			title : 'lC04c2XSrzus9JDI',
+			id : 'ue35GblW7JNPdytk',
+			title : '8N6VaKU2AP3jfI4g',
 			prices : array(
 				$client->labeledPrice(
-					label : 'g9XP7ZkuNE06MQsv',
-					amount : 4896156492317216796,
+					label : 'BX2tU7fwYzGMCuh8',
+					amount : 5646210021708438606,
 				),
 			),
 		),

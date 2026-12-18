@@ -1,6 +1,6 @@
 # auth.initFirebasePnvLogin
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 auth.initFirebasePnvLogin#644f15c0 flags:# except_ids:flags.0?Vector<long> api_id:int api_hash:string = auth.FirebasePnvIntent;
@@ -29,8 +29,8 @@ auth.initFirebasePnvLogin#644f15c0 flags:# except_ids:flags.0?Vector<long> api_i
 
 ```php
 $authFirebasePnvIntent = $client->auth->initFirebasePnvLogin(
-	except_ids : array(3671150435191710004),
-	api_id : 85,
-	api_hash : '5hIQdo3plxLj7AmU',
+	except_ids : array(3029946340254580830),
+	api_id : 25,
+	api_hash : 'Xm7SkyAzshWdN0qt',
 );
 ```

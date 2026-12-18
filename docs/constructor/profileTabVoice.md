@@ -2,7 +2,7 @@
 
 **Description** : *Represents the voice messages tab of a profile page*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 profileTabVoice#e477092e = ProfileTab;

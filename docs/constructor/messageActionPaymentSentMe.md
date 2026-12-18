@@ -2,7 +2,7 @@
 
 **Description** : *A user just sent a payment to me \(a bot\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionPaymentSentMe#ffa00ccc flags:# recurring_init:flags.2?true recurring_used:flags.3?true currency:string total_amount:long payload:bytes info:flags.0?PaymentRequestedInfo shipping_option_id:flags.1?string charge:PaymentCharge subscription_until_date:flags.4?int = MessageAction;
@@ -39,27 +39,27 @@ messageActionPaymentSentMe#ffa00ccc flags:# recurring_init:flags.2?true recurrin
 $messageAction = $client->messageActionPaymentSentMe(
 	recurring_init : true,
 	recurring_used : true,
-	currency : 'qN7g38RX4fc1Ot5v',
-	total_amount : 372685818688878093,
+	currency : 'f6i7nMl8ZASEKjG3',
+	total_amount : 6600833803505246706,
 	payload : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	info : $client->paymentRequestedInfo(
-		name : 'HNFk7b6ciQSjndJP',
+		name : 'Zrd8A6M9qWKScIRO',
 		phone : '+1234567890',
 		email : 'reply@liveproto.dev',
 		shipping_address : $client->postAddress(
-			street_line1 : 'TCl9F2brNhRwy6LJ',
-			street_line2 : 'Uqxgc3u0LMrhT98p',
-			city : '0xeS3pP5K7AnOkBu',
-			state : 'OY5IjDVgESBlcHeo',
-			country_iso2 : 'x2WDNPGtBZdsKbHf',
-			post_code : '7twRViOnudf45v6W',
+			street_line1 : 'ZsXTLaBl4KrzYG2V',
+			street_line2 : 'RcSB1pX9yVAekm8a',
+			city : 'XpA3CErcly4IFK7O',
+			state : 'Ty7Sf38XiubAQIpe',
+			country_iso2 : 'w4J3tGSC5bhTnjIf',
+			post_code : 'LCVnyeWhl985cbPE',
 		),
 	),
-	shipping_option_id : 'JpROZsoz3w4KTBjG',
+	shipping_option_id : 'igAKsLJqhPZv97oc',
 	charge : $client->paymentCharge(
-		id : 'dL2P8xygQwHsTYRW',
-		provider_charge_id : '9ijOnTkU7em1aVDF',
+		id : '0aenqTK49kUNMOJX',
+		provider_charge_id : 'bkg3u57Diq6XUFRj',
 	),
-	subscription_until_date : 24,
+	subscription_until_date : 3,
 );
 ```

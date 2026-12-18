@@ -2,7 +2,7 @@
 
 **Description** : *A message was received via a connected business chat &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateBotNewBusinessMessage#9ddb347c flags:# connection_id:string message:Message reply_to_message:flags.0?Message qts:int = Update;
@@ -32,19 +32,19 @@ updateBotNewBusinessMessage#9ddb347c flags:# connection_id:string message:Messag
 
 ```php
 $update = $client->updateBotNewBusinessMessage(
-	connection_id : 'phU06SMy7dCRmrVf',
+	connection_id : 'HaVsv1NzLl8JQwgu',
 	message : $client->messageEmpty(
-		id : 39,
+		id : 33,
 		peer_id : $client->peerUser(
-			user_id : 4104989526932400194,
+			user_id : -6822746684348565136,
 		),
 	),
 	reply_to_message : $client->messageEmpty(
-		id : 57,
+		id : 25,
 		peer_id : $client->peerUser(
-			user_id : 7561021793106747256,
+			user_id : 4250942799036422162,
 		),
 	),
-	qts : 100,
+	qts : 85,
 );
 ```

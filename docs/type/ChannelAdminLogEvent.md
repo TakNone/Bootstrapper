@@ -2,7 +2,7 @@
 
 **Description** : *An event in a channel admin log*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEvent#1fad68cd id:long date:int user_id:long action:ChannelAdminLogEventAction = ChannelAdminLogEvent;

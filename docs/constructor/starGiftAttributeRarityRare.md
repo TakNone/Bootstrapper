@@ -2,7 +2,7 @@
 
 **Description** : *Represents rare collectible gift attribute rarity*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftAttributeRarityRare#f08d516b = StarGiftAttributeRarity;

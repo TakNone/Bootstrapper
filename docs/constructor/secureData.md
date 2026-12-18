@@ -2,7 +2,7 @@
 
 **Description** : *Secure passport data, for more info see the passport docs &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureData#8aeabec3 data:bytes data_hash:bytes secret:bytes = SecureData;

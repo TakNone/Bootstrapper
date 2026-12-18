@@ -2,7 +2,7 @@
 
 **Description** : *Enable/disable top peers*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contacts.toggleTopPeers#8514bdda enabled:Bool = Bool;

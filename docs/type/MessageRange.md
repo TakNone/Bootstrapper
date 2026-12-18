@@ -2,7 +2,7 @@
 
 **Description** : *Indicates a range of chat messages*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageRange#ae30253 min_id:int max_id:int = MessageRange;

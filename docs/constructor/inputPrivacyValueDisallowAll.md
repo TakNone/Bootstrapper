@@ -2,7 +2,7 @@
 
 **Description** : *Disallow all*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPrivacyValueDisallowAll#d66b66c9 = InputPrivacyRule;

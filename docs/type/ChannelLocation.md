@@ -2,7 +2,7 @@
 
 **Description** : *Geographical location of supergroup \(geogroups\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelLocationEmpty#bfb5ad8b = ChannelLocation;

@@ -2,7 +2,7 @@
 
 **Description** : *Bot keyboard button*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 keyboardButton#2f67a72f flags:# style:flags.10?KeyboardButtonStyle text:string type:ButtonType = KeyboardButton;
@@ -35,9 +35,9 @@ $keyboardButton = $client->keyboardButton(
 		bg_primary : true,
 		bg_danger : true,
 		bg_success : true,
-		icon : 3808904906818365019,
+		icon : 5284797614948045178,
 	),
-	text : 'Hi9UjfbJeXLRcuNv',
+	text : 'wQKY9krJ1XVPFLvd',
 	type : $client->buttonTypeDefault(),
 );
 ```

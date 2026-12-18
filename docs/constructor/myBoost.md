@@ -2,7 +2,7 @@
 
 **Description** : *Contains information about a single boost slot &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 myBoost#c448415c flags:# slot:int peer:flags.0?Peer date:int expires:int cooldown_until_date:flags.1?int = MyBoost;
@@ -33,12 +33,12 @@ myBoost#c448415c flags:# slot:int peer:flags.0?Peer date:int expires:int cooldow
 
 ```php
 $myBoost = $client->myBoost(
-	slot : 28,
+	slot : 17,
 	peer : $client->peerUser(
-		user_id : 3249373702582130701,
+		user_id : -2626448342011320159,
 	),
-	date : 71,
-	expires : 40,
-	cooldown_until_date : 83,
+	date : 42,
+	expires : 18,
+	cooldown_until_date : 92,
 );
 ```

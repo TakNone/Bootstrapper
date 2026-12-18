@@ -2,7 +2,7 @@
 
 **Description** : *Some featured custom emoji stickers were marked as read*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateReadFeaturedEmojiStickers#fb4c496c = Update;

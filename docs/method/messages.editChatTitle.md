@@ -2,7 +2,7 @@
 
 **Description** : *Changes chat name and sends a service message on it*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.editChatTitle#73783ffd chat_id:long title:string = Updates;
@@ -41,7 +41,7 @@ messages.editChatTitle#73783ffd chat_id:long title:string = Updates;
 
 ```php
 $updates = $client->messages->editChatTitle(
-	chat_id : 7802065882417934095,
-	title : 'NKijarQZY01e7qdB',
+	chat_id : 1423634665961534391,
+	title : 'hm8OUCxiRzg63QGP',
 );
 ```

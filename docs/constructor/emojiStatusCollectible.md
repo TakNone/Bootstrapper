@@ -2,7 +2,7 @@
 
 **Description** : *An owned or hosted collectible gift &raquo; as emoji status*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emojiStatusCollectible#7184603b flags:# collectible_id:long document_id:long title:string slug:string pattern_document_id:long center_color:int edge_color:int pattern_color:int text_color:int until:flags.0?int = EmojiStatus;
@@ -38,15 +38,15 @@ emojiStatusCollectible#7184603b flags:# collectible_id:long document_id:long tit
 
 ```php
 $emojiStatus = $client->emojiStatusCollectible(
-	collectible_id : 6858301584063368344,
-	document_id : 5288526228101769082,
-	title : 'aqgKnwOhY2ij0H8L',
-	slug : 'A2yoDEuCsikXZlKh',
-	pattern_document_id : -7745250226397574937,
-	center_color : 37,
-	edge_color : 47,
-	pattern_color : 58,
-	text_color : 23,
-	until : 69,
+	collectible_id : 3443549059503382691,
+	document_id : -3549440593187749144,
+	title : 'brn24ulJQgiDZCxz',
+	slug : 'OhQPyFlc2BaJevw1',
+	pattern_document_id : -670826617364612293,
+	center_color : 66,
+	edge_color : 9,
+	pattern_color : 7,
+	text_color : 85,
+	until : 5,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Timezone information*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 timezone#ff9289f5 id:string name:string utc_offset:int = Timezone;
@@ -30,8 +30,8 @@ timezone#ff9289f5 id:string name:string utc_offset:int = Timezone;
 
 ```php
 $timezone = $client->timezone(
-	id : 'CR1IzEax4VhpyLrS',
-	name : 'W0jMwsQOEPqZiuom',
-	utc_offset : 2,
+	id : 'CvA5ZMRQgl41bqnK',
+	name : 'URzkG4rqvmwIX872',
+	utc_offset : 50,
 );
 ```

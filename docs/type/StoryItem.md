@@ -2,7 +2,7 @@
 
 **Description** : *Represents a Telegram Story*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 storyItemDeleted#51e6ee4f id:int = StoryItem;

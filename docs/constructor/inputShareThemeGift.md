@@ -1,6 +1,6 @@
 # inputShareThemeGift
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputShareThemeGift#3fb92b5b stargift:InputSavedStarGift = ShareTheme;
@@ -27,7 +27,7 @@ inputShareThemeGift#3fb92b5b stargift:InputSavedStarGift = ShareTheme;
 ```php
 $shareTheme = $client->inputShareThemeGift(
 	stargift : $client->inputSavedStarGiftUser(
-		msg_id : 98,
+		msg_id : 71,
 	),
 );
 ```

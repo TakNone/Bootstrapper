@@ -2,7 +2,7 @@
 
 **Description** : *Constructor for checking the validity of a 2FA SRP password \(see SRP\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputCheckPasswordSRP#d27ff082 srp_id:long A:bytes M1:bytes = InputCheckPasswordSRP;
@@ -30,7 +30,7 @@ inputCheckPasswordSRP#d27ff082 srp_id:long A:bytes M1:bytes = InputCheckPassword
 
 ```php
 $inputCheckPasswordSRP = $client->inputCheckPasswordSRP(
-	srp_id : -7972755235720640249,
+	srp_id : -2998108868597942464,
 	A : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	M1 : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );

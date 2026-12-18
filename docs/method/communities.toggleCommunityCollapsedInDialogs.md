@@ -1,6 +1,6 @@
 # communities.toggleCommunityCollapsedInDialogs
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 communities.toggleCommunityCollapsedInDialogs#d766e3ea flags:# collapsed:flags.0?true community:InputChannel = Updates;

@@ -2,7 +2,7 @@
 
 **Description** : *A chat theme*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatTheme#c3dffc04 emoticon:string = ChatTheme;
@@ -28,6 +28,6 @@ chatTheme#c3dffc04 emoticon:string = ChatTheme;
 
 ```php
 $chatTheme = $client->chatTheme(
-	emoticon : 'n1rUkW8BvEeNojSD',
+	emoticon : 'wEKH4yqn5cW6IZ8i',
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *New document*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMediaUploadedDocument#37c9330 flags:# nosound_video:flags.3?true force_file:flags.4?true spoiler:flags.5?true file:InputFile thumb:flags.2?InputFile mime_type:string attributes:Vector<DocumentAttribute> stickers:flags.0?Vector<InputDocument> video_cover:flags.6?InputPhoto video_timestamp:flags.7?int ttl_seconds:flags.1?int = InputMedia;
@@ -44,63 +44,63 @@ $inputMedia = $client->inputMediaUploadedDocument(
 	spoiler : true,
 	file : $client->upload_file(path : 'file.png'),
 	thumb : $client->upload_file(path : 'file.png'),
-	mime_type : 'cqbtLgIBJRX74Emr',
+	mime_type : '0eGN4m9HpxkRovAb',
 	attributes : array(
 		$client->documentAttributeImageSize(
-			w : 95,
-			h : 97,
+			w : 84,
+			h : 81,
 		),
 		$client->documentAttributeAnimated(),
 		$client->documentAttributeSticker(
 			mask : true,
-			alt : 'aMYkyRlOZFfHQtzj',
+			alt : 'GpOx6AIwZCDScl1q',
 			stickerset : $client->inputStickerSetEmpty(),
 			mask_coords : $client->maskCoords(
-				n : 62,
-				x : 854070.240234375,
-				y : 559528.130859375,
-				zoom : 760464.4736328125,
+				n : 69,
+				x : -178439.923828125,
+				y : -1544671.14453125,
+				zoom : 1452389.4990234375,
 			),
 		),
 		$client->documentAttributeVideo(
 			round_message : true,
 			supports_streaming : true,
 			nosound : true,
-			duration : 1885086.7353515625,
-			w : 51,
-			h : 57,
-			preload_prefix_size : 44,
-			video_start_ts : -1336316.10546875,
-			video_codec : '6moIZyNvgKdaSrWJ',
+			duration : -1852027.7607421875,
+			w : 49,
+			h : 10,
+			preload_prefix_size : 22,
+			video_start_ts : 1417947.99609375,
+			video_codec : 'FJz6moSQWwi9EuU1',
 		),
 		$client->documentAttributeAudio(
 			voice : true,
-			duration : 60,
-			title : 'c7MHiyZCXgPulAYD',
-			performer : '1HUq4yPdNf5avZRD',
+			duration : 94,
+			title : 'kDMdZIzJqvaiLyXH',
+			performer : '07L3pI4VMYfG2tbC',
 			waveform : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 		$client->documentAttributeFilename(
-			file_name : 'HKYO9ATdQ2keB0Ij',
+			file_name : 'iqktHQseoUYh7zC6',
 		),
 		$client->documentAttributeHasStickers(),
 		$client->documentAttributeCustomEmoji(
 			free : true,
 			text_color : true,
-			alt : '9Zc7pkWEgjSKQT3A',
+			alt : 'jnxYNMH3ChtR2qlQ',
 			stickerset : $client->inputStickerSetEmpty(),
 		),
 	),
 	stickers : array(
 		$client->inputDocumentEmpty(),
 		$client->inputDocument(
-			id : -37825840222576186,
-			access_hash : 7324334221737024976,
+			id : 3507310621274398838,
+			access_hash : 6155086555585811895,
 			file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 	),
 	video_cover : $client->inputPhotoEmpty(),
-	video_timestamp : 64,
-	ttl_seconds : 77,
+	video_timestamp : 17,
+	ttl_seconds : 13,
 );
 ```

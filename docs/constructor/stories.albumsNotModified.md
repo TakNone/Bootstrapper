@@ -2,7 +2,7 @@
 
 **Description** : *The story album list &raquo; hasn&#039;t changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.albumsNotModified#564edaeb = stories.Albums;

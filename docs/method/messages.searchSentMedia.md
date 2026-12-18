@@ -3,7 +3,7 @@
 **Description** : *View and search recently sent media\.
 This method does not support pagination*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.searchSentMedia#107e31a0 q:string filter:MessagesFilter limit:int = messages.Messages;
@@ -39,8 +39,8 @@ messages.searchSentMedia#107e31a0 q:string filter:MessagesFilter limit:int = mes
 
 ```php
 $messagesMessages = $client->messages->searchSentMedia(
-	q : 'BYs5IdyRQgGz6NAV',
+	q : 'bPtJicU9LCIm6RxF',
 	filter : $client->inputMessagesFilterEmpty(),
-	limit : 31,
+	limit : 46,
 );
 ```

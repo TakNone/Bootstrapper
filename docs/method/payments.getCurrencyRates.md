@@ -1,6 +1,6 @@
 # payments.getCurrencyRates
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getCurrencyRates#d35983e8 = payments.CurrencyRates;

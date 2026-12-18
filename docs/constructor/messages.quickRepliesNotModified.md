@@ -2,7 +2,7 @@
 
 **Description** : *Info about quick reply shortcuts &raquo; hasn&#039;t changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.quickRepliesNotModified#5f91eb5b = messages.QuickReplies;

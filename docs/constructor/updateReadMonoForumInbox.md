@@ -2,7 +2,7 @@
 
 **Description** : *Incoming messages in a monoforum topic were read*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateReadMonoForumInbox#77b0e372 channel_id:long saved_peer_id:Peer read_max_id:int = Update;
@@ -30,10 +30,10 @@ updateReadMonoForumInbox#77b0e372 channel_id:long saved_peer_id:Peer read_max_id
 
 ```php
 $update = $client->updateReadMonoForumInbox(
-	channel_id : 996905674989408082,
+	channel_id : 6976017380608665585,
 	saved_peer_id : $client->peerUser(
-		user_id : -1164448865886292515,
+		user_id : -1974134434912451612,
 	),
-	read_max_id : 68,
+	read_max_id : 39,
 );
 ```

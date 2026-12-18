@@ -1,6 +1,6 @@
 # InputWalletCardSticker
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputWalletCardSticker#57df45a7 coordinates:MediaAreaCoordinates nft_address:string = InputWalletCardSticker;

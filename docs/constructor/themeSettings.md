@@ -2,7 +2,7 @@
 
 **Description** : *Theme settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 themeSettings#fa58b6d4 flags:# message_colors_animated:flags.2?true base_theme:BaseTheme accent_color:int outbox_accent_color:flags.3?int message_colors:flags.0?Vector<int> wallpaper:flags.1?WallPaper = ThemeSettings;
@@ -36,30 +36,30 @@ themeSettings#fa58b6d4 flags:# message_colors_animated:flags.2?true base_theme:B
 $themeSettings = $client->themeSettings(
 	message_colors_animated : true,
 	base_theme : $client->baseThemeClassic(),
-	accent_color : 66,
-	outbox_accent_color : 32,
-	message_colors : array(53),
+	accent_color : 46,
+	outbox_accent_color : 71,
+	message_colors : array(72),
 	wallpaper : $client->wallPaper(
-		id : 7826510750488693238,
+		id : 3045860133802195739,
 		creator : true,
 		default : true,
 		pattern : true,
 		dark : true,
-		access_hash : 2643601687896433474,
-		slug : 'Qs9Sh2jvRCrflqkX',
+		access_hash : -7767742404902740228,
+		slug : 'r7LIPnW8fT1SUvgH',
 		document : $client->documentEmpty(
-			id : -4943422017361380542,
+			id : 6885904485750880195,
 		),
 		settings : $client->wallPaperSettings(
 			blur : true,
 			motion : true,
-			background_color : 23,
-			second_background_color : 100,
-			third_background_color : 2,
-			fourth_background_color : 72,
-			intensity : 96,
-			rotation : 27,
-			emoticon : 'ZVeEn0sG4k78NHaO',
+			background_color : 48,
+			second_background_color : 72,
+			third_background_color : 90,
+			fourth_background_color : 17,
+			intensity : 65,
+			rotation : 29,
+			emoticon : 'f2VsrQXRlIqKxpku',
 		),
 	),
 );

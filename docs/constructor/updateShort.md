@@ -2,7 +2,7 @@
 
 **Description** : *Shortened constructor containing info on one update not requiring auxiliary data*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateShort#78d4dec1 update:Update date:int = Updates;
@@ -31,14 +31,14 @@ updateShort#78d4dec1 update:Update date:int = Updates;
 $updates = $client->updateShort(
 	update : $client->updateNewMessage(
 		message : $client->messageEmpty(
-			id : 40,
+			id : 9,
 			peer_id : $client->peerUser(
-				user_id : 3882816888867930088,
+				user_id : 9095627843048268064,
 			),
 		),
-		pts : 82,
-		pts_count : 75,
+		pts : 35,
+		pts_count : 61,
 	),
-	date : 42,
+	date : 62,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *No location \(normal supergroup\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelLocationEmpty#bfb5ad8b = ChannelLocation;

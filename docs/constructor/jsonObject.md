@@ -2,7 +2,7 @@
 
 **Description** : *JSON object value*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 jsonObject#99c1d49d value:Vector<JSONObjectValue> = JSONValue;
@@ -30,7 +30,7 @@ jsonObject#99c1d49d value:Vector<JSONObjectValue> = JSONValue;
 $jSONValue = $client->jsonObject(
 	value : array(
 		$client->jsonObjectValue(
-			key : 'rDjOPVS73NcnxYTC',
+			key : '4hw3QNY1j6riOJat',
 			value : $client->jsonNull(),
 		),
 	),

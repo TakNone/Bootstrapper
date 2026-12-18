@@ -2,7 +2,7 @@
 
 **Description** : *Message entities, representing styled text in a message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageEntityUnknown#bb92ba95 offset:int length:int = MessageEntity;

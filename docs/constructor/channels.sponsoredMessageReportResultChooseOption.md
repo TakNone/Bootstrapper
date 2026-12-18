@@ -2,7 +2,7 @@
 
 **Description** : *The user must choose a report option from the localized options available in options, and after selection, messages\.reportSponsoredMessage must be invoked again, passing the option&#039;s option field to the option param of the method*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channels.sponsoredMessageReportResultChooseOption#846f9e42 title:string options:Vector<SponsoredMessageReportOption> = channels.SponsoredMessageReportResult;
@@ -29,10 +29,10 @@ channels.sponsoredMessageReportResultChooseOption#846f9e42 title:string options:
 
 ```php
 $channelsSponsoredMessageReportResult = $client->channels->sponsoredMessageReportResultChooseOption(
-	title : '1z5YlEtJj79QORxy',
+	title : 'inz3XRVmZaJr8Djt',
 	options : array(
 		$client->sponsoredMessageReportOption(
-			text : '2umfEOFGNHZSotlb',
+			text : 'afgUwdnPZ4EA3bSi',
 			option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 		),
 	),

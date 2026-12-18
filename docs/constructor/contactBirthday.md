@@ -2,7 +2,7 @@
 
 **Description** : *Birthday information of a contact*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 contactBirthday#1d998733 contact_id:long birthday:Birthday = ContactBirthday;
@@ -29,11 +29,11 @@ contactBirthday#1d998733 contact_id:long birthday:Birthday = ContactBirthday;
 
 ```php
 $contactBirthday = $client->contactBirthday(
-	contact_id : -5135732990301786473,
+	contact_id : 5278367535460965482,
 	birthday : $client->birthday(
-		day : 5,
-		month : 91,
-		year : 21,
+		day : 52,
+		month : 4,
+		year : 73,
 	),
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Return only chat photo changes*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessagesFilterChatPhotos#3a20ecb8 = MessagesFilter;

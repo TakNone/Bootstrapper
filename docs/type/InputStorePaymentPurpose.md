@@ -2,7 +2,7 @@
 
 **Description** : *Info about a Telegram Premium purchase*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputStorePaymentPremiumSubscription#a6751e66 flags:# restore:flags.0?true upgrade:flags.1?true = InputStorePaymentPurpose;

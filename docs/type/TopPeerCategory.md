@@ -2,7 +2,7 @@
 
 **Description** : *Top peer category*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 topPeerCategoryBotsPM#ab661b5b = TopPeerCategory;

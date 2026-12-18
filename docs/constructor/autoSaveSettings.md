@@ -2,7 +2,7 @@
 
 **Description** : *Media autosave settings*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 autoSaveSettings#c84834ce flags:# photos:flags.0?true videos:flags.1?true video_max_size:flags.2?long = AutoSaveSettings;
@@ -33,6 +33,6 @@ autoSaveSettings#c84834ce flags:# photos:flags.0?true videos:flags.1?true video_
 $autoSaveSettings = $client->autoSaveSettings(
 	photos : true,
 	videos : true,
-	video_max_size : -1094784318235379825,
+	video_max_size : -5830402111580345284,
 );
 ```

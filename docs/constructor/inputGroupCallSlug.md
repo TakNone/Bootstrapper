@@ -2,7 +2,7 @@
 
 **Description** : *Identify a conference call &raquo; using the slug from its invitation link*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputGroupCallSlug#fe06823f slug:string = InputGroupCall;
@@ -28,6 +28,6 @@ inputGroupCallSlug#fe06823f slug:string = InputGroupCall;
 
 ```php
 $inputGroupCall = $client->inputGroupCallSlug(
-	slug : 'azj7LpkvRUJidWFe',
+	slug : 'mKAzDrX03qskZu6R',
 );
 ```

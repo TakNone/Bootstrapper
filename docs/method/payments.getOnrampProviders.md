@@ -1,6 +1,6 @@
 # payments.getOnrampProviders
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.getOnrampProviders#3f3e00dc flags:# crypto_currency:flags.0?string = Vector<OnrampProviderInfo>;
@@ -27,6 +27,6 @@ payments.getOnrampProviders#3f3e00dc flags:# crypto_currency:flags.0?string = Ve
 
 ```php
 $onrampProviderInfo = $client->payments->getOnrampProviders(
-	crypto_currency : 'wvancW43OrZu1XAh',
+	crypto_currency : '6WhP1IvAY4lcQ5Ff',
 );
 ```

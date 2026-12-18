@@ -1,6 +1,6 @@
 # wallet.TonConnectChallenge
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectChallenge#4bc89693 challenge:bytes event_id:long = wallet.TonConnectChallenge;

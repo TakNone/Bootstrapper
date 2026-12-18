@@ -1,6 +1,6 @@
 # updateNewBotConnection
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateNewBotConnection#b22083a6 flags:# confirmed:flags.0?true bot_id:long date:flags.1?int device:flags.1?string location:flags.1?string = Update;
@@ -32,9 +32,9 @@ updateNewBotConnection#b22083a6 flags:# confirmed:flags.0?true bot_id:long date:
 ```php
 $update = $client->updateNewBotConnection(
 	confirmed : true,
-	bot_id : -8268923195682762338,
-	date : 29,
-	device : 'GoUExpDzeLAcFBHS',
-	location : 'mpIdxF3iz6G8UQau',
+	bot_id : -8027359431764610275,
+	date : 63,
+	device : 'S5OeIK0muskAUQ1q',
+	location : 'tOlXj3rM7RWaq4TC',
 );
 ```

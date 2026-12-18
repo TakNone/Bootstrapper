@@ -2,7 +2,7 @@
 
 **Description** : *The 2FA password was reset successfully*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.resetPasswordOk#e926d63e = account.ResetPasswordResult;

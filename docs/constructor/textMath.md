@@ -1,6 +1,6 @@
 # textMath
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textMath#9d2eac97 source:string = RichText;
@@ -26,6 +26,6 @@ textMath#9d2eac97 source:string = RichText;
 
 ```php
 $richText = $client->textMath(
-	source : '1E8Do56A3ZKs4uUl',
+	source : 'ldx4bRLU8BiPutWX',
 );
 ```

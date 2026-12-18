@@ -2,7 +2,7 @@
 
 **Description** : *Represents a star gift collection &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starGiftCollection#9d6b13b0 flags:# collection_id:int title:string icon:flags.0?Document gifts_count:int hash:long = StarGiftCollection;
@@ -33,12 +33,12 @@ starGiftCollection#9d6b13b0 flags:# collection_id:int title:string icon:flags.0?
 
 ```php
 $starGiftCollection = $client->starGiftCollection(
-	collection_id : 73,
-	title : 'L3WJ5UGBe6iKXcCk',
+	collection_id : 17,
+	title : 'ExzsN9L0BJotCuQO',
 	icon : $client->documentEmpty(
-		id : 7108771473718367616,
+		id : -229169431288225529,
 	),
-	gifts_count : 26,
+	gifts_count : 88,
 	hash : 0,
 );
 ```

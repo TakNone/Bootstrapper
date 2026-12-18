@@ -2,7 +2,7 @@
 
 **Description** : *Points to a specific group call*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputGroupCall#d8aa840f id:long access_hash:long = InputGroupCall;
@@ -29,7 +29,7 @@ inputGroupCall#d8aa840f id:long access_hash:long = InputGroupCall;
 
 ```php
 $inputGroupCall = $client->inputGroupCall(
-	id : 3914429066953611021,
-	access_hash : -5039484096982758875,
+	id : -3093478759099168694,
+	access_hash : -1556776045042879199,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Contains information about a direct link Mini App*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 botAppNotModified#5da674b7 = BotApp;

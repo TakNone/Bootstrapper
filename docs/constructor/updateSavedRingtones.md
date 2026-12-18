@@ -2,7 +2,7 @@
 
 **Description** : *The list of saved notification sounds has changed, use account\.getSavedRingtones to fetch the new list*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateSavedRingtones#74d8be99 = Update;

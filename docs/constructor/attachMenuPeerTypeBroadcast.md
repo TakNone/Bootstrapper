@@ -2,7 +2,7 @@
 
 **Description** : *The bot attachment menu entry is available in channels*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 attachMenuPeerTypeBroadcast#7bfbdefc = AttachMenuPeerType;

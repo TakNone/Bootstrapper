@@ -2,7 +2,7 @@
 
 **Description** : *A message was edited*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionEditMessage#709b2405 prev_message:Message new_message:Message = ChannelAdminLogEventAction;
@@ -30,15 +30,15 @@ channelAdminLogEventActionEditMessage#709b2405 prev_message:Message new_message:
 ```php
 $channelAdminLogEventAction = $client->channelAdminLogEventActionEditMessage(
 	prev_message : $client->messageEmpty(
-		id : 81,
+		id : 78,
 		peer_id : $client->peerUser(
-			user_id : -2050673913834850948,
+			user_id : 2877810289117746323,
 		),
 	),
 	new_message : $client->messageEmpty(
-		id : 41,
+		id : 76,
 		peer_id : $client->peerUser(
-			user_id : -4383835752245659203,
+			user_id : -6190684062510084300,
 		),
 	),
 );

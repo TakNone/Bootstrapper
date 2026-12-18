@@ -1,6 +1,6 @@
 # wallet.getGaslessInfo
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.getGaslessInfo#742df0a1 = Updates;

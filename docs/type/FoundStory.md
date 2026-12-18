@@ -2,7 +2,7 @@
 
 **Description** : *A story found using global story search &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 foundStory#e87acbc0 peer:Peer story:StoryItem = FoundStory;

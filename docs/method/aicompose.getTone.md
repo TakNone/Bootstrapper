@@ -2,7 +2,7 @@
 
 **Description** : *Fetch information about a single AI composer tone &raquo;, for example to resolve a shared tone deep link*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 aicompose.getTone#b2e8ba03 tone:InputAiComposeTone = aicompose.Tones;
@@ -37,7 +37,7 @@ aicompose.getTone#b2e8ba03 tone:InputAiComposeTone = aicompose.Tones;
 ```php
 $aicomposeTones = $client->aicompose->getTone(
 	tone : $client->inputAiComposeToneDefault(
-		tone : 'PFRBaCbqIuc562Tm',
+		tone : 'A1fX4DaSJ7HQpwTO',
 	),
 );
 ```

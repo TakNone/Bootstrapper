@@ -2,7 +2,7 @@
 
 **Description** : *Represents a bot logged in using the Telegram login widget*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 webAuthorization#a6f8f452 hash:long bot_id:long domain:string browser:string platform:string date_created:int date_active:int ip:string region:string = WebAuthorization;
@@ -37,13 +37,13 @@ webAuthorization#a6f8f452 hash:long bot_id:long domain:string browser:string pla
 ```php
 $webAuthorization = $client->webAuthorization(
 	hash : 0,
-	bot_id : -2991875053140702140,
-	domain : 'fgFGd3aLSuteRpTN',
-	browser : 'd81wl3xVZaHNA9TX',
-	platform : 'hNerT5bXWdtJYyk4',
-	date_created : 18,
-	date_active : 41,
+	bot_id : -7064812826133105641,
+	domain : '6TQNBlA40x8ei7Jh',
+	browser : 'OHZDAaIEm4fq8vYl',
+	platform : 'HgEAy7mPOcf6wrU3',
+	date_created : 6,
+	date_active : 24,
 	ip : '127.0.0.1',
-	region : 'fCu0SQGs6hD1L24Y',
+	region : 'kA16hiwLrZluGnTY',
 );
 ```

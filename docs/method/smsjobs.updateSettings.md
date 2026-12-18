@@ -2,7 +2,7 @@
 
 **Description** : *Update SMS job settings \(official clients only\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 smsjobs.updateSettings#93fa0bf flags:# allow_international:flags.0?true = Bool;

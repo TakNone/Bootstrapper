@@ -1,6 +1,6 @@
 # wallet.tonConnectChallenge
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.tonConnectChallenge#4bc89693 challenge:bytes event_id:long = wallet.TonConnectChallenge;
@@ -28,6 +28,6 @@ wallet.tonConnectChallenge#4bc89693 challenge:bytes event_id:long = wallet.TonCo
 ```php
 $walletTonConnectChallenge = $client->wallet->tonConnectChallenge(
 	challenge : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	event_id : -5836127145204751692,
+	event_id : 7150789674150887336,
 );
 ```

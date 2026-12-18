@@ -2,7 +2,7 @@
 
 **Description** : *Represents a color palette that can be used in message accents &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.peerColorSet#26219a58 colors:Vector<int> = help.PeerColorSet;
@@ -28,6 +28,6 @@ help.peerColorSet#26219a58 colors:Vector<int> = help.PeerColorSet;
 
 ```php
 $helpPeerColorSet = $client->help->peerColorSet(
-	colors : array(60),
+	colors : array(87),
 );
 ```

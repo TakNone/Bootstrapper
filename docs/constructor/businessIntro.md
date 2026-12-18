@@ -2,7 +2,7 @@
 
 **Description** : *Telegram Business introduction &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 businessIntro#5a0a066d flags:# title:string description:string sticker:flags.0?Document = BusinessIntro;
@@ -31,10 +31,10 @@ businessIntro#5a0a066d flags:# title:string description:string sticker:flags.0?D
 
 ```php
 $businessIntro = $client->businessIntro(
-	title : 'Z5A2brC4GoxtcIVk',
-	description : '2wokmWGqBO63HN0M',
+	title : 'Y5FNmigahBQ0SK3O',
+	description : 'x9zrZsEgwOMRm7Co',
 	sticker : $client->documentEmpty(
-		id : -9173381049856080042,
+		id : -5826897074170651009,
 	),
 );
 ```

@@ -1,6 +1,6 @@
 # textBankCard
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 textBankCard#b956812d text:RichText = RichText;

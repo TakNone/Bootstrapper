@@ -2,7 +2,7 @@
 
 **Description** : *Start a live story, optionally using RTMP livestream mode, see here &raquo; for the full flow*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 stories.startLive#d069ccde flags:# pinned:flags.2?true noforwards:flags.4?true rtmp_stream:flags.5?true peer:InputPeer caption:flags.0?string entities:flags.1?Vector<MessageEntity> privacy_rules:Vector<InputPrivacyRule> random_id:long messages_enabled:flags.6?Bool send_paid_messages_stars:flags.7?long = Updates;
@@ -53,97 +53,97 @@ $updates = $client->stories->startLive(
 	noforwards : true,
 	rtmp_stream : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	caption : 'RXgIbsJGWqjkc01l',
+	caption : 'zoamKihSJ04NFbDC',
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 31,
+			length : 89,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 60,
+			length : 97,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 8,
+			length : 11,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 92,
+			length : 12,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 5,
+			length : 25,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 55,
+			length : 83,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 85,
+			length : 86,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 11,
+			length : 72,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 55,
+			length : 27,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 100,
-			language : '35hsEFMxaUIpBT9A',
+			length : 11,
+			language : 'jmWQ185NIEr7zYfA',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 84,
+			length : 59,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 86,
-			user_id : 8139338420470160013,
+			length : 5,
+			user_id : 585314701350059859,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 39,
+			length : 51,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 7,
+			length : 14,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 33,
+			length : 45,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 97,
+			length : 47,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 28,
+			length : 93,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 9,
+			length : 76,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 94,
+			length : 0,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 93,
-			document_id : -5830634763965090048,
+			length : 47,
+			document_id : -8608123599003337673,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 36,
+			length : 4,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -153,21 +153,21 @@ $updates = $client->stories->startLive(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 91,
-			date : 44,
+			length : 83,
+			date : 40,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 94,
+			length : 70,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 75,
-			old_text : 'VumpBxlWHcJk0jge',
+			length : 58,
+			old_text : 'X8UkpeuxhsR1YL0q',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 19,
+			length : 73,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
@@ -186,18 +186,18 @@ $updates = $client->stories->startLive(
 			users : array($client->get_input_user(user : '@TakNone')),
 		),
 		$client->inputPrivacyValueAllowChatParticipants(
-			chats : array(7868875320345009926),
+			chats : array(-9204875782758238109),
 		),
 		$client->inputPrivacyValueDisallowChatParticipants(
-			chats : array(-4519500587424247042),
+			chats : array(-6426479744996188709),
 		),
 		$client->inputPrivacyValueAllowCloseFriends(),
 		$client->inputPrivacyValueAllowPremium(),
 		$client->inputPrivacyValueAllowBots(),
 		$client->inputPrivacyValueDisallowBots(),
 	),
-	random_id : 340941066550002789,
-	messages_enabled : false,
-	send_paid_messages_stars : 7213453383587451025,
+	random_id : -8616792706794117343,
+	messages_enabled : true,
+	send_paid_messages_stars : 6514983254969106095,
 );
 ```

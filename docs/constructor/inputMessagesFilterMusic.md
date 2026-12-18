@@ -2,7 +2,7 @@
 
 **Description** : *Return only messages containing audio files*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessagesFilterMusic#3751b49e = MessagesFilter;

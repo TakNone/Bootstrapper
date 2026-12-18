@@ -2,7 +2,7 @@
 
 **Description** : *Represents a URL media area*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 mediaAreaUrl#37381085 coordinates:MediaAreaCoordinates url:string = MediaArea;
@@ -30,12 +30,12 @@ mediaAreaUrl#37381085 coordinates:MediaAreaCoordinates url:string = MediaArea;
 ```php
 $mediaArea = $client->mediaAreaUrl(
 	coordinates : $client->mediaAreaCoordinates(
-		x : 628017.6376953125,
-		y : 593785.1865234375,
-		w : -1803437.1806640625,
-		h : -1694946.60546875,
-		rotation : -542220.5205078125,
-		radius : 448249.6611328125,
+		x : 213708.3896484375,
+		y : -772140.2548828125,
+		w : 1147829.6669921875,
+		h : 135144.408203125,
+		rotation : 203817.1064453125,
+		radius : 1309320.6044921875,
 	),
 	url : 'https://docs.liveproto.dev',
 );

@@ -2,7 +2,7 @@
 
 **Description** : *Describes a Telegram Star transaction made using @PremiumBot \(i\.e\. using the inputInvoiceStars flow described here &raquo;\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starsTransactionPeerPremiumBot#250dbaf8 = StarsTransactionPeer;

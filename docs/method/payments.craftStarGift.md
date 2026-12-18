@@ -2,7 +2,7 @@
 
 **Description** : *Craft a new collectible gift &raquo; by combining 1 to 4 owned collectible gifts of the same base gift type*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.craftStarGift#b0f9684f stargift:Vector<InputSavedStarGift> = Updates;
@@ -38,14 +38,14 @@ payments.craftStarGift#b0f9684f stargift:Vector<InputSavedStarGift> = Updates;
 $updates = $client->payments->craftStarGift(
 	stargift : array(
 		$client->inputSavedStarGiftUser(
-			msg_id : 92,
+			msg_id : 56,
 		),
 		$client->inputSavedStarGiftChat(
 			peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-			saved_id : -4559682305700013422,
+			saved_id : 3749435569444861724,
 		),
 		$client->inputSavedStarGiftSlug(
-			slug : 'oj2S9RW0qNDCYKLy',
+			slug : 'TWAtybRkr9hSVBu0',
 		),
 	),
 );

@@ -1,6 +1,6 @@
 # wallet.getNfts
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.getNfts#8c12f3a4 offset:string limit:int = wallet.NftItems;
@@ -27,7 +27,7 @@ wallet.getNfts#8c12f3a4 offset:string limit:int = wallet.NftItems;
 
 ```php
 $walletNftItems = $client->wallet->getNfts(
-	offset : 'pK3YizrSE2tIBMAm',
-	limit : 0,
+	offset : '3qsZwdCteOXhD5k7',
+	limit : 56,
 );
 ```

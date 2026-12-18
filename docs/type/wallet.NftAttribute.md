@@ -1,6 +1,6 @@
 # wallet.NftAttribute
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 wallet.nftAttribute#4c1ef10e trait_type:string value:string = wallet.NftAttribute;

@@ -2,7 +2,7 @@
 
 **Description** : *Install wallpaper*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.installWallPaper#feed5769 wallpaper:InputWallPaper settings:WallPaperSettings = Bool;
@@ -38,19 +38,19 @@ account.installWallPaper#feed5769 wallpaper:InputWallPaper settings:WallPaperSet
 ```php
 $bool = $client->account->installWallPaper(
 	wallpaper : $client->inputWallPaper(
-		id : 1027497607693077354,
-		access_hash : 6802449993125511267,
+		id : 7551621035256436286,
+		access_hash : -4084324306358342622,
 	),
 	settings : $client->wallPaperSettings(
 		blur : true,
 		motion : true,
-		background_color : 45,
-		second_background_color : 98,
-		third_background_color : 36,
-		fourth_background_color : 91,
-		intensity : 41,
-		rotation : 97,
-		emoticon : '4EmlqTLvM5nwIyoe',
+		background_color : 24,
+		second_background_color : 41,
+		third_background_color : 100,
+		fourth_background_color : 10,
+		intensity : 6,
+		rotation : 78,
+		emoticon : 'gQ5Trxjky2BV3Dvl',
 	),
 );
 ```

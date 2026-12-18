@@ -2,7 +2,7 @@
 
 **Description** : *A service message for the user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateServiceNotification#ebe46819 flags:# popup:flags.0?true invert_media:flags.2?true inbox_date:flags.1?int type:string message:string media:MessageMedia entities:Vector<MessageEntity> = Update;
@@ -37,26 +37,26 @@ updateServiceNotification#ebe46819 flags:# popup:flags.0?true invert_media:flags
 $update = $client->updateServiceNotification(
 	popup : true,
 	invert_media : true,
-	inbox_date : 28,
-	type : 'Lw5i7K8DRI1mrebV',
-	message : 'b4xsWtqvrOQUVz3i',
+	inbox_date : 90,
+	type : 'Y7RsabrBGX5U8kPt',
+	message : 'wdVP8hty1oY5pBsA',
 	media : $client->messageMediaEmpty(),
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 77,
+			length : 62,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 61,
+			length : 18,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 90,
+			length : 85,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 42,
+			length : 76,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
@@ -64,73 +64,73 @@ $update = $client->updateServiceNotification(
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 56,
+			length : 35,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 19,
+			length : 26,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 17,
+			length : 97,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 10,
+			length : 54,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 79,
-			language : 'MvdxolhVHaeXZj05',
+			length : 64,
+			language : '0ECKJ3PUzRHDmbAv',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 19,
+			length : 53,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 60,
-			user_id : 2556564372449291246,
+			length : 84,
+			user_id : 3773436350286947493,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 70,
+			length : 2,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 46,
+			length : 75,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 68,
+			length : 37,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 21,
+			length : 46,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 98,
+			length : 6,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 98,
+			length : 66,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 24,
+			length : 89,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 91,
-			document_id : -4607691776089799433,
+			length : 40,
+			document_id : 9006883227567917167,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 93,
+			length : 99,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -140,25 +140,25 @@ $update = $client->updateServiceNotification(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 19,
-			date : 22,
+			length : 95,
+			date : 56,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 15,
+			length : 28,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 28,
-			old_text : 'kdAmYKaFBUgOy79b',
+			length : 14,
+			old_text : 'fdwoPpm0c7hX3WRF',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 47,
+			length : 36,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 44,
+			length : 38,
 		),
 	),
 );

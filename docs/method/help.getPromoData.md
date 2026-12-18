@@ -2,7 +2,7 @@
 
 **Description** : *Returns a set of useful suggestions and PSA/MTProxy sponsored peers, see here &raquo; for more info*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.getPromoData#c0977421 = help.PromoData;

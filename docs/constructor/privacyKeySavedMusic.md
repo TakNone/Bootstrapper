@@ -2,7 +2,7 @@
 
 **Description** : *Whether the user can see the songs we pinned to our profile &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyKeySavedMusic#ff7a571b = PrivacyKey;

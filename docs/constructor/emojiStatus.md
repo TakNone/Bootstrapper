@@ -2,7 +2,7 @@
 
 **Description** : *An emoji status*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 emojiStatus#e7ff068a flags:# document_id:long until:flags.0?int = EmojiStatus;
@@ -30,7 +30,7 @@ emojiStatus#e7ff068a flags:# document_id:long until:flags.0?int = EmojiStatus;
 
 ```php
 $emojiStatus = $client->emojiStatus(
-	document_id : -3760037604674163670,
-	until : 27,
+	document_id : 6231026598807244341,
+	until : 25,
 );
 ```

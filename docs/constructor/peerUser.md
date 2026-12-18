@@ -2,7 +2,7 @@
 
 **Description** : *Chat partner*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 peerUser#59511722 user_id:long = Peer;
@@ -28,6 +28,6 @@ peerUser#59511722 user_id:long = Peer;
 
 ```php
 $peer = $client->peerUser(
-	user_id : 8465532322769806703,
+	user_id : -2884521038404169659,
 );
 ```

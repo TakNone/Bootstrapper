@@ -2,7 +2,7 @@
 
 **Description** : *Privacy rules were changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updatePrivacy#ee3b272a key:PrivacyKey rules:Vector<PrivacyRule> = Update;
@@ -34,18 +34,18 @@ $update = $client->updatePrivacy(
 		$client->privacyValueAllowContacts(),
 		$client->privacyValueAllowAll(),
 		$client->privacyValueAllowUsers(
-			users : array(-8850934418892304009),
+			users : array(-7029346510618481448),
 		),
 		$client->privacyValueDisallowContacts(),
 		$client->privacyValueDisallowAll(),
 		$client->privacyValueDisallowUsers(
-			users : array(-371325952029910042),
+			users : array(-2646242041169314392),
 		),
 		$client->privacyValueAllowChatParticipants(
-			chats : array(1606867983659656616),
+			chats : array(-639670160514833298),
 		),
 		$client->privacyValueDisallowChatParticipants(
-			chats : array(4776675718683680751),
+			chats : array(-5189309209080381898),
 		),
 		$client->privacyValueAllowCloseFriends(),
 		$client->privacyValueAllowPremium(),

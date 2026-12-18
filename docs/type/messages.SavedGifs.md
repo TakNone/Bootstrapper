@@ -2,7 +2,7 @@
 
 **Description** : *Saved GIFs*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.savedGifsNotModified#e8025ca2 = messages.SavedGifs;

@@ -2,7 +2,7 @@
 
 **Description** : *Save a prepared inline message, to be shared by the user of the mini app using a web\_app\_send\_prepared\_message event*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.savePreparedInlineMessage#f21f7f2f flags:# result:InputBotInlineResult user_id:InputUser peer_types:flags.0?Vector<InlineQueryPeerType> = messages.BotPreparedInlineMessage;
@@ -43,24 +43,24 @@ messages.savePreparedInlineMessage#f21f7f2f flags:# result:InputBotInlineResult 
 ```php
 $messagesBotPreparedInlineMessage = $client->messages->savePreparedInlineMessage(
 	result : $client->inputBotInlineResult(
-		id : '2nZq7irvez4fd3bs',
-		type : '0q6fLrguSvYCXMQW',
-		title : 'vS46OVRi0NwgK8hp',
-		description : 'WCkyrTY8euADgnvE',
+		id : '3rhkJYHi0z1GI2FK',
+		type : 'ftU4uyATjcNzKZCv',
+		title : 'IBmteLwi12kcHRzj',
+		description : 'qzYPGnRVeM0FSLxh',
 		url : 'https://docs.liveproto.dev',
 		thumb : $client->inputWebDocument(
 			url : 'https://docs.liveproto.dev',
-			size : 75,
-			mime_type : '0MCR5BoLfhdFH43Q',
+			size : 21,
+			mime_type : '2W3V6fFI5Kgwn4x0',
 			attributes : array(
 				$client->documentAttributeImageSize(
-					w : 98,
-					h : 75,
+					w : 40,
+					h : 46,
 				),
 				$client->documentAttributeAnimated(),
 				$client->documentAttributeSticker(
 					mask : true,
-					alt : 'hzQ0tBXYsy3PZoxV',
+					alt : 'd4WQOCri7vpXf5Vn',
 					stickerset : $client->inputStickerSetEmpty(...),
 					mask_coords : $client->maskCoords(...),
 				),
@@ -68,45 +68,45 @@ $messagesBotPreparedInlineMessage = $client->messages->savePreparedInlineMessage
 					round_message : true,
 					supports_streaming : true,
 					nosound : true,
-					duration : 1081130.1171875,
-					w : 84,
-					h : 50,
-					preload_prefix_size : 13,
-					video_start_ts : -1427773.0478515625,
-					video_codec : 'Kdz4p1acxf3s7UXS',
+					duration : 735285.126953125,
+					w : 6,
+					h : 56,
+					preload_prefix_size : 14,
+					video_start_ts : 206174.509765625,
+					video_codec : 'VO7ongMALwZpNtmK',
 				),
 				$client->documentAttributeAudio(
 					voice : true,
-					duration : 98,
-					title : '3PCrunh8oXVGjWmQ',
-					performer : 'ke2iXfzZGqP95oyB',
+					duration : 90,
+					title : 'fCmzxuw1yieZskDG',
+					performer : 'TlQzgt1qfEOwNv8n',
 					waveform : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 				$client->documentAttributeFilename(
-					file_name : 'nT7HdhePKZwksciD',
+					file_name : '0xA5Wkg3m46OonQL',
 				),
 				$client->documentAttributeHasStickers(),
 				$client->documentAttributeCustomEmoji(
 					free : true,
 					text_color : true,
-					alt : 'EVvGhIH4CfRpYbkK',
+					alt : 'di62exPIq4yKGAQb',
 					stickerset : $client->inputStickerSetEmpty(...),
 				),
 			),
 		),
 		content : $client->inputWebDocument(
 			url : 'https://docs.liveproto.dev',
-			size : 7,
-			mime_type : 'hvGwCOBmUrJteNTI',
+			size : 93,
+			mime_type : '0lh2J4Z8PGecLnSC',
 			attributes : array(
 				$client->documentAttributeImageSize(
-					w : 12,
-					h : 99,
+					w : 37,
+					h : 19,
 				),
 				$client->documentAttributeAnimated(),
 				$client->documentAttributeSticker(
 					mask : true,
-					alt : 'Lci5r7OemfERuTCJ',
+					alt : '8vE5pP2stfZKGgdN',
 					stickerset : $client->inputStickerSetEmpty(...),
 					mask_coords : $client->maskCoords(...),
 				),
@@ -114,125 +114,125 @@ $messagesBotPreparedInlineMessage = $client->messages->savePreparedInlineMessage
 					round_message : true,
 					supports_streaming : true,
 					nosound : true,
-					duration : -1233602.0498046875,
-					w : 75,
-					h : 36,
-					preload_prefix_size : 29,
-					video_start_ts : 1008983.3388671875,
-					video_codec : 'UYERz1KL8FvhA9rC',
+					duration : -100700.8359375,
+					w : 78,
+					h : 49,
+					preload_prefix_size : 89,
+					video_start_ts : -491121.3720703125,
+					video_codec : 'oVfE8lkw3nazbreZ',
 				),
 				$client->documentAttributeAudio(
 					voice : true,
-					duration : 34,
-					title : 'CamigDyVzxZkFNJf',
-					performer : 'PmJrwbNWva1g4Yle',
+					duration : 70,
+					title : 'ra3TMYnutW7v8AUf',
+					performer : 'FcTX36RqM9528nhw',
 					waveform : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 				),
 				$client->documentAttributeFilename(
-					file_name : 'XrwxdJYS9FAs1gfz',
+					file_name : 'zHPWq3Ev8ugGd2wS',
 				),
 				$client->documentAttributeHasStickers(),
 				$client->documentAttributeCustomEmoji(
 					free : true,
 					text_color : true,
-					alt : 'ETBaU7FQhXpJeLRK',
+					alt : 'QTxNPvnp6oraSuDq',
 					stickerset : $client->inputStickerSetEmpty(...),
 				),
 			),
 		),
 		send_message : $client->inputBotInlineMessageMediaAuto(
 			invert_media : true,
-			message : 'ok1sFCBKrmW9RwnX',
+			message : 'uXYbw1mskCnihMjV',
 			entities : array(
 				$client->messageEntityUnknown(
 					offset : 0,
-					length : 17,
+					length : 22,
 				),
 				$client->messageEntityMention(
 					offset : 0,
-					length : 87,
+					length : 9,
 				),
 				$client->messageEntityHashtag(
 					offset : 0,
-					length : 94,
+					length : 11,
 				),
 				$client->messageEntityBotCommand(
 					offset : 0,
-					length : 37,
+					length : 74,
 				),
 				$client->messageEntityUrl(
 					offset : 0,
-					length : 66,
+					length : 3,
 				),
 				$client->messageEntityEmail(
 					offset : 0,
-					length : 61,
+					length : 73,
 				),
 				$client->messageEntityBold(
 					offset : 0,
-					length : 36,
+					length : 92,
 				),
 				$client->messageEntityItalic(
 					offset : 0,
-					length : 62,
+					length : 77,
 				),
 				$client->messageEntityCode(
 					offset : 0,
-					length : 81,
+					length : 33,
 				),
 				$client->messageEntityPre(
 					offset : 0,
 					length : 23,
-					language : 'aUqrMRCkpEmG8FyN',
+					language : 'nPCSoMuLlZQiBeEf',
 				),
 				$client->messageEntityTextUrl(
 					offset : 0,
-					length : 11,
+					length : 1,
 					url : 'https://docs.liveproto.dev',
 				),
 				$client->messageEntityMentionName(
 					offset : 0,
-					length : 47,
-					user_id : -6816223552317030310,
+					length : 65,
+					user_id : 6707961427402362406,
 				),
 				$client->inputMessageEntityMentionName(
 					offset : 0,
-					length : 81,
+					length : 57,
 					user_id : $client->get_input_user(user : '@TakNone'),
 				),
 				$client->messageEntityPhone(
 					offset : 0,
-					length : 93,
+					length : 32,
 				),
 				$client->messageEntityCashtag(
 					offset : 0,
-					length : 26,
+					length : 13,
 				),
 				$client->messageEntityUnderline(
 					offset : 0,
-					length : 69,
+					length : 81,
 				),
 				$client->messageEntityStrike(
 					offset : 0,
-					length : 26,
+					length : 58,
 				),
 				$client->messageEntityBankCard(
 					offset : 0,
-					length : 93,
+					length : 94,
 				),
 				$client->messageEntitySpoiler(
 					offset : 0,
-					length : 70,
+					length : 77,
 				),
 				$client->messageEntityCustomEmoji(
 					offset : 0,
-					length : 23,
-					document_id : -8452284375413223516,
+					length : 62,
+					document_id : 507937782777860324,
 				),
 				$client->messageEntityBlockquote(
 					collapsed : true,
 					offset : 0,
-					length : 10,
+					length : 77,
 				),
 				$client->messageEntityFormattedDate(
 					relative : true,
@@ -242,25 +242,25 @@ $messagesBotPreparedInlineMessage = $client->messages->savePreparedInlineMessage
 					long_date : true,
 					day_of_week : true,
 					offset : 0,
-					length : 70,
-					date : 93,
+					length : 14,
+					date : 89,
 				),
 				$client->messageEntityDiffInsert(
 					offset : 0,
-					length : 12,
+					length : 40,
 				),
 				$client->messageEntityDiffReplace(
 					offset : 0,
-					length : 10,
-					old_text : 'sNVL1PgnUB7ySGCr',
+					length : 19,
+					old_text : '6kaRFIjycV74mAhi',
 				),
 				$client->messageEntityDiffDelete(
 					offset : 0,
-					length : 66,
+					length : 47,
 				),
 				$client->messageEntityTonAddress(
 					offset : 0,
-					length : 97,
+					length : 9,
 				),
 			),
 			reply_markup : $client->replyKeyboardHide(

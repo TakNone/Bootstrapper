@@ -2,7 +2,7 @@
 
 **Description** : *Public key to use only during handshakes to CDN DCs*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 cdnPublicKey#c982eaba dc_id:int public_key:string = CdnPublicKey;
@@ -29,7 +29,7 @@ cdnPublicKey#c982eaba dc_id:int public_key:string = CdnPublicKey;
 
 ```php
 $cdnPublicKey = $client->cdnPublicKey(
-	dc_id : 3,
-	public_key : 'IWC2DmRTG5xzZtQE',
+	dc_id : 81,
+	public_key : '7yQiIKn9xMTjmzZE',
 );
 ```

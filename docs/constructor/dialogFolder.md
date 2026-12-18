@@ -2,7 +2,7 @@
 
 **Description** : *Dialog in folder*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 dialogFolder#71bd134c flags:# pinned:flags.2?true folder:Folder peer:Peer top_message:int unread_muted_peers_count:int unread_unmuted_peers_count:int unread_muted_messages_count:int unread_unmuted_messages_count:int = Dialog;
@@ -41,17 +41,17 @@ $dialog = $client->dialogFolder(
 		autofill_new_broadcasts : true,
 		autofill_public_groups : true,
 		autofill_new_correspondents : true,
-		id : 88,
-		title : 'pSOKnoPq2zYlAekJ',
+		id : 74,
+		title : 'kg4StdfjQeRwDFLo',
 		photo : $client->chatPhotoEmpty(),
 	),
 	peer : $client->peerUser(
-		user_id : -1394245883684873188,
+		user_id : 2367383994250342294,
 	),
-	top_message : 78,
-	unread_muted_peers_count : 35,
-	unread_unmuted_peers_count : 13,
-	unread_muted_messages_count : 75,
-	unread_unmuted_messages_count : 28,
+	top_message : 77,
+	unread_muted_peers_count : 87,
+	unread_unmuted_peers_count : 20,
+	unread_muted_messages_count : 14,
+	unread_unmuted_messages_count : 87,
 );
 ```

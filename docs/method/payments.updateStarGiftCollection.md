@@ -2,7 +2,7 @@
 
 **Description** : *Add or remove gifts from a star gift collection &raquo;, or rename the collection*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.updateStarGiftCollection#4fddbee7 flags:# peer:InputPeer collection_id:int title:flags.0?string delete_stargift:flags.1?Vector<InputSavedStarGift> add_stargift:flags.2?Vector<InputSavedStarGift> order:flags.3?Vector<InputSavedStarGift> = StarGiftCollection;
@@ -43,42 +43,42 @@ payments.updateStarGiftCollection#4fddbee7 flags:# peer:InputPeer collection_id:
 ```php
 $starGiftCollection = $client->payments->updateStarGiftCollection(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	collection_id : 53,
-	title : '2zLplyFC46ohD3Rj',
+	collection_id : 60,
+	title : 'mCEvpPrI6bkd4wWD',
 	delete_stargift : array(
 		$client->inputSavedStarGiftUser(
-			msg_id : 69,
+			msg_id : 92,
 		),
 		$client->inputSavedStarGiftChat(
 			peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-			saved_id : 7346152186868107023,
+			saved_id : 3362035008511132264,
 		),
 		$client->inputSavedStarGiftSlug(
-			slug : 'y7D9S6cN8flzFsOW',
+			slug : '5UgMse3DnN2HJYOo',
 		),
 	),
 	add_stargift : array(
 		$client->inputSavedStarGiftUser(
-			msg_id : 17,
+			msg_id : 96,
 		),
 		$client->inputSavedStarGiftChat(
 			peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-			saved_id : -1533022355849545891,
+			saved_id : -4232919147225563953,
 		),
 		$client->inputSavedStarGiftSlug(
-			slug : 'qtP2DCIBcLSj94AF',
+			slug : 'auSmsHM6Ecn1V4QW',
 		),
 	),
 	order : array(
 		$client->inputSavedStarGiftUser(
-			msg_id : 4,
+			msg_id : 60,
 		),
 		$client->inputSavedStarGiftChat(
 			peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-			saved_id : 862726397082239885,
+			saved_id : -2830778879352686059,
 		),
 		$client->inputSavedStarGiftSlug(
-			slug : 'QRf1hFACw3I0t7Pr',
+			slug : 'oGIm24aQJUbpnZLl',
 		),
 	),
 );

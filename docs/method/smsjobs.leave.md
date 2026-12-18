@@ -2,7 +2,7 @@
 
 **Description** : *Disable SMS jobs \(official clients only\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 smsjobs.leave#9898ad73 = Bool;

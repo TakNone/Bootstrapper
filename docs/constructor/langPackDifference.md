@@ -2,7 +2,7 @@
 
 **Description** : *Changes to the app&#039;s localization pack*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 langPackDifference#f385c1f6 lang_code:string from_version:int version:int strings:Vector<LangPackString> = LangPackDifference;
@@ -31,25 +31,25 @@ langPackDifference#f385c1f6 lang_code:string from_version:int version:int string
 
 ```php
 $langPackDifference = $client->langPackDifference(
-	lang_code : 'TCr40lHFZ6k8PfVE',
-	from_version : 71,
-	version : 66,
+	lang_code : 'm47BX0VwpLhbqfGa',
+	from_version : 82,
+	version : 0,
 	strings : array(
 		$client->langPackString(
-			key : 'MlAqbUs6Q4iNIOao',
-			value : 'RaG7QlUkjcdfyrvO',
+			key : 'x4d0fTPWhw2vgtya',
+			value : 'sor1IMpHhtDev3UJ',
 		),
 		$client->langPackStringPluralized(
-			key : 'Pv5Qr6xGHR9Lp1sM',
-			zero_value : 'cosQnVaEZ9uWFilx',
-			one_value : 'nOuPw3QAyY6Fbpah',
-			two_value : 'zX4xn7QT9lYMmrwp',
-			few_value : '5GsiwJtApbXNMU8j',
-			many_value : '6Poe8xFgancXMb9l',
-			other_value : 'wUsfi3IMRQVg0yCh',
+			key : 'Wgt2TYGFfV7BqxbQ',
+			zero_value : 'hVgwqkme8OnlCRLX',
+			one_value : 'r81wJoBMEGa5K9NF',
+			two_value : 'r9lewXPoODBzVaCg',
+			few_value : 'v9xqgTwM8cFIkbVz',
+			many_value : 'aXGUV6Yd1uAxmjky',
+			other_value : 'tzS6fknIW0cdJNUT',
 		),
 		$client->langPackStringDeleted(
-			key : 'adCb2yRkoteUIsn6',
+			key : 'NIJDifxQPZ95sLmt',
 		),
 	),
 );

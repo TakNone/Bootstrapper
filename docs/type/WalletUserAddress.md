@@ -1,6 +1,6 @@
 # WalletUserAddress
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 walletUserAddress#fe78eecc flags:# user_id:flags.0?long address:string public_key:bytes = WalletUserAddress;

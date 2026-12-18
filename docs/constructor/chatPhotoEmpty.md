@@ -2,7 +2,7 @@
 
 **Description** : *Group photo is not set*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatPhotoEmpty#37c1011c = ChatPhoto;

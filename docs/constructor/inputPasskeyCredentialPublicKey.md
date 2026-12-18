@@ -2,7 +2,7 @@
 
 **Description** : *Public\-key passkey credential used both for registration and for login, see creating a passkey &raquo; and logging in with a passkey &raquo; for the full flows*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPasskeyCredentialPublicKey#3c27b78f id:string raw_id:string response:InputPasskeyResponse = InputPasskeyCredential;
@@ -30,11 +30,11 @@ inputPasskeyCredentialPublicKey#3c27b78f id:string raw_id:string response:InputP
 
 ```php
 $inputPasskeyCredential = $client->inputPasskeyCredentialPublicKey(
-	id : 'L9fczvTOCUJp50A4',
-	raw_id : 'kbg5EMlP0nQKXz3R',
+	id : 'zXCcGMh7oNSnTes8',
+	raw_id : 'FN8ljtHBpxaoEYku',
 	response : $client->inputPasskeyResponseRegister(
 		client_data : $client->dataJSON(
-			data : 'WVU9BKyXunGgh7A1',
+			data : 'VDr8ABhvp4EQIxOf',
 		),
 		attestation_data : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 	),

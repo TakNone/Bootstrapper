@@ -2,7 +2,7 @@
 
 **Description** : *channelAdminLogEvent\.user\_id has set the volume of participant\.peer to participant\.volume*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 channelAdminLogEventActionParticipantVolume#3e7f6847 participant:GroupCallParticipant = ChannelAdminLogEventAction;
@@ -40,37 +40,37 @@ $channelAdminLogEventAction = $client->channelAdminLogEventActionParticipantVolu
 		self : true,
 		video_joined : true,
 		peer : $client->peerUser(
-			user_id : -8523893574075322216,
+			user_id : -7667914103731400735,
 		),
-		date : 54,
-		active_date : 59,
-		source : 32,
-		volume : 64,
-		about : '2wK1sndfVA6guHNF',
-		raise_hand_rating : -2733190884519356860,
+		date : 47,
+		active_date : 4,
+		source : 35,
+		volume : 88,
+		about : 'lADBW69YPgnHNpRs',
+		raise_hand_rating : 2169111220370451178,
 		video : $client->groupCallParticipantVideo(
 			paused : true,
-			endpoint : '12yx5iwazdk9g6ec',
+			endpoint : 'rx0qS1JpXTuPM9fN',
 			source_groups : array(
 				$client->groupCallParticipantVideoSourceGroup(
-					semantics : 'XOhTzR26dSM41wEP',
-					sources : array(3),
+					semantics : 'LXAP59fmObSypg4q',
+					sources : array(62),
 				),
 			),
-			audio_source : 3,
+			audio_source : 69,
 		),
 		presentation : $client->groupCallParticipantVideo(
 			paused : true,
-			endpoint : '97YrgZWnIcGwUPpF',
+			endpoint : 'qkClYLvXmwEDyQ50',
 			source_groups : array(
 				$client->groupCallParticipantVideoSourceGroup(
-					semantics : 'XsERM8hFZAvtOaVq',
-					sources : array(43),
+					semantics : 'AusXRNQiThCWdqtp',
+					sources : array(26),
 				),
 			),
-			audio_source : 60,
+			audio_source : 47,
 		),
-		paid_stars_total : 3870425518696105714,
+		paid_stars_total : 3670671487371450391,
 	),
 );
 ```

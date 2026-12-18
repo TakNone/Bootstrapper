@@ -2,7 +2,7 @@
 
 **Description** : *A list of peers we are currently boosting, and how many boost slots we have left*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 premium.myBoosts#9ae228e2 my_boosts:Vector<MyBoost> chats:Vector<Chat> users:Vector<User> = premium.MyBoosts;
@@ -32,18 +32,18 @@ premium.myBoosts#9ae228e2 my_boosts:Vector<MyBoost> chats:Vector<Chat> users:Vec
 $premiumMyBoosts = $client->premium->myBoosts(
 	my_boosts : array(
 		$client->myBoost(
-			slot : 99,
+			slot : 89,
 			peer : $client->peerUser(
-				user_id : -7163590465982260392,
+				user_id : 8477428702221639876,
 			),
-			date : 17,
-			expires : 95,
-			cooldown_until_date : 32,
+			date : 51,
+			expires : 12,
+			cooldown_until_date : 82,
 		),
 	),
 	chats : array(
 		$client->chatEmpty(
-			id : 7665875608116194504,
+			id : 6522663901206231187,
 		),
 		$client->chat(
 			creator : true,
@@ -52,12 +52,12 @@ $premiumMyBoosts = $client->premium->myBoosts(
 			call_active : true,
 			call_not_empty : true,
 			noforwards : true,
-			id : -6594916083811963657,
-			title : 'EkG8VwXuODJIxBz7',
+			id : -2393195934417901299,
+			title : 'jkUTIEiOPtu5vXxp',
 			photo : $client->chatPhotoEmpty(),
-			participants_count : 56,
-			date : 75,
-			version : 39,
+			participants_count : 11,
+			date : 30,
+			version : 6,
 			migrated_to : $client->get_input_channel(channel : '@LiveProto'),
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
@@ -104,12 +104,12 @@ $premiumMyBoosts = $client->premium->myBoosts(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 31,
+				until_date : 2,
 			),
 		),
 		$client->chatForbidden(
-			id : 2837023831162173427,
-			title : 'P9FHK1T0S6NLV3rE',
+			id : -5014478664645730220,
+			title : 'XqU1E9dyGsRfxhnj',
 		),
 		$client->channel(
 			creator : true,
@@ -142,17 +142,17 @@ $premiumMyBoosts = $client->premium->myBoosts(
 			forum_tabs : true,
 			in_news : true,
 			forum_sidebar : true,
-			id : -6432884698586125367,
-			access_hash : 956438170637293344,
-			title : '1JPzNsUapVFRimY5',
+			id : -2452566346545890263,
+			access_hash : -383239195072778263,
+			title : 'DXdWKbFRmAEJo0QG',
 			username : 'TakNone',
 			photo : $client->chatPhotoEmpty(),
-			date : 2,
+			date : 44,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : '8e2kX635orulNtwR',
-					reason : 'fr6E3j9MCJKs4dux',
-					text : '6uEknRMgAiCNVtqh',
+					platform : 'zstK1IJARBlkdZW4',
+					reason : 'MVCqDn6Bok5FesXG',
+					text : 'lZMKdxH3DB4qEXkL',
 				),
 			),
 			admin_rights : $client->chatAdminRights(
@@ -200,7 +200,7 @@ $premiumMyBoosts = $client->premium->myBoosts(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 74,
+				until_date : 0,
 			),
 			default_banned_rights : $client->chatBannedRights(
 				view_messages : true,
@@ -226,9 +226,9 @@ $premiumMyBoosts = $client->premium->myBoosts(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 97,
+				until_date : 85,
 			),
-			participants_count : 36,
+			participants_count : 77,
 			usernames : array(
 				$client->username(
 					editable : true,
@@ -240,49 +240,49 @@ $premiumMyBoosts = $client->premium->myBoosts(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 45,
+				max_id : 35,
 			),
 			color : $client->peerColor(
-				color : 65,
-				background_emoji_id : 83814506315300316,
+				color : 86,
+				background_emoji_id : 7261819145858364684,
 			),
 			profile_color : $client->peerColor(
-				color : 14,
-				background_emoji_id : 4395295216786868275,
+				color : 38,
+				background_emoji_id : 218935893772289627,
 			),
 			emoji_status : $client->emojiStatusEmpty(),
-			level : 44,
-			subscription_until_date : 2,
-			bot_verification_icon : 3585218414812726763,
-			send_paid_messages_stars : 1479791511057830599,
-			linked_monoforum_id : -6698163650015003850,
-			linked_community_id : 4499485911737557792,
-			pinned_msg_id : 79,
+			level : 37,
+			subscription_until_date : 61,
+			bot_verification_icon : 5713382234192853941,
+			send_paid_messages_stars : -3484063631510630318,
+			linked_monoforum_id : 8999380018324345911,
+			linked_community_id : -7434804988245529242,
+			pinned_msg_id : 78,
 		),
 		$client->channelForbidden(
 			broadcast : true,
 			megagroup : true,
 			monoforum : true,
-			id : 589213522168464143,
-			access_hash : 234239630183894691,
-			title : 'I3DGpwdznO82lkfu',
-			until_date : 12,
+			id : 2592840847808865263,
+			access_hash : 6291715099783236471,
+			title : 'DvOGdMyHZmIebpXr',
+			until_date : 81,
 		),
 		$client->communityForbidden(
-			id : 7598171530076841691,
-			access_hash : 8321276708350787678,
-			title : 'nY8szvCDMQNKpAIl',
+			id : -8079572422668771689,
+			access_hash : -4693749177463943635,
+			title : '2G7EqneJ1kR8yoBD',
 		),
 		$client->community(
 			creator : true,
 			left : true,
 			min : true,
 			collapsed_in_dialogs : true,
-			id : -5153463013833354269,
-			access_hash : 3102405860988752941,
-			title : 'Yhk8HmGFescAX3Tw',
+			id : 2119070724087689901,
+			access_hash : 3403104925247334828,
+			title : '69cDUxFm78GSujTk',
 			photo : $client->chatPhotoEmpty(),
-			date : 65,
+			date : 18,
 			admin_rights : $client->chatAdminRights(
 				change_info : true,
 				post_messages : true,
@@ -328,13 +328,13 @@ $premiumMyBoosts = $client->premium->myBoosts(
 				edit_rank : true,
 				send_reactions : true,
 				manage_linked_peers : true,
-				until_date : 12,
+				until_date : 76,
 			),
 		),
 	),
 	users : array(
 		$client->userEmpty(
-			id : 1810074638765296897,
+			id : -704387183412854798,
 		),
 		$client->user(
 			self : true,
@@ -368,24 +368,24 @@ $premiumMyBoosts = $client->premium->myBoosts(
 			bot_guestchat : true,
 			bot_guard : true,
 			bot_forum_sidebar : true,
-			id : -5952742986376090412,
-			access_hash : -4576063120659228714,
+			id : -6630686689211248598,
+			access_hash : -6753608433318508355,
 			first_name : 'Tak',
 			last_name : 'None',
 			username : 'TakNone',
 			phone : '+1234567890',
 			photo : $client->userProfilePhotoEmpty(),
 			status : $client->userStatusEmpty(),
-			bot_info_version : 98,
+			bot_info_version : 47,
 			restriction_reason : array(
 				$client->restrictionReason(
-					platform : 'xXQEGbBMKpiodmPZ',
-					reason : 'AICRxrz2qkOcovlE',
-					text : 'ckPpCUJbGrxQuf0M',
+					platform : 'yJEO84czB7SC6GIo',
+					reason : 'm0IOxaVqFulQTJti',
+					text : 'FN7h1czndyOgM4xw',
 				),
 			),
-			bot_inline_placeholder : 'QZWgDYTM47s2JNry',
-			lang_code : '7VWMNdUlQKnrXD38',
+			bot_inline_placeholder : 's0RWyfVZTe8nPutb',
+			lang_code : 'jTMJoNyFhwBPcr91',
 			emoji_status : $client->emojiStatusEmpty(),
 			usernames : array(
 				$client->username(
@@ -398,20 +398,20 @@ $premiumMyBoosts = $client->premium->myBoosts(
 			),
 			stories_max_id : $client->recentStory(
 				live : true,
-				max_id : 30,
+				max_id : 59,
 			),
 			color : $client->peerColor(
-				color : 62,
-				background_emoji_id : -8648087419818731657,
+				color : 98,
+				background_emoji_id : -5532376124088097221,
 			),
 			profile_color : $client->peerColor(
-				color : 13,
-				background_emoji_id : -7088359282555592098,
+				color : 88,
+				background_emoji_id : -7619845381184172344,
 			),
-			bot_active_users : 88,
-			bot_verification_icon : -8631210817942413952,
-			send_paid_messages_stars : -6470372479114056552,
-			linked_community_id : 2897582794179521001,
+			bot_active_users : 14,
+			bot_verification_icon : 5601016381816859331,
+			send_paid_messages_stars : 4687952847235525534,
+			linked_community_id : -2468905696746255285,
 		),
 	),
 );

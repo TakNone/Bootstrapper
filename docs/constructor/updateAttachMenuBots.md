@@ -2,7 +2,7 @@
 
 **Description** : *The list of installed attachment menu entries &raquo; has changed, use messages\.getAttachMenuBots to fetch the updated list*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateAttachMenuBots#17b7a20b = Update;

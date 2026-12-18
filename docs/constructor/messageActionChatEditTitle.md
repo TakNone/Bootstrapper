@@ -2,7 +2,7 @@
 
 **Description** : *Group name changed*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionChatEditTitle#b5a1ce5a title:string = MessageAction;
@@ -28,6 +28,6 @@ messageActionChatEditTitle#b5a1ce5a title:string = MessageAction;
 
 ```php
 $messageAction = $client->messageActionChatEditTitle(
-	title : '0ESK95GsUknWOfM1',
+	title : 'jcONLWesE02VB1Dq',
 );
 ```

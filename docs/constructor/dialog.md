@@ -2,10 +2,10 @@
 
 **Description** : *Chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
-dialog#fc89f7f3 flags:# pinned:flags.2?true unread_mark:flags.3?true view_forum_as_messages:flags.6?true peer:Peer top_message:int read_inbox_max_id:int read_outbox_max_id:int unread_count:int unread_mentions_count:int unread_reactions_count:int unread_poll_votes_count:int notify_settings:PeerNotifySettings pts:flags.0?int draft:flags.1?DraftMessage folder_id:flags.4?int ttl_period:flags.5?int = Dialog;
+dialog#fc89f7f3 flags:# pinned:flags.2?true unread_mark:flags.3?true view_forum_as_messages:flags.6?true spam:flags.7?true peer:Peer top_message:int read_inbox_max_id:int read_outbox_max_id:int unread_count:int unread_mentions_count:int unread_reactions_count:int unread_poll_votes_count:int notify_settings:PeerNotifySettings pts:flags.0?int draft:flags.1?DraftMessage folder_id:flags.4?int ttl_period:flags.5?int = Dialog;
 ```
 
 ---
@@ -18,6 +18,7 @@ dialog#fc89f7f3 flags:# pinned:flags.2?true unread_mark:flags.3?true view_forum_
 | **pinned** | [`flags.2?true`](type/true) | Is the dialog pinned |
 | **unread_mark** | [`flags.3?true`](type/true) | Whether the chat was manually marked as unread |
 | **view_forum_as_messages** | [`flags.6?true`](type/true) | Users may also choose to display messages from all topics of a forum as if they were sent to a normal group, using a "View as messages" setting in the local client.  This setting only affects the current account, and is synced to other logged in sessions using the channels.toggleViewForumAsMessages method; invoking this method will update the value of this flag |
+| **spam** | [`flags.7?true`](type/true) | NOTHING |
 | <mark>peer</mark> | [`Peer`](type/Peer) | The chat |
 | <mark>top_message</mark> | [`int`](type/int) | The latest message ID |
 | <mark>read_inbox_max_id</mark> | [`int`](type/int) | Position up to which all incoming messages are read |
@@ -47,20 +48,21 @@ $dialog = $client->dialog(
 	pinned : true,
 	unread_mark : true,
 	view_forum_as_messages : true,
+	spam : true,
 	peer : $client->peerUser(
-		user_id : -7770058355973931460,
+		user_id : -4297335545776024746,
 	),
-	top_message : 21,
-	read_inbox_max_id : 53,
-	read_outbox_max_id : 27,
-	unread_count : 23,
-	unread_mentions_count : 34,
-	unread_reactions_count : 32,
-	unread_poll_votes_count : 66,
+	top_message : 94,
+	read_inbox_max_id : 35,
+	read_outbox_max_id : 81,
+	unread_count : 4,
+	unread_mentions_count : 93,
+	unread_reactions_count : 59,
+	unread_poll_votes_count : 86,
 	notify_settings : $client->peerNotifySettings(
-		show_previews : true,
+		show_previews : false,
 		silent : false,
-		mute_until : 10,
+		mute_until : 95,
 		ios_sound : $client->notificationSoundDefault(),
 		android_sound : $client->notificationSoundDefault(),
 		other_sound : $client->notificationSoundDefault(),
@@ -70,11 +72,19 @@ $dialog = $client->dialog(
 		stories_android_sound : $client->notificationSoundDefault(),
 		stories_other_sound : $client->notificationSoundDefault(),
 	),
-	pts : 34,
+	pts : 43,
 	draft : $client->draftMessageEmpty(
-		date : 49,
+		date : 47,
+		ai_style : $client->inputAiComposeStyle(
+			emojify : true,
+			proofread : true,
+			tone : $client->inputAiComposeToneDefault(
+				tone : '5BlKGeDv1gdwO8WS',
+			),
+			to_lang : 'PG4anjqVe3fmd6ZY',
+		),
 	),
-	folder_id : 45,
-	ttl_period : 16,
+	folder_id : 79,
+	ttl_period : 0,
 );
 ```

@@ -2,7 +2,7 @@
 
 **Description** : *Reactions*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 reactionCount#a3d1cb80 flags:# chosen_order:flags.0?int reaction:Reaction count:int = ReactionCount;
@@ -31,8 +31,8 @@ reactionCount#a3d1cb80 flags:# chosen_order:flags.0?int reaction:Reaction count:
 
 ```php
 $reactionCount = $client->reactionCount(
-	chosen_order : 76,
+	chosen_order : 27,
 	reaction : $client->reactionEmpty(),
-	count : 52,
+	count : 1,
 );
 ```

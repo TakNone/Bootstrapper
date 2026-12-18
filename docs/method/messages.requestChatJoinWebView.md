@@ -1,6 +1,6 @@
 # messages.requestChatJoinWebView
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.requestChatJoinWebView#ba9ee679 flags:# query_id:long theme_params:flags.0?DataJSON platform:string = WebViewResult;
@@ -29,10 +29,10 @@ messages.requestChatJoinWebView#ba9ee679 flags:# query_id:long theme_params:flag
 
 ```php
 $webViewResult = $client->messages->requestChatJoinWebView(
-	query_id : 3681341973699862826,
+	query_id : -4852994886788680693,
 	theme_params : $client->dataJSON(
-		data : '1nUFaLwJXSlofKPq',
+		data : 'OkXnpBmARuGNt08h',
 	),
-	platform : 'lCwY3nuaA78qd1DJ',
+	platform : '3wxgOB6JMDLbcrnW',
 );
 ```

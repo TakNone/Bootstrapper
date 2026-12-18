@@ -1,6 +1,6 @@
 # ephemeral.editMessage
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 ephemeral.editMessage#cf9c725b flags:# invert_media:flags.5?true welcome:flags.6?true peer:flags.7?InputPeer receiver_id:InputUser id:int message:flags.0?string media:flags.3?InputMedia entities:flags.1?Vector<MessageEntity> reply_markup:flags.2?ReplyMarkup rich_message:flags.4?InputRichMessage = Updates;
@@ -40,99 +40,99 @@ $updates = $client->ephemeral->editMessage(
 	welcome : true,
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
 	receiver_id : $client->get_input_user(user : '@TakNone'),
-	id : 99,
-	message : 'IA5Zr8oWz3wQshuT',
+	id : 44,
+	message : '4X5u2EIhPYlWGrt9',
 	media : $client->get_input_media_uploaded(path : 'file.mp4',file_type : Tak\Liveproto\Enums\FileType::DOCUMENT),
 	entities : array(
 		$client->messageEntityUnknown(
 			offset : 0,
-			length : 28,
+			length : 29,
 		),
 		$client->messageEntityMention(
 			offset : 0,
-			length : 95,
+			length : 6,
 		),
 		$client->messageEntityHashtag(
 			offset : 0,
-			length : 21,
+			length : 70,
 		),
 		$client->messageEntityBotCommand(
 			offset : 0,
-			length : 94,
+			length : 86,
 		),
 		$client->messageEntityUrl(
 			offset : 0,
-			length : 50,
+			length : 2,
 		),
 		$client->messageEntityEmail(
 			offset : 0,
-			length : 24,
+			length : 62,
 		),
 		$client->messageEntityBold(
 			offset : 0,
-			length : 8,
+			length : 66,
 		),
 		$client->messageEntityItalic(
 			offset : 0,
-			length : 95,
+			length : 78,
 		),
 		$client->messageEntityCode(
 			offset : 0,
-			length : 44,
+			length : 46,
 		),
 		$client->messageEntityPre(
 			offset : 0,
-			length : 29,
-			language : 'ySi47OIMxVA5QUZW',
+			length : 39,
+			language : 'WMC9XOhziBJ3ETub',
 		),
 		$client->messageEntityTextUrl(
 			offset : 0,
-			length : 61,
+			length : 81,
 			url : 'https://docs.liveproto.dev',
 		),
 		$client->messageEntityMentionName(
 			offset : 0,
-			length : 37,
-			user_id : -4258938647061656647,
+			length : 52,
+			user_id : 4232816874901334657,
 		),
 		$client->inputMessageEntityMentionName(
 			offset : 0,
-			length : 31,
+			length : 40,
 			user_id : $client->get_input_user(user : '@TakNone'),
 		),
 		$client->messageEntityPhone(
 			offset : 0,
-			length : 36,
+			length : 31,
 		),
 		$client->messageEntityCashtag(
 			offset : 0,
-			length : 17,
+			length : 24,
 		),
 		$client->messageEntityUnderline(
 			offset : 0,
-			length : 39,
+			length : 52,
 		),
 		$client->messageEntityStrike(
 			offset : 0,
-			length : 19,
+			length : 27,
 		),
 		$client->messageEntityBankCard(
 			offset : 0,
-			length : 85,
+			length : 75,
 		),
 		$client->messageEntitySpoiler(
 			offset : 0,
-			length : 45,
+			length : 52,
 		),
 		$client->messageEntityCustomEmoji(
 			offset : 0,
-			length : 47,
-			document_id : 8008970978613056334,
+			length : 51,
+			document_id : 1588387347744482750,
 		),
 		$client->messageEntityBlockquote(
 			collapsed : true,
 			offset : 0,
-			length : 17,
+			length : 51,
 		),
 		$client->messageEntityFormattedDate(
 			relative : true,
@@ -142,25 +142,25 @@ $updates = $client->ephemeral->editMessage(
 			long_date : true,
 			day_of_week : true,
 			offset : 0,
-			length : 38,
-			date : 51,
+			length : 100,
+			date : 17,
 		),
 		$client->messageEntityDiffInsert(
 			offset : 0,
-			length : 33,
+			length : 71,
 		),
 		$client->messageEntityDiffReplace(
 			offset : 0,
-			length : 3,
-			old_text : 'sZOE8IqdzSim4AGw',
+			length : 10,
+			old_text : 'wSnWzZqtpOyckrGB',
 		),
 		$client->messageEntityDiffDelete(
 			offset : 0,
-			length : 18,
+			length : 58,
 		),
 		$client->messageEntityTonAddress(
 			offset : 0,
-			length : 78,
+			length : 92,
 		),
 	),
 	reply_markup : $client->replyKeyboardHide(
@@ -179,7 +179,7 @@ $updates = $client->ephemeral->editMessage(
 			),
 			$client->pageBlockAuthorDate(
 				author : $client->textEmpty(),
-				published_date : 8,
+				published_date : 37,
 			),
 			$client->pageBlockHeader(
 				text : $client->textEmpty(),
@@ -192,14 +192,14 @@ $updates = $client->ephemeral->editMessage(
 			),
 			$client->pageBlockPreformatted(
 				text : $client->textEmpty(),
-				language : '5bKGyptemu8dWLqH',
+				language : 'X3YMJL6SwOzVk5um',
 			),
 			$client->pageBlockFooter(
 				text : $client->textEmpty(),
 			),
 			$client->pageBlockDivider(),
 			$client->pageBlockAnchor(
-				name : 'BszHL8eUpnI2OVfm',
+				name : 'yF2NfVMWimCwILUl',
 			),
 			$client->pageBlockList(
 				items : array(
@@ -268,19 +268,19 @@ $updates = $client->ephemeral->editMessage(
 			),
 			$client->pageBlockPhoto(
 				spoiler : true,
-				photo_id : 5834755389498914557,
+				photo_id : 1087693825686116826,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
 				),
 				url : 'https://docs.liveproto.dev',
-				webpage_id : 2664361799861360367,
+				webpage_id : 2664970244194294272,
 			),
 			$client->pageBlockVideo(
 				autoplay : true,
 				loop : true,
 				spoiler : true,
-				video_id : -626146824454280022,
+				video_id : -1109616229331512302,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -293,10 +293,10 @@ $updates = $client->ephemeral->editMessage(
 				full_width : true,
 				allow_scrolling : true,
 				url : 'https://docs.liveproto.dev',
-				html : 'or2tQfm51jascMYg',
-				poster_photo_id : -353351334989764464,
-				w : 32,
-				h : 26,
+				html : 'Ct93QG8Xmk7zqsnu',
+				poster_photo_id : 3410748481027658506,
+				w : 55,
+				h : 63,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -304,10 +304,10 @@ $updates = $client->ephemeral->editMessage(
 			),
 			$client->pageBlockEmbedPost(
 				url : 'https://docs.liveproto.dev',
-				webpage_id : 3651175939851667557,
-				author_photo_id : -3731827334683106684,
-				author : 'RrXeCLAlPgyxKzYQ',
-				date : 4,
+				webpage_id : -8402624105072722791,
+				author_photo_id : 3254981906604186693,
+				author : 'IErV2W9OR5wMX6hH',
+				date : 87,
 				blocks : array(
 					$client->pageBlockUnsupported(),
 					$client->pageBlockTitle(
@@ -318,7 +318,7 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 49,
+						published_date : 17,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -331,14 +331,14 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'D3qYc4gbCkFilxyd',
+						language : '5STybglZfaHIL8Kp',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'mc15tVCz9QPxIoNO',
+						name : 'EM0GwH67JKogmdIX',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -357,16 +357,16 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : 8335643557983303916,
+						photo_id : 971795524693652120,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 6355831628583608273,
+						webpage_id : 4783013087235272831,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 3191727264958690642,
+						video_id : 4387313238600827732,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -376,18 +376,18 @@ $updates = $client->ephemeral->editMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'd753x8yB2wjYznAR',
-						poster_photo_id : 2885061272149315153,
-						w : 58,
-						h : 53,
+						html : 'A5rafFywmnQtCUbD',
+						poster_photo_id : 3489381953349460323,
+						w : 100,
+						h : 6,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -3922538543321500326,
-						author_photo_id : 4386643942027840453,
-						author : 'OrRXw3hDFKBv2Cx9',
-						date : 49,
+						webpage_id : 1798181394849369301,
+						author_photo_id : 5784835193476862721,
+						author : 'Ah2rSaQnlEv5mbIZ',
+						date : 87,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -529,7 +529,7 @@ $updates = $client->ephemeral->editMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : 6298385448030015269,
+						audio_id : 3484328371833679710,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -550,8 +550,8 @@ $updates = $client->ephemeral->editMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 94,
-						type : 'qSsDgbxe5rcUAHV4',
+						start : 13,
+						type : 'jSKeA64D5y7UkiCc',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -608,9 +608,9 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 14,
-						w : 36,
-						h : 73,
+						zoom : 20,
+						w : 88,
+						h : 49,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -632,19 +632,20 @@ $updates = $client->ephemeral->editMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : '3ne4jGL6CZD8IaFO',
+						source : 'jVhZwPqmSXQyrlKk',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 73,
-						w : 71,
-						h : 65,
+						zoom : 70,
+						w : 6,
+						h : 58,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -699,7 +700,7 @@ $updates = $client->ephemeral->editMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 7332789797284746498,
+						document_id : -5968251303705121623,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -719,7 +720,7 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 18,
+						published_date : 55,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -732,14 +733,14 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'wxgdmFMtVchOpvjN',
+						language : 'LviXwGEYQdf2mexl',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'z5R6dnf3YNV4BPOI',
+						name : 'IMP1nwZ9VEJOYi4Q',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -758,16 +759,16 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -8023969200837446582,
+						photo_id : -1963262409140429739,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 6476153708709582632,
+						webpage_id : 2598352950803426781,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 5626658917032584099,
+						video_id : -4619531355742070206,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -777,18 +778,18 @@ $updates = $client->ephemeral->editMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'UuCB4V9gpzNvn7My',
-						poster_photo_id : -1384785341732812698,
-						w : 23,
-						h : 96,
+						html : 'FN3lpD8Kjg5LSWT2',
+						poster_photo_id : -5876483819808715468,
+						w : 84,
+						h : 34,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -2124371041622946492,
-						author_photo_id : 3386400078078196750,
-						author : 'KuHWJZlU7QNdqksC',
-						date : 40,
+						webpage_id : -5274683677139486398,
+						author_photo_id : 6678905903814142028,
+						author : 'CDZalI1vYpyF7BNO',
+						date : 53,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -930,7 +931,7 @@ $updates = $client->ephemeral->editMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : -2298037569061252534,
+						audio_id : -3163843412288985879,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -951,8 +952,8 @@ $updates = $client->ephemeral->editMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 95,
-						type : 'pTLv6ANHm53xWoQV',
+						start : 85,
+						type : 'vhuQ9ZpVnF8mRMDC',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -1009,9 +1010,9 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 12,
-						w : 71,
-						h : 48,
+						zoom : 71,
+						w : 22,
+						h : 92,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -1033,19 +1034,20 @@ $updates = $client->ephemeral->editMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : '3tSNTLUysIDFQc49',
+						source : 'Hf6zE9lN7KZu2CGx',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 54,
-						w : 67,
-						h : 84,
+						zoom : 42,
+						w : 20,
+						h : 61,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1100,7 +1102,7 @@ $updates = $client->ephemeral->editMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 3845116979347783869,
+						document_id : -6177762085712662052,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -1120,7 +1122,7 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 78,
+						published_date : 44,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -1133,14 +1135,14 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : '7nuBwc6eaW0rhTMP',
+						language : 'Imj9x1hLrDU4Osg7',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'hbRt4SOiJ0lumv8c',
+						name : 'OJHd9UaVnm8sjoXc',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -1159,16 +1161,16 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -8933684812423656377,
+						photo_id : 4218211888645905576,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -4966230788172920002,
+						webpage_id : 3934023317856798760,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 6576150317526128664,
+						video_id : 9214016296132329370,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -1178,18 +1180,18 @@ $updates = $client->ephemeral->editMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'i64afDeJkHjdLI5n',
-						poster_photo_id : -5447259604079226629,
-						w : 93,
-						h : 83,
+						html : '5T10vGxcfONEIFph',
+						poster_photo_id : -5240211463072746106,
+						w : 37,
+						h : 97,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 634127837618398845,
-						author_photo_id : 1665922928355856005,
-						author : 'DfmLtxcV54sypkQ9',
-						date : 42,
+						webpage_id : 6155470000361392964,
+						author_photo_id : 902680823948848058,
+						author : '3ASMPnXw1ZDsjyY0',
+						date : 65,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1331,7 +1333,7 @@ $updates = $client->ephemeral->editMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : 3811043121812911899,
+						audio_id : -7797236434389311311,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -1352,8 +1354,8 @@ $updates = $client->ephemeral->editMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 97,
-						type : 'r1UFVX5jMgv6ecbE',
+						start : 69,
+						type : 'YrSlBV1mpEAZXd7x',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -1410,9 +1412,9 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 67,
-						w : 79,
-						h : 38,
+						zoom : 95,
+						w : 3,
+						h : 52,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -1434,19 +1436,20 @@ $updates = $client->ephemeral->editMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'A7xmqwWYMg02uHEh',
+						source : 'W3Jb91UEBCFG24po',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 15,
-						w : 31,
-						h : 40,
+						zoom : 5,
+						w : 1,
+						h : 80,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1501,7 +1504,7 @@ $updates = $client->ephemeral->editMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 6651351371836941757,
+						document_id : -5470998775992763941,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -1512,11 +1515,11 @@ $updates = $client->ephemeral->editMessage(
 			),
 			$client->pageBlockChannel(
 				channel : $client->chatEmpty(
-					id : 3641095063959741476,
+					id : 3330670895360010236,
 				),
 			),
 			$client->pageBlockAudio(
-				audio_id : -3622155350523126080,
+				audio_id : 6817507201187521538,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -1544,15 +1547,15 @@ $updates = $client->ephemeral->editMessage(
 					$client->pageListOrderedItemText(
 						checkbox : true,
 						checked : true,
-						num : '3c2aWfy6VDTuXkJK',
+						num : 'CFagElK3I49dNxQf',
 						text : $client->textEmpty(...),
-						value : 18,
-						type : '9hRZnCzAilcB2M6I',
+						value : 84,
+						type : 'RvUf3pgDJXLxYEzy',
 					),
 					$client->pageListOrderedItemBlocks(
 						checkbox : true,
 						checked : true,
-						num : 'jmIJ7E48ixahuYLU',
+						num : '8Rm2kqUvGKW4CXit',
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1596,12 +1599,12 @@ $updates = $client->ephemeral->editMessage(
 							$client->pageBlockButtonRow(...),
 							$client->pageBlockDocument(...),
 						),
-						value : 70,
-						type : 'T69xZlq0FEhY5jgv',
+						value : 49,
+						type : '4py7TInwLVkNG9DS',
 					),
 				),
-				start : 32,
-				type : 'rROVp8MHKfe3FxSU',
+				start : 25,
+				type : '8T1vEdwLFOeUmq64',
 			),
 			$client->pageBlockDetails(
 				open : true,
@@ -1615,7 +1618,7 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 83,
+						published_date : 54,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -1628,14 +1631,14 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'gu8KPSx10dJoL9mh',
+						language : 'T2zXmf41v5jnVd9Q',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 's2yo5ZnxXf3LBvce',
+						name : 'x1Ugf4apYtzN8lES',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -1654,16 +1657,16 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -2958022379273376400,
+						photo_id : -6504777521898413523,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -178567987824529994,
+						webpage_id : 5731975885083298931,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 6698546236184374047,
+						video_id : 4937294800351636783,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -1673,18 +1676,18 @@ $updates = $client->ephemeral->editMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'uHjRZef1IwYTFXsl',
-						poster_photo_id : 8073141456368081211,
-						w : 35,
-						h : 32,
+						html : 'Qrg9zCdtNF86AXsl',
+						poster_photo_id : -3734683218947273863,
+						w : 23,
+						h : 10,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 3167967612645714020,
-						author_photo_id : 1842494688656590525,
-						author : 'iBaQvCtzXFm6RwHx',
-						date : 23,
+						webpage_id : 3070670892039574082,
+						author_photo_id : 4626035959617851761,
+						author : '0b26FKg8Bk9M4tU1',
+						date : 77,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1826,7 +1829,7 @@ $updates = $client->ephemeral->editMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : 1738277717143415448,
+						audio_id : -5148758672057658168,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -1847,8 +1850,8 @@ $updates = $client->ephemeral->editMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 87,
-						type : 'RJv0niFfZdwIEh3a',
+						start : 11,
+						type : 'NxBruwjPvy63z4db',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -1905,9 +1908,9 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 36,
-						w : 24,
-						h : 42,
+						zoom : 27,
+						w : 8,
+						h : 62,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -1929,19 +1932,20 @@ $updates = $client->ephemeral->editMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'uCSvydobIK7kq81f',
+						source : 'hBnCiyb8ElAMHx1c',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 83,
-						w : 12,
-						h : 36,
+						zoom : 25,
+						w : 42,
+						h : 11,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1996,7 +2000,7 @@ $updates = $client->ephemeral->editMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : -5536525332548358048,
+						document_id : -1963377452450370825,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -2007,20 +2011,20 @@ $updates = $client->ephemeral->editMessage(
 				articles : array(
 					$client->pageRelatedArticle(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -3164271969789870998,
-						title : 'vgNBsjLinKlbha19',
-						description : 'JpT5So4HyrkIFvdM',
-						photo_id : 6678528760906785284,
-						author : 'JXKBsDxNfwiI2jb6',
-						published_date : 23,
+						webpage_id : -7771849063784286200,
+						title : 'QOVrT9pgSsYvWnXi',
+						description : 'NkXva725xDszlt0B',
+						photo_id : 5443368862588375708,
+						author : 'uf6J5bBk1l7r4CKF',
+						published_date : 76,
 					),
 				),
 			),
 			$client->pageBlockMap(
 				geo : $client->geoPointEmpty(),
-				zoom : 81,
-				w : 48,
-				h : 51,
+				zoom : 93,
+				w : 12,
+				h : 1,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -2045,22 +2049,23 @@ $updates = $client->ephemeral->editMessage(
 				text : $client->textEmpty(),
 			),
 			$client->pageBlockMath(
-				source : 'aV6yihWpMIlrXFU1',
+				source : 'Zuto18MfXs9pw6Ok',
 			),
 			$client->pageBlockThinking(
 				text : $client->textEmpty(),
 			),
 			$client->inputPageBlockMap(
 				geo : $client->inputGeoPointEmpty(),
-				zoom : 34,
-				w : 39,
-				h : 32,
+				zoom : 15,
+				w : 88,
+				h : 28,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
 				),
 			),
 			$client->pageBlockBlockquoteBlocks(
+				collapsed : true,
 				blocks : array(
 					$client->pageBlockUnsupported(),
 					$client->pageBlockTitle(
@@ -2071,7 +2076,7 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 70,
+						published_date : 93,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -2084,14 +2089,14 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'mYuQCfTKDJHyt0Pn',
+						language : 'wlH4sTiKOLkqJzPh',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : '7JnLmSEcbyof3th6',
+						name : 'VT74gSWtYPqyv9i8',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -2110,16 +2115,16 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : 9128776535197223636,
+						photo_id : -7362351091119285908,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 7396165014787845970,
+						webpage_id : -7316028569943861589,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : -5382094337531766218,
+						video_id : -3956947012209563177,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -2129,18 +2134,18 @@ $updates = $client->ephemeral->editMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'ZbV5k4tNFd21fLSi',
-						poster_photo_id : 1179770546300108124,
-						w : 3,
-						h : 72,
+						html : 'ETr4ZRfVY1GMlBhS',
+						poster_photo_id : -4453996342842016651,
+						w : 14,
+						h : 99,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 4150673344825089123,
-						author_photo_id : -699597536968411235,
-						author : '0r5aFSzGTH8WRswJ',
-						date : 91,
+						webpage_id : -5992642318392633287,
+						author_photo_id : -1021899248977096377,
+						author : 'NeOBKycp70aGvTk3',
+						date : 4,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2282,7 +2287,7 @@ $updates = $client->ephemeral->editMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : -2397136324326451573,
+						audio_id : 5877713628355895332,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -2303,8 +2308,8 @@ $updates = $client->ephemeral->editMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 24,
-						type : 'LVzOXBdh3opExQHc',
+						start : 60,
+						type : 'zntjC3cYrH2lefdL',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -2361,9 +2366,9 @@ $updates = $client->ephemeral->editMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 14,
-						w : 71,
-						h : 25,
+						zoom : 58,
+						w : 34,
+						h : 14,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -2385,19 +2390,20 @@ $updates = $client->ephemeral->editMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : '3lKRJ7S05k41YEUn',
+						source : 'jOAIfiM3ulenkbP1',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 4,
-						w : 64,
-						h : 6,
+						zoom : 65,
+						w : 16,
+						h : 28,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2452,7 +2458,7 @@ $updates = $client->ephemeral->editMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : -4123797276314476623,
+						document_id : -6191746558821783399,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -2471,7 +2477,7 @@ $updates = $client->ephemeral->editMessage(
 				),
 			),
 			$client->pageBlockDocument(
-				document_id : 4600406077046268317,
+				document_id : -8278515816257824136,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -2481,16 +2487,16 @@ $updates = $client->ephemeral->editMessage(
 		photos : array(
 			$client->inputPhotoEmpty(),
 			$client->inputPhoto(
-				id : 5451745791984360201,
-				access_hash : 383571115408909949,
+				id : -8913267038098207730,
+				access_hash : -2820419226022796467,
 				file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 		),
 		documents : array(
 			$client->inputDocumentEmpty(),
 			$client->inputDocument(
-				id : 8221553225160485308,
-				access_hash : 3710466374182421717,
+				id : -788087043455673794,
+				access_hash : 3447407071539273186,
 				file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 		),

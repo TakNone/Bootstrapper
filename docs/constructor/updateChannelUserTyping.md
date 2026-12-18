@@ -2,7 +2,7 @@
 
 **Description** : *A user is typing in a supergroup, channel or message thread*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateChannelUserTyping#8c88c923 flags:# channel_id:long top_msg_id:flags.0?int from_id:Peer action:SendMessageAction = Update;
@@ -32,10 +32,10 @@ updateChannelUserTyping#8c88c923 flags:# channel_id:long top_msg_id:flags.0?int 
 
 ```php
 $update = $client->updateChannelUserTyping(
-	channel_id : 7514160324974406100,
-	top_msg_id : 90,
+	channel_id : 2830292099062539737,
+	top_msg_id : 2,
 	from_id : $client->peerUser(
-		user_id : 8918698373962727524,
+		user_id : -5828978176076220480,
 	),
 	action : $client->sendMessageTypingAction(),
 );

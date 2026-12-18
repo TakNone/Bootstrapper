@@ -2,7 +2,7 @@
 
 **Description** : *Payment credentials*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputPaymentCredentialsSaved#c10eb2cf id:string tmp_password:bytes = InputPaymentCredentials;

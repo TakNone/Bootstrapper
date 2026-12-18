@@ -2,7 +2,7 @@
 
 **Description** : *Unknown KDF \(most likely, the client is outdated and does not support the specified KDF algorithm\)*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 passwordKdfAlgoUnknown#d45ab096 = PasswordKdfAlgo;

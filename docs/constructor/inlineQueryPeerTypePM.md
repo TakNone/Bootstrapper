@@ -2,7 +2,7 @@
 
 **Description** : *Peer type: private chat*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineQueryPeerTypePM#833c0fac = InlineQueryPeerType;

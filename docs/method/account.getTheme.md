@@ -2,7 +2,7 @@
 
 **Description** : *Get theme information*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.getTheme#3a5869ec format:string theme:InputTheme = Theme;
@@ -39,10 +39,10 @@ account.getTheme#3a5869ec format:string theme:InputTheme = Theme;
 
 ```php
 $theme = $client->account->getTheme(
-	format : 'ed20PBbcHFmgJYy3',
+	format : 'JOXCaslBqzHDU0bQ',
 	theme : $client->inputTheme(
-		id : -8913095995364380174,
-		access_hash : -7320201614397086007,
+		id : -4874346375781651976,
+		access_hash : 5090330612053829103,
 	),
 );
 ```

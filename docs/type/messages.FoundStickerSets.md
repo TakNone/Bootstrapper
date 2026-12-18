@@ -2,7 +2,7 @@
 
 **Description** : *Found stickersets*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messages.foundStickerSetsNotModified#d54b65d = messages.FoundStickerSets;

@@ -2,7 +2,7 @@
 
 **Description** : *Secure value error*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 secureValueErrorData#e8a40bd9 type:SecureValueType data_hash:bytes field:string text:string = SecureValueError;

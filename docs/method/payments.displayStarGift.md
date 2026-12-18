@@ -1,6 +1,6 @@
 # payments.displayStarGift
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 payments.displayStarGift#4aa5f0fe flags:# peer:flags.0?InputPeer slug:string = Bool;
@@ -29,6 +29,6 @@ payments.displayStarGift#4aa5f0fe flags:# peer:flags.0?InputPeer slug:string = B
 ```php
 $bool = $client->payments->displayStarGift(
 	peer : $client->get_input_peer(peer : '@LiveProtoChat'),
-	slug : 'TBjIUXkaMJ094bRl',
+	slug : '3Lg2hcFIZvVpuxlY',
 );
 ```

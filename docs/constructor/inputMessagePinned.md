@@ -2,7 +2,7 @@
 
 **Description** : *Pinned message*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputMessagePinned#86872538 = InputMessage;

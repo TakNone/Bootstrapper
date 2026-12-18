@@ -1,6 +1,6 @@
 # inlineButtonTypeGame
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineButtonTypeGame#5cd3709d = InlineButtonType;

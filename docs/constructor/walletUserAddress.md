@@ -1,6 +1,6 @@
 # walletUserAddress
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 walletUserAddress#fe78eecc flags:# user_id:flags.0?long address:string public_key:bytes = WalletUserAddress;
@@ -29,8 +29,8 @@ walletUserAddress#fe78eecc flags:# user_id:flags.0?long address:string public_ke
 
 ```php
 $walletUserAddress = $client->walletUserAddress(
-	user_id : -2591378466818789519,
-	address : 'f0KjHRtpq4yLPC5l',
+	user_id : 2059346917219895103,
+	address : 'AjMTkQDgHs7VrzFP',
 	public_key : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 );
 ```

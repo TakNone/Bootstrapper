@@ -2,7 +2,7 @@
 
 **Description** : *Animations associated with a message reaction*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 availableReaction#c077ec01 flags:# inactive:flags.0?true premium:flags.2?true reaction:string title:string static_icon:Document appear_animation:Document select_animation:Document activate_animation:Document effect_animation:Document around_animation:flags.1?Document center_icon:flags.1?Document = AvailableReaction;
@@ -41,28 +41,28 @@ availableReaction#c077ec01 flags:# inactive:flags.0?true premium:flags.2?true re
 $availableReaction = $client->availableReaction(
 	inactive : true,
 	premium : true,
-	reaction : 'EPZicz2dwNfW8r60',
-	title : '8rzPGIgTRaue4hUt',
+	reaction : '12SuYzixOvTPW49n',
+	title : 'FsHv457x8ElGkLfb',
 	static_icon : $client->documentEmpty(
-		id : 5536508620985787539,
+		id : -1314330746560286955,
 	),
 	appear_animation : $client->documentEmpty(
-		id : -4656546884067600732,
+		id : -8451732231950723794,
 	),
 	select_animation : $client->documentEmpty(
-		id : 7889242487909748990,
+		id : -472815113013535337,
 	),
 	activate_animation : $client->documentEmpty(
-		id : 4688466412745162220,
+		id : 440192574942132449,
 	),
 	effect_animation : $client->documentEmpty(
-		id : -2819512359448406353,
+		id : -4753650439694466522,
 	),
 	around_animation : $client->documentEmpty(
-		id : 693075725588569444,
+		id : -5805363063535773726,
 	),
 	center_icon : $client->documentEmpty(
-		id : 2386201524018026978,
+		id : 3813782115828912327,
 	),
 );
 ```

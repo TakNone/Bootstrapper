@@ -2,7 +2,7 @@
 
 **Description** : *Privacy rules*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.privacyRules#50a04e45 rules:Vector<PrivacyRule> chats:Vector<Chat> users:Vector<User> = account.PrivacyRules;

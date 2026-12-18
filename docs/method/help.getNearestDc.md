@@ -2,7 +2,7 @@
 
 **Description** : *Returns info on data center nearest to the user*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 help.getNearestDc#1fb33026 = NearestDc;

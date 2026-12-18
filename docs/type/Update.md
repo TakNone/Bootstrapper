@@ -2,7 +2,7 @@
 
 **Description** : *Object contains info on events occurred*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 updateNewMessage#1f2b0afd message:Message pts:int pts_count:int = Update;
@@ -29,7 +29,7 @@ updateReadHistoryInbox#9e84bc99 flags:# folder_id:flags.0?int peer:Peer top_msg_
 updateReadHistoryOutbox#2f2f21bf peer:Peer max_id:int pts:int pts_count:int = Update;
 updateWebPage#7f891213 webpage:WebPage pts:int pts_count:int = Update;
 updateReadMessagesContents#f8227181 flags:# messages:Vector<int> pts:int pts_count:int date:flags.0?int = Update;
-updateChannelTooLong#108d941f flags:# channel_id:long pts:flags.0?int = Update;
+updateChannelTooLong#f4e4e5a flags:# channel_id:long pts:flags.0?int last_msg_id:flags.1?int last_msg_date:flags.1?int = Update;
 updateChannel#635b4c09 channel_id:long = Update;
 updateNewChannelMessage#62ba04d9 message:Message pts:int pts_count:int = Update;
 updateReadChannelInbox#922e6e10 flags:# folder_id:flags.0?int channel_id:long max_id:int still_unread_count:int pts:int = Update;
@@ -181,6 +181,12 @@ updateInlineBotWidgetQuery#a5f07e08 flags:# query_id:long query_type:WidgetQuery
 updateBotWidgetCopyQuery#fa89bef7 flags:# query_id:long query_type:WidgetQueryType user_id:long data:bytes widget_id:long wallet_card:flags.1?wallet.Card = Update;
 updateMessageWidgetData#bbb078dd flags:# peer:Peer msg_id:int public_data:flags.0?string public_data_hash:flags.0?long chat_data:flags.1?string pts:int pts_count:int = Update;
 updateTranscribedAudioFile#734c2e7b flags:# pending:flags.0?true transcription_id:long text:string = Update;
+updateBotProfileWidgetQuery#a9e0f526 flags:# query_id:long query_type:WidgetQueryType user_id:long data:bytes wallet_card:flags.0?wallet.Card = Update;
+updateBotProfileWidgetData#e8c61aa8 bot_id:long chat_data:string = Update;
+updateBotProfileWidget#8ecbfbed flags:# bot_id:long widget:flags.0?BotProfileWidget = Update;
+updateReadFeed#74585fb1 flags:# filter_id:int max_position:FeedPosition unread_count:flags.0?int unread_muted_count:flags.0?int = Update;
+updateSimBindState#c5adbac5 state:account.SimBindState = Update;
+updateForYouSettings#b61725ae settings:FeedSettings = Update;
 ```
 
 ---
@@ -365,3 +371,9 @@ updateTranscribedAudioFile#734c2e7b flags:# pending:flags.0?true transcription_i
 | [**updateBotWidgetCopyQuery**](constructor/updateBotWidgetCopyQuery) | NOTHING |
 | [**updateMessageWidgetData**](constructor/updateMessageWidgetData) | NOTHING |
 | [**updateTranscribedAudioFile**](constructor/updateTranscribedAudioFile) | NOTHING |
+| [**updateBotProfileWidgetQuery**](constructor/updateBotProfileWidgetQuery) | NOTHING |
+| [**updateBotProfileWidgetData**](constructor/updateBotProfileWidgetData) | NOTHING |
+| [**updateBotProfileWidget**](constructor/updateBotProfileWidget) | NOTHING |
+| [**updateReadFeed**](constructor/updateReadFeed) | NOTHING |
+| [**updateSimBindState**](constructor/updateSimBindState) | NOTHING |
+| [**updateForYouSettings**](constructor/updateForYouSettings) | NOTHING |

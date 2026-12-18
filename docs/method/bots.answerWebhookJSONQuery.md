@@ -2,7 +2,7 @@
 
 **Description** : *Answers a custom query; for bots only*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 bots.answerWebhookJSONQuery#e6213f4d query_id:long data:DataJSON = Bool;
@@ -39,9 +39,9 @@ bots.answerWebhookJSONQuery#e6213f4d query_id:long data:DataJSON = Bool;
 
 ```php
 $bool = $client->bots->answerWebhookJSONQuery(
-	query_id : 135366080858098656,
+	query_id : -801082817160289171,
 	data : $client->dataJSON(
-		data : '9SgnjJmrADWt5zQI',
+		data : '27QUXKCOLRgjznJT',
 	),
 );
 ```

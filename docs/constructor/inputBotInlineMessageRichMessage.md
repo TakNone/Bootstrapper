@@ -1,6 +1,6 @@
 # inputBotInlineMessageRichMessage
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inputBotInlineMessageRichMessage#b43df56c flags:# reply_markup:flags.2?ReplyMarkup rich_message:InputRichMessage = InputBotInlineMessage;
@@ -44,7 +44,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 			),
 			$client->pageBlockAuthorDate(
 				author : $client->textEmpty(),
-				published_date : 84,
+				published_date : 99,
 			),
 			$client->pageBlockHeader(
 				text : $client->textEmpty(),
@@ -57,14 +57,14 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 			),
 			$client->pageBlockPreformatted(
 				text : $client->textEmpty(),
-				language : 'n3CfKPXE2JW154ki',
+				language : 'vuW0nV9YGbrlMNje',
 			),
 			$client->pageBlockFooter(
 				text : $client->textEmpty(),
 			),
 			$client->pageBlockDivider(),
 			$client->pageBlockAnchor(
-				name : 'oHhT20irOYwq3D8A',
+				name : 'E0bZhkTnwdQ6azLN',
 			),
 			$client->pageBlockList(
 				items : array(
@@ -133,19 +133,19 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 			),
 			$client->pageBlockPhoto(
 				spoiler : true,
-				photo_id : 2398406178233399488,
+				photo_id : -1352204560090025105,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
 				),
 				url : 'https://docs.liveproto.dev',
-				webpage_id : 959891618460002696,
+				webpage_id : -882372407275361703,
 			),
 			$client->pageBlockVideo(
 				autoplay : true,
 				loop : true,
 				spoiler : true,
-				video_id : -1378423586947718591,
+				video_id : -7442846726768766732,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -158,10 +158,10 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 				full_width : true,
 				allow_scrolling : true,
 				url : 'https://docs.liveproto.dev',
-				html : 'DatAjKfN6g1MywO4',
-				poster_photo_id : 1569880538835495320,
-				w : 62,
-				h : 98,
+				html : 'LsleNMOzFHmvkY6r',
+				poster_photo_id : 5573659492140487166,
+				w : 58,
+				h : 70,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -169,10 +169,10 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 			),
 			$client->pageBlockEmbedPost(
 				url : 'https://docs.liveproto.dev',
-				webpage_id : 9177529247577874128,
-				author_photo_id : -2503364160973488664,
-				author : 'GjO1iPHdD0rm23ZK',
-				date : 81,
+				webpage_id : -955937018044536328,
+				author_photo_id : -585502738870761036,
+				author : 'an8DhFRtGHyo2s3X',
+				date : 24,
 				blocks : array(
 					$client->pageBlockUnsupported(),
 					$client->pageBlockTitle(
@@ -183,7 +183,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 27,
+						published_date : 52,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -196,14 +196,14 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : '0M47JShNVd6qAwjs',
+						language : 'Ch4LqJEdtwQo2cx1',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'IE1zQ7XpVrk03aAf',
+						name : '32p7W6ADksy5ejlr',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -222,16 +222,16 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -2309212416068150968,
+						photo_id : -272023346781544644,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 5596228805311626160,
+						webpage_id : 1740806599566461015,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : -7861515613303416363,
+						video_id : -7920599115093356622,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -241,18 +241,18 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'HuhAWirLTUIboxZ3',
-						poster_photo_id : -868137723409905484,
-						w : 13,
-						h : 63,
+						html : 'TwLI0xWUszCf9cnb',
+						poster_photo_id : -3183532414450504195,
+						w : 77,
+						h : 5,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 7827056263145455367,
-						author_photo_id : 6936004632196673934,
-						author : 'zbtRgQXLhWqS1eVA',
-						date : 12,
+						webpage_id : -6199672392492932918,
+						author_photo_id : 3141788131159274461,
+						author : 'jEgrfeVn9JLbiPO6',
+						date : 99,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -394,7 +394,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : 1549645927190231480,
+						audio_id : -5264278058945500324,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -415,8 +415,8 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 43,
-						type : 'm8UZWReM6oPgQSjJ',
+						start : 98,
+						type : 'QlZ7ajV1k059uE3C',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -473,9 +473,9 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 18,
-						w : 88,
-						h : 73,
+						zoom : 35,
+						w : 41,
+						h : 6,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -497,19 +497,20 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'OY8ECrI3psqD2lu7',
+						source : 'QEsPVpemhZt54L8b',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 89,
-						w : 74,
-						h : 35,
+						zoom : 26,
+						w : 61,
+						h : 84,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -564,7 +565,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 8269078780397934261,
+						document_id : 2649868032149591775,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -584,7 +585,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 87,
+						published_date : 10,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -597,14 +598,14 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'tbjAG02dcq9Bn1se',
+						language : '3CgAhFuMy764UXID',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'Ko0s1SI9tp65LWaw',
+						name : 'joAI468ycBSpOCaZ',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -623,16 +624,16 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -5619476720394640426,
+						photo_id : -1438639890673431387,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -645215628025711084,
+						webpage_id : -6423556733213250690,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 1914116342458457416,
+						video_id : -3919619336376048942,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -642,18 +643,18 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : '8BJvFwY4eXHGDhPs',
-						poster_photo_id : 3390526449062851855,
-						w : 62,
-						h : 2,
+						html : '08rnfAgJLXeQI6hb',
+						poster_photo_id : 1193442772625183175,
+						w : 13,
+						h : 73,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -1201151554698037529,
-						author_photo_id : 1285425090109237050,
-						author : 'N8f1YznVmaoZ6c9U',
-						date : 14,
+						webpage_id : -8977799852268779775,
+						author_photo_id : -4863061204046277880,
+						author : 'c48UP6w0YXdV2QbN',
+						date : 59,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -795,7 +796,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : -5961500480466852205,
+						audio_id : -6268847072943042186,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -816,8 +817,8 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 72,
-						type : 'DYpL7ldnt1XUJfzP',
+						start : 45,
+						type : 'inSKbhuQG8Ua6jIF',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -874,9 +875,9 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 34,
-						w : 34,
-						h : 0,
+						zoom : 8,
+						w : 7,
+						h : 76,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -898,19 +899,20 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'Zj6fImStsnT9Vq3a',
+						source : 'mbq7sxiCX9YjkaQA',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 23,
-						w : 67,
-						h : 21,
+						zoom : 4,
+						w : 53,
+						h : 82,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -965,7 +967,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 446450961192057368,
+						document_id : -3087386300996665648,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -985,7 +987,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 44,
+						published_date : 73,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -998,14 +1000,14 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'CeTFKiJwRDU1aAjW',
+						language : 'EhVouIsj3mblyUf9',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'P5cx8iYzfl0JZyb3',
+						name : 'QgZOPUmlAxKhDJRH',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -1024,16 +1026,16 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : -2219548284363406244,
+						photo_id : 591294752615917772,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 7567483507838471203,
+						webpage_id : 190344183436016427,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 5393626094667322365,
+						video_id : 7133552094874927673,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -1043,18 +1045,18 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'Od6gRHvU9PhXrBoc',
-						poster_photo_id : 8486117809177623182,
-						w : 40,
-						h : 28,
+						html : '36OfbsV4tMcGPui1',
+						poster_photo_id : 1346733522852503324,
+						w : 100,
+						h : 76,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -9086143647833864295,
-						author_photo_id : 5983299544696289359,
-						author : 'r8NGlOfR3dLsgEjX',
-						date : 90,
+						webpage_id : 6414201481080490760,
+						author_photo_id : -8366359547498308946,
+						author : 'ZwTDzrgO8YJxPdBM',
+						date : 7,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1196,7 +1198,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : -6737778686227321651,
+						audio_id : -4586046506243958621,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -1217,8 +1219,8 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 35,
-						type : '9wpnjYkeqVRWMUQ5',
+						start : 37,
+						type : 'k93SFlxzA2V0wQgo',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -1275,9 +1277,9 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 39,
-						w : 46,
-						h : 86,
+						zoom : 88,
+						w : 83,
+						h : 99,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -1299,19 +1301,20 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'cijD607PGZzVYaBt',
+						source : 'AD4ClQZkbXF7LTd0',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 10,
-						w : 89,
-						h : 66,
+						zoom : 84,
+						w : 96,
+						h : 85,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1366,7 +1369,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 6012514753493227708,
+						document_id : 1126313852656731339,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -1377,11 +1380,11 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 			),
 			$client->pageBlockChannel(
 				channel : $client->chatEmpty(
-					id : 3307717039651040208,
+					id : 5507987300297208202,
 				),
 			),
 			$client->pageBlockAudio(
-				audio_id : 3044969799181712663,
+				audio_id : -5626219838961530788,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -1409,15 +1412,15 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					$client->pageListOrderedItemText(
 						checkbox : true,
 						checked : true,
-						num : '4GSiAtnml9C5xJj7',
+						num : '2sUovQB51zYKdWFX',
 						text : $client->textEmpty(...),
-						value : 2,
-						type : 'bYHnO7XBCP6GWVR2',
+						value : 99,
+						type : 'gLJh23NXIDGAqR89',
 					),
 					$client->pageListOrderedItemBlocks(
 						checkbox : true,
 						checked : true,
-						num : 'DkHq4hEIWT6MeLsY',
+						num : 'XZ3KE7hMBPJqv1Dg',
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1461,12 +1464,12 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 							$client->pageBlockButtonRow(...),
 							$client->pageBlockDocument(...),
 						),
-						value : 100,
-						type : 'inCvTjgx5QJ4M3AF',
+						value : 49,
+						type : 'e3UnvON8XHt2zcGu',
 					),
 				),
-				start : 11,
-				type : 'eyTAjiDrp78BkIFn',
+				start : 66,
+				type : 'Oz9VUishJtQWRgCD',
 			),
 			$client->pageBlockDetails(
 				open : true,
@@ -1480,7 +1483,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 2,
+						published_date : 73,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -1493,14 +1496,14 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'TrDu1Q69lzPj4keB',
+						language : 's9eORnZdYPk07Exr',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : '0ygRdXb23iaPWU9l',
+						name : '9sNaqRFvpEK78dGO',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -1519,16 +1522,16 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : 3731025662157202082,
+						photo_id : 2037778694329005359,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -996044835879721210,
+						webpage_id : 3258986128384796909,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 2524466348099022014,
+						video_id : 3742667339211657213,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -1538,18 +1541,18 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : 'H4YKmZuJcbL5sx6W',
-						poster_photo_id : -7557774732224101151,
-						w : 25,
-						h : 35,
+						html : 'LUdw82oPxnOvtWBl',
+						poster_photo_id : -5341948846768933723,
+						w : 72,
+						h : 12,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -4430897512533180028,
-						author_photo_id : -2993395741860949437,
-						author : '2vsMynZ0b8NmAhk1',
-						date : 15,
+						webpage_id : -8323905816685899999,
+						author_photo_id : -467282610827655874,
+						author : 'W723bhzktGi65cC1',
+						date : 54,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1691,7 +1694,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : 1224808592033278810,
+						audio_id : 3410044573722939313,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -1712,8 +1715,8 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 99,
-						type : 'H8wDWgi6Em3tU97j',
+						start : 81,
+						type : 'VicG4XR5LFSAd3lu',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -1770,9 +1773,9 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 57,
-						w : 98,
-						h : 26,
+						zoom : 28,
+						w : 34,
+						h : 51,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -1794,19 +1797,20 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'dP2wkICqmoeSAYNW',
+						source : 'Cr7Nz3Gwvnstf4Zq',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 57,
-						w : 97,
-						h : 85,
+						zoom : 84,
+						w : 90,
+						h : 83,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -1861,7 +1865,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : -8831568325123763250,
+						document_id : 3561226666732541587,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -1872,20 +1876,20 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 				articles : array(
 					$client->pageRelatedArticle(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : -5818788831757470454,
-						title : 'sJkX7o8S4fQdZBOn',
-						description : 'DL9XRFNf5WjBwmzt',
-						photo_id : -5399154841500198785,
-						author : 'lROh1vSeBUEPdLi4',
-						published_date : 11,
+						webpage_id : 6943329516884468843,
+						title : 'QhvfTUsYGZyLw4FW',
+						description : '2dEZxymeTNVM0sar',
+						photo_id : 5372971735824737652,
+						author : 'rKcfDhSuenF87Gas',
+						published_date : 100,
 					),
 				),
 			),
 			$client->pageBlockMap(
 				geo : $client->geoPointEmpty(),
-				zoom : 94,
-				w : 29,
-				h : 66,
+				zoom : 66,
+				w : 51,
+				h : 30,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -1910,22 +1914,23 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 				text : $client->textEmpty(),
 			),
 			$client->pageBlockMath(
-				source : 'dPk0Gqu7DoI6jpi2',
+				source : 'kot4wWhjNR9ZM83X',
 			),
 			$client->pageBlockThinking(
 				text : $client->textEmpty(),
 			),
 			$client->inputPageBlockMap(
 				geo : $client->inputGeoPointEmpty(),
-				zoom : 95,
-				w : 14,
-				h : 42,
+				zoom : 70,
+				w : 42,
+				h : 44,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
 				),
 			),
 			$client->pageBlockBlockquoteBlocks(
+				collapsed : true,
 				blocks : array(
 					$client->pageBlockUnsupported(),
 					$client->pageBlockTitle(
@@ -1936,7 +1941,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockAuthorDate(
 						author : $client->textEmpty(...),
-						published_date : 37,
+						published_date : 23,
 					),
 					$client->pageBlockHeader(
 						text : $client->textEmpty(...),
@@ -1949,14 +1954,14 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockPreformatted(
 						text : $client->textEmpty(...),
-						language : 'wtAn9kRUohcVY4Kv',
+						language : 'crAJGOE9TW7NiY13',
 					),
 					$client->pageBlockFooter(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockDivider(),
 					$client->pageBlockAnchor(
-						name : 'Vma69MkBlFjZQ3Pv',
+						name : 'grq3hJRKWkoPZBs5',
 					),
 					$client->pageBlockList(
 						items : array(
@@ -1975,16 +1980,16 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockPhoto(
 						spoiler : true,
-						photo_id : 1388963212674386587,
+						photo_id : 5971724453823344931,
 						caption : $client->pageCaption(...),
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 1918312049314399217,
+						webpage_id : -4135903592599576381,
 					),
 					$client->pageBlockVideo(
 						autoplay : true,
 						loop : true,
 						spoiler : true,
-						video_id : 7241210864084668662,
+						video_id : 849775395722593799,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockCover(
@@ -1994,18 +1999,18 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						full_width : true,
 						allow_scrolling : true,
 						url : 'https://docs.liveproto.dev',
-						html : '3zxRVus8rtHFInYv',
-						poster_photo_id : -2519725556880023549,
-						w : 3,
-						h : 22,
+						html : 'yJIYbDXgCQUcrukz',
+						poster_photo_id : 9103056044066899606,
+						w : 6,
+						h : 15,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockEmbedPost(
 						url : 'https://docs.liveproto.dev',
-						webpage_id : 622205545399473849,
-						author_photo_id : 3694257421532839798,
-						author : 'ag9D3cfUySv6LsbP',
-						date : 49,
+						webpage_id : 5265087741801837556,
+						author_photo_id : -4752858198113477171,
+						author : 'a752mwlpEuvdCfNG',
+						date : 91,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2147,7 +2152,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						channel : $client->chatEmpty(...),
 					),
 					$client->pageBlockAudio(
-						audio_id : 940511841893491648,
+						audio_id : 2543125798838648079,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockKicker(
@@ -2168,8 +2173,8 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 							$client->pageListOrderedItemText(...),
 							$client->pageListOrderedItemBlocks(...),
 						),
-						start : 100,
-						type : 'lb9urSFfqYhdOxZK',
+						start : 81,
+						type : 'lEb5wxXc64p810VP',
 					),
 					$client->pageBlockDetails(
 						open : true,
@@ -2226,9 +2231,9 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 					),
 					$client->pageBlockMap(
 						geo : $client->geoPointEmpty(...),
-						zoom : 7,
-						w : 22,
-						h : 99,
+						zoom : 45,
+						w : 92,
+						h : 71,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockHeading1(
@@ -2250,19 +2255,20 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						text : $client->textEmpty(...),
 					),
 					$client->pageBlockMath(
-						source : 'V80efh9bKdDjNFMG',
+						source : 'loHCzRuvWXNyj6cD',
 					),
 					$client->pageBlockThinking(
 						text : $client->textEmpty(...),
 					),
 					$client->inputPageBlockMap(
 						geo : $client->inputGeoPointEmpty(...),
-						zoom : 73,
-						w : 43,
-						h : 24,
+						zoom : 29,
+						w : 67,
+						h : 0,
 						caption : $client->pageCaption(...),
 					),
 					$client->pageBlockBlockquoteBlocks(
+						collapsed : true,
 						blocks : array(
 							$client->pageBlockUnsupported(...),
 							$client->pageBlockTitle(...),
@@ -2317,7 +2323,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 						),
 					),
 					$client->pageBlockDocument(
-						document_id : 2582174841525973588,
+						document_id : 4620925117495564269,
 						caption : $client->pageCaption(...),
 					),
 				),
@@ -2336,7 +2342,7 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 				),
 			),
 			$client->pageBlockDocument(
-				document_id : 5044348560703201639,
+				document_id : 2918325779557520153,
 				caption : $client->pageCaption(
 					text : $client->textEmpty(...),
 					credit : $client->textEmpty(...),
@@ -2346,16 +2352,16 @@ $inputBotInlineMessage = $client->inputBotInlineMessageRichMessage(
 		photos : array(
 			$client->inputPhotoEmpty(),
 			$client->inputPhoto(
-				id : -1770174948648226282,
-				access_hash : 2118397075567021688,
+				id : -1757429797185872171,
+				access_hash : 4856860493563056265,
 				file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 		),
 		documents : array(
 			$client->inputDocumentEmpty(),
 			$client->inputDocument(
-				id : 7211203136664142922,
-				access_hash : -4003416345695997373,
+				id : -7480919619779989050,
+				access_hash : -6930404904957200624,
 				file_reference : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
 			),
 		),

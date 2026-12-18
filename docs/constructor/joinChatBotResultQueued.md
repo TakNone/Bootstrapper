@@ -1,6 +1,6 @@
 # joinChatBotResultQueued
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 joinChatBotResultQueued#98a3a840 = JoinChatBotResult;

@@ -2,7 +2,7 @@
 
 **Description** : *Top peer*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 topPeer#edcdc05b peer:Peer rating:double = TopPeer;
@@ -30,8 +30,8 @@ topPeer#edcdc05b peer:Peer rating:double = TopPeer;
 ```php
 $topPeer = $client->topPeer(
 	peer : $client->peerUser(
-		user_id : 6738509418434884606,
+		user_id : 4488385086967502610,
 	),
-	rating : -2038381.8447265625,
+	rating : 1982974.181640625,
 );
 ```

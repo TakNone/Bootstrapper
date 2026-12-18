@@ -2,7 +2,7 @@
 
 **Description** : *Bot or inline keyboard rows*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 keyboardButtonRow#77608b83 buttons:Vector<KeyboardButton> = KeyboardButtonRow;

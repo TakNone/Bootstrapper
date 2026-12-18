@@ -1,6 +1,6 @@
 # buttonTypeRequestGeoLocation
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 buttonTypeRequestGeoLocation#9beee140 = ButtonType;

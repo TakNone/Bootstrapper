@@ -1,6 +1,6 @@
 # account.webBrowserSettings
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 account.webBrowserSettings#79eb8cb3 flags:# open_external_browser:flags.0?true display_close_button:flags.1?true external_exceptions:Vector<WebDomainException> inapp_exceptions:Vector<WebDomainException> hash:long = account.WebBrowserSettings;
@@ -35,18 +35,18 @@ $accountWebBrowserSettings = $client->account->webBrowserSettings(
 	display_close_button : true,
 	external_exceptions : array(
 		$client->webDomainException(
-			domain : 'cwdXy9uTxRIjgNCk',
+			domain : 'kT4gviGKplsbfByH',
 			url : 'https://docs.liveproto.dev',
-			title : 'wU0eB6kqyfc3WD7C',
-			favicon : -214903916488146999,
+			title : 'gefVGXUiHoda986n',
+			favicon : -5671635872847768977,
 		),
 	),
 	inapp_exceptions : array(
 		$client->webDomainException(
-			domain : '3JYg4aqXK9iMzORo',
+			domain : '8qCm7HDJR2Tt3lhU',
 			url : 'https://docs.liveproto.dev',
-			title : 'dTIKq6vGVRuy45WX',
-			favicon : -156523214780977955,
+			title : 'MoT06AQu3zSOmVaY',
+			favicon : -7838717800760557284,
 		),
 	),
 	hash : 0,

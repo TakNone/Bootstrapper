@@ -2,7 +2,7 @@
 
 **Description** : *Represents a forwarded story or a story mention*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageMediaStory#68cb6283 flags:# via_mention:flags.1?true peer:Peer id:int story:flags.0?StoryItem = MessageMedia;
@@ -34,11 +34,11 @@ messageMediaStory#68cb6283 flags:# via_mention:flags.1?true peer:Peer id:int sto
 $messageMedia = $client->messageMediaStory(
 	via_mention : true,
 	peer : $client->peerUser(
-		user_id : 2582802061420693618,
+		user_id : 8837944898829869856,
 	),
-	id : 21,
+	id : 77,
 	story : $client->storyItemDeleted(
-		id : 27,
+		id : 19,
 	),
 );
 ```

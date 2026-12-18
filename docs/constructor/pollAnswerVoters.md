@@ -2,7 +2,7 @@
 
 **Description** : *A poll answer, and how users voted on it*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 pollAnswerVoters#3645230a flags:# chosen:flags.0?true correct:flags.1?true option:bytes voters:flags.2?int recent_voters:flags.2?Vector<Peer> = PollAnswerVoters;
@@ -36,16 +36,16 @@ $pollAnswerVoters = $client->pollAnswerVoters(
 	chosen : true,
 	correct : true,
 	option : "\x4c\x69\x76\x65\x50\x72\x6f\x74\x6f",
-	voters : 13,
+	voters : 96,
 	recent_voters : array(
 		$client->peerUser(
-			user_id : -4532667343300526348,
+			user_id : -2221020602277691121,
 		),
 		$client->peerChat(
-			chat_id : 5492673320900270475,
+			chat_id : 8546163509907472754,
 		),
 		$client->peerChannel(
-			channel_id : 9037379991766051335,
+			channel_id : 8410743284215862196,
 		),
 	),
 );

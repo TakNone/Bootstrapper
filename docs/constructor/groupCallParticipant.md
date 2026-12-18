@@ -2,7 +2,7 @@
 
 **Description** : *Describes a group call participant and their current state, see applying group call updates &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 groupCallParticipant#2a3dc7ac flags:# muted:flags.0?true left:flags.1?true can_self_unmute:flags.2?true just_joined:flags.4?true versioned:flags.5?true min:flags.8?true muted_by_you:flags.9?true volume_by_admin:flags.10?true self:flags.12?true video_joined:flags.15?true peer:Peer date:int active_date:flags.3?int source:int volume:flags.7?int about:flags.11?string raise_hand_rating:flags.13?long video:flags.6?GroupCallParticipantVideo presentation:flags.14?GroupCallParticipantVideo paid_stars_total:flags.16?long = GroupCallParticipant;
@@ -59,36 +59,36 @@ $groupCallParticipant = $client->groupCallParticipant(
 	self : true,
 	video_joined : true,
 	peer : $client->peerUser(
-		user_id : -8544551338581455854,
+		user_id : -7270043149658857191,
 	),
-	date : 5,
-	active_date : 23,
-	source : 79,
-	volume : 33,
-	about : 'psSzd7RJvrqQoVIH',
-	raise_hand_rating : -4587265705334793109,
+	date : 14,
+	active_date : 20,
+	source : 21,
+	volume : 90,
+	about : '3LpUtcYbfy4aKuB5',
+	raise_hand_rating : 8318151920666857198,
 	video : $client->groupCallParticipantVideo(
 		paused : true,
-		endpoint : 'svqrkUa4O96QX3cf',
+		endpoint : 'V2jOlPpIMaz0Gsdf',
 		source_groups : array(
 			$client->groupCallParticipantVideoSourceGroup(
-				semantics : 'cEO62G5qFsRZ7hDv',
-				sources : array(79),
+				semantics : 'zKpfqScblWhFMImE',
+				sources : array(15),
 			),
 		),
-		audio_source : 69,
+		audio_source : 21,
 	),
 	presentation : $client->groupCallParticipantVideo(
 		paused : true,
-		endpoint : 'u5H2ctRdATPUsKDW',
+		endpoint : 'EhDxCpwAT4XBnrmv',
 		source_groups : array(
 			$client->groupCallParticipantVideoSourceGroup(
-				semantics : 'zRyADZB7dgr0YkWb',
-				sources : array(62),
+				semantics : 'SK9I3bGEyps1amJu',
+				sources : array(66),
 			),
 		),
-		audio_source : 84,
+		audio_source : 90,
 	),
-	paid_stars_total : -1519393479087079404,
+	paid_stars_total : -2279351809270879914,
 );
 ```

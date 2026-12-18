@@ -1,6 +1,6 @@
 # inlineButtonTypeUrl
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 inlineButtonTypeUrl#eca4f8d4 url:string = InlineButtonType;

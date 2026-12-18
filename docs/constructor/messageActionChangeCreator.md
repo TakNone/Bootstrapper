@@ -2,7 +2,7 @@
 
 **Description** : *Service message: emitted to a supergroup when ownership transfer completes after the old owner left the group &raquo; \(7 days after the old owner left without rejoining\), indicating that ownership has been transferred to a new owner*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 messageActionChangeCreator#e188503b new_creator_id:long = MessageAction;
@@ -28,6 +28,6 @@ messageActionChangeCreator#e188503b new_creator_id:long = MessageAction;
 
 ```php
 $messageAction = $client->messageActionChangeCreator(
-	new_creator_id : 6595684232272268137,
+	new_creator_id : -2879747455983804264,
 );
 ```

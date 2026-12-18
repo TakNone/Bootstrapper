@@ -2,7 +2,7 @@
 
 **Description** : *Link to a message in a supergroup/channel*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 exportedMessageLink#5dab1af4 link:string html:string = ExportedMessageLink;
@@ -29,7 +29,7 @@ exportedMessageLink#5dab1af4 link:string html:string = ExportedMessageLink;
 
 ```php
 $exportedMessageLink = $client->exportedMessageLink(
-	link : 'gWyabmETok9jn0r1',
-	html : 'qXQLakuBFVCvsTeP',
+	link : 'VNLAjTRBm4li83gF',
+	html : 'lYP2mHRw51C9tj6a',
 );
 ```

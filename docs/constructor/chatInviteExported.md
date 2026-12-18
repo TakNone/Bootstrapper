@@ -2,7 +2,7 @@
 
 **Description** : *Exported chat invite*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 chatInviteExported#a22cbd96 flags:# revoked:flags.0?true permanent:flags.5?true request_needed:flags.6?true link:string admin_id:long date:int start_date:flags.4?int expire_date:flags.1?int usage_limit:flags.2?int usage:flags.3?int requested:flags.7?int subscription_expired:flags.10?int title:flags.8?string subscription_pricing:flags.9?StarsSubscriptionPricing = ExportedChatInvite;
@@ -45,19 +45,19 @@ $exportedChatInvite = $client->chatInviteExported(
 	revoked : true,
 	permanent : true,
 	request_needed : true,
-	link : 'wmuD5i1nGWbV2rq9',
-	admin_id : 6101204222870843727,
-	date : 47,
-	start_date : 98,
-	expire_date : 54,
-	usage_limit : 36,
-	usage : 38,
-	requested : 45,
-	subscription_expired : 28,
-	title : 'RMxoB90s7zcGm65u',
+	link : 'dD5hBkAIrQoUbXJf',
+	admin_id : -3937657973743276557,
+	date : 43,
+	start_date : 63,
+	expire_date : 76,
+	usage_limit : 84,
+	usage : 43,
+	requested : 51,
+	subscription_expired : 65,
+	title : 'OsdEAWvcn2Slq65F',
 	subscription_pricing : $client->starsSubscriptionPricing(
-		period : 33,
-		amount : -5713441434852037435,
+		period : 64,
+		amount : -2380161502316864527,
 	),
 );
 ```

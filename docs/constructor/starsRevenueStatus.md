@@ -2,7 +2,7 @@
 
 **Description** : *Describes Telegram Star revenue balances &raquo;*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 starsRevenueStatus#febe5491 flags:# withdrawal_enabled:flags.0?true current_balance:StarsAmount available_balance:StarsAmount overall_revenue:StarsAmount next_withdrawal_at:flags.1?int = StarsRevenueStatus;
@@ -35,17 +35,17 @@ starsRevenueStatus#febe5491 flags:# withdrawal_enabled:flags.0?true current_bala
 $starsRevenueStatus = $client->starsRevenueStatus(
 	withdrawal_enabled : true,
 	current_balance : $client->starsAmount(
-		amount : -3553430379614826180,
-		nanos : 65,
+		amount : 1860464121302310402,
+		nanos : 42,
 	),
 	available_balance : $client->starsAmount(
-		amount : -7836796722518629698,
-		nanos : 49,
+		amount : -2288140197475125132,
+		nanos : 85,
 	),
 	overall_revenue : $client->starsAmount(
-		amount : 4259777623388853196,
-		nanos : 66,
+		amount : 2985315522877686008,
+		nanos : 7,
 	),
-	next_withdrawal_at : 66,
+	next_withdrawal_at : 79,
 );
 ```

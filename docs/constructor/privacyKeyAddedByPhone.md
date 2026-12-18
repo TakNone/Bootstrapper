@@ -2,7 +2,7 @@
 
 **Description** : *Whether this user can be added to our contact list by their phone number*
 
-**Layer** : 233
+**Layer** : 237
 
 ```tl
 privacyKeyAddedByPhone#42ffd42b = PrivacyKey;
