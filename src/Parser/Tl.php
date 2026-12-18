@@ -4,32 +4,28 @@ declare(strict_types = 1);
 
 namespace Tak\Liveproto\Parser;
 
+use Tak\Liveproto\Compiler\Lexer;
+
+use Tak\Liveproto\Compiler\Parser;
+
+use Tak\Liveproto\Compiler\SyntaxError;
+
+use Tak\Liveproto\Compiler\Ast\Parameter;
+
 use function Tak\Asyncio\File\read;
 
 use function Tak\Asyncio\File\write;
 
 readonly class Tl {
 	static public function parseFile(string $path,? string $json = null) : array {
-		$content = read($path);
-		$lines = explode(chr(10),$content);
-		$type = 'constructors';
+		$document = Parser::fromString(read($path),basename($path));
 		$array = array();
-		foreach($lines as $line):
-			if(empty($line) === false):
-				if(preg_match('~^---(?<type>\w+)---$~',$line,$match)):
-					$type = ($match['type'] === 'functions') ? 'methods' : 'constructors';
-				elseif(preg_match('~^(?<method>[\w.]+)\#(?<id>[0-9a-f]+)(?<args>.*)?\s=\s(?<response>[\w\d<>#.?]+);$~',$line,$match)):
-					$key = ($type === 'methods') ? 'method' : 'predicate';
-					$parameters = array();
-					if(preg_match_all('~(?<bracketstart>\{)?(?<name>\w+):(?<type>[\w\d<>#.?!]+)(?<bracketend>\})?~',$match['args'],$args,PREG_SET_ORDER)):
-						foreach($args as $arg):
-							if(isset($arg['bracketstart'],$arg['bracketend']) === false):
-								$parameters []= ['name'=>$arg['name'],'type'=>$arg['type']];
-							endif;
-						endforeach;
-					endif;
-					$array[$type] []= ['raw'=>$line,'id'=>strval(hexdec($match['id'])),$key=>$match['method'],'params'=>$parameters,'type'=>$match['response']];
-				endif;
+		foreach($document->declarations as $declaration):
+			if(is_null($declaration->id) === false and $declaration->isPlain()):
+				$type = $declaration->function ? 'methods' : 'constructors';
+				$key = $declaration->function ? 'method' : 'predicate';
+				$parameters = array_map(fn(Parameter $parameter) : array => ['name'=>$parameter->name,'type'=>$parameter->text],$declaration->parameters);
+				$array[$type] []= ['raw'=>$declaration->text,'id'=>strval($declaration->id),$key=>$declaration->name,'params'=>$parameters,'type'=>$declaration->result->text];
 			endif;
 		endforeach;
 		if(is_null($json) === false):
@@ -39,42 +35,28 @@ readonly class Tl {
 		return $array;
 	}
 	static function parseType(string $type,bool $lowercase = true) : array {
-		$data = array();
-		if(preg_match('~(?:flags(?<number>\d+)?\.(?<index>\d+)\?)?(?<type>[\w.#]+(?:<(?<vector>.*)>)?)~',$type,$match)):
-			$data['is_flag'] = boolval(strlen($match['index']) > 0);
-			$data['flag_number'] = intval(strlen($match['number']) > 0 ? $match['number'] : $data['is_flag']);
-			$data['flag_index'] = intval(strlen($match['index']) ? $match['index'] : -1);
-			$data['flag_indicator'] = boolval($match['type'] === chr(35));
-			$data['is_vector'] = isset($match['vector']);
-			$data['type'] = strval(isset($match['vector']) ? $match['vector'] : $match['type']);
-			if($lowercase):
-				$data['type'] = strtolower($data['type']);
-			endif;
+		static $cache = array();
+		if(array_key_exists($type,$cache) === false):
+			$data = array();
+			try {
+				$parameter = new Parser(new Lexer($type,'type'))->conditional();
+				$vector = boolval(in_array($parameter->type->name,array('Vector','vector'),true) and count($parameter->type->arguments) === 1);
+				$number = is_null($parameter->flag) ? strval(null) : substr($parameter->flag,strlen(rtrim($parameter->flag,'0123456789')));
+				$data['is_flag'] = boolval(is_null($parameter->flag) === false);
+				$data['flag_number'] = intval(strlen($number) > 0 ? $number : $data['is_flag']);
+				$data['flag_index'] = intval(is_null($parameter->bit) ? -1 : $parameter->bit);
+				$data['flag_indicator'] = $parameter->type->isNat();
+				$data['is_vector'] = $vector;
+				$data['type'] = strval($vector ? current($parameter->type->arguments)->text : $parameter->type->name);
+			} catch(SyntaxError){
+			}
+			$cache[$type] = $data;
+		endif;
+		$data = $cache[$type];
+		if($lowercase and isset($data['type'])):
+			$data['type'] = strtolower($data['type']);
 		endif;
 		return $data;
-	}
-	static function parseDocComment(object $class) : array {
-		$reflection = new \ReflectionClass($class);
-		$docComment = $reflection->getDocComment();
-		$array = array();
-		if(preg_match('~@return\s(?<return>.+)~',$docComment,$match)):
-			$array['return'] = $match['return'];
-		endif;
-		if(preg_match('~@param\s(?<param>.+)~',$docComment,$match)):
-			$split = explode(chr(32),$match['param']);
-			for($i = 0;$i < count($split);$i += 2):
-				$array['param'][$split[$i + 1]] = $split[$i];
-			endfor;
-		endif;
-		return $array;
-	}
-	static function parseReturn(object $class) : string {
-		$parsed = self::parseDocComment($class);
-		return $parsed['return'] ?? throw new \RuntimeException('The return of object not found');
-	}
-	static function parseParam(object $class) : array {
-		$parsed = self::parseDocComment($class);
-		return $parsed['param'] ?? throw new \RuntimeException('The parameters of object not found');
 	}
 }
 

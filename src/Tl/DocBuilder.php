@@ -4,8 +4,6 @@ declare(strict_types = 1);
 
 namespace Tak\Liveproto\Tl;
 
-use Tak\Liveproto\Utils\Tools;
-
 use Tak\Liveproto\Utils\Helper;
 
 use Tak\Liveproto\Parser\Tl;
@@ -47,29 +45,35 @@ abstract class DocBuilder {
 			$xpath = new \DOMXPath($doc);
 			$results['description'] = trim(strval($xpath->evaluate('string(//div[@id="dev_page_content"]/p[1])')));
 			foreach($xpath->query('//h3[normalize-space(text())="Parameters"]/following-sibling::table[1]//tr') as $tr):
-				$cells = $tr->getElementsByTagName('td');
-				if($cells->length === 3):
-					$results['params'][trim($cells->item(0)->textContent)] = [
-						'type'=>trim($cells->item(1)->textContent),
-						'description'=>trim($cells->item(2)->textContent)
-					];
+				if($tr instanceof \DOMElement):
+					$cells = $tr->getElementsByTagName('td');
+					if($cells->length === 3):
+						$results['params'][trim($cells->item(0)->textContent)] = [
+							'type'=>trim($cells->item(1)->textContent),
+							'description'=>trim($cells->item(2)->textContent)
+						];
+					endif;
 				endif;
 			endforeach;
 			foreach($xpath->query('//h3[normalize-space(text())="Possible errors"]/following-sibling::table[1]//tr') as $tr):
-				$cells = $tr->getElementsByTagName('td');
-				if($cells->length === 3):
-					$results['errors'][trim($cells->item(1)->textContent)] = [
-						'code'=>trim($cells->item(0)->textContent),
-						'description'=>trim($cells->item(2)->textContent)
-					];
+				if($tr instanceof \DOMElement):
+					$cells = $tr->getElementsByTagName('td');
+					if($cells->length === 3):
+						$results['errors'][trim($cells->item(1)->textContent)] = [
+							'code'=>trim($cells->item(0)->textContent),
+							'description'=>trim($cells->item(2)->textContent)
+						];
+					endif;
 				endif;
 			endforeach;
 			foreach($xpath->query('//h3[normalize-space(text())="Constructors"]/following-sibling::table[1]//tr') as $tr):
-				$cells = $tr->getElementsByTagName('td');
-				if($cells->length === 2):
-					$results['constructors'][trim($cells->item(0)->textContent)] = [
-						'description'=>trim($cells->item(1)->textContent)
-					];
+				if($tr instanceof \DOMElement):
+					$cells = $tr->getElementsByTagName('td');
+					if($cells->length === 2):
+						$results['constructors'][trim($cells->item(0)->textContent)] = [
+							'description'=>trim($cells->item(1)->textContent)
+						];
+					endif;
 				endif;
 			endforeach;
 			foreach(['Result','Type'] as $return):
